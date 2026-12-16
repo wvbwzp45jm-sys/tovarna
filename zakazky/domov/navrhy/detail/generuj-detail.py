@@ -206,13 +206,16 @@ def radek_cteni(m, p, prosle=False):
     return f'<div class="radek{" prosle" if prosle else ""}"><span>{e(p["text"])}{nad}</span><span class="vpravo">{vpravo.strip()}</span></div>'
 
 def skupina(nazev, klic, obsah, pocet, sbalit=False):
+    """Skupina seznamu (Smaragd Seznam): .oddil + karta. Víc než 15 řádků: prvních 10 a zbytek sbalený v „Dalších n“."""
     if not pocet: return ""
+    if isinstance(obsah, list):
+        obsah = "".join(obsah[:10]) + f'<details data-klic="{klic}-dalsi"><summary>Dalších {len(obsah) - 10}</summary>{"".join(obsah[10:])}</details>' if len(obsah) > 15 and not sbalit else "".join(obsah)
     if sbalit:
         return f'<section id="{klic}"><div class="karta"><details data-klic="{klic}"><summary>{e(nazev)} ({pocet})</summary>{obsah}</details></div></section>'
     return f'<section id="{klic}"><h3 class="oddil">{e(nazev)} ({pocet})</h3><div class="karta">{obsah}</div></section>'
 
 def sk_cteni(m, pol, nazev, klic, prosle=False, sbalit=False):
-    return skupina(nazev, klic, "".join(radek_cteni(m, p, prosle) for p in pol), len(pol), sbalit)
+    return skupina(nazev, klic, [radek_cteni(m, p, prosle) for p in pol], len(pol), sbalit)
 
 def ukol_cely(u):
     t = cisty(u["text"])
@@ -239,7 +242,9 @@ def panel_vojta(m, st):
     if not m["otevrene"]:
         h = obrazovka_stav("hotovo", "Nic nečeká.", "Všechny úkoly pro Vojtu jsou hotové.", akce="")
     for i, (n, uu) in enumerate(m["skupiny"]):
-        h += skupina(n, f"vojta-{i}", "".join(ukol_cely(u) for u in uu), len(uu), sbalit=i > 0 and i == len(m["skupiny"]) - 1 and len(m["skupiny"]) > 2)
+        # poslední skupina sbalená; při víc než 15 otevřených úkolech otevřená jen 1. skupina (sekce do 2 obrazovek)
+        sbal = i > 0 and (len(m["otevrene"]) > 15 or (i == len(m["skupiny"]) - 1 and len(m["skupiny"]) > 2))
+        h += skupina(n, f"vojta-{i}", [ukol_cely(u) for u in uu], len(uu), sbalit=sbal)
     h += skupina("Hotovo", "vojta-hotovo", "".join(ukol_cely(u) for u in m["hotove"]), len(m["hotove"]), True)
     return h2 + h
 
@@ -249,8 +254,8 @@ def obrazovka_ukoly(d, m, st):
 {hlavicka("Úkoly · Doma", pod.replace("Doma — · ", ""), ' id="ukoly-nadpis"')}
 <div class="prepinac" role="group" aria-label="Seznam" data-prepinac><button type="button" data-volba="doma" aria-pressed="true">Doma</button><button type="button" data-volba="vojta" aria-pressed="false">Pro Vojtu</button></div>
 <div class="mrizka">
-<div data-panel="doma" id="ukoly-doma">{panel_doma(d, m, st)}</div>
-<div data-panel="vojta" id="ukoly-vojta">{panel_vojta(m, st)}</div>
+<div data-panel="doma">{panel_doma(d, m, st)}</div>
+<div data-panel="vojta">{panel_vojta(m, st)}</div>
 </div>
 </main>"""
 
@@ -270,10 +275,7 @@ def obrazovka_nakupy(d, m, st):
         hledat = ('<label class="pole"><span>Hledat v nákupech</span><input type="search" placeholder="např. kapesníky" data-hledat autocomplete="off"></label>'
                   if m["pocet_nakupy"] >= 50 else "")
         bez = n["bez"]
-        prvni, dalsi = bez[:15], bez[15:]
-        radky = "".join(radek_cteni(m, p) for p in prvni)
-        if dalsi:
-            radky += f'<details data-klic="nakupy-dalsi"><summary>Dalších {len(dalsi)}</summary>{"".join(radek_cteni(m, p) for p in dalsi)}</details>'
+        radky = [radek_cteni(m, p) for p in bez]
         poz = ('<p class="slabe">V seznamu jsou zatím i svatba a úkoly. Rozdělení v Připomínkách čeká na vaše OK.</p>'
                if any(k in " ".join(p["text"] for p in bez).lower() for k in ("dj", "prstýnky", "obřad")) else "")
         telo = (poz + hledat + '<div class="mrizka" data-skupiny>'
@@ -337,13 +339,13 @@ def obrazovka_souteze(d, m, st):
         s = d["souteze_stat"]; c = s["celkem"]
         souhrn = cisty((d.get("souteze") or "").split("\n")[0].replace("SOUHRN:", "")).strip()
         odp = (souhrn[0].upper() + souhrn[1:]) if souhrn else "Dnes se nehrálo"
-        vyhry = sorted(s.get("vyhry") or [], key=lambda v: (v["stav"] == "uplatněno", v["datum"]), reverse=False)
-        vyhry = sorted(vyhry, key=lambda v: v["stav"] == "uplatněno")  # s akcí nahoře, pak nejnovější
+        vyhry = sorted(s.get("vyhry") or [], key=lambda v: v["datum"], reverse=True)
+        vyhry = sorted(vyhry, key=lambda v: (v["stav"] == "uplatněno", "dnes" not in v["stav"]))  # dnešní akce, pak další s akcí, nejnovější nahoře
         def rv(v):
             akce = v["stav"] != "uplatněno"
             return (f'<div class="radek"><span>{e(cisty(v["nazev"]))}<span class="slabe"> · {e(v["stav"])}</span></span>'
                     f'<span class="vpravo">{kc(v["hodnota_kc"])}</span></div>') if not akce else (
-                    f'<div class="radek"><span>{e(cisty(v["nazev"]))} <span class="stitek tlapky">{e(v["stav"])}</span></span>'
+                    f'<div class="radek"><span><b>{e(cisty(v["nazev"]))}</b><span class="slabe"> · {e(v["stav"])}</span></span>'
                     f'<span class="vpravo">{kc(v["hodnota_kc"])}</span></div>')
         nv = len(vyhry)
         karta_vyhry = (f'<section class="karta"><h2>{ik("soutez")}Výhry {nv}' + (f'<button class="tlacitko" type="button" data-list="vyhry">Všechny {nv}</button>' if nv > 3 else "")
@@ -367,7 +369,7 @@ def obrazovka_souteze(d, m, st):
 {karta_vyhry}
 </div>
 <div>
-<div class="cislice"><div><b>{cislo(c["hrano"])}</b><span>hráno</span></div><div><b>{cislo(c["cekame"])}</b><span>čeká na los</span></div><div><b>{ces}</b><span>úspěšnost</span></div><div><b>{kc(c["ziskano_kc"])}</b><span>získáno</span></div></div>
+<div class="cislice"><div><b>{cislo(c["hrano"])}</b><span>hráno</span></div><div><b>{cislo(c["cekame"])}</b><span>čeká na los</span></div><div><b>{ces}</b><span>úspěšnost</span></div><div><b>{cislo(c["ziskano_kc"])}</b><span>získáno, Kč</span></div></div>
 {karta_brzy}
 {f'<section class="karta"><h2>{ik("info")}Kdo hraje</h2>{kdo}</section>' if kdo else ""}
 {f'<section class="karta"><details data-klic="tydny"><summary>Po týdnech</summary>{graf}</details></section>' if graf else ""}
@@ -396,7 +398,7 @@ def obrazovka_majetek(d, m, st):
         rad = lambda p, kn="": (f'<div class="radek"><span>{e(p["nazev"])}<span class="slabe"> · {e(kn + " · " if kn else "")}{e(p.get("misto") or "")}</span></span>'
                                 + (f'<span class="vpravo">{p["pocet"]} ks</span>' if (p.get("pocet") or 1) > 1 else "") + "</div>")
         pod = f'{mnozne(mj["polozek"], "věc", "věci", "věcí")} · {mj.get("k_overeni", len(overit))} k ověření · stav z {den_z(mj["aktualizovano"])}'
-        telo = '<div class="mrizka">' + skupina("K ověření", "majetek-overit", "".join(rad(p, kn) for kn, p in overit), len(overit))
+        telo = '<div class="mrizka">' + skupina("K ověření", "majetek-overit", [rad(p, kn) for kn, p in overit], len(overit))
         if mj.get("navrhy_prodeje"):
             telo += skupina("Návrhy prodeje", "majetek-prodej", "".join(f'<div class="radek"><span>{e(cisty(str(x)))}</span></div>' for x in mj["navrhy_prodeje"]), len(mj["navrhy_prodeje"]))
         telo += "".join(skupina(k["nazev"], "majetek-" + k["kategorie"], "".join(rad(p) for p in k["polozky"]), k["polozek"], True) for k in kat) + "</div>"
@@ -470,6 +472,8 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const UROVEN2 = { souteze: "Soutěže", minie: "Stav Minie", majetek: "Majetek", projekt: "Projekt" };
 const NAZVY = { prehled: "Přehled", ukoly: "Úkoly", nakupy: "Nákupy", projekty: "Projekty", ...UROVEN2 };
 const PROJ = { "knizni-nakupy": "Knihy", "lego-hlidac": "LEGO", rodokmen: "Rodokmeny", "dum-puchlovice": "Budovy", domacnost: "Návody k domu", tovarna: "Náhledy z Továrny" };
+// Smaragdové flexové komponenty (.prepinac, .hlaska, .radek) přebijí atribut hidden, proto skrývá inline display
+const skryj = (el, ano) => { if (el) el.style.display = ano ? "none" : ""; };
 const siroke = () => matchMedia("(min-width: 600px)").matches;
 let predchozi = "prehled";
 
@@ -479,7 +483,7 @@ function toast(t) { const el = $("#toast"); el.innerHTML = `<svg class="ikona" a
 // Úkoly: na kompaktní volba Doma · Pro Vojtu (pamatuje se na zařízení, výchozí Doma), od 600 px oba panely vedle sebe
 function volba(k, uloz) {
   const s = siroke();
-  $("[data-prepinac]").hidden = s;
+  skryj($("[data-prepinac]"), s);
   $$("[data-volba]").forEach(b => b.setAttribute("aria-pressed", b.dataset.volba === k));
   $$("[data-panel]").forEach(p => p.hidden = !s && p.dataset.panel !== k);
   $$("[data-panel-nadpis]").forEach(h => h.hidden = !s);
@@ -493,7 +497,7 @@ function ustup() {
   const karta = $("[data-karta-dnes]"), t1 = karta && $("template[data-krok1]", karta), hl = $("[data-hlaska]"), sh = $("[data-souhrn]");
   if (!ustup.puvodni && karta) ustup.puvodni = karta.innerHTML;
   if (karta && ustup.puvodni) karta.innerHTML = ustup.puvodni;
-  if (hl) hl.hidden = false; if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
+  skryj(hl, false); if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
   const dl = $("[data-dlazdice]"), lis = $(".lista");
   const mez = () => P.get("rozpocet") ? +P.get("rozpocet") : (innerWidth < 840 ? lis.getBoundingClientRect().top - 24 : innerHeight);
   const venku = () => dl.getBoundingClientRect().bottom + scrollY > mez();
@@ -501,7 +505,7 @@ function ustup() {
   const kt = karta && $("template[data-krok1]", karta);
   if (venku() && kt) { $$("a.radek", karta).forEach(a => a.remove()); karta.appendChild(kt.content.cloneNode(true)); document.body.dataset.krok = 1; }
   if (venku() && hl) {
-    hl.hidden = true; document.body.dataset.krok = 2;
+    skryj(hl, true); document.body.dataset.krok = 2;
     const n = +o.dataset.upozorneni;
     if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} upozornění`; if (sh.scrollWidth > sh.clientWidth + 1 || sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
   }
@@ -547,7 +551,7 @@ document.addEventListener("change", ev => {
 });
 const hl = $("[data-hledat]");
 if (hl) hl.addEventListener("input", () => { const q = hl.value.trim().toLowerCase(); let n = 0;
-  $$('[data-obrazovka="nakupy"] .radek').forEach(r => { const v = !q || r.textContent.toLowerCase().includes(q); r.hidden = !v; n += v; });
+  $$('[data-obrazovka="nakupy"] .radek').forEach(r => { const v = !q || r.textContent.toLowerCase().includes(q); skryj(r, !v); n += v; });
   $$('[data-obrazovka="nakupy"] details').forEach(x => x.open = !!q); $("[data-nic]").hidden = n > 0; });
 matchMedia("(min-width: 600px)").addEventListener("change", ukaz);
 addEventListener("resize", () => { clearTimeout(ukaz.r); ukaz.r = setTimeout(() => { if (!$('[data-obrazovka="prehled"]').hidden) ustup(); }, 100); });

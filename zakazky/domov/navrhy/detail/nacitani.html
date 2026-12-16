@@ -20,8 +20,8 @@
 <header class="hlavicka"><div class="na-radek"><h1 id="ukoly-nadpis">Úkoly · Doma</h1><p class="slabe na-radek"></p></div></header>
 <div class="prepinac" role="group" aria-label="Seznam" data-prepinac><button type="button" data-volba="doma" aria-pressed="true">Doma</button><button type="button" data-volba="vojta" aria-pressed="false">Pro Vojtu</button></div>
 <div class="mrizka">
-<div data-panel="doma" id="ukoly-doma"><h2 data-panel-nadpis>Doma <span class="osoba oba">oba</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Po termínu</h2><span class="kostra"></span><span class="kostra kratka"></span></section><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kalendar"/></svg>Tento týden</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
-<div data-panel="vojta" id="ukoly-vojta"><h2 data-panel-nadpis>Pro Vojtu <span class="osoba" aria-label="Vojta">V</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>U Macu</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
+<div data-panel="doma"><h2 data-panel-nadpis>Doma <span class="osoba oba">oba</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Po termínu</h2><span class="kostra"></span><span class="kostra kratka"></span></section><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kalendar"/></svg>Tento týden</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
+<div data-panel="vojta"><h2 data-panel-nadpis>Pro Vojtu <span class="osoba" aria-label="Vojta">V</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>U Macu</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
 </div>
 </main>
 <main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="nakupy" hidden>
@@ -66,6 +66,8 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const UROVEN2 = { souteze: "Soutěže", minie: "Stav Minie", majetek: "Majetek", projekt: "Projekt" };
 const NAZVY = { prehled: "Přehled", ukoly: "Úkoly", nakupy: "Nákupy", projekty: "Projekty", ...UROVEN2 };
 const PROJ = { "knizni-nakupy": "Knihy", "lego-hlidac": "LEGO", rodokmen: "Rodokmeny", "dum-puchlovice": "Budovy", domacnost: "Návody k domu", tovarna: "Náhledy z Továrny" };
+// Smaragdové flexové komponenty (.prepinac, .hlaska, .radek) přebijí atribut hidden, proto skrývá inline display
+const skryj = (el, ano) => { if (el) el.style.display = ano ? "none" : ""; };
 const siroke = () => matchMedia("(min-width: 600px)").matches;
 let predchozi = "prehled";
 
@@ -75,7 +77,7 @@ function toast(t) { const el = $("#toast"); el.innerHTML = `<svg class="ikona" a
 // Úkoly: na kompaktní volba Doma · Pro Vojtu (pamatuje se na zařízení, výchozí Doma), od 600 px oba panely vedle sebe
 function volba(k, uloz) {
   const s = siroke();
-  $("[data-prepinac]").hidden = s;
+  skryj($("[data-prepinac]"), s);
   $$("[data-volba]").forEach(b => b.setAttribute("aria-pressed", b.dataset.volba === k));
   $$("[data-panel]").forEach(p => p.hidden = !s && p.dataset.panel !== k);
   $$("[data-panel-nadpis]").forEach(h => h.hidden = !s);
@@ -89,7 +91,7 @@ function ustup() {
   const karta = $("[data-karta-dnes]"), t1 = karta && $("template[data-krok1]", karta), hl = $("[data-hlaska]"), sh = $("[data-souhrn]");
   if (!ustup.puvodni && karta) ustup.puvodni = karta.innerHTML;
   if (karta && ustup.puvodni) karta.innerHTML = ustup.puvodni;
-  if (hl) hl.hidden = false; if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
+  skryj(hl, false); if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
   const dl = $("[data-dlazdice]"), lis = $(".lista");
   const mez = () => P.get("rozpocet") ? +P.get("rozpocet") : (innerWidth < 840 ? lis.getBoundingClientRect().top - 24 : innerHeight);
   const venku = () => dl.getBoundingClientRect().bottom + scrollY > mez();
@@ -97,7 +99,7 @@ function ustup() {
   const kt = karta && $("template[data-krok1]", karta);
   if (venku() && kt) { $$("a.radek", karta).forEach(a => a.remove()); karta.appendChild(kt.content.cloneNode(true)); document.body.dataset.krok = 1; }
   if (venku() && hl) {
-    hl.hidden = true; document.body.dataset.krok = 2;
+    skryj(hl, true); document.body.dataset.krok = 2;
     const n = +o.dataset.upozorneni;
     if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} upozornění`; if (sh.scrollWidth > sh.clientWidth + 1 || sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
   }
@@ -143,7 +145,7 @@ document.addEventListener("change", ev => {
 });
 const hl = $("[data-hledat]");
 if (hl) hl.addEventListener("input", () => { const q = hl.value.trim().toLowerCase(); let n = 0;
-  $$('[data-obrazovka="nakupy"] .radek').forEach(r => { const v = !q || r.textContent.toLowerCase().includes(q); r.hidden = !v; n += v; });
+  $$('[data-obrazovka="nakupy"] .radek').forEach(r => { const v = !q || r.textContent.toLowerCase().includes(q); skryj(r, !v); n += v; });
   $$('[data-obrazovka="nakupy"] details').forEach(x => x.open = !!q); $("[data-nic]").hidden = n > 0; });
 matchMedia("(min-width: 600px)").addEventListener("change", ukaz);
 addEventListener("resize", () => { clearTimeout(ukaz.r); ukaz.r = setTimeout(() => { if (!$('[data-obrazovka="prehled"]').hidden) ustup(); }, 100); });
