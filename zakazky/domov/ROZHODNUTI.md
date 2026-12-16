@@ -158,3 +158,8 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Námitka kritika:** úpravy „Kritik:“ ve FEATURY.md jsou součástí zadání stavby
 - **Jak ověřeno:** akceptační kritéria ve FEATURY.md
 - **Rozhodl:** Vojta
+
+## 2026-12-16 · Featura 3 schválena, pravidlo 11 zrušeno
+- **Podle čeho:** Vojta v appce Minie, doslova „Pravidlo zruš, rutiny poběží a budeme je přidávat“ a k trojce „ok“ (předala Minie)
+- **Rozhodnuto:** všech 5 featur schváleno. Pořadí stavby po B4 přestavby podle užitku: 1 → 4 → 3 → 5 → 2. Rutina pro 1 jde schvalovači hned, jak bude hotová (dál jen přes schvalovani/ a Vojtův kód).
+- **Rozhodl:** Vojta

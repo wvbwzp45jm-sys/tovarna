@@ -376,4 +376,4 @@ Test: Z1 s ostrými daty a s vymyšlenou výhrou s termínem zítra a s dlouhým
 
 **Zbytek limitů Claude.** Ten už je v přestavbě (2a), jen čeká na hlídač limitů.
 
-Schválení: 1 ☑ 2 ☑ 3 ? 4 ☑ 5 ☑ (Vojta 16. 12. večer přes Minie: „1. Ok 2. Ok 3. Nechápu - co to je? 4. Ok ok 5. Ok“; 3 čeká na vysvětlení)
+Schválení: 1 ☑ 2 ☑ 3 ☑ 4 ☑ 5 ☑ (Vojta 16. 12. večer přes Minie: „1. Ok 2. Ok 3. Nechápu - co to je? 4. Ok ok 5. Ok“; 3 „ok“ po vysvětlení)
