@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Přehled · Domov (náčrt detailu)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+</head>
+<body>
+<!-- Domov, fáze 3 Detail, směr A, Smaragd 1.3. Stav: načítání (.kostra). Data: snímek /api/prehled 2026-12-16T21:28 (prehled.json). Statické, nic se neukládá. -->
+<div class="aplikace">
+<nav class="lista" aria-label="Sekce"><a href="#prehled" data-cil="prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kocka"/></svg>Přehled</a><a href="#ukoly" data-cil="ukoly"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>Úkoly</a><a href="#nakupy" data-cil="nakupy"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nakupy"/></svg>Nákupy</a><a href="#projekty" data-cil="projekty"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#projekty"/></svg>Projekty</a></nav>
+<div>
+<main class="obrazovka prehledova" data-sablona="prehled" data-obrazovka="prehled" data-upozorneni="1">
+<header class="hlavicka"><div><h1>Přehled</h1><p class="slabe" data-souhrn><span class="kostra kratka"></span></p></div><button class="tlacitko ikonove" type="button" aria-label="Obnovit" data-obnovit><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#obnovit"/></svg></button></header>
+
+<div class="mrizka"><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Dnes</h2><span class="kostra"></span><span class="kostra kratka"></span></section><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>Pro Vojtu <span class="osoba" aria-label="Vojta">V</span></h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
+<nav class="dlazdice male" aria-label="Projekty" data-dlazdice><a href="#projekt/knizni-nakupy"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dokument"/></svg><b class="na-radek">Knihy</b></a><a href="#souteze"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#soutez"/></svg><b class="na-radek">Soutěže</b></a><a href="#projekt/lego-hlidac"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#cena"/></svg><b class="na-radek">LEGO</b></a><a href="#projekt/rodokmen"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#rodokmen"/></svg><b class="na-radek">Rodokmeny</b></a><a href="#projekt/dum-puchlovice"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#domacnost"/></svg><b class="na-radek">Budovy</b></a><a href="#projekty" aria-label="Všechny projekty"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg><b class="na-radek">Všechny</b></a></nav>
+</main>
+<main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="ukoly" hidden>
+<header class="hlavicka"><div><h1 id="ukoly-nadpis">Úkoly · Doma</h1><p class="slabe"></p></div></header>
+<div class="prepinac" role="group" aria-label="Seznam" data-prepinac><button type="button" data-volba="doma" aria-pressed="true">Doma</button><button type="button" data-volba="vojta" aria-pressed="false">Pro Vojtu</button></div>
+<div class="mrizka">
+<div data-panel="doma" id="ukoly-doma"><h2 data-panel-nadpis>Doma <span class="osoba oba">oba</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Po termínu</h2><span class="kostra"></span><span class="kostra kratka"></span></section><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kalendar"/></svg>Tento týden</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
+<div data-panel="vojta" id="ukoly-vojta"><h2 data-panel-nadpis>Pro Vojtu <span class="osoba" aria-label="Vojta">V</span></h2><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>U Macu</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div>
+</div>
+</main>
+<main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="nakupy" hidden>
+<header class="hlavicka"><div><h1>Nákupy</h1><p class="slabe"></p></div></header>
+<p class="slabe"><span class="kostra kratka"></span></p><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nakupy"/></svg>Nákupy</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section>
+</main>
+<main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="projekty" hidden>
+<header class="hlavicka"><div><h1>Projekty</h1><p class="slabe">7 projektů</p></div></header>
+<div class="mrizka">
+<section class="karta"><a class="radek" href="#projekt/knizni-nakupy"><span class="na-radek">Knihy<span class="slabe"> · 79 tipů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#souteze"><span class="na-radek">Soutěže<span class="slabe"> · získáno 2 950 Kč</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/lego-hlidac"><span class="na-radek">LEGO<span class="slabe"> · 11 příležitostí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/rodokmen"><span class="na-radek">Rodokmeny<span class="slabe"> · 38 osob</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/dum-puchlovice"><span class="na-radek">Budovy<span class="slabe"> · 5 domů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#majetek"><span class="na-radek">Majetek<span class="slabe"> · 43 věcí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/tovarna"><span class="na-radek">Náhledy z Továrny</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></section>
+<section><h2 class="oddil">Minie</h2><div class="karta"><a class="radek" href="#minie"><span class="na-radek">Stav Minie<span class="slabe"> · 1 upozornění</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></div></section>
+</div>
+</main>
+<main class="obrazovka prehledova" data-sablona="detail" data-obrazovka="souteze" hidden>
+<header class="hlavicka-pod"><a class="tlacitko ikonove" href="#prehled" aria-label="Zpět na Přehled" data-zpet><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Soutěže</h1></header>
+<div class="mrizka"><div><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#soutez"/></svg>Dnes</h2><span class="kostra kratka"></span></section><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#soutez"/></svg>Výhry</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section></div><div><section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#cena"/></svg>Celkem</h2><span class="kostra"></span><span class="kostra kratka"></span></section></div></div>
+</main>
+<main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="majetek" hidden>
+<header class="hlavicka-pod"><a class="tlacitko ikonove" href="#prehled" aria-label="Zpět na Přehled" data-zpet><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Majetek</h1></header>
+<p class="slabe"><span class="kostra kratka"></span></p>
+<section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg>K ověření</h2><span class="kostra"></span><span class="kostra"></span><span class="kostra kratka"></span></section>
+</main>
+<main class="obrazovka prehledova" data-sablona="detail" data-obrazovka="minie" hidden>
+<header class="hlavicka-pod"><a class="tlacitko ikonove" href="#prehled" aria-label="Zpět na Přehled" data-zpet><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Stav Minie</h1></header>
+<section class="karta" aria-busy="true"><h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#rutiny"/></svg>Stav</h2><span class="kostra"></span><span class="kostra kratka"></span></section>
+</main>
+<main class="obrazovka prehledova" data-sablona="projekt" data-obrazovka="projekt" hidden>
+<header class="hlavicka-pod"><a class="tlacitko ikonove" href="#prehled" aria-label="Zpět na Přehled" data-zpet><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 data-projekt-nazev>Projekt</h1></header>
+<iframe title="Projekt" data-ramec style="display:block;width:100%;height:calc(100dvh - 60px - var(--vyska-listy) - var(--m-5) - env(safe-area-inset-top) - env(safe-area-inset-bottom));border:0;border-radius:var(--zaobleni-l);background:var(--plocha)"></iframe>
+</main>
+</div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+const P = new URLSearchParams(location.search), STAV = "nacitani";
+if (P.get("rezim")) document.documentElement.dataset.rezim = P.get("rezim");
+// Písmo 130 %: zvětší všechny velikosti písma Smaragdu (tokeny --vel-*), jako zvětšení textu v telefonu
+if (P.get("pismo")) { const k = +P.get("pismo") / 100, cs = getComputedStyle(document.documentElement);
+  for (const v of ["xs", "s", "ms", "m", "karta", "l", "cislo", "xl", "xxl"]) document.documentElement.style.setProperty(`--vel-${v}`, parseFloat(cs.getPropertyValue(`--vel-${v}`)) * k + "px"); }
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const UROVEN2 = { souteze: "Soutěže", minie: "Stav Minie", majetek: "Majetek", projekt: "Projekt" };
+const NAZVY = { prehled: "Přehled", ukoly: "Úkoly", nakupy: "Nákupy", projekty: "Projekty", ...UROVEN2 };
+const PROJ = { "knizni-nakupy": "Knihy", "lego-hlidac": "LEGO", rodokmen: "Rodokmeny", "dum-puchlovice": "Budovy", domacnost: "Návody k domu", tovarna: "Náhledy z Továrny" };
+const siroke = () => matchMedia("(min-width: 600px)").matches;
+let predchozi = "prehled";
+
+function toast(t) { const el = $("#toast"); el.innerHTML = `<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#${STAV === "offline" ? "offline" : "hotovo"}"/></svg><span>${t}</span>`;
+  el.classList.add("videt"); clearTimeout(toast.c); toast.c = setTimeout(() => el.classList.remove("videt"), 2600); }
+
+// Úkoly: na kompaktní volba Doma · Pro Vojtu (pamatuje se na zařízení, výchozí Doma), od 600 px oba panely vedle sebe
+function volba(k, uloz) {
+  const s = siroke();
+  $("[data-prepinac]").hidden = s;
+  $$("[data-volba]").forEach(b => b.setAttribute("aria-pressed", b.dataset.volba === k));
+  $$("[data-panel]").forEach(p => p.hidden = !s && p.dataset.panel !== k);
+  $$("[data-panel-nadpis]").forEach(h => h.hidden = !s);
+  $("#ukoly-nadpis").textContent = s ? "Úkoly" : k === "vojta" ? "Úkoly · Pro Vojtu" : "Úkoly · Doma";
+  if (uloz) try { localStorage.setItem("domov-ukoly", k); } catch (_) {}
+}
+
+// Přehled: pořadí ustupování ze Smaragdu 1.3, podle změřené spodní hrany dlaždic (ne podle velikosti okna)
+function ustup() {
+  const o = $('[data-obrazovka="prehled"]'); if (o.hidden) return;
+  const karta = $("[data-karta-dnes]"), t1 = karta && $("template[data-krok1]", karta), hl = $("[data-hlaska]"), sh = $("[data-souhrn]");
+  if (!ustup.puvodni && karta) ustup.puvodni = karta.innerHTML;
+  if (karta && ustup.puvodni) karta.innerHTML = ustup.puvodni;
+  if (hl) hl.hidden = false; if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
+  const dl = $("[data-dlazdice]"), lis = $(".lista");
+  const mez = () => P.get("rozpocet") ? +P.get("rozpocet") : (innerWidth < 840 ? lis.getBoundingClientRect().top - 24 : innerHeight);
+  const venku = () => dl.getBoundingClientRect().bottom + scrollY > mez();
+  document.body.dataset.krok = 0;
+  const kt = karta && $("template[data-krok1]", karta);
+  if (venku() && kt) { $$("a.radek", karta).forEach(a => a.remove()); karta.appendChild(kt.content.cloneNode(true)); document.body.dataset.krok = 1; }
+  if (venku() && hl) {
+    hl.hidden = true; document.body.dataset.krok = 2;
+    const n = +o.dataset.upozorneni;
+    if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} ${n === 1 ? "upozornění" : "upozornění"}`; if (sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
+  }
+  document.body.dataset.dlazdiceDole = Math.round(dl.getBoundingClientRect().bottom + scrollY);
+}
+
+function ukaz() {
+  const h = decodeURIComponent(location.hash.slice(1)) || "prehled";
+  let cil = h.startsWith("ukoly") ? "ukoly" : h.startsWith("projekt/") ? "projekt" : h;
+  if (!$(`[data-obrazovka="${cil}"]`)) cil = "prehled";
+  $$("[data-obrazovka]").forEach(o => o.hidden = o.dataset.obrazovka !== cil);
+  const sekce = cil in UROVEN2 ? "projekty" : cil;   // úroveň 2 svítí vždy na Projektech
+  $$(".lista a").forEach(a => a.dataset.cil === sekce ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  let nazev = NAZVY[cil];
+  if (cil === "projekt") { const k = h.slice(8); nazev = PROJ[k] || "Projekt"; $("[data-projekt-nazev]").textContent = nazev;
+    const r = $("[data-ramec]"); if (r.dataset.k !== k) { r.dataset.k = k; r.title = nazev; r.src = `/projekty/${k}/`; } }
+  if (cil in UROVEN2) $$(`[data-obrazovka="${cil}"] [data-zpet]`).forEach(z => { const kam = predchozi === "projekty" ? "projekty" : "prehled";
+    z.href = "#" + kam; z.setAttribute("aria-label", kam === "projekty" ? "Zpět na Projekty" : "Zpět na Přehled"); });
+  document.title = `${nazev} · Domov (náčrt detailu)`;
+  if (cil === "ukoly") {
+    let k = h === "ukoly-vojta" ? "vojta" : ["ukoly-dnes", "ukoly-proslo", "ukoly-doma"].includes(h) ? "doma" : null;
+    if (!k) try { k = localStorage.getItem("domov-ukoly"); } catch (_) {}
+    volba(k || "doma");
+    const kotva = h !== "ukoly" && document.getElementById(h);
+    if (kotva && kotva.offsetParent && !["ukoly-vojta", "ukoly-doma"].includes(h)) kotva.scrollIntoView(); else scrollTo(0, 0);
+  } else scrollTo(0, 0);
+  if (!(cil in UROVEN2)) predchozi = cil;
+  if (cil === "prehled") ustup();
+}
+
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-volba]"); if (b) volba(b.dataset.volba, true);
+  const z = ev.target.closest("[data-zpet]"); if (z && history.length > 1 && predchozi) { ev.preventDefault(); location.hash = z.getAttribute("href"); }
+  const l = ev.target.closest("[data-list]"); if (l) $(`[data-list-okno="${l.dataset.list}"]`).hidden = false;
+  if (ev.target.closest("[data-zavrit]") || ev.target.matches(".list-pozadi")) $$(".list-pozadi").forEach(x => x.hidden = true);
+  const o = ev.target.closest("[data-obnovit]"); if (o) toast(STAV === "offline" ? "Pořád offline. Zkusím to znovu za chvíli." : "Aktualizováno (náčrt: data se nemění)");
+});
+document.addEventListener("change", ev => {
+  const l = ev.target.closest(".ukol"); if (!l) return;
+  if (STAV === "offline") { ev.target.checked = !ev.target.checked; toast("Jsi offline. Odškrtni, až bude spojení."); return; }
+  l.classList.toggle("hotovo", ev.target.checked);
+  toast(ev.target.checked ? "Odškrtnuto · klepnutím vrátíš" : "Vráceno mezi úkoly");
+});
+const hl = $("[data-hledat]");
+if (hl) hl.addEventListener("input", () => { const q = hl.value.trim().toLowerCase(); let n = 0;
+  $$('[data-obrazovka="nakupy"] .radek').forEach(r => { const v = !q || r.textContent.toLowerCase().includes(q); r.hidden = !v; n += v; });
+  $$('[data-obrazovka="nakupy"] details').forEach(x => x.open = !!q); $("[data-nic]").hidden = n > 0; });
+matchMedia("(min-width: 600px)").addEventListener("change", ukaz);
+addEventListener("resize", () => { clearTimeout(ukaz.r); ukaz.r = setTimeout(() => { if (!$('[data-obrazovka="prehled"]').hidden) ustup(); }, 100); });
+addEventListener("hashchange", ukaz);
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(ukaz); ukaz();
+</script>
+</body>
+</html>

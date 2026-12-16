@@ -22,6 +22,10 @@ Vojtovy (a Aniččiny) výroky o vzhledu a chování, doslova, s datem a kontext
 ## Hry (Blues)
 - 2026-12-10 · Postavy podle fotek, ne podle popisu: „vypadá hrozně“, „nevypadá to jako on“.
 - 2026-12-11 · „Převeď ale zvětši kočky a udělej víc detailů.“ (pixel art)
+- 2026-12-10 · Pohled shora zešikma (3/4), „napínavější, ale rodinný“, chycení = znovu místnost; vlastní brand, „žádná generická AI grafika“.
+- 2026-12-10 · „Ok vše“: všech 5 mechanik (Šeptání tlapek, Shoď plechovku, Zhasni světlo, Hvězdičky, Mňau).
+- 2026-12-11 · Na telefonu: kočky moc velké, v kleci se nevlezou, „nedá se to hrát“ → hratelnost dotykem má přednost před detailem.
+- 2026-12-16 · Chce kočku v názvu (rozbor vybral Catlight, světlo = nebezpečí). „Přes noc postav znovu hru o kočkách, ráno verze k odzkoušení.“
 
 ## Komunikace
 - Odpovídá krátce („1. A“). Otázky s čísly a doporučenou volbou fungují.
