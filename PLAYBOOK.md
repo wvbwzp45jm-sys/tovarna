@@ -16,3 +16,4 @@ Krátká závazná pravidla z vlastní zkušenosti. Každé má ID, datum, půvo
 | PB10 | Před testem odregistrovat service worker a smazat cache, jinak testuješ starou verzi. | skill test-na-zarizeni | Domov 13. 12. |
 | PB11 | Na ostrém serveru Domova netestovat vlastní kopii serveru; změna app/ = nová verze cache v sw.js. | kontrola diffu | ~/kod/domov/CLAUDE.md |
 | PB12 | Cizí hry a appky jen jako inspirace mechanik a vzorů, nic se nekopíruje. | kritik B2 | Studio, hranice |
+| PB13 | Přílohy do iMessage před odesláním `chmod 644` (nebo kopie do ~/minie/stav/imessage/). Soubory s právy 600 Zprávy nepřečtou a odejdou prázdné, aniž by `reply` hlásil chybu. | vedoucí před odesláním | Domov 16. 12., směr: 3 snímky nedorazily |
