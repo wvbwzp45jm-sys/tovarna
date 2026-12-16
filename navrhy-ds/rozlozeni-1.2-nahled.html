@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rozložení · Smaragd 1.2 · návrh</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* =====================================================================
+   A) NÁVRH SMARAGD 1.2 · rozložení (do tokeny.css a komponenty.css)
+   Vše opt-in: dnešní třídy se nemění.
+   ===================================================================== */
+:root {
+  --okraj: var(--m-3);
+  --mezera-mrizky: var(--m-3);
+  --sirka-prehledu: 1040px;
+  --vyska-listy: 60px;
+  --pant: 0px;
+}
+@media (min-width: 600px) { :root { --okraj: var(--m-5); --mezera-mrizky: var(--m-4); } }
+@media (min-width: 840px) { :root { --okraj: var(--m-6); --mezera-mrizky: var(--m-5); } }
+
+.aplikace .obrazovka { padding-inline: var(--okraj); }
+@media (min-width: 840px) {
+  .aplikace { display: grid; grid-template-columns: 256px minmax(0, 1fr); min-height: 100dvh; }
+  .aplikace > .lista { position: sticky; top: 0; height: 100dvh; flex-direction: column; justify-content: flex-start; gap: var(--m-1);
+    padding: calc(var(--m-4) + env(safe-area-inset-top)) var(--m-3) var(--m-3); border-top: 0; border-right: var(--linka-sila) solid var(--linka); }
+  .aplikace > .lista a { flex: none; flex-direction: row; justify-content: flex-start; gap: var(--m-3); min-height: var(--dotyk);
+    padding: 0 var(--m-3); border-radius: var(--zaobleni-m); font-size: var(--vel-ms); }
+  .aplikace > .lista a[aria-current="page"] { background: var(--hlavni-mekka); }
+  .aplikace .obrazovka { padding-bottom: calc(var(--m-6) + env(safe-area-inset-bottom)); }
+}
+.obrazovka.prehledova { max-width: var(--sirka-prehledu); }
+.mrizka { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--mezera-mrizky); align-items: start; }
+@media (min-width: 600px) { .mrizka { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 840px) { .mrizka { grid-template-columns: repeat(auto-fill, minmax(min(100%, 264px), 1fr)); } }
+.mrizka > .karta { margin: 0; }
+.mrizka > .cela { grid-column: 1 / -1; }
+.dlazdice.male { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); margin: var(--m-3) 0; }
+.dlazdice.male a { padding: var(--m-2) var(--m-3); gap: var(--m-1); font-size: var(--vel-s); }
+.dlazdice.male a .ikona { width: 20px; height: 20px; }
+a.radek { color: var(--text); text-decoration: none; min-height: var(--dotyk); align-items: center; }
+a.radek > .ikona { color: var(--slabe); }
+.akce-dole { position: sticky; bottom: calc(var(--vyska-listy) + env(safe-area-inset-bottom)); z-index: 1;
+  display: flex; gap: var(--m-2); padding: var(--m-3) 0; background: var(--pozadi); }
+.list .akce-dole { bottom: 0; background: var(--plocha); }
+@media (min-width: 600px) { .akce-dole { justify-content: flex-end; } .akce-dole .tlacitko.plne { width: auto; } }
+@media (min-width: 840px) { .akce-dole { position: static; } }
+.scena { position: relative; height: 100dvh; overflow: hidden; display: grid; place-items: center;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+/* Dva segmenty vedle sebe. Bez API se blok přeskočí a platí šířka. */
+@media (horizontal-viewport-segments: 2) {
+  :root { --pant: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0)); }
+  .aplikace .obrazovka { max-width: none; margin: 0; }
+  .aplikace .obrazovka > .hlavicka,
+  .aplikace .obrazovka > .hlavicka-pod { max-width: calc(env(viewport-segment-width 0 0) - 256px - 2 * var(--okraj)); }
+  .aplikace .mrizka { grid-template-columns: calc(env(viewport-segment-width 0 0) - 256px - 2 * var(--okraj)) minmax(0, 1fr);
+    column-gap: calc(var(--pant) + 2 * var(--okraj)); }
+}
+
+/* =====================================================================
+   B) JEN PRO TENHLE NÁHLED (drátěné modely), do Smaragdu nepatří
+   ===================================================================== */
+.nahled-trida > span { display: none; }
+.nahled-trida .t-k { display: inline; }
+@media (min-width: 600px) { .nahled-trida .t-k { display: none; } .nahled-trida .t-s { display: inline; } }
+@media (min-width: 840px) { .nahled-trida .t-s { display: none; } .nahled-trida .t-w { display: inline; } }
+@media (horizontal-viewport-segments: 2) { .nahled-trida .t-d { display: inline; } }
+
+.nahled-ramec { margin: var(--m-3) auto; padding: var(--m-1); border: 2px solid var(--srst); border-radius: var(--zaobleni-l);
+  background: var(--pozadi); overflow: hidden; display: grid; gap: var(--m-1); position: relative; }
+.nahled-ramec.telefon { max-width: 152px; aspect-ratio: 9 / 19; grid-template-rows: auto 1fr auto; }
+.nahled-ramec.tablet { max-width: 216px; aspect-ratio: 3 / 4; grid-template-rows: auto 1fr auto; }
+.nahled-ramec.pocitac { max-width: 100%; aspect-ratio: 16 / 10; grid-template-columns: 56px 1fr; }
+.nahled-ramec.kniha { max-width: 100%; aspect-ratio: 2 / 1.3; grid-template-columns: 1fr var(--m-3) 1fr; gap: 0; padding: 0; }
+.nahled-ramec.ohyb::after { content: ""; position: absolute; top: var(--m-1); bottom: var(--m-1); left: 50%; border-left: 2px dashed var(--chyba); }
+.nahled-segment { display: grid; gap: var(--m-1); padding: var(--m-1); align-content: start; overflow: hidden; }
+.nahled-segment.s-panelem { grid-template-columns: 40px 1fr; }
+.nahled-pant { background: var(--srst); background: repeating-linear-gradient(45deg, var(--srst) 0 4px, var(--plocha-2) 4px 8px); }
+.nahled-blok { background: var(--plocha); border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-s); min-height: 16px; }
+.nahled-blok.nizky { min-height: 8px; }
+.nahled-blok.vysoky { min-height: 40px; }
+.nahled-nav { background: var(--plocha-2); border-radius: var(--zaobleni-s); min-height: 16px; }
+.nahled-karty { display: grid; gap: var(--m-1); align-content: start; }
+.nahled-karty.k2 { grid-template-columns: 1fr 1fr; column-gap: var(--m-2); }
+.nahled-karty.k3 { grid-template-columns: 1fr 1fr 1fr; }
+
+.nahled-sablona { max-width: 240px; margin: var(--m-3) auto; padding: var(--m-2); border: 2px solid var(--srst); border-radius: var(--zaobleni-l);
+  background: var(--pozadi); display: grid; gap: var(--m-1); font-size: var(--vel-xs); line-height: 1.4; }
+.nahled-sablona > div { padding: var(--m-1) var(--m-2); background: var(--plocha); border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-s); color: var(--text); }
+.nahled-sablona > div.hl { background: transparent; border-color: transparent; font-weight: var(--vaha-silna); padding-inline: 0; }
+.nahled-sablona > div.akce { background: var(--hlavni-mekka); border: 2px solid var(--hlavni); text-align: center; font-weight: var(--vaha-silna); }
+.nahled-sablona > div.sbalene { color: var(--slabe); border-style: dashed; }
+.nahled-sablona > div.nav { background: var(--plocha-2); border-color: transparent; color: var(--slabe); text-align: center; }
+.nahled-sablona > div.ram { min-height: 120px; border: 2px dashed var(--srst); color: var(--slabe); display: grid; place-items: center; text-align: center; }
+.nahled-sablona > div.stred { min-height: 120px; display: grid; place-items: center; align-content: center; gap: var(--m-1); text-align: center; background: transparent; border-color: transparent; }
+.nahled-sablona > div.ohyb { padding: 0; border: 0; border-top: 2px dashed var(--chyba); border-radius: 0; background: transparent; color: var(--chyba); }
+.nahled-sablona > div.tri { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--m-1); padding: 0; background: transparent; border: 0; }
+.nahled-sablona > div.tri > span { padding: var(--m-1); background: var(--plocha); border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-s); text-align: center; }
+.nahled-sablona.studio { background: var(--plocha-2); }
+.nahled-kod { font: var(--vel-xs)/1.5 var(--pismo-cisla); background: var(--plocha-2); border-radius: var(--zaobleni-m); padding: var(--m-3); overflow-x: auto; white-space: pre; margin: var(--m-2) 0 0; }
+/* skutečný Přehled: ohraničení, aby šel změřit */
+.nahled-prehled { border-top: 2px dashed var(--srst); border-bottom: 2px dashed var(--srst); padding-bottom: var(--m-2); }
+.nahled-prehled .karta { margin: 0; }
+</style>
+</head>
+<body>
+<div class="aplikace">
+  <nav class="lista" aria-label="Oddíly náhledu">
+    <a href="#tridy" aria-current="page"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Třídy</a>
+    <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#domacnost"/></svg>Přehled</a>
+    <a href="#sablony"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#projekty"/></svg>Šablony</a>
+    <a href="#pravidla"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nastaveni"/></svg>Pravidla</a>
+  </nav>
+
+  <main class="obrazovka prehledova">
+    <header class="hlavicka">
+      <div>
+        <h1>Rozložení</h1>
+        <p class="slabe">Smaragd 1.2 · návrh k OK · 16. 12. 2026</p>
+      </div>
+    </header>
+
+    <div class="hlaska">
+      <svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg>
+      <div>Teď vidíš třídu <b class="nahled-trida"><span class="t-k">kompaktní</span><span class="t-s">střední</span><span class="t-w">široká</span><span class="t-d"> · dva segmenty</span></b>. Zvětši okno nad 840 px a lišta se změní v postranní panel. Rozhoduje šířka okna, ne zařízení.</div>
+    </div>
+
+    <h2 class="oddil" id="tridy">Tři třídy okna</h2>
+    <div class="mrizka">
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>Kompaktní · pod 600</h2>
+        <p class="slabe">iPhone na výšku, zavřená skládačka, jeden displej Dua</p>
+        <div class="nahled-ramec telefon" aria-hidden="true">
+          <div class="nahled-blok nizky"></div>
+          <div class="nahled-karty"><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div></div>
+          <div class="nahled-nav"></div>
+        </div>
+        <div class="radek"><span>Okraj · mezera</span><span class="vpravo">12 · 12</span></div>
+        <div class="radek"><span>Navigace</span><span class="vpravo">lišta dole</span></div>
+        <div class="radek"><span>Karet vedle sebe</span><span class="vpravo">1</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dokument"/></svg>Střední · 600–839</h2>
+        <p class="slabe">iPad na výšku, rozložená skládačka na výšku</p>
+        <div class="nahled-ramec tablet ohyb" aria-hidden="true">
+          <div class="nahled-blok nizky"></div>
+          <div class="nahled-karty k2"><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div></div>
+          <div class="nahled-nav"></div>
+        </div>
+        <div class="radek"><span>Okraj · mezera</span><span class="vpravo">24 · 16</span></div>
+        <div class="radek"><span>Navigace</span><span class="vpravo">lišta dole</span></div>
+        <div class="radek"><span>Karet vedle sebe</span><span class="vpravo">přesně 2, mezera ve středu</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#domacnost"/></svg>Široká · od 840</h2>
+        <p class="slabe">iPad na šířku, skládačka na šířku, Duo přes oba displeje, Mac</p>
+        <div class="nahled-ramec pocitac" aria-hidden="true">
+          <div class="nahled-nav"></div>
+          <div class="nahled-karty k3"><div class="nahled-blok nizky" style="grid-column: 1 / -1"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div><div class="nahled-blok"></div></div>
+        </div>
+        <div class="radek"><span>Okraj · mezera</span><span class="vpravo">32 · 24</span></div>
+        <div class="radek"><span>Navigace</span><span class="vpravo">panel 256 vlevo</span></div>
+        <div class="radek"><span>Karet vedle sebe</span><span class="vpravo">2–3, strop 1&#8239;040</span></div>
+      </section>
+    </div>
+
+    <h2 class="oddil" id="pant">Skládačky a dva displeje</h2>
+    <div class="mrizka">
+      <section class="karta">
+        <h2>Bez API · skládačka na výšku</h2>
+        <div class="nahled-ramec tablet ohyb" aria-hidden="true">
+          <div class="nahled-blok nizky" style="width: 45%"></div>
+          <div class="nahled-karty k2"><div class="nahled-blok vysoky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div><div class="nahled-blok"></div></div>
+          <div class="nahled-nav"></div>
+        </div>
+        <p class="slabe">Střední třída: lišta dole, souměrné okraje, dva sloupce. Mezera padne přesně na ohyb (čárkovaná čára).</p>
+      </section>
+      <section class="karta">
+        <h2>S API · Duo nebo poloha kniha</h2>
+        <div class="nahled-ramec kniha" aria-hidden="true">
+          <div class="nahled-segment s-panelem">
+            <div class="nahled-nav" style="min-height: 100%"></div>
+            <div class="nahled-karty"><div class="nahled-blok nizky"></div><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div></div>
+          </div>
+          <div class="nahled-pant"></div>
+          <div class="nahled-segment"><div class="nahled-blok vysoky"></div><div class="nahled-blok"></div></div>
+        </div>
+        <p class="slabe">Vlevo panel a první sloupec, vpravo druhý sloupec. Přes pant jde jen pozadí.</p>
+      </section>
+      <section class="karta cela">
+        <h2>Jediný blok CSS pro segmenty</h2>
+        <pre class="nahled-kod">@media (horizontal-viewport-segments: 2) {
+  :root { --pant: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0)); }
+  .aplikace .mrizka {
+    grid-template-columns: calc(env(viewport-segment-width 0 0) - 256px - 2 * var(--okraj)) minmax(0, 1fr);
+    column-gap: calc(var(--pant) + 2 * var(--okraj));
+  }
+}
+/* Safari a starší prohlížeče blok přeskočí: platí šířka okna. */</pre>
+      </section>
+    </div>
+
+    <h2 class="oddil" id="prehled">Přehled se skutečnými daty (16. 12.)</h2>
+    <p class="slabe">Data z Domova (/api/prehled), texty bez emoji. Mezi čárkovanými čarami je celá obrazovka Přehledu nad lištou.</p>
+    <div class="nahled-prehled" id="prehled-ukazka" data-sablona="prehled">
+      <header class="hlavicka">
+        <div>
+          <h1>Dnes</h1>
+          <p class="slabe">st 16. 12. · 8&#8239;°C · 3 po termínu</p>
+        </div>
+      </header>
+      <div class="hlaska pozor">
+        <svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#pozor"/></svg>
+        <div>Noční záloha neproběhla. Řeším to.</div>
+      </div>
+      <nav class="dlazdice male" aria-label="Projekty">
+        <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kocka"/></svg>Rodokmeny</a>
+        <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#domacnost"/></svg>Budovy</a>
+        <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dokument"/></svg>Knihy</a>
+        <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#cena"/></svg>LEGO</a>
+        <a href="#prehled"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#projekty"/></svg>Náhledy</a>
+      </nav>
+      <div class="mrizka" style="margin-top: var(--m-3)">
+        <section class="karta">
+          <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#ukol"/></svg>Čeká na tebe</h2>
+          <div class="radek prosle"><span>Objednat granule koťatům</span><span class="vpravo">pá 11. 12.</span></div>
+          <div class="radek prosle"><span>Naplánovat návštěvu výstavy</span><span class="vpravo">so 12. 12.</span></div>
+          <div class="radek prosle"><span>Zalít kytky</span><span class="vpravo">út 15. 12.</span></div>
+          <a class="radek" href="#prehled"><span>Všechny</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+        </section>
+        <section class="karta">
+          <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kalendar"/></svg>Dnes</h2>
+          <div class="radek"><span>Leštidlo a sůl do myčky</span><span class="vpravo">19:00</span></div>
+          <a class="radek" href="#prehled"><span>Celý týden</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+        </section>
+      </div>
+    </div>
+
+    <h2 class="oddil" id="sablony">Sedm šablon obrazovek</h2>
+    <p class="slabe">Pravidla do README, ověřuje recenzent. Bloky shora dolů v pevném pořadí, zelený rámeček je místo hlavní akce.</p>
+    <div class="mrizka">
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dnes"/></svg>1 · Přehled</h2>
+        <p class="slabe">Co je nového a co čeká na mě. Odsud se otevírají projekty.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="hl">Dnes · souhrn jedním řádkem</div>
+          <div class="sbalene">nejvýš 1 hláška o problému</div>
+          <div class="tri"><span>Rodokmeny</span><span>Budovy</span><span>Knihy</span><span>LEGO</span><span>Náhledy</span></div>
+          <div>Čeká na tebe · 3 + Všechny</div>
+          <div>Dnes · 2 + Celý týden</div>
+          <div class="ohyb">konec obrazovky 390 × 844</div>
+          <div class="nav">lišta</div>
+        </div>
+        <div class="radek"><span>Dlaždice</span><span class="vpravo">nejvýš 2 řady, bez čísel</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">nejvýš 1 obrazovka</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nakupy"/></svg>2 · Seznam</h2>
+        <p class="slabe">Projít a najít věci jednoho typu.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="hl">Nákupy · 24</div>
+          <div>Vše · Rohlík · Drogerie</div>
+          <div>Přidat položku…</div>
+          <div>S termínem: Lvice Elsa, polička</div>
+          <div class="sbalene">Bez termínu (12), sbalené</div>
+          <div class="nav">lišta</div>
+        </div>
+        <div class="radek"><span>Střední · široká</span><span class="vpravo">skupiny ve 2–3 sloupcích</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">skupiny od 20, hledání od 50</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#cena"/></svg>3 · Detail</h2>
+        <p class="slabe">Jedna věc a co s ní udělat.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="hl">‹ LEGO · 21128 Vesnice</div>
+          <div>6&#8239;990 Kč · zisk 4&#8239;057 Kč</div>
+          <div class="akce">Otevřít nabídku</div>
+          <div>Podrobnosti</div>
+          <div class="sbalene">Historie ceny, sbalená</div>
+          <div class="nav">lišta</div>
+        </div>
+        <div class="radek"><span>Střední · široká</span><span class="vpravo">vlevo odpověď, vpravo podrobnosti</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">nejvýš 3 obrazovky</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#upravit"/></svg>4 · Úkol / formulář</h2>
+        <p class="slabe">Udělat jednu věc.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="hl">× Nový termín</div>
+          <div>Uloží se do společného kalendáře.</div>
+          <div>Název</div>
+          <div>Den · Čas</div>
+          <div class="akce">Uložit termín</div>
+        </div>
+        <div class="radek"><span>Střední · široká</span><span class="vpravo">vlevo pole, akce na konci</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">nejvýš 7 polí na krok</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#projekty"/></svg>5 · Vnořený projekt</h2>
+        <p class="slabe">Projekt z dlaždice na Přehledu.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="hl">‹ Přehled · Rodokmeny</div>
+          <div class="ram">projekt uvnitř<br>šablony 1–4 a 6<br>bez vlastní lišty</div>
+          <div class="nav">lišta appky</div>
+        </div>
+        <div class="radek"><span>Zpět</span><span class="vpravo">vždy na Přehled</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">podle šablon uvnitř</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#offline"/></svg>6 · Stav</h2>
+        <p class="slabe">Prázdný, chyba, offline, načítání.</p>
+        <div class="nahled-sablona" aria-hidden="true">
+          <div class="stred">
+            <b>Bez připojení</b>
+            <span class="slabe">Ukazuju data ze 7:00. Zkusím to znovu sama.</span>
+          </div>
+          <div class="akce">Zkusit znovu</div>
+        </div>
+        <div class="radek"><span>Střední</span><span class="vpravo">v levém sloupci</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">1 obrazovka</span></div>
+      </section>
+      <section class="karta">
+        <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#hra"/></svg>7 · Hra</h2>
+        <p class="slabe">Úvod, menu, pauza, výsledek okolo scény.</p>
+        <div class="nahled-sablona studio" aria-hidden="true">
+          <div class="stred"><b>Blues</b><span class="slabe">Proveď kočky nocí přes střechy.</span></div>
+          <div class="akce">Hrát</div>
+          <div class="hl" style="text-align: center; color: var(--slabe)">Jak hrát</div>
+        </div>
+        <div class="radek"><span>Ohyb</span><span class="vpravo">scéna smí, texty ne</span></div>
+        <div class="radek"><span>Délka</span><span class="vpravo">bez rolování</span></div>
+      </section>
+    </div>
+
+    <h2 class="oddil" id="pravidla">Hlavní akce</h2>
+    <form class="karta" onsubmit="return false">
+      <h2><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#kalendar"/></svg>Nový termín</h2>
+      <p class="slabe">Jediné plné zelené tlačítko na stránce. Pod 840 px se přilepí dole nad lištu, od 840 px stojí na konci formuláře vpravo. Plovoucí tlačítko nepoužíváme.</p>
+      <label class="pole"><span>Název</span><input type="text" value="Zubař · Vojta"></label>
+      <label class="pole"><span>Den</span><input type="text" value="čt 7. 1."></label>
+      <div class="akce-dole">
+        <button class="tlacitko jemne" type="button">Zrušit</button>
+        <button class="tlacitko hlavni plne" type="submit">Uložit termín</button>
+      </div>
+    </form>
+
+    <h2 class="oddil">Karta, řádek, dlaždice</h2>
+    <div class="mrizka">
+      <section class="karta">
+        <h2>Dlaždice: dobře</h2>
+        <div class="cislice">
+          <div><b>2&#8239;950</b><span>Soutěže · Kč</span></div>
+          <div><b>0</b><span>Knihy · Kč</span></div>
+          <div><b>0</b><span>LEGO · Kč</span></div>
+        </div>
+        <p class="slabe"><span class="stitek ok"><span class="tecka"></span>souměřitelné</span> Všude získáno v Kč.</p>
+      </section>
+      <section class="karta">
+        <h2>Dlaždice: špatně</h2>
+        <div class="cislice">
+          <div><b>12</b><span>úkolů</span></div>
+          <div><b>179</b><span>hráno</span></div>
+          <div><b>11</b><span>rutin</span></div>
+        </div>
+        <p class="slabe"><span class="stitek chyba">nesouměřitelné</span> Každé číslo je jiný druh. Patří do řádků.</p>
+      </section>
+    </div>
+
+    <h2 class="oddil">Co přibude do Smaragdu</h2>
+    <div class="karta md">
+      <table>
+        <tr><th>Tokeny</th><th>Hodnota</th></tr>
+        <tr><td><code>--okraj</code> · <code>--mezera-mrizky</code></td><td>12/24/32 · 12/16/24</td></tr>
+        <tr><td><code>--sirka-prehledu</code></td><td>1&#8239;040</td></tr>
+        <tr><td><code>--vyska-listy</code></td><td>60</td></tr>
+        <tr><td><code>--pant</code></td><td>0, nebo šířka pantu z <code>env()</code></td></tr>
+        <tr><th>Třídy</th><th>K čemu</th></tr>
+        <tr><td><code>.aplikace</code></td><td>obal: lišta, od 840 panel</td></tr>
+        <tr><td><code>.obrazovka.prehledova</code></td><td>strop 1&#8239;040 místo 720</td></tr>
+        <tr><td><code>.mrizka</code> (<code>.cela</code>)</td><td>karty 1 / 2 / 2–3 vedle sebe</td></tr>
+        <tr><td><code>.dlazdice.male</code></td><td>projekty na Přehledu, 3 na řádek</td></tr>
+        <tr><td><code>.akce-dole</code></td><td>hlavní akce v dosahu palce</td></tr>
+        <tr><td><code>.scena</code></td><td>scéna hry bez rolování</td></tr>
+        <tr><td><code>a.radek</code></td><td>řádek-odkaz, přesun z Domova</td></tr>
+      </table>
+      <p class="slabe">Všechno je dobrovolné. Domov bez <code>.aplikace</code> vypadá přesně jako dnes.</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>
