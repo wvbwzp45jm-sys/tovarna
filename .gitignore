@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+*.pyc
+zakazky/*/snimky/tmp/
+.DS_Store
