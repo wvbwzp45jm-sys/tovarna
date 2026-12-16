@@ -24,3 +24,9 @@ Vojtovi pošli „testovací kartu“: odkaz, 3 kroky (hlavní úkoly), otázku 
 
 ## Zápis
 TEST.md podle `sablony/TEST.md`. Rozpor mezi nápovědou a chováním je vždy „blokuje“. Test přes API nebo skript nenahrazuje skutečné ovládání.
+
+## Známá omezení (z diagnózy Domova 16. 12.)
+- Vestavěný prohlížeč občas sám zruší nastavenou velikost okna (skočí na 1024×768). Před každou kontrolou ověř `innerWidth` a výsledek bez správné šířky zahoď.
+- Snímky širší než panel prohlížeče (1280, 820) vyjdou zmenšené na ~800 px. Pro recenzi stačí, pro měření rozměrů použij `prohlizec.js`, ne snímek.
+- Po odregistrování service workeru hlásí konzole „error fetching the script“. To není chyba appky. Konzoli čti až po druhém načtení.
+- Emoji z dat (názvy úkolů z ~/minie) `prohlizec.js` hlásí, ale nejsou chyba kódu. Do TEST.md je zapiš jako podnět k datům, ne jako K1.

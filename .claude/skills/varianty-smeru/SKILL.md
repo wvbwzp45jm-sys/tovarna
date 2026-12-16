@@ -9,7 +9,7 @@ description: Fáze 2–3 továrny. Použij po schváleném zadání a OBSAH.md: 
    - mapu obrazovek,
    - 2–3 klíčové obrazovky (úvodní + obrazovka nejčastějšího úkolu) jako HTML se skutečnými daty,
    - 3 věty „proč“ a 1 větu „co obětuje“.
-2. Náčrty musí jít otevřít z Domova (`/projekty/…`, nebo přes server zakázky), aby je Vojta mohl proklikat na telefonu.
+2. Klikací náhled pro Vojtu: zkopíruj náčrty do `~/minie/projekty/tovarna/nahledy/<zakazka>-<varianta>/` (Domov je servíruje na `/projekty/tovarna/…`, dlaždice Náhledy) a přidej odkaz do `nahledy/index.html`. Odkazy na Smaragd absolutně: `/design-system/tokeny.css`.
 3. Snímky: telefon 390 × 844 a široká 1280 × 800, světlý režim, plus jeden tmavý. Pořídí tester nebo vedoucí.
 4. `automaticke-kontroly` na náčrtech.
 5. **B2:** recenzent dostane snímky a náčrty každé varianty zvlášť, v náhodném pořadí, bez zdůvodnění. Kritik dostane SMER.md. Varianta s nálezem 3–4, který nejde opravit bez změny směru, k Vojtovi nejde.
