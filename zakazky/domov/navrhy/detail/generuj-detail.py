@@ -106,7 +106,7 @@ def datum_cz(m, x):
 
 # ---------------- společné kousky ----------------
 def hlavicka(nadpis, pod, h1_id="", obnovit=False, pod_id=""):
-    return (f'<header class="hlavicka"><div><h1{h1_id}>{nadpis}</h1><p class="slabe"{pod_id}>{pod}</p></div>'
+    return (f'<header class="hlavicka"><div class="na-radek"><h1{h1_id}>{nadpis}</h1><p class="slabe na-radek"{pod_id}>{pod}</p></div>'
             + (f'<button class="tlacitko ikonove" type="button" aria-label="Obnovit" data-obnovit>{ik("obnovit")}</button>' if obnovit else "") + "</header>")
 
 def hlavicka_pod(nadpis):
@@ -503,7 +503,7 @@ function ustup() {
   if (venku() && hl) {
     hl.hidden = true; document.body.dataset.krok = 2;
     const n = +o.dataset.upozorneni;
-    if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} ${n === 1 ? "upozornění" : "upozornění"}`; if (sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
+    if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} upozornění`; if (sh.scrollWidth > sh.clientWidth + 1 || sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
   }
   document.body.dataset.dlazdiceDole = Math.round(dl.getBoundingClientRect().bottom + scrollY);
 }
