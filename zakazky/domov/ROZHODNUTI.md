@@ -42,3 +42,72 @@ Drobnosti jedním řádkem. U zadání, směru, architektury a odchylek od Smara
 ## 2026-12-16 · Otevřené po Vojtově odpovědi
 - Smaragd 1.2 (OK k pravidlům rozložení), otázka 4 (převést Domov na 1.2 v této zakázce) a otázka 5 (model skládačky) zatím bez odpovědi. Fáze 1 jede dál, mapa a náčrt se dělají podle návrhu 1.2; stavba širokých rozložení čeká.
 - Simulátory: Vojta je má v úkolníčku, do té doby testy bez Z2.
+
+## 2026-12-16 · Fáze 1: mapa obrazovek a navigace (4 cíle)
+- **Varianty:** a) Přehled · Dnes · Nákupy · Domácnost · Víc (dnes) b) Přehled · Úkoly · Nákupy · Domácnost · Projekty c) **Přehled · Úkoly (Doma / Vojta) · Nákupy · Projekty**; Soutěže, Majetek a Stav Minie jako obrazovky 2. úrovně
+- **Podle čeho:** 1a (Dnes zaniká), ZADANI cíle „každý úkol ≤ 2 klepnutí“ a „jeden domov“, 1.2 kap. 6 (3–5 cílů, hloubka 2), VKUS 13. 12. (bez přepínače osob → přepínač Doma/Vojta si pamatuje volbu na zařízení), review č. 4 (Víc je odkladiště). Domácnost jako cíl se vrátí až s ovládáním HA. Soutěže nejsou v liště, protože podle 1a mají dlaždici s výdělkem.
+- **Námitka kritika:** přepínač Doma/Vojta je filtr obsahu (druh seznamu), ne identita, takže 13. 12. neporušuje; volba pamatovaná na zařízení ho ale dělá skrytým profilem a „Vojta“ je jméno osoby. Popisky „Doma · Pro Vojtu“ (shodně s kartou na Přehledu). Skrytí „Couple goals 2022“ přidat do otázky pro Aničku.
+- **Jak ověřeno:** OBSAH.md oddíl 3, přechody pro všechny hlavní úkoly ≤ 2 klepnutí; inventura 41 řádků má domov nebo důvod vyřazení
+- **Rozhodl:** produkťák, Vojta může přebít
+
+## 2026-12-16 · Pořadí Přehledu: Dnes a Pro Vojtu nad dlaždicemi (odchylka od návrhu 1.2)
+- **Varianty:** a) podle 1.2: souhrn, hláška, dlaždice, Čeká, Dnes b) **podle 1a: souhrn, hláška, Dnes, Pro Vojtu, dlaždice**
+- **Podle čeho:** Vojtova odpověď 1a („nahoře dnešek, prošlé a co čeká na tebe, pod tím dlaždice projektů“) má přednost před neschváleným 1.2; hlavní úkol 1 (co dnes čeká); VKUS 13. 12. „nechci překlikávat“ zůstane splněno, protože se vše vejde nad ohyb (po B1 674/679 px). Na menších oknech spadne pod ohyb jen 2. řada dlaždic (týdenní projekty), denní Knihy/Soutěže/LEGO jsou v 1. řadě.
+- **Námitka kritika:** pořadí je oprávněné (1a má přednost), výpočet ne: `.obrazovka` ve Smaragdu 1.1 má dole 84 px + safe area (lišta 60 + 24), náčrt počítá 12 → ~713 px, přetečení ~10. Navíc na 360 × 780 a v Safari spadnou Rodokmeny a Budovy pod ohyb, což VKUS 13. 12. („rovnou dlaždici“) i R11 1.2 nechtějí. Pojistku „úkoly Vojty 1 řádek“ (−27 px) udělat výchozí.
+- **Jak ověřeno:** výpočet z tokenů v OBSAH.md oddíl 4, po B1: 674 px obsahu z 679 (s odsazením 84), bez hlášky 615; skutečné měření v B2
+- **Rozhodl:** produkťák podle 1a; správci DS podnět upravit pořadí v šabloně Přehled na „Dnes a Čeká před dlaždicemi, pokud se vše vejde“
+
+## 2026-12-16 · Dlaždice projektů: 5 + Všechny, Kč jen u Knih a Soutěží (odchylka od 1.2)
+- **Varianty:** a) podle 1.2 bez čísel b) každá dlaždice své číslo (dnes, nesouměřitelné) c) **jediný druh čísla = získáno v Kč; dlaždice bez výdělku (LEGO, Rodokmeny, Budovy) bez čísla**
+- **Podle čeho:** 1a (výdělek v dlaždici), VKUS 13. 12. „nevidím knihy“, 1.2 kap. 8 (souměřitelný údaj), review č. 2. LEGO výdělek v datech nemá (jen potenciální zisk), proto bez čísla. Knihy ukážou skutečných 0 Kč (`knihy.penize.vydelano`). Pořadí podle četnosti: Knihy, Soutěže, LEGO, Rodokmeny, Budovy, Všechny. Majetek a Náhledy jsou v Projektech.
+- **Námitka kritika:** oprávněné (jedna jednotka Kč, skutečných 0 Kč u Knih je poctivé). Ověřit šířku: vnější displej skládačky 344 → obsah 320, 3 × 104 + 2 × 8 = 328 se nevejde, dlaždice spadnou do 2 sloupců a 3 řad (+71 px). V B2 minmax snížit nebo počítat s tím.
+- **Jak ověřeno:** /api/prehled 16. 12. 19:18 (soutěže `ziskano_kc` 2 950, knihy `vydelano` 0, LEGO bez realizovaného zisku)
+- **Rozhodl:** produkťák; pravidlo 1.2 „všechny nebo žádná“ navrhnout upravit na „jeden druh čísla, dlaždice bez něj je bez čísla“
+
+## 2026-12-16 · Majetek: vlastní obrazovka 2. úrovně, bez dlaždice na Přehledu
+- **Varianty:** a) dlaždice na Přehledu + karta (dnes) b) **řádek v Projektech → obrazovka Majetek (šablona Seznam, obsah dnešní karty)** c) vnořený projekt (stránka v projekty/majetek/ zatím neexistuje)
+- **Podle čeho:** Víc zaniká a Projekty mají jen jeden typ řádku (karta s rozbalovači tam nepatří); data se mění zřídka (prehled.json z 13. 12., 0 návrhů prodeje), takže na Přehled nepatří; nejvýš 6 dlaždic. Až vznikne projekty/majetek/index.html, stane se z obrazovky vnořený projekt.
+- **Námitka kritika:** bez námitky; Majetek je na 2 klepnutí, týdenní četnost to unese.
+- **Jak ověřeno:** /api/prehled `majetek` (43 věcí, 6 k ověření), ls projekty/majetek (bez index.html)
+- **Rozhodl:** produkťák
+
+## 2026-12-16 · Limity Claude: 1 řádek ve Stavu Minie, nové pole `limity`; spotřeba z rozhraní pryč
+- **Varianty:** a) **nové nepovinné pole `limity` z hlídače limitů, řádek jen když data jsou** b) počítat v appce z `spotreba` (to je podíl rutin, ne zbytek limitů)
+- **Podle čeho:** 2a, ZADANI datový kontrakt (smí přibýt pole), review č. 7 (žargon). Stav/kapacita.json ani stav/limity.json dnes neexistují, takže bez opravy hlídače řádek nebude vidět. Pole `spotreba` v API zůstává.
+- **Námitka kritika:** kontrakt drží (jen přidané nepovinné pole), ale hlídač limitů dnes kapacita.json ani limity.json nepíše, takže 2a by se dodalo jako neviditelný řádek. Opravu hlídače předat Minie hned a do B5 mít ověřený řádek, jinak je 2a nesplněné.
+- **Jak ověřeno:** ls ~/minie/stav 16. 12. 19:18, skripty/hlidac_limitu.py (cesty souborů)
+- **Rozhodl:** produkťák; chybějící soubor předat Minie mimo zakázku
+
+## 2026-12-16 · Jedna hláška na Přehledu pro upozornění i rutiny
+- **Varianty:** a) dvě hlášky (dnes) b) **jedna hláška, 1 řádek: když je problém 1, jeho text, když víc, „n věcí potřebuje pozornost“; vede na Stav Minie**
+- **Podle čeho:** 1.2 šablona Přehled (nejvýš 1 hláška na 1 řádek), diagnóza 6 (dva vzhledy hlášky)
+- **Námitka kritika:** souhlas. Hláška má ukázat text z dat zkrácený (`Záloha na GitHub: domov: chybí klíč…`), ne přeformulovaný („Záloha nefunguje“), appka nemá data parafrázovat.
+- **Jak ověřeno:** dnešní data: 1 upozornění, 0 rutin → po B1 text z dat zkrácený „Záloha na GitHub: domov: chybí klíč…“
+- **Rozhodl:** produkťák
+
+Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pryč (TV čeká na otázku 1); kalendářní položka shodná s připomínkou se ukáže jednou; časy aktualizace jen ve Stavu Minie a v hlášce, když jsou data starší než 3 h; přepínač na Úkolech výchozí „Doma“, pamatuje se na zařízení.
+
+## 2026-12-16 · Brána B1: pustit s úpravou
+- **Varianty:** pustit / pustit s úpravou / vrátit k přepočtu náčrtu
+- **Podle čeho:** ZADANI (1 obrazovka na 390 × 844, čísla nelžou, odkaz X → X, datový kontrakt, Anička), VKUS 13. 12., PB1, PB9, návrh 1.2 R11
+- **Námitka kritika:** (1) náčrt 701/703 nepočítá spodní odsazení `.obrazovka` (24 místo 12) → ~713, nevejde se; pojistku úkolů na 1 řádek udělat výchozí (~686). (2) „Po termínu 3“ obsahuje 1 položku ze seznamu Nákupy („Naplánovat návštěvu výstavy“), odkaz ale vede na Úkoly › Doma, kde jsou 2 → číslo lže; počítat jen Domácí práce + Opravit, nebo odkázat na oba domovy. Totéž číslo je na Přehledu 2× (souhrn i řádek Dnes). (3) řádek limitů bez opravy hlídače nikdy neuvidíme. Přepínač Doma/Pro Vojtu je filtr obsahu, ne profil: ok. Odchylky od 1.2 (pořadí, dlaždice bez čísla) oprávněné.
+- **Jak ověřeno:** komponenty.css (`.obrazovka`, `.ukol`, `.karta`), /api/prehled 16. 12. 19:24 (Domácí práce 2 prošlé, Nákupy 1 prošlá, upozornění „Záloha na GitHub…“), skripty/hlidac_limitu.py a ls stav/ (kapacita.json ani limity.json nejsou)
+  - **Zapracováno produkťákem (OBSAH.md v3):**
+    - Náčrt je přepočítaný s odsazením 84 px + safe area: rozpočet bez rolování je 679 px a obsah má 674 px. Dlaždice končí na 662 z 703 viditelných.
+    - Úkoly Pro Vojtu mají 1 řádek jako výchozí (−27 px).
+    - Dlaždice mají na kompaktní třídě pevně 3 sloupce, takže na 320 px obsahu (vnější displej skládačky) zůstanou 2 řady. Na 360 × 780 jsou všechny dlaždice nad lištou (konec 662 z 680).
+    - „Po termínu“ počítá jen Domácí práce + Opravit (dnes 2), stejně jako cíl odkazu Úkoly › Doma › Po termínu. Na Přehledu je jen jednou, souhrn je bez čísla a prošlá položka z Nákupů je jen v Nákupech.
+    - Limity jsou závislost na Minie (oprava hlídače) s ověřením řádku do B5.
+    - Přepínač má popisek „Doma · Pro Vojtu“.
+    - Couple goals 2022 jsou v otázce 3 pro Aničku.
+    - Hláška ukazuje text z dat zkrácený třemi tečkami.
+    - Výšky jsou zatím výpočet z tokenů; skutečné měření bude v B2.
+- **Rozhodl:** kritik B1, vedoucí potvrdí
+
+## 2026-12-16 · Smaragd 1.2 schválen, Domov se převede v zakázce
+- **Varianty:** Smaragd 1.2 OK / změny; převést Domov v zakázce / hned; testovací skládačka doma
+- **Podle čeho:** Vojta, iMessage 16. 12. 19:27 („2. Ok 3. ano 4. Nemáme, nevadí“, ověřeno v chatu)
+- **Rozhodnuto:** pravidla rozložení 1.2 platí, správce DS je zapisuje do Smaragdu (jen přidání, ostrý Domov se nemění); Domov přejde na 1.2 v této zakázce; skládačku ani dvoudisplejový telefon nemáme, skládačky a pant se testují v emulátoru a prohlížeči (Z1, Z2 až po simulátorech)
+- **Námitka kritika:** — (rozhodl Vojta)
+- **Jak ověřeno:** —
+- **Rozhodl:** Vojta
