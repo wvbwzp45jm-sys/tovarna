@@ -111,3 +111,11 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Námitka kritika:** — (rozhodl Vojta)
 - **Jak ověřeno:** —
 - **Rozhodl:** Vojta
+
+## 2026-12-16 · Řádek limitů: bez dat se skryje
+- **Varianty:** čekat na data / řádek se bez pole `limity` skryje
+- **Podle čeho:** Minie 16. 12.: hlídač limitů nikdy neběžel (rutina cz.minie.limity neschválená, stav/limity.json a kapacita.json neexistují, data mají jít ze statusline v settings.json – rozhoduje Vojta)
+- **Rozhodnuto:** řádek se navrhne a postaví tak, aby se bez dat skryl (žádné „—“ ani prázdné místo). Otázka 2a zůstává do B5 otevřená; když data nebudou, B5 to uvede jako nesplněné kvůli vnější závislosti, ne jako chybu zakázky.
+- **Námitka kritika:** —
+- **Jak ověřeno:** v B3/B4 test s chybějícím polem `limity`
+- **Rozhodl:** vedoucí
