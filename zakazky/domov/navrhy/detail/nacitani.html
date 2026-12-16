@@ -31,7 +31,7 @@
 <main class="obrazovka prehledova" data-sablona="seznam" data-obrazovka="projekty" hidden>
 <header class="hlavicka"><div class="na-radek"><h1>Projekty</h1><p class="slabe na-radek">7 projektů</p></div></header>
 <div class="mrizka">
-<section class="karta"><a class="radek" href="#projekt/knizni-nakupy"><span class="na-radek">Knihy<span class="slabe"> · 79 tipů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#souteze"><span class="na-radek">Soutěže<span class="slabe"> · získáno 2 950 Kč</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/lego-hlidac"><span class="na-radek">LEGO<span class="slabe"> · 11 příležitostí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/rodokmen"><span class="na-radek">Rodokmeny<span class="slabe"> · 38 osob</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/dum-puchlovice"><span class="na-radek">Budovy<span class="slabe"> · 5 domů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#majetek"><span class="na-radek">Majetek<span class="slabe"> · 43 věcí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/tovarna"><span class="na-radek">Náhledy z Továrny</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></section>
+<section class="karta"><a class="radek" href="#projekt/knizni-nakupy"><span class="na-radek">Knihy<span class="slabe"> · 79 tipů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#souteze"><span class="na-radek">Soutěže<span class="slabe"> · získáno 2 950 Kč</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/lego-hlidac"><span class="na-radek">LEGO<span class="slabe"> · 11 příležitostí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/rodokmen"><span class="na-radek">Rodokmeny<span class="slabe"> · 38 osob</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/dum-puchlovice"><span class="na-radek">Budovy<span class="slabe"> · 5 domů</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#majetek"><span class="na-radek">Majetek<span class="slabe"> · 43 věcí</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="#projekt/tovarna"><span class="na-radek">Náhledy z Továrny</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></section>
 <section><h2 class="oddil">Minie</h2><div class="karta"><a class="radek" href="#minie"><span class="na-radek">Stav Minie<span class="slabe"> · 1 upozornění</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></div></section>
 </div>
 </main>
@@ -85,6 +85,22 @@ function volba(k, uloz) {
   if (uloz) try { localStorage.setItem("domov-ukoly", k); } catch (_) {}
 }
 
+// Dlaždice od 600 px: dva rozcestníky po 3 v .mrizka, mezera mřížky padne na střed okna (ohyb). Na kompaktní jeden
+// rozcestník 3 × 2 (v .mrizka by mezi řadami bylo 36 px místo 8). Prozatímní řešení v JS, návrh D6 to dělá v CSS.
+function dlazdiceRozdel() {
+  const n1 = $("[data-dlazdice]"); if (!n1) return;
+  let ob = n1.closest("[data-dlazdice-obal]");
+  if (siroke() && !ob) {
+    ob = document.createElement("div"); ob.className = "mrizka"; ob.dataset.dlazdiceObal = "";
+    n1.before(ob); ob.appendChild(n1);
+    const n2 = document.createElement("nav"); n2.className = "dlazdice male"; n2.setAttribute("aria-label", "Projekty, další");
+    $$("a", n1).slice(3).forEach(a => n2.appendChild(a)); ob.appendChild(n2);
+  } else if (!siroke() && ob) {
+    const n2 = ob.lastElementChild; $$("a", n2).forEach(a => n1.appendChild(a)); ob.before(n1); ob.remove();
+  }
+}
+const dlazdiceDole = () => Math.max(...$$('[data-obrazovka="prehled"] .dlazdice').map(x => x.getBoundingClientRect().bottom)) + scrollY;
+
 // Přehled: pořadí ustupování ze Smaragdu 1.3, podle změřené spodní hrany dlaždic (ne podle velikosti okna)
 function ustup() {
   const o = $('[data-obrazovka="prehled"]'); if (o.hidden) return;
@@ -94,7 +110,7 @@ function ustup() {
   skryj(hl, false); if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
   const dl = $("[data-dlazdice]"), lis = $(".lista");
   const mez = () => P.get("rozpocet") ? +P.get("rozpocet") : (innerWidth < 840 ? lis.getBoundingClientRect().top - 24 : innerHeight);
-  const venku = () => dl.getBoundingClientRect().bottom + scrollY > mez();
+  const venku = () => dlazdiceDole() > mez();
   document.body.dataset.krok = 0;
   const kt = karta && $("template[data-krok1]", karta);
   if (venku() && kt) { $$("a.radek", karta).forEach(a => a.remove()); karta.appendChild(kt.content.cloneNode(true)); document.body.dataset.krok = 1; }
@@ -103,7 +119,7 @@ function ustup() {
     const n = +o.dataset.upozorneni;
     if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} upozornění`; if (sh.scrollWidth > sh.clientWidth + 1 || sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
   }
-  document.body.dataset.dlazdiceDole = Math.round(dl.getBoundingClientRect().bottom + scrollY);
+  document.body.dataset.dlazdiceDole = Math.round(dlazdiceDole());
 }
 
 function ukaz() {
@@ -127,6 +143,7 @@ function ukaz() {
     if (kotva && kotva.offsetParent && !["ukoly-vojta", "ukoly-doma"].includes(h)) kotva.scrollIntoView(); else scrollTo(0, 0);
   } else scrollTo(0, 0);
   if (!(cil in UROVEN2)) predchozi = cil;
+  dlazdiceRozdel();
   if (cil === "prehled") ustup();
 }
 
@@ -141,7 +158,7 @@ document.addEventListener("change", ev => {
   const l = ev.target.closest(".ukol"); if (!l) return;
   if (STAV === "offline") { ev.target.checked = !ev.target.checked; toast("Jsi offline. Odškrtni, až bude spojení."); return; }
   l.classList.toggle("hotovo", ev.target.checked);
-  toast(ev.target.checked ? "Odškrtnuto · klepnutím vrátíš" : "Vráceno mezi úkoly");
+  toast(ev.target.checked ? "Odškrtnuto. Vrátíš ho dalším klepnutím na úkol." : "Vráceno mezi úkoly");
 });
 const hl = $("[data-hledat]");
 if (hl) hl.addEventListener("input", () => { const q = hl.value.trim().toLowerCase(); let n = 0;

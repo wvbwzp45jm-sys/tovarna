@@ -25,6 +25,7 @@ D2 a D3 jsou čisté opravy a samy by stačily na 1.3.1. D1 a D4 ale přidávaj�
 | D3a | `.obrazovka` v `.aplikace` se na široké zúží | **ano, chyba 1.2**. Navíc v 1.2 záleží na pořadí lišty v kódu. | **oprava 1.2** | umístění v mřížce + `width: 100%` |
 | D3b | flexové komponenty přebijí `hidden` | **ano**, týká se přes 20 tříd, ne 3 | **obecná změna** (1 pravidlo v základu) | `[hidden] { display: none !important }` |
 | D4 | „Vrátit“ v toastu | ano. README Vrátit v toastu žádá, styl chybí. Ostrý Domov má v app.css chybu. | **přijímám** | `.toast > button` |
+| D6 | R12: obsah jen v levém sloupci `.mrizka` a rozcestník 3 \| 3 (z brány B3 Domova, doplnil designér) | ano, jinak jen obezličkami | **návrh designéra, správce DS ještě nerozhodl** | `.mrizka > .sloupec`, mezera mezi dvěma `.dlazdice.male` |
 | D5 | „tis. Kč“ od 100 000 na dlaždicích | stav nenastává (dnes 2 950 Kč). „129 tis. Kč“ je delší než „128 950 Kč“. | **odmítám**. Platí ustupování (krok 2), podmínka návratu níže. | nic |
 
 ---
@@ -122,6 +123,32 @@ D2 a D3 jsou čisté opravy a samy by stačily na 1.3.1. D1 a D4 ale přidávaj�
 - **Podmínka návratu:** až některá dlaždice poprvé ukáže ≥ 100 000 Kč, změřím to se správnou mezerou a navrhnu řešení. Nejspíš to bude zalomení před jednotkou, ne zkratka.
 
 ---
+
+## D6 · R12: nic přes střed na střední šířce (návrh designéra, 16. 12. v noci)
+
+**Doplnil designér po bráně B3 Domova (RECENZE-DETAIL.md, nález 1, závažnost 3). Správce DS ho zatím neposoudil, kritik ho neviděl.** Soubory Smaragdu jsem neměnila.
+
+**Problém:** R12 říká, že přes ohyb rozložené skládačky (střed okna na střední šířce 600–839) smí jít jen pozadí. Smaragd 1.3 k tomu dává `.mrizka` se 2 sloupci, ale chybí mu dvě věci:
+1. **Prvek jen v levém sloupci.** `.mrizka > :only-child` roztáhne jediný prvek přes oba sloupce (šířka čtení), což je pro karty správně, ale hláška, hledání nebo stav obrazovky pak vedou textem přes střed. Náčrt Domova to obchází prázdným `<template>` jako druhým dítětem `.mrizka` (prvek pak není `:only-child`, `template` nemá box a na kompaktní nepřidá mezeru). Funguje, ale je to obezlička, kterou nikdo neuhodne.
+2. **Rozcestník 3 | 3.** `.dlazdice.male` má 3 v řadě do 687 px a 6 od 688. Při 3 v řadě (600–687 px) stojí prostřední dlaždice přímo na středu (recenze: 211–389 na 600, 244–456 na 700). Dva `.dlazdice.male` po 3 v `.mrizka` to řeší, ale na kompaktní (1 sloupec) mají mezi řadami mezeru mřížky 12 px místo 8 px rozcestníku. Náčrt je proto rozděluje JS až od 600 px.
+
+**Návrh:**
+```css
+/* do bloku Mřížka */
+.mrizka > .sloupec, .mrizka > .sloupec:only-child { grid-column: auto; max-width: none; }
+/* dva rozcestníky vedle sebe: na kompaktní pod sebou se stejnou mezerou jako uvnitř rozcestníku */
+.mrizka > .dlazdice.male + .dlazdice.male { margin-top: calc(var(--m-2) - var(--mezera-mrizky)); }
+@media (min-width: 600px) { .mrizka > .dlazdice.male + .dlazdice.male { margin-top: 0; } }
+```
+- **Pravidlo do README (Šablony, Přehled):** „Na střední šířce nesmí přes střed okna vést text ani ovládání (R12). Co by šlo přes celou šířku (hláška, pole hledání, stav obrazovky), dej do `.mrizka` jako `.sloupec`. Rozcestník s 6 dlaždicemi rozděl do dvou `.dlazdice.male` po 3 v `.mrizka`.“
+- Při 6 v řadě (od 688 px obsahu jednoho rozcestníku, tedy jen na velmi široké) zůstanou dva rozcestníky po 3 vedle sebe. Na 1280 je to 2 × 468 px, každý 3 v řadě, celkem 6 v řadě. Žádná změna vzhledu.
+- Mřížka ≥ 840 (`auto-fit`): na 840–871 px se složí do 1 sloupce, pak jsou rozcestníky pod sebou s mezerou 24 px. To je široká třída (R12 neplatí), přijatelné.
+
+**Dopad:** jen nové selektory, nic existujícího se nemění. Domov po přestavbě: `template` a JS rozdělení dlaždic odpadnou. Ostatní produkty (Knižní nákupy, ukázka, Catlight) `.mrizka > .dlazdice` nepoužívají (neověřeno grepem, jen podle náčrtů).
+
+**Ověřeno v náčrtu Domova (s obezličkami, ne s tímto CSS):** 600, 700, 768 a 839 px × 7 stavů × 8 obrazovek: 0 textů a ovládacích prvků přes střed (DETAIL.md, oddíl 9b). Samotné CSS výše nikdo v prohlížeči nezkoušel; správce DS ho má změřit v náhledu 1.4.
+
+**Pro Vojtu (1 řádek k těm třem):** „Na iPadu a rozložené skládačce nepůjde žádný text přes ohyb: hláška a hledání zůstanou vlevo a dlaždice se rozdělí 3 a 3.“
 
 ## Dopad na produkty
 

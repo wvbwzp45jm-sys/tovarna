@@ -14,9 +14,9 @@ D0 = json.load(open(sys.argv[1] if len(sys.argv) > 1 else os.path.join(TU, "preh
 VYSTUP = sys.argv[2] if len(sys.argv) > 2 else TU
 
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍⃣]")
-def cisty(t): return re.sub(r"\s+", " ", EMOJI.sub("", str(t)).replace("`", "")).strip()
+def cisty(t): return re.sub(r"\s+", " ", EMOJI.sub("", str(t)).replace("`", "").replace("**", "")).strip()
 e = lambda t: html.escape(str(t))
-NB = " "
+NB = "\u202f"
 cislo = lambda n: f"{round(n):,}".replace(",", NB)
 kc = lambda n: cislo(n) + NB + "Kč"
 ik = lambda i: f'<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#{i}"/></svg>'
@@ -79,7 +79,7 @@ def priprav(d):
     m["otevrene"], m["hotove"] = otevrene, [u for u in d["ukoly_vojta"] if u["hotovo"]]
     sk = []
     for u in otevrene:
-        n = re.sub(r"^\d+\.\s*", "", u["skupina"])
+        n = re.sub(r"\s*\([^)]*\)", "", re.sub(r"^\d+\.\s*", "", u["skupina"])).strip()
         if not sk or sk[-1][0] != n: sk.append((n, []))
         sk[-1][1].append(u)
     m["skupiny"] = sk
@@ -87,15 +87,24 @@ def priprav(d):
     u = d.get("ulohy") or {}
     vse = (u.get("claude", {}).get("ulohy") or []) + (u.get("launchd", {}).get("rutiny") or [])
     m["spatne"] = [x for x in vse if x.get("stav") in ("pozor", "chyba")]
-    m["hlasky"] = [cisty(t) for t in (d.get("upozorneni") or [])] + [cisty(x["nazev"]) + ": " + cisty(x.get("pozn") or "potřebuje pozornost") for x in m["spatne"]]
+    m["hlasky"] = [cisty(t) for t in (d.get("upozorneni") or [])] + [cisty(x.get("pozn") or (cisty(x["nazev"]) + " nedoběhla. Podívám se na to.")) for x in m["spatne"]]
     if not isinstance(d.get("souteze_stat"), dict) or "celkem" not in d.get("souteze_stat", {}): m["chyby"].add("souteze")
     return m
 
 
 def nazev_ukolu(t):
-    """Na Přehledu jen název úkolu: text do první dvojtečky (celé znění je na Úkolech a v aria-label)."""
-    t = cisty(t)
-    return t.split(":")[0] if ":" in t[:60] else t
+    """Jen název úkolu (nález 9): text do první dvojtečky, tečky, závorky nebo pomlčky, bez kódu v `…`.
+    Celé znění je v aria-label a title; po OK Vojty (otázka 1) v listu zespodu po klepnutí na text."""
+    t = re.sub(r"`[^`]*`", "", str(t)).replace("**", ""); t = cisty(t)
+    t = re.sub(r"\bcz\.minie\.([\w-]+)", r"\1", t)  # názvy rutin bez techniky
+    t = re.sub(r"\s*https?://\S+", "", t)
+    m_ = re.search(r":|\. | \(| – | - ", t[4:])
+    r = t[:4 + m_.start()] if m_ else t
+    if len(r) < 10 and m_ and m_.group() == ":":  # „GitHub: propojit účet, …“ → název i s první částí
+        r = re.split(r",|\. | \(| – ", t)[0]
+    if r.count("„") > r.count("“"):  # neuříznout uvozovky
+        k = t.find("“", len(r)); r = t[:k + 1] if k > 0 else r.split("„")[0]
+    return r.strip(" ,;")
 
 def datum_cz(m, x):
     t = f"{x.day}. {x.month}."
@@ -118,7 +127,14 @@ def karta_chyba(ikona, nadpis, co, cas=""):
     return (f'<section class="karta chyba"><h2>{ik(ikona)}{nadpis}<button class="tlacitko" type="button" data-obnovit>Zkusit znovu</button></h2>'
             f'<p class="slabe">{co}{" · " + cas if cas else ""}</p></section>')
 
-def obrazovka_stav(ikona, nadpis, veta, akce="Zkusit znovu", cas=""):
+def vlevo(html_):
+    """Na střední a široké jen levý sloupec (R12: přes střed okna = ohyb skládačky nesmí jít text).
+    .mrizka má od 600 px 2 sloupce; <template> je sourozenec bez boxu, takže obsah není :only-child
+    (ten by se roztáhl přes oba sloupce) a na kompaktní nepřidá mezeru. Prozatímní řešení, návrh D6."""
+    return f'<div class="mrizka">{html_}<template></template></div>'
+
+def obrazovka_stav(ikona, nadpis, veta, akce="Zkusit znovu", cas="", sloupec=True):
+    if sloupec: return vlevo(obrazovka_stav(ikona, nadpis, veta, akce, cas, False))
     return (f'<div class="karta"><div class="prazdne" role="status">{ik(ikona)}<b>{nadpis}</b>{veta}'
             + (f'<br><button class="tlacitko" type="button" data-obnovit>{ik("obnovit")}{akce}</button>' if akce else "")
             + (f'<p>{cas}</p>' if cas else "") + "</div></div>")
@@ -142,13 +158,13 @@ def radky_dnes(m):
     h = ""
     if dd:
         cas = (dd[0].get("cas", "") + " ") if len(dd) == 1 and dd[0].get("cas") else ""
-        h += f'<a class="radek" href="#ukoly-dnes"><span class="na-radek"><b>Dnes {len(dd)}</b> · {cas}{e(", ".join(x["text"] for x in dd))}</span>{ik("dal")}</a>'
+        h += f'<a class="radek" href="#ukoly-dnes"><span class="na-radek"><b>{len(dd)} dnes</b> · {cas}{e(", ".join(x["text"] for x in dd))}</span>{ik("dal")}</a>'
     if pr:
-        h += f'<a class="radek prosle" href="#ukoly-proslo"><span class="na-radek"><b>Po termínu {len(pr)}</b> · {e(", ".join(x["text"] for x in pr))}</span>{ik("dal")}</a>'
+        h += f'<a class="radek prosle" href="#ukoly-proslo"><span class="na-radek"><b>{len(pr)} po termínu</b> · {e(", ".join(x["text"] for x in pr))}</span>{ik("dal")}</a>'
     if not h:
         return '<p class="slabe">Dnes nic. Užij si to.</p>'
     # krok 1 ustupování (Smaragd 1.3): obojí do 1 řádku; appka ho zapne, jen když se dlaždice nevejdou
-    sl = " · ".join(x for x in [f"Dnes {len(dd)}" if dd else "", f"po termínu {len(pr)}" if pr else ""] if x)
+    sl = " · ".join(x for x in [f"{len(dd)} dnes" if dd else "", f"{len(pr)} po termínu" if pr else ""] if x)
     h += f'<template data-krok1><a class="radek{" prosle" if pr else ""}" href="#ukoly"><span class="na-radek"><b>{sl}</b></span>{ik("dal")}</a></template>'
     return h
 
@@ -163,11 +179,11 @@ def ukol_prehled(u):
 
 def karta_vojta(m, st):
     n = len(m["otevrene"])
-    akce = f'<a class="tlacitko" href="#ukoly-vojta" aria-label="Všechny úkoly pro Vojtu, {n}">Všechny {n}</a>'
+    akce = f'<a class="tlacitko" href="#ukoly-vojta" aria-label="Všechny úkoly pro Vojtu, {n}">Všechny úkoly {n}</a>'
     if st == "nacitani": return kostra_karta('Pro Vojtu <span class="osoba" aria-label="Vojta">V</span>', "ukol", 3)
     if not n: return ""  # karta bez obsahu se neukazuje (Smaragd)
-    return (f'<section class="karta"><h2>{ik("ukol")}Pro Vojtu <span class="osoba" aria-label="Vojta">V</span>{akce}</h2>'
-            + "".join(ukol_prehled(u) for u in m["otevrene"][:3]) + "</section>")
+    return (f'<section class="karta"><h2>{ik("ukol")}Pro Vojtu <span class="osoba" aria-label="Vojta">V</span></h2>'
+            + "".join(ukol_prehled(u) for u in m["otevrene"][:2]) + f'<div class="tlacitka">{akce}</div></section>')
 
 DLAZDICE = [("Knihy", "dokument", "#projekt/knizni-nakupy", "knihy"), ("Soutěže", "soutez", "#souteze", "souteze"),
             ("LEGO", "cena", "#projekt/lego-hlidac", None), ("Rodokmeny", "rodokmen", "#projekt/rodokmen", None),
@@ -193,7 +209,7 @@ def obrazovka_prehled(d, m, st):
     pocet_upoz = len(m["hlasky"])
     return f"""<main class="obrazovka prehledova" data-sablona="prehled" data-obrazovka="prehled" data-upozorneni="{pocet_upoz}">
 {hlavicka("Přehled", pod, "", True, ' data-souhrn')}
-{hl}
+{vlevo(hl) if hl else ""}
 <div class="mrizka">{karta_dnes(m, st)}{karta_vojta(m, st)}</div>
 {dlazdice(d, st)}
 </main>"""
@@ -220,7 +236,7 @@ def sk_cteni(m, pol, nazev, klic, prosle=False, sbalit=False):
 def ukol_cely(u):
     t = cisty(u["text"])
     return (f'<label class="ukol{" hotovo" if u["hotovo"] else ""}"><input type="checkbox" aria-label="{e(t)}"{" checked" if u["hotovo"] else ""}>'
-            f'<span class="na-dva-radky" title="{e(t)}">{e(t)}</span></label>')
+            f'<span class="na-dva-radky" title="{e(t)}">{e(nazev_ukolu(u["text"]))}</span></label>')
 
 def panel_doma(d, m, st):
     h2 = '<h2 data-panel-nadpis>Doma <span class="osoba oba">oba</span></h2>'
@@ -228,7 +244,7 @@ def panel_doma(d, m, st):
     if "pripominky" in m["chyby"]: return h2 + karta_chyba("chyba", "Doma", "Připomínky se nenačetly. Úkoly pro Vojtu jsou v pořádku")
     dm = m["doma"]
     if not m["pocet_doma"]:
-        return h2 + obrazovka_stav("hotovo", "Doma je hotovo.", "Nové věci přibudou z Připomínek každé ráno v 7:00.", akce="")
+        return h2 + obrazovka_stav("hotovo", "Doma je hotovo.", "Nové věci přibudou z Připomínek každé ráno v 7:00.", akce="", sloupec=False)
     cas = cas_z(d["export_cas"].replace(" ", "T"))
     return (h2 + f'<p class="slabe">Z Připomínek, jen ke čtení · odškrtni v Připomínkách · stav z {cas}</p>'
             + sk_cteni(m, dm["proslo"], "Po termínu", "ukoly-proslo", True) + sk_cteni(m, dm["dnes"], "Dnes", "ukoly-dnes")
@@ -240,7 +256,7 @@ def panel_vojta(m, st):
     if st == "nacitani": return h2 + kostra_karta("U Macu", "ukol", 4)
     h = ""
     if not m["otevrene"]:
-        h = obrazovka_stav("hotovo", "Nic nečeká.", "Všechny úkoly pro Vojtu jsou hotové.", akce="")
+        h = obrazovka_stav("hotovo", "Nic nečeká.", "Všechny úkoly pro Vojtu jsou hotové.", akce="", sloupec=False)
     for i, (n, uu) in enumerate(m["skupiny"]):
         # poslední skupina sbalená; při víc než 15 otevřených úkolech otevřená jen 1. skupina (sekce do 2 obrazovek)
         sbal = i > 0 and (len(m["otevrene"]) > 15 or (i == len(m["skupiny"]) - 1 and len(m["skupiny"]) > 2))
@@ -278,7 +294,7 @@ def obrazovka_nakupy(d, m, st):
         radky = [radek_cteni(m, p) for p in bez]
         poz = ('<p class="slabe">V seznamu jsou zatím i svatba a úkoly. Rozdělení v Připomínkách čeká na vaše OK.</p>'
                if any(k in " ".join(p["text"] for p in bez).lower() for k in ("dj", "prstýnky", "obřad")) else "")
-        telo = (poz + hledat + '<div class="mrizka" data-skupiny>'
+        telo = ((vlevo(f"<div>{poz}{hledat}</div>") if poz or hledat else "") + '<div class="mrizka" data-skupiny>'
                 + "".join(x for x in [sk_cteni(m, n["proslo"], "Po termínu", "nakupy-proslo", True), sk_cteni(m, n["termin"], "S termínem", "nakupy-termin"),
                                       skupina("Bez termínu", "nakupy-bez", radky, len(bez))] if x)
                 + '</div><div class="prazdne" data-nic hidden><b>Nic takového v seznamu není.</b>Zkus jiné slovo.</div>')
@@ -348,15 +364,15 @@ def obrazovka_souteze(d, m, st):
                     f'<div class="radek"><span><b>{e(cisty(v["nazev"]))}</b><span class="slabe"> · {e(v["stav"])}</span></span>'
                     f'<span class="vpravo">{kc(v["hodnota_kc"])}</span></div>')
         nv = len(vyhry)
-        karta_vyhry = (f'<section class="karta"><h2>{ik("soutez")}Výhry {nv}' + (f'<button class="tlacitko" type="button" data-list="vyhry">Všechny {nv}</button>' if nv > 3 else "")
-                       + "</h2>" + "".join(rv(v) for v in vyhry[:3]) + "</section>") if nv else '<section class="karta"><h2>' + ik("soutez") + 'Výhry</h2><p class="slabe">Zatím nic. Losuje se průběžně.</p></section>'
+        karta_vyhry = (f'<section class="karta"><h2>{ik("soutez")}Výhry {nv}</h2>' + "".join(rv(v) for v in vyhry[:3])
+                       + (f'<div class="tlacitka"><button class="tlacitko" type="button" data-list="vyhry" aria-label="Všechny výhry, {nv}">Všechny {nv}</button></div>' if nv > 3 else "") + "</section>") if nv else '<section class="karta"><h2>' + ik("soutez") + 'Výhry</h2><p class="slabe">Zatím nic. Losuje se průběžně.</p></section>'
         brzy = s.get("brzy_vysledky") or []
         rb = lambda b: f'<div class="radek"><span>{e(cisty(b["nazev"]))}</span><span class="vpravo">{den_z(b["kdy"])}</span></div>'
-        karta_brzy = (f'<section class="karta"><h2>{ik("kalendar")}Brzy výsledky' + (f'<button class="tlacitko" type="button" data-list="brzy">Všechny {len(brzy)}</button>' if len(brzy) > 3 else "")
-                      + "</h2>" + "".join(rb(b) for b in brzy[:3]) + "</section>") if brzy else ""
+        karta_brzy = (f'<section class="karta"><h2>{ik("kalendar")}Brzy výsledky</h2>' + "".join(rb(b) for b in brzy[:3])
+                      + (f'<div class="tlacitka"><button class="tlacitko" type="button" data-list="brzy" aria-label="Všechny brzké výsledky, {len(brzy)}">Všechny {len(brzy)}</button></div>' if len(brzy) > 3 else "") + "</section>") if brzy else ""
         os_ = s.get("osoby") or {}
-        kdo = "".join(f'<div class="radek"><span><span class="osoba" aria-label="{jm}">{jm[0]}</span> {jm}</span><span class="vpravo">hráno {cislo(o["hrano"])} · výhry {o["vyhrano"]}'
-                      + (f' · {kc(o["ziskano_kc"])}' if o.get("ziskano_kc") else "") + "</span></div>"
+        # bez .vpravo (při 200 % písma přetékalo) a bez Kč: získáno je jen v kartě Celkem (K3)
+        kdo = "".join(f'<div class="radek"><span><span class="osoba" aria-label="{jm}">{jm[0]}</span> {jm}<span class="slabe"> · hráno {cislo(o["hrano"])} · výhry {o["vyhrano"]}</span></span></div>'
                       for jm, o in [("Vojta", os_.get("vojta")), ("Anička", os_.get("anicka"))] if o)
         tydny = s.get("po_tydnech") or []
         mx = max([t["hrano"] for t in tydny] or [1])
@@ -369,7 +385,7 @@ def obrazovka_souteze(d, m, st):
 {karta_vyhry}
 </div>
 <div>
-<div class="cislice"><div><b>{cislo(c["hrano"])}</b><span>hráno</span></div><div><b>{cislo(c["cekame"])}</b><span>čeká na los</span></div><div><b>{ces}</b><span>úspěšnost</span></div><div><b>{cislo(c["ziskano_kc"])}</b><span>získáno, Kč</span></div></div>
+<section class="karta"><h2>{ik("cena")}Celkem</h2><div class="radek"><span>Získáno</span><span class="vpravo">{kc(c["ziskano_kc"])}</span></div><p class="slabe">Hráno {cislo(c["hrano"])} · čeká na los {cislo(c["cekame"])} · úspěšnost {ces}</p></section>
 {karta_brzy}
 {f'<section class="karta"><h2>{ik("info")}Kdo hraje</h2>{kdo}</section>' if kdo else ""}
 {f'<section class="karta"><details data-klic="tydny"><summary>Po týdnech</summary>{graf}</details></section>' if graf else ""}
@@ -390,6 +406,8 @@ def obrazovka_majetek(d, m, st):
     mj = d.get("majetek") or {}
     if st == "nacitani":
         pod, telo = '<span class="kostra kratka"></span>', kostra_karta("K ověření", "info", 3)
+    elif not isinstance(mj.get("kategorie"), list):
+        pod, telo = "", obrazovka_stav("chyba", "Majetek se nenačetl", "Soupis je v pořádku, jen se teď nepřečetl. Zkusím to znovu při obnovení.", cas="Naposledy načteno 16. 12. 21:28")
     elif not mj.get("polozek"):
         pod, telo = "", obrazovka_stav("info", "Zatím nic nesepsaného.", "Majetek sepisuje Minie z fotek. Pošli jí fotku poličky a doplní ho.", akce="")
     else:
@@ -414,13 +432,17 @@ STAV = {"ok": ("ok", "běží"), "pozor": ("pozor", "pozor"), "chyba": ("chyba",
 def obrazovka_minie(d, m, st):
     if st == "nacitani":
         telo = kostra_karta("Stav", "rutiny", 2)
+    elif not isinstance(d.get("ulohy"), dict):
+        telo = obrazovka_stav("chyba", "Stav Minie se nenačetl", "Přehled rutin se nepřečetl, Minie ale může běžet dál. Zkusím to znovu při obnovení.", cas="Naposledy načteno 16. 12. 21:28")
     else:
         u = d.get("ulohy") or {}
         cl = (u.get("claude") or {}).get("ulohy") or []; ld = (u.get("launchd") or {}).get("rutiny") or []
         kontrola = cas_z(u.get("ted") or d["ted"])
-        odp = (f'<div class="hlaska ok" role="status">{ik("hotovo")}<span>Rutiny běží · kontrola {kontrola}</span></div>' if not m["spatne"] else
-               f'<div class="hlaska pozor" role="status">{ik("pozor")}<span>{mnozne(len(m["spatne"]), "rutina potřebuje", "rutiny potřebují", "rutin potřebuje")} pozornost · kontrola {kontrola}</span></div>')
-        upoz = "".join(f'<div class="hlaska pozor">{ik("pozor")}<span>{e(t)}</span></div>' for t in m["hlasky"])
+        n = len(m["hlasky"])
+        rut = "rutiny běží" if not m["spatne"] else mnozne(len(m["spatne"]), "rutina nedoběhla", "rutiny nedoběhly", "rutin nedoběhlo")
+        odp = (f'<div class="hlaska ok" role="status">{ik("hotovo")}<span>Vše běží · kontrola {kontrola}</span></div>' if not n else
+               f'<div class="hlaska pozor" role="status">{ik("pozor")}<span>{mnozne(n, "upozornění", "upozornění", "upozornění")} · {rut} · kontrola {kontrola}</span></div>')
+        upoz = (f'<section class="karta"><h2>{ik("pozor")}Co potřebuje pozornost</h2>' + "".join(f'<div class="radek"><span>{e(t)}</span></div>' for t in m["hlasky"]) + "</section>") if n else ""
         lim = d.get("limity")
         limity = (f'<section class="karta"><h2>{ik("info")}Limity Claude</h2><div class="radek"><span>5 h</span><span class="vpravo">zbývá {lim["pet_hodin_zbyva"]}{NB}% (do {lim["pet_hodin_do"]})</span></div>'
                   f'<div class="radek"><span>Týden</span><span class="vpravo">zbývá {lim["tyden_zbyva"]}{NB}%</span></div></section>') if isinstance(lim, dict) else ""  # bez pole se nevykreslí nic
@@ -491,6 +513,22 @@ function volba(k, uloz) {
   if (uloz) try { localStorage.setItem("domov-ukoly", k); } catch (_) {}
 }
 
+// Dlaždice od 600 px: dva rozcestníky po 3 v .mrizka, mezera mřížky padne na střed okna (ohyb). Na kompaktní jeden
+// rozcestník 3 × 2 (v .mrizka by mezi řadami bylo 36 px místo 8). Prozatímní řešení v JS, návrh D6 to dělá v CSS.
+function dlazdiceRozdel() {
+  const n1 = $("[data-dlazdice]"); if (!n1) return;
+  let ob = n1.closest("[data-dlazdice-obal]");
+  if (siroke() && !ob) {
+    ob = document.createElement("div"); ob.className = "mrizka"; ob.dataset.dlazdiceObal = "";
+    n1.before(ob); ob.appendChild(n1);
+    const n2 = document.createElement("nav"); n2.className = "dlazdice male"; n2.setAttribute("aria-label", "Projekty, další");
+    $$("a", n1).slice(3).forEach(a => n2.appendChild(a)); ob.appendChild(n2);
+  } else if (!siroke() && ob) {
+    const n2 = ob.lastElementChild; $$("a", n2).forEach(a => n1.appendChild(a)); ob.before(n1); ob.remove();
+  }
+}
+const dlazdiceDole = () => Math.max(...$$('[data-obrazovka="prehled"] .dlazdice').map(x => x.getBoundingClientRect().bottom)) + scrollY;
+
 // Přehled: pořadí ustupování ze Smaragdu 1.3, podle změřené spodní hrany dlaždic (ne podle velikosti okna)
 function ustup() {
   const o = $('[data-obrazovka="prehled"]'); if (o.hidden) return;
@@ -500,7 +538,7 @@ function ustup() {
   skryj(hl, false); if (sh && sh.dataset.text) sh.textContent = sh.dataset.text;
   const dl = $("[data-dlazdice]"), lis = $(".lista");
   const mez = () => P.get("rozpocet") ? +P.get("rozpocet") : (innerWidth < 840 ? lis.getBoundingClientRect().top - 24 : innerHeight);
-  const venku = () => dl.getBoundingClientRect().bottom + scrollY > mez();
+  const venku = () => dlazdiceDole() > mez();
   document.body.dataset.krok = 0;
   const kt = karta && $("template[data-krok1]", karta);
   if (venku() && kt) { $$("a.radek", karta).forEach(a => a.remove()); karta.appendChild(kt.content.cloneNode(true)); document.body.dataset.krok = 1; }
@@ -509,7 +547,7 @@ function ustup() {
     const n = +o.dataset.upozorneni;
     if (sh && n) { sh.dataset.text = sh.dataset.text || sh.textContent; const h0 = sh.offsetHeight; sh.textContent += ` · ${n} upozornění`; if (sh.scrollWidth > sh.clientWidth + 1 || sh.offsetHeight > h0) sh.textContent = sh.dataset.text; }
   }
-  document.body.dataset.dlazdiceDole = Math.round(dl.getBoundingClientRect().bottom + scrollY);
+  document.body.dataset.dlazdiceDole = Math.round(dlazdiceDole());
 }
 
 function ukaz() {
@@ -533,6 +571,7 @@ function ukaz() {
     if (kotva && kotva.offsetParent && !["ukoly-vojta", "ukoly-doma"].includes(h)) kotva.scrollIntoView(); else scrollTo(0, 0);
   } else scrollTo(0, 0);
   if (!(cil in UROVEN2)) predchozi = cil;
+  dlazdiceRozdel();
   if (cil === "prehled") ustup();
 }
 
@@ -547,7 +586,7 @@ document.addEventListener("change", ev => {
   const l = ev.target.closest(".ukol"); if (!l) return;
   if (STAV === "offline") { ev.target.checked = !ev.target.checked; toast("Jsi offline. Odškrtni, až bude spojení."); return; }
   l.classList.toggle("hotovo", ev.target.checked);
-  toast(ev.target.checked ? "Odškrtnuto · klepnutím vrátíš" : "Vráceno mezi úkoly");
+  toast(ev.target.checked ? "Odškrtnuto. Vrátíš ho dalším klepnutím na úkol." : "Vráceno mezi úkoly");
 });
 const hl = $("[data-hledat]");
 if (hl) hl.addEventListener("input", () => { const q = hl.value.trim().toLowerCase(); let n = 0;
@@ -592,6 +631,11 @@ def stranka(d, st, popis):
 
 
 # ---------------- stavy (upravené kopie snímku, jen v náčrtu) ----------------
+HLASKA = "Rohlík mě odhlásil. Přihlas se v appce Rohlíku na Macu, ať připravím páteční košík."
+def lidske(d):
+    """Příklad hlášky podle pravidla (DETAIL, Texty hlášek). Záloha z dat už funguje (Minie ji opravila)."""
+    d = copy.deepcopy(d); d["upozorneni"] = [HLASKA]; return d
+
 def nejhorsi_den(d):
     """2 dnešní věci, 2 prošlé, dlouhá hláška (kritik B2)."""
     d = copy.deepcopy(d)
@@ -599,7 +643,7 @@ def nejhorsi_den(d):
         if s["nazev"] == "Domácí práce":
             for x in s["polozky"]:
                 if "modrý záchod" in x["text"]: x["termin"] = "16. 12. 2026"
-    d["upozorneni"] = ["Záloha na GitHub: domov: chybí klíč pro GitHub. Minie zkusí znovu v noci, do té doby se nic nezálohuje."]
+    d["upozorneni"] = [HLASKA + " Bez přihlášení košík na sobotu nebude a nákup v pátek musíte objednat ručně."]
     return d
 
 def prazdny(d):
@@ -607,7 +651,10 @@ def prazdny(d):
     for s in d["pripominky"]: s["polozky"] = []
     d["kalendar"] = []; d["upozorneni"] = []
     for u in d["ukoly_vojta"]: u["hotovo"] = True
-    s = d["souteze_stat"]; s["vyhry"] = []; s["brzy_vysledky"] = []; s["celkem"]["ziskano_kc"] = 0
+    s = d["souteze_stat"]; s["vyhry"] = []; s["brzy_vysledky"] = []; s["po_tydnech"] = []
+    s["celkem"].update(hrano=0, cekame=0, vyhrano=0, win_rate=0, ziskano_kc=0)
+    s["osoby"] = {k: dict(o, hrano=0, cekame=0, vyhrano=0, prohrano=0, ziskano_kc=0) for k, o in s["osoby"].items()}
+    d["souteze"] = "SOUHRN: dnes se nehrálo"
     d["knihy"]["penize"]["vydelano"] = 0
     d["majetek"] = {"aktualizovano": d["majetek"]["aktualizovano"], "polozek": 0, "k_overeni": 0, "kategorie": [], "navrhy_prodeje": []}
     return d
@@ -616,6 +663,8 @@ def chyba(d):
     d = copy.deepcopy(d)
     d["pripominky"] = None          # export Připomínek se nepovedl
     d["souteze_stat"] = {"chyba": "soubor nejde přečíst"}
+    d["majetek"] = {"chyba": "prehled.json nejde přečíst"}
+    d["ulohy"] = None
     return d
 
 def hodne_dat(d):
@@ -637,10 +686,10 @@ def hodne_dat(d):
     dl = max(d["ukoly_vojta"], key=lambda u: len(u["text"]))
     d["ukoly_vojta"] = [dict(dl, hotovo=False, skupina="1. Teď u Macu – rychlé (do 10 min)")] + [dict(otev[i % len(otev)], text=otev[i % len(otev)]["text"] + ("" if i < len(otev) else f" ({i // len(otev) + 1}.)")) for i in range(39)] + [u for u in d["ukoly_vojta"] if u["hotovo"]]
     d["ukoly_vojta"].sort(key=lambda u: u["skupina"])
-    d["upozorneni"] = d["upozorneni"] + ["Ceny Rohlíku: přihlášení vypršelo, pondělní ceny se nestáhly. Minie to zkusí znovu ráno."]
+    d["upozorneni"] = [HLASKA, "Ranní export Připomínek se nepovedl, úkoly jsou ze včerejška. Zkusím to znovu v 7:30."]
     rut = d["ulohy"]["launchd"]["rutiny"]
     for x in rut:
-        if x["id"] == "cz.minie.lego": x["stav"] = "chyba"; x["pozn"] = "Poslední běh skončil chybou (Bazoš neodpovídá)."
+        if x["id"] == "cz.minie.lego": x["stav"] = "chyba"; x["pozn"] = "Hlídač LEGA ráno nedoběhl, Bazoš neodpovídal. Zkusím to zítra ve 4:30."
     d["limity"] = {"pet_hodin_zbyva": 22, "pet_hodin_do": "23:00", "tyden_zbyva": 89, "cas": d["ted"]}
     s = d["souteze_stat"]
     s["vyhry"] = (s["vyhry"] * 4)[:12]; s["brzy_vysledky"] = (s["brzy_vysledky"] * 6)[:30]
@@ -653,13 +702,13 @@ def hodne_dat(d):
 
 
 STAVY = [
-    ("domov.html", "bezny", D0, "běžný den, data 16. 12."),
+    ("domov.html", "bezny", lidske(D0), "běžný den, data 16. 12. (hláška je příklad)"),
     ("nejhorsi-den.html", "bezny", nejhorsi_den(D0), "nejhorší den (2 dnes, 2 prošlé, dlouhá hláška)"),
     ("hodne-dat.html", "bezny", hodne_dat(D0), "hodně dat (100 nákupů, 100 doma, 40 úkolů, 3 upozornění, limity)"),
     ("prazdny.html", "bezny", prazdny(D0), "prázdný (nic dnes, žádné úkoly ani nákupy)"),
-    ("nacitani.html", "nacitani", D0, "načítání (.kostra)"),
-    ("chyba.html", "bezny", chyba(D0), "chyba po kartách (Připomínky a Soutěže se nenačetly)"),
-    ("offline.html", "offline", D0, "offline (poslední data, odškrtávání po připojení)"),
+    ("nacitani.html", "nacitani", lidske(D0), "načítání (.kostra)"),
+    ("chyba.html", "bezny", chyba(lidske(D0)), "chyba po kartách (Připomínky a Soutěže se nenačetly)"),
+    ("offline.html", "offline", lidske(D0), "offline (poslední data, odškrtávání po připojení)"),
 ]
 
 ROZCESTNIK = [
