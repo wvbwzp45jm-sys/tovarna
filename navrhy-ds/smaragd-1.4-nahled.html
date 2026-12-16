@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 1.4 · opravy po Domově · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: páry před a po */
+.pary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--m-3); }
+.pary figure { margin: 0; }
+.pary figcaption { margin-bottom: var(--m-1); }
+.ram { overflow: hidden; border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-m); background: var(--pozadi); }
+.ram iframe { display: block; border: 0; transform-origin: 0 0; }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 1.4</h1><p class="slabe">opravy po Domově · návrh k OK · 16. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 1.3, vpravo s návrhem 1.4. Čísla pod každým náhledem měří stránka sama. D1 a D5 vidět nejsou, proto tu chybí.</div></div>
+<h2 class="oddil">D2 · ikonové tlačítko v hlavičce</h2><p class="slabe" style="margin:0 var(--m-1) var(--m-2)">360 px, písmo 130 %. Před: Obnovit se smrskne pod 44 px. Po: zůstane 44 × 44, zkrátí se souhrn.</p><div class="pary"><figure><figcaption><span class="stitek">před · 1.3</span></figcaption><div class="ram" data-w="360" data-h="150"><iframe title="před: D2 · ikonové tlačítko v hlavičce" width="360" height="150" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;script&gt;const k=1.3,cs=getComputedStyle(document.documentElement);for(const v of [&quot;xs&quot;,&quot;s&quot;,&quot;ms&quot;,&quot;m&quot;,&quot;karta&quot;,&quot;l&quot;,&quot;cislo&quot;,&quot;xl&quot;,&quot;xxl&quot;])document.documentElement.style.setProperty(&quot;--vel-&quot;+v,parseFloat(cs.getPropertyValue(&quot;--vel-&quot;+v))*k+&quot;px&quot;);&lt;/script&gt;&lt;main class=&quot;obrazovka&quot;&gt;&lt;header class=&quot;hlavicka&quot;&gt;&lt;div class=&quot;na-radek&quot;&gt;&lt;h1&gt;Přehled&lt;/h1&gt;&lt;p class=&quot;slabe na-radek&quot;&gt;Út 16. 12. · 3 °C, oblačno · Dnes 2 · po termínu 1&lt;/p&gt;&lt;/div&gt;&lt;button class=&quot;tlacitko ikonove&quot; id=&quot;b&quot; type=&quot;button&quot; aria-label=&quot;Obnovit&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#obnovit&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/header&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/main&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;Obnovit: &quot;+Math.round(document.getElementById(&quot;b&quot;).getBoundingClientRect().width*10)/10+&quot; × &quot;+Math.round(document.getElementById(&quot;b&quot;).getBoundingClientRect().height)+&quot; px&quot;)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure><figure><figcaption><span class="stitek aktivni">po · 1.4</span></figcaption><div class="ram" data-w="360" data-h="150"><iframe title="po: D2 · ikonové tlačítko v hlavičce" width="360" height="150" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;style&gt;/* ===== Návrh Smaragd 1.4 (jen test) ===== */
+/* Základ: atribut hidden vždy skryje, i flexové a mřížkové komponenty (D3b) */
+[hidden]:not([hidden=&quot;until-found&quot;]) { display: none !important; }
+
+/* D2: ikonové tlačítko se nikdy nesmrskne pod 44 px */
+.tlacitko.ikonove { flex: none; }
+
+/* D3a: obrazovka v obalu .aplikace vyplní sloupec obsahu; lišta je vždy vlevo, ať je v kódu kdekoli */
+@media (min-width: 840px) {
+  .aplikace &gt; .lista { grid-column: 1; grid-row: 1; }
+  .aplikace &gt; :not(.lista) { grid-column: 2; min-width: 0; }
+  .aplikace &gt; .obrazovka { width: 100%; }
+}
+
+/* D1: rámeček projektu (šablona Projekt) na zbylou výšku pod .hlavicka-pod */
+.ramec { display: block; width: 100%; border: 0; border-radius: var(--zaobleni-l); background: var(--plocha);
+  height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - 84px - env(safe-area-inset-bottom)); }
+@media (min-width: 840px) {
+  .aplikace .ramec { height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - var(--m-6) - env(safe-area-inset-bottom)); }
+}
+
+/* D4: akce Vrátit v toastu */
+.toast &gt; button { flex: none; min-height: var(--dotyk); margin: -10px calc(-1 * var(--m-2)) -10px var(--m-1); padding: 0 var(--m-2);
+  border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.toast &gt; button:focus-visible { outline-color: currentColor; }
+.toast.videt &gt; button { pointer-events: auto; }
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;script&gt;const k=1.3,cs=getComputedStyle(document.documentElement);for(const v of [&quot;xs&quot;,&quot;s&quot;,&quot;ms&quot;,&quot;m&quot;,&quot;karta&quot;,&quot;l&quot;,&quot;cislo&quot;,&quot;xl&quot;,&quot;xxl&quot;])document.documentElement.style.setProperty(&quot;--vel-&quot;+v,parseFloat(cs.getPropertyValue(&quot;--vel-&quot;+v))*k+&quot;px&quot;);&lt;/script&gt;&lt;main class=&quot;obrazovka&quot;&gt;&lt;header class=&quot;hlavicka&quot;&gt;&lt;div class=&quot;na-radek&quot;&gt;&lt;h1&gt;Přehled&lt;/h1&gt;&lt;p class=&quot;slabe na-radek&quot;&gt;Út 16. 12. · 3 °C, oblačno · Dnes 2 · po termínu 1&lt;/p&gt;&lt;/div&gt;&lt;button class=&quot;tlacitko ikonove&quot; id=&quot;b&quot; type=&quot;button&quot; aria-label=&quot;Obnovit&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#obnovit&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/header&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/main&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;Obnovit: &quot;+Math.round(document.getElementById(&quot;b&quot;).getBoundingClientRect().width*10)/10+&quot; × &quot;+Math.round(document.getElementById(&quot;b&quot;).getBoundingClientRect().height)+&quot; px&quot;)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure></div><h2 class="oddil">D3 · obrazovka na široké a atribut hidden</h2><p class="slabe" style="margin:0 var(--m-1) var(--m-2)">1024 px s panelem. Před: obrazovka se zúží na šířku obsahu a hláška i řádek s hidden jsou vidět. Po: obrazovka vyplní 768 px a skryté zůstanou skryté.</p><div class="pary"><figure><figcaption><span class="stitek">před · 1.3</span></figcaption><div class="ram" data-w="1024" data-h="420"><iframe title="před: D3 · obrazovka na široké a atribut hidden" width="1024" height="420" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;aplikace&quot;&gt;&lt;nav class=&quot;lista&quot; aria-label=&quot;Sekce&quot;&gt;&lt;a href=&quot;#&quot; aria-current=&quot;page&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#kocka&quot;/&gt;&lt;/svg&gt;Přehled&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#ukol&quot;/&gt;&lt;/svg&gt;Úkoly&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#nakupy&quot;/&gt;&lt;/svg&gt;Nákupy&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#projekty&quot;/&gt;&lt;/svg&gt;Projekty&lt;/a&gt;&lt;/nav&gt;&lt;main class=&quot;obrazovka prehledova&quot; id=&quot;o&quot;&gt;&lt;header class=&quot;hlavicka&quot;&gt;&lt;div&gt;&lt;h1&gt;Přehled&lt;/h1&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/header&gt;&lt;div class=&quot;mrizka&quot;&gt;&lt;section class=&quot;karta&quot;&gt;&lt;h2&gt;Dnes&lt;/h2&gt;&lt;p&gt;Vynést koš&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;karta&quot;&gt;&lt;h2&gt;Pro Vojtu&lt;/h2&gt;&lt;p&gt;Objednat filtr&lt;/p&gt;&lt;/section&gt;&lt;/div&gt;&lt;div class=&quot;hlaska pozor&quot; hidden&gt;Tahle hláška má atribut hidden.&lt;/div&gt;&lt;div class=&quot;radek&quot; hidden&gt;Skrytý řádek&lt;/div&gt;&lt;/main&gt;&lt;/div&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;obrazovka &quot;+Math.round(document.getElementById(&quot;o&quot;).getBoundingClientRect().width)+&quot; px · skrytých viditelných: &quot;+[...document.querySelectorAll(&quot;[hidden]&quot;)].filter(e=&gt;getComputedStyle(e).display!==&quot;none&quot;).length)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure><figure><figcaption><span class="stitek aktivni">po · 1.4</span></figcaption><div class="ram" data-w="1024" data-h="420"><iframe title="po: D3 · obrazovka na široké a atribut hidden" width="1024" height="420" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;style&gt;/* ===== Návrh Smaragd 1.4 (jen test) ===== */
+/* Základ: atribut hidden vždy skryje, i flexové a mřížkové komponenty (D3b) */
+[hidden]:not([hidden=&quot;until-found&quot;]) { display: none !important; }
+
+/* D2: ikonové tlačítko se nikdy nesmrskne pod 44 px */
+.tlacitko.ikonove { flex: none; }
+
+/* D3a: obrazovka v obalu .aplikace vyplní sloupec obsahu; lišta je vždy vlevo, ať je v kódu kdekoli */
+@media (min-width: 840px) {
+  .aplikace &gt; .lista { grid-column: 1; grid-row: 1; }
+  .aplikace &gt; :not(.lista) { grid-column: 2; min-width: 0; }
+  .aplikace &gt; .obrazovka { width: 100%; }
+}
+
+/* D1: rámeček projektu (šablona Projekt) na zbylou výšku pod .hlavicka-pod */
+.ramec { display: block; width: 100%; border: 0; border-radius: var(--zaobleni-l); background: var(--plocha);
+  height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - 84px - env(safe-area-inset-bottom)); }
+@media (min-width: 840px) {
+  .aplikace .ramec { height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - var(--m-6) - env(safe-area-inset-bottom)); }
+}
+
+/* D4: akce Vrátit v toastu */
+.toast &gt; button { flex: none; min-height: var(--dotyk); margin: -10px calc(-1 * var(--m-2)) -10px var(--m-1); padding: 0 var(--m-2);
+  border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.toast &gt; button:focus-visible { outline-color: currentColor; }
+.toast.videt &gt; button { pointer-events: auto; }
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;aplikace&quot;&gt;&lt;nav class=&quot;lista&quot; aria-label=&quot;Sekce&quot;&gt;&lt;a href=&quot;#&quot; aria-current=&quot;page&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#kocka&quot;/&gt;&lt;/svg&gt;Přehled&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#ukol&quot;/&gt;&lt;/svg&gt;Úkoly&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#nakupy&quot;/&gt;&lt;/svg&gt;Nákupy&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#projekty&quot;/&gt;&lt;/svg&gt;Projekty&lt;/a&gt;&lt;/nav&gt;&lt;main class=&quot;obrazovka prehledova&quot; id=&quot;o&quot;&gt;&lt;header class=&quot;hlavicka&quot;&gt;&lt;div&gt;&lt;h1&gt;Přehled&lt;/h1&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;/header&gt;&lt;div class=&quot;mrizka&quot;&gt;&lt;section class=&quot;karta&quot;&gt;&lt;h2&gt;Dnes&lt;/h2&gt;&lt;p&gt;Vynést koš&lt;/p&gt;&lt;/section&gt;&lt;section class=&quot;karta&quot;&gt;&lt;h2&gt;Pro Vojtu&lt;/h2&gt;&lt;p&gt;Objednat filtr&lt;/p&gt;&lt;/section&gt;&lt;/div&gt;&lt;div class=&quot;hlaska pozor&quot; hidden&gt;Tahle hláška má atribut hidden.&lt;/div&gt;&lt;div class=&quot;radek&quot; hidden&gt;Skrytý řádek&lt;/div&gt;&lt;/main&gt;&lt;/div&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;obrazovka &quot;+Math.round(document.getElementById(&quot;o&quot;).getBoundingClientRect().width)+&quot; px · skrytých viditelných: &quot;+[...document.querySelectorAll(&quot;[hidden]&quot;)].filter(e=&gt;getComputedStyle(e).display!==&quot;none&quot;).length)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure></div><h2 class="oddil">D4 · Vrátit v toastu</h2><p class="slabe" style="margin:0 var(--m-1) var(--m-2)">390 px. Před: holé tlačítko prohlížeče. Po: podtržené Vrátit s plochou 44 px, toast se nezvětší.</p><div class="pary"><figure><figcaption><span class="stitek">před · 1.3</span></figcaption><div class="ram" data-w="390" data-h="260"><iframe title="před: D4 · Vrátit v toastu" width="390" height="260" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;main class=&quot;obrazovka&quot;&gt;&lt;div class=&quot;karta&quot;&gt;&lt;label class=&quot;ukol hotovo&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt;&lt;span&gt;Vynést koš&lt;/span&gt;&lt;/label&gt;&lt;/div&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/main&gt;&lt;div class=&quot;toast videt&quot; id=&quot;t&quot; role=&quot;status&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#hotovo&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Odškrtnuto.&lt;/span&gt;&lt;button type=&quot;button&quot; id=&quot;v&quot;&gt;Vrátit&lt;/button&gt;&lt;/div&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;Vrátit: &quot;+Math.round(document.getElementById(&quot;v&quot;).getBoundingClientRect().width)+&quot; × &quot;+Math.round(document.getElementById(&quot;v&quot;).getBoundingClientRect().height)+&quot; px · toast &quot;+Math.round(document.getElementById(&quot;t&quot;).getBoundingClientRect().height)+&quot; px&quot;)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure><figure><figcaption><span class="stitek aktivni">po · 1.4</span></figcaption><div class="ram" data-w="390" data-h="260"><iframe title="po: D4 · Vrátit v toastu" width="390" height="260" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/tokeny.css&quot;&gt;&lt;link rel=&quot;stylesheet&quot; href=&quot;/design-system/komponenty.css&quot;&gt;&lt;style&gt;/* ===== Návrh Smaragd 1.4 (jen test) ===== */
+/* Základ: atribut hidden vždy skryje, i flexové a mřížkové komponenty (D3b) */
+[hidden]:not([hidden=&quot;until-found&quot;]) { display: none !important; }
+
+/* D2: ikonové tlačítko se nikdy nesmrskne pod 44 px */
+.tlacitko.ikonove { flex: none; }
+
+/* D3a: obrazovka v obalu .aplikace vyplní sloupec obsahu; lišta je vždy vlevo, ať je v kódu kdekoli */
+@media (min-width: 840px) {
+  .aplikace &gt; .lista { grid-column: 1; grid-row: 1; }
+  .aplikace &gt; :not(.lista) { grid-column: 2; min-width: 0; }
+  .aplikace &gt; .obrazovka { width: 100%; }
+}
+
+/* D1: rámeček projektu (šablona Projekt) na zbylou výšku pod .hlavicka-pod */
+.ramec { display: block; width: 100%; border: 0; border-radius: var(--zaobleni-l); background: var(--plocha);
+  height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - 84px - env(safe-area-inset-bottom)); }
+@media (min-width: 840px) {
+  .aplikace .ramec { height: calc(100dvh - env(safe-area-inset-top) - var(--dotyk) - 2 * var(--m-2) - var(--m-6) - env(safe-area-inset-bottom)); }
+}
+
+/* D4: akce Vrátit v toastu */
+.toast &gt; button { flex: none; min-height: var(--dotyk); margin: -10px calc(-1 * var(--m-2)) -10px var(--m-1); padding: 0 var(--m-2);
+  border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.toast &gt; button:focus-visible { outline-color: currentColor; }
+.toast.videt &gt; button { pointer-events: auto; }
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main class=&quot;obrazovka&quot;&gt;&lt;div class=&quot;karta&quot;&gt;&lt;label class=&quot;ukol hotovo&quot;&gt;&lt;input type=&quot;checkbox&quot; checked&gt;&lt;span&gt;Vynést koš&lt;/span&gt;&lt;/label&gt;&lt;/div&gt;&lt;p class=&quot;slabe&quot; id=&quot;mer&quot;&gt;&lt;/p&gt;&lt;/main&gt;&lt;div class=&quot;toast videt&quot; id=&quot;t&quot; role=&quot;status&quot;&gt;&lt;svg class=&quot;ikona&quot; aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;/design-system/ikony.svg#hotovo&quot;/&gt;&lt;/svg&gt;&lt;span&gt;Odškrtnuto.&lt;/span&gt;&lt;button type=&quot;button&quot; id=&quot;v&quot;&gt;Vrátit&lt;/button&gt;&lt;/div&gt;&lt;script&gt;document.fonts.ready.then(()=&gt;setTimeout(()=&gt;{const m=document.getElementById(&quot;mer&quot;);if(!m)return;m.textContent=(&quot;Vrátit: &quot;+Math.round(document.getElementById(&quot;v&quot;).getBoundingClientRect().width)+&quot; × &quot;+Math.round(document.getElementById(&quot;v&quot;).getBoundingClientRect().height)+&quot; px · toast &quot;+Math.round(document.getElementById(&quot;t&quot;).getBoundingClientRect().height)+&quot; px&quot;)},150));&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div></figure></div>
+</main>
+<script>
+// zmenší iframe na šířku sloupce, ať je vidět celý
+function prizpusob() { document.querySelectorAll(".ram").forEach(r => { const w = +r.dataset.w, h = +r.dataset.h, s = Math.min(1, r.clientWidth / w);
+  const f = r.querySelector("iframe"); f.style.transform = "scale(" + s + ")"; r.style.height = Math.ceil(h * s) + "px"; }); }
+addEventListener("resize", prizpusob); prizpusob();
+</script>
+</body></html>
