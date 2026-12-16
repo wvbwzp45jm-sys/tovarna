@@ -1,6 +1,6 @@
 # Návrh · Smaragd 1.3 · odchylky Domova A
 
-Správce DS, 16. 12. 2026. Stav: **návrh, verze 2 po kritikovi, čeká na Vojtovo OK**. Soubory Smaragdu se zatím nemění.
+Správce DS, 16. 12. 2026. Stav: **zapsáno do Smaragdu 16. 12. 2026 (commit 59240ae), schválil Vojta 21:24**
 Podklad: `zakazky/domov/SMER.md`, oddíl „Odchylky pro správce DS“ (O1–O9), a lepidlo v `<style>` náčrtu `~/minie/projekty/tovarna/nahledy/domov-a/`.
 Náhled před a po: `smaragd-1.3-nahled.html` (kopie v Domově: `/projekty/tovarna/smaragd-1.3/`). Zmenši okno a uvidíš dlaždice a mřížku ve všech třídách.
 

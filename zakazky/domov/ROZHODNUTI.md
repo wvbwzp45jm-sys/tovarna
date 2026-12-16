@@ -141,4 +141,12 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Rozhodnuto:** 1) Anička Domov zatím nepoužívá; cíl „Anička neztratí, co používá“ se mění na „Aniččin budoucí průchod: společné věci do 2 klepnutí“. 3) Couple goals 2022 Domov neukazuje (v Připomínkách zůstává). 2) Čtu jako odpověď za Aničku: jí stačí společné věci, tedy výchozí volba Úkolů je Doma a Přehled ukazuje společné nahoře. Vojtova karta Pro Vojtu ze směru A (vybráno 20:07) zůstává. Minie ve skupině napsala „V úkolech budou jen společné věci“ – širší výklad by rušil Pro Vojtu, proto ho Vojtovi dám k potvrzení se Smaragdem 1.3.
 - **Námitka kritika:** —
 - **Jak ověřeno:** potvrzení výkladu bodu 2 u Vojty
-- **Rozhodl:** Vojta (výklad 2 vedoucí, čeká na potvrzení)
+- **Rozhodl:** Vojta (výklad bodu 2 potvrdil 21:24, viz níže)
+
+## 2026-12-16 · Smaragd 1.3 schválen, výklad „společné věci“ potvrzen
+- **Varianty:** 1) zapsat 1.3 / chci změny; 2) Úkoly otevřou Doma a Pro Vojtu zůstane / Pro Vojtu z Domova pryč
+- **Podle čeho:** Vojta, iMessage 16. 12. 21:24 „1. Ano 2. ano“ (ověřeno v chatu), návrh navrhy-ds/smaragd-1.3.md v2 (a0c3538)
+- **Rozhodnuto:** správce DS zapíše Smaragd 1.3 přesně podle návrhu (O1, O2+O3, O4, O5, O6, O7 ikona rodokmen, O8, O9). Úkoly se otevírají na Doma, karta Pro Vojtu na Přehledu zůstává.
+- **Námitka kritika:** zapracována v návrhu v2 (130 % písma, 320 px)
+- **Jak ověřeno:** po zápisu: ostrý Domov beze změny, náhled 1.3 nad skutečným Smaragdem
+- **Rozhodl:** Vojta
