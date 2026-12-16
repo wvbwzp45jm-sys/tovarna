@@ -150,3 +150,11 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Námitka kritika:** zapracována v návrhu v2 (130 % písma, 320 px)
 - **Jak ověřeno:** po zápisu: ostrý Domov beze změny, náhled 1.3 nad skutečným Smaragdem
 - **Rozhodl:** Vojta
+
+## 2026-12-16 · Featury Domova: schváleny 1, 2, 4, 5
+- **Varianty:** 5 featur z FEATURY.md (schválit / zamítnout)
+- **Podle čeho:** Vojta v appce Minie, doslova „1. Ok 2. Ok 3. Nechápu - co to je? 4. Ok ok 5. Ok“ (předala Minie)
+- **Rozhodnuto:** 1, 2, 4, 5 schváleny. 3 čeká, Minie ji vysvětluje. Pořadí stavby podle kritika: 4 → 5 (→ 3) po B4 přestavby; 1 → 2 od 24. 12. (pravidlo 11; Vojta se ptal proč, případná výjimka je na něm)
+- **Námitka kritika:** úpravy „Kritik:“ ve FEATURY.md jsou součástí zadání stavby
+- **Jak ověřeno:** akceptační kritéria ve FEATURY.md
+- **Rozhodl:** Vojta
