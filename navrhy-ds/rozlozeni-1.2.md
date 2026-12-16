@@ -319,3 +319,6 @@ Seznam + Detail (`NavigationSplitView`, `ListDetailPaneScaffold`) se použije, a
 **Pro Vojtu:**
 1. **Kdy převést Domov na nové rozložení:** A) v zakázce Domov v továrně, spolu s ostatními úpravami · B) hned po OK jen obal `.aplikace`. **Doporučuji A**, ať se Domov nepřestavuje dvakrát.
 2. **Jaké skládací nebo dvoudisplejové zařízení doma opravdu je?** Psal jsi „iphone Duo, skládačky“. Napiš model (např. Galaxy Z Fold 6, Surface Duo 2, Pixel Fold), nebo „žádné, jen do budoucna“. Podle toho ho dám do testování na zařízeních, nebo zůstane jen emulátor.
+
+---
+**Stav:** schváleno Vojtou 16. 12. 2026 v 19:27 („2. Ok“). Domov se převede v rámci zakázky („3. ano“). Skládačku doma nemáme, testuje se na emulátoru a v prohlížeči.
