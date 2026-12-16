@@ -134,3 +134,11 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Námitka kritika:** rezerva výšky malá (17 px na 390, 2 px na 360 v PWA) – hlídat v B3 a B4 měřením
 - **Jak ověřeno:** Vojta viděl jen popis a Náhledy (přílohy nedorazily); B4 ověří na skutečných datech
 - **Rozhodl:** Vojta
+
+## 2026-12-16 · Otázky pro Aničku zodpověděl Vojta
+- **Varianty:** otázky 1–3 pro Aničku (co používá; jen domácí práce, nebo i Vojtovy; Couple goals 2022)
+- **Podle čeho:** Vojta ve skupině Doma 16. 12. 20:08: „1. Anička to ještě nepoužívá 2. Stačí jen společné věci 3. Ne“ (ověřeno v chatu)
+- **Rozhodnuto:** 1) Anička Domov zatím nepoužívá; cíl „Anička neztratí, co používá“ se mění na „Aniččin budoucí průchod: společné věci do 2 klepnutí“. 3) Couple goals 2022 Domov neukazuje (v Připomínkách zůstává). 2) Čtu jako odpověď za Aničku: jí stačí společné věci, tedy výchozí volba Úkolů je Doma a Přehled ukazuje společné nahoře. Vojtova karta Pro Vojtu ze směru A (vybráno 20:07) zůstává. Minie ve skupině napsala „V úkolech budou jen společné věci“ – širší výklad by rušil Pro Vojtu, proto ho Vojtovi dám k potvrzení se Smaragdem 1.3.
+- **Námitka kritika:** —
+- **Jak ověřeno:** potvrzení výkladu bodu 2 u Vojty
+- **Rozhodl:** Vojta (výklad 2 vedoucí, čeká na potvrzení)
