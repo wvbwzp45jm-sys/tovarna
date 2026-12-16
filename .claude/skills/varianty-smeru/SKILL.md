@@ -13,7 +13,7 @@ description: Fáze 2–3 továrny. Použij po schváleném zadání a OBSAH.md: 
 3. Snímky: telefon 390 × 844 a široká 1280 × 800, světlý režim, plus jeden tmavý. Pořídí tester nebo vedoucí.
 4. `automaticke-kontroly` na náčrtech.
 5. **B2:** recenzent dostane snímky a náčrty každé varianty zvlášť, v náhodném pořadí, bez zdůvodnění. Kritik dostane SMER.md. Varianta s nálezem 3–4, který nejde opravit bez změny směru, k Vojtovi nejde.
-6. **Vojta: směr.** Do iMessage: 1 řádek ke každé variantě, snímky jako přílohy (telefon, předtím `chmod 644`, PB13), odkaz na klikací náhled, doporučení s důvodem. Otázka „a / b / c / kombinace“.
+6. **Vojta: směr.** Do iMessage: 1 řádek ke každé variantě, odkaz na klikací náhled v Domově je hlavní (přílohy dnes nechodí, PB13), snímky jen navíc, odkaz na klikací náhled, doporučení s důvodem. Otázka „a / b / c / kombinace“.
 7. Volbu a Vojtovy připomínky zapiš do ROZHODNUTI.md a výroky doslova do VKUS.md.
 
 ## Fáze 3 — detail

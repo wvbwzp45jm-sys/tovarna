@@ -175,7 +175,8 @@ Pustit s úpravou. Zapracováno výše: nejhorší den, střední třída, pojme
 ## Doporučení vedoucí
 A. Recenzent (A i B prošly, C v první verzi neprošla, v druhé opraveno) i kritik B2 (pustit s úpravou) řadí A první: jako jediná splní najednou Přehled na 1 obrazovku, odškrtnutí z Přehledu 1 klepnutím a Úkoly pod 2 obrazovky. Na Přehledu se varianty po úpravách liší málo, rozdíl je hlavně v Úkolech (přepínač / jeden seznam) a v tom, jestli se odškrtává z Přehledu. Odchylky O1–O9 posoudí správce DS po volbě a půjdou Vojtovi k OK před B3.
 
-## Vojta vybral (<datum>)
+## Vojta vybral (16. 12. 2026, 20:07)
+A – „Pojdme A“ (iMessage, ověřeno v chatu). Vybíral podle popisu a Náhledů, snímky mu nedorazily.
 
 ---
 
