@@ -30,3 +30,15 @@ Drobnosti jedním řádkem. U zadání, směru, architektury a odchylek od Smara
 - **Námitka kritika:** přeplácané (zápis do Připomínek, úklid dat, nový zdroj), cíle kolidují s VKUS, chybí ochrana dat a Aničky
 - **Jak ověřeno:** zápis do Připomínek a úklid dat vyřazeny; přidán cíl „datový kontrakt“ (diff /api/prehled) a Aniččin průchod; kolize s VKUS jako otázka 1 pro Vojtu; drátěný náčrt Přehledu se skutečnými daty před B1. Rozdělení A/B nepřijato: struktura pro všechny velikosti najednou, stavba po etapách.
 - **Rozhodl:** vedoucí
+
+## 2026-12-16 · Zadání schváleno, otázky 1a 2a 3a
+- **Varianty:** otázka 1 Přehled = Dnes (ano / ne / obojí ve variantách); 2 „používanost“ (zbytek limitů Claude / podíl rutin / otevírání appky / pryč); 3 nákupní seznam jen na nákupy (ano / ne)
+- **Podle čeho:** Vojta, iMessage 16. 12. 19:16 („Otázky: 1. A 2. A 3. A“, přeposlala Minie, ověřeno v chatu)
+- **Rozhodnuto:** Přehled je zároveň Dnes (dnešek a co čeká nahoře, pod tím dlaždice projektů s číslem; záložka Dnes a karta Čísla zaniknou, výdělek v dlaždici); „používanost“ = zbytek limitů Claude jedním řádkem u stavu Minie; nákupní seznam jen na nákupy, rozdělení se přesune až po OK Vojty i Aničky
+- **Námitka kritika:** B0 (viz výše)
+- **Jak ověřeno:** —
+- **Rozhodl:** Vojta
+
+## 2026-12-16 · Otevřené po Vojtově odpovědi
+- Smaragd 1.2 (OK k pravidlům rozložení), otázka 4 (převést Domov na 1.2 v této zakázce) a otázka 5 (model skládačky) zatím bez odpovědi. Fáze 1 jede dál, mapa a náčrt se dělají podle návrhu 1.2; stavba širokých rozložení čeká.
+- Simulátory: Vojta je má v úkolníčku, do té doby testy bez Z2.

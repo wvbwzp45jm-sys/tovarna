@@ -1,6 +1,6 @@
 # Zadání: Domov (přestavba rozložení)
 
-Velikost: L · Stav: prošlo B0 s úpravou, čeká na Vojtovo OK · Repo: ~/kod/domov · Podklady: DIAGNOZA-TEST.md, VSTUPY.md, snimky/
+Velikost: L · Stav: schváleno Vojtou 16. 12. (1a 2a 3a), fáze 1 · Repo: ~/kod/domov · Podklady: DIAGNOZA-TEST.md, VSTUPY.md, snimky/
 
 ## Problém
 Vojtovými slovy (16. 12.): vadí mu „rozložení, nesystematičnost a nelogičnost prvků“. Appka rostla po kouscích (PB1) a každá nová věc dostala vlastní kartu nebo dlaždici. Příčiny z diagnózy:

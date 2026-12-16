@@ -26,3 +26,4 @@ Vojtovy (a Aniččiny) výroky o vzhledu a chování, doslova, s datem a kontext
 ## Komunikace
 - Odpovídá krátce („1. A“). Otázky s čísly a doporučenou volbou fungují.
 - Čte na mobilu, artefakty účtu Naoko neotevře: náhledy jako obrázky nebo HTML soubor.
+- 16. 12. 2026 · Domov: „1. A 2. A 3. A“ – Přehled je zároveň Dnes (rozcestník s dneškem nahoře), „používanost“ = zbytek limitů Claude, nákupní seznam jen na nákupy.
