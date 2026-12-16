@@ -69,7 +69,7 @@ Měří tester na 390 × 844 (pokud není řečeno jinak) skutečným klepáním
 2. **Co jsi myslel „používaností“** (dnes karta „Kdo nejvíc čerpá limit“)? a) Zbytek limitů Claude (5h a týden) jedním řádkem u stavu Minie *(doporučuji)* b) Podíl rutin na limitu jako dnes, jen jinde c) Jak často appku otevíráte d) Vyřadit.
 3. **Nákupní seznam jen na nákupy?** Dnes v něm je 58 položek, většinou úkoly a svatba. a) Ano, navrhnu rozdělení a přesunu ho po OK tvém i Aniččině, appka pak ukáže jen nákupy *(doporučuji)* b) Ne, appka ukáže celý seznam.
 
-Rozhodla jsem sama (podle kritika B0): Majetek dostane v mapě místo a dlaždici, až relace Majetek udělá stránku. Připomínky v appce zůstávají jen ke čtení. Široké displeje se navrhnou hned, ale postaví se až po tvém OK k pravidlům rozložení Smaragdu 1.2 (posílám zároveň).
+Rozhodla jsem sama (podle kritika B0): Majetek dostane v mapě místo (dlaždice a karta už v ostrém Domově od 16. 12., commit ff214a6; pole `majetek` v /api/prehled patří do datového kontraktu). Připomínky v appce zůstávají jen ke čtení. Široké displeje se navrhnou hned, ale postaví se až po tvém OK k pravidlům rozložení Smaragdu 1.2 (posílám zároveň).
 
 ## Brána B0 (kritik, 16. 12.)
 Verdikt: pustit s úpravou. Zapracováno: zápis do Připomínek a úklid dat mimo zakázku, datový kontrakt a Aniččin průchod v cílech, kolize s VKUS jako otázka 1, otázky Majetek a Připomínky rozhodnuté. Nepřijato: rozdělit na dvě zakázky A/B. Struktura se musí navrhnout pro všechny velikosti najednou (Vojta 16. 12.), jen stavba jde po etapách: nejdřív telefon, pak široké po OK ke Smaragdu 1.2. Riziko „na jednu obrazovku se to nevejde“ ověří drátěný náčrt Přehledu se skutečnými daty před B1 (PB9).
