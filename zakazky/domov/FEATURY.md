@@ -277,7 +277,7 @@ Test: Z1 se souborem z ostrého dne a se 2 vymyšlenými položkami s dlouhým n
 ### 4.3 Rozhraní (Smaragd 1.3)
 - Řádek akce: `.radek` (bez šipky, nic se neotevírá) s `.osoba` V / A / `.oba` podle předpony „V:“, „A:“, „A+V:“ (předpona se z textu odstraní), text `.na-radek`, vpravo `.vpravo` čas **„19:00“** nebo **„celý den“**. Podnadpisy dnů jsou `h3` v kartě: **„Dnes“**, **„Zítra · čt 17. 12.“**, **„Pá 18. 12.“**.
 - Akce ze „Scheduled Reminders“ se neukazují, protože je to kopie připomínky (OBSAH oddíl 5, „ukázat 1×“). Akce shodná s připomínkou stejného dne se ukáže jen jednou, jako připomínka.
-- Popisek pod nadpisem skupiny: **„Společný kalendář STALKING 1.0 · stav z 6:45“**.
+- Popisek pod nadpisem skupiny: **„Společný kalendář STALKING 1.0 · stav z {čas z pole `cas`}“** (ve všední dny obvykle 6:45, o víkendu 8:35).
 - **Stavy:**
   - *Prázdný týden:* skupina se neukazuje. Dnes bez akcí: řádek 1 karty Dnes počítá jen připomínky jako po přestavbě.
   - *Soubor starší než dnešní ráno:* popisek **„stav ze včerejška · kalendář se dnes nenačetl“** se `.stitek.pozor` a do Dnes se akce nepočítají (ať Dnes nelže). Platí fallback na `kalendar-dnes.txt`.
@@ -308,7 +308,7 @@ Test: Z1 se souborem z ostrého rána + nejhorší den (5 akcí dnes, dlouhé n�
 - **S:** 1 bod promptu, 1 pole v serveru, skupina v Úkolech a zdroj řádku Dnes.
 - **Rizika:**
   - Stav je jen z rána (plus z chvil, kdy do kalendáře zapisuje Minie). Akci, kterou Vojta nebo Anička přidají přes den v telefonu, Domov uvidí až další ráno. Popisek „stav z 6:45“ to říká.
-  - **Kritik:** popisek „stav z 6:45“ neodpovídá skutečnosti. Úloha ranni-souhrn-vsedni běží v 7:16 a -vikend v 8:35, takže od 5:00 do 7:16 (o víkendu do 8:35) je soubor „ze včerejška“ a Dnes v tu dobu akce nepočítá. Popisek má brát čas z pole `cas` a kritérium 5 má pokrýt i ranní okno před souhrnem.
+  - **Kritik:** popisek „stav z 6:45“ neodpovídá skutečnosti. Úloha ranni-souhrn-vsedni běží od 17. 12. v 6:45 (podklady 6:30) a -vikend v 8:35 (podklady 8:30), takže od 5:00 do 6:45 (o víkendu do 8:35) je soubor „ze včerejška“ a Dnes v tu dobu akce nepočítá. Popisek má brát čas z pole `cas` a kritérium 5 má pokrýt i ranní okno před souhrnem.
   - Přísnější varianta: tajná adresa iCal kalendáře a stažení skriptem po 15 min. Je to ale tajemství, které by Vojta musel vytáhnout v nastavení Google, a další rutina. Navrhuju až podle zkušenosti.
 - **Soukromí:** jen STALKING 1.0, tedy to, co oba už vidí ve svém kalendáři. Osobní kalendáře ne (ZADANI, mimo rozsah).
 - **Obětuje:** Úkoly › Doma se prodlouží o 1 skupinu (Dnes a Zítra ~4–6 řádků). Cíl „žádná sekce delší než 2 obrazovky“ se musí změřit. Když přeteče, Zítra se sbalí.
