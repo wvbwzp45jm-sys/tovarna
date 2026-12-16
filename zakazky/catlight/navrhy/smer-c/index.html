@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs" data-vetev="studio">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catlight · směr C · Dva palce, dvě kočky (náčrt)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+/* O2: dvě plovoucí zóny tahu (Smaragd je nemá). Každá polovina spodních 40 % vede jednu kočku. */
+.zona { position: absolute; bottom: 0; height: 40%; width: calc(50% - 28px); border-top: 1px dashed var(--linka); }
+.zona.l { left: calc(env(safe-area-inset-left) + 24px); }
+.zona.p { right: calc(env(safe-area-inset-right) + 24px); border-left: 1px dashed var(--linka); }
+.zona .stitek { position: absolute; top: var(--m-3); }
+.zona.l .stitek { left: var(--m-2); } .zona.p .stitek { right: var(--m-2); }
+.krouzek { position: absolute; bottom: calc(env(safe-area-inset-bottom) + 40px); width: 96px; height: 96px; border-radius: 50%; border: 2px dashed var(--srst-svetla); opacity: .5; display: grid; place-items: center; }
+.krouzek i { width: 40px; height: 40px; border-radius: 50%; background: var(--plocha-2); border: 2px solid var(--srst-svetla); }
+.zona.l .krouzek { left: var(--m-3); } .zona.p .krouzek { right: var(--m-3); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Catlight, úroveň 1 Cela">
+  <canvas id="platno" aria-hidden="true"></canvas>
+  <header class="hud" id="hud">
+    <div class="vlevo">
+      <h1>1 · Cela</h1>
+      <p class="napoveda" aria-live="polite">Levý palec vede Naoko, pravý Hamleta.</p>
+    </div>
+    <div class="vpravo">
+      <button class="tlacitko">Pauza</button>
+      <span class="stitek">Víčko 0/1</span>
+    </div>
+  </header>
+  <div class="zona l" aria-label="Tah vlevo vede Naoko"><span class="stitek">Naoko</span><div class="krouzek"><i></i></div></div>
+  <div class="zona p" aria-label="Tah vpravo vede Hamleta"><span class="stitek">Hamlet</span><div class="krouzek"><i></i></div></div>
+</main>
+<script src="../spolecne/scena.js"></script>
+<script>
+function kresli() {
+  var cv = document.getElementById("platno"), W = cv.clientWidth, H = cv.clientHeight;
+  var horni = document.querySelector("#hud .napoveda").getBoundingClientRect().bottom + 8;
+  // celá úroveň v horních ~60 %, spodní okraj mapy smí zajet pod zóny palců
+  var m = [2, 1.5, 1].find(function (k) { return 192 * k <= W - 4 && 256 * k <= H * .8 - horni; }) || 1, s = 16 * m;
+  kresliScenu(cv, { meritko: m, posun: [Math.round((W - 12 * s) / 2), Math.round(horni)], lampa: true, popisky: true,
+    naoko: { x: 1.5, y: 7.5 }, hamlet: { x: 2.5, y: 5.4 }, ukryt: [1.5, 7.5],
+    pes: { x: 5.0, y: 9.5, smer: "vlevo" }, ven: true });
+}
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(kresli); addEventListener("resize", kresli);
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs" data-vetev="studio">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catlight · směr A · Klasika (náčrt)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+/* O2: plovoucí joystick (Smaragd ho nemá). Zóna = levá polovina spodních 40 %, 24 px od okraje kvůli gestu zpět. */
+.zona { position: absolute; left: calc(env(safe-area-inset-left) + 24px); bottom: 0; width: calc(50% - 24px); height: 40%; border-top: 1px dashed var(--linka); }
+.joystick { position: absolute; left: calc(env(safe-area-inset-left) + 32px); bottom: calc(env(safe-area-inset-bottom) + 32px); width: 104px; height: 104px; border-radius: 50%;
+  border: 2px dashed var(--srst-svetla); opacity: .6; display: grid; place-items: center; }
+.joystick i { width: 44px; height: 44px; border-radius: 50%; background: var(--plocha-2); border: 2px solid var(--srst-svetla); }
+.akce { position: absolute; right: calc(env(safe-area-inset-right) + 20px); bottom: calc(env(safe-area-inset-bottom) + 32px); }
+.prepni { position: absolute; right: calc(env(safe-area-inset-right) + 108px); bottom: calc(env(safe-area-inset-bottom) + 96px); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Catlight, úroveň 1 Cela">
+  <canvas id="platno" aria-hidden="true"></canvas>
+  <header class="hud">
+    <div class="vlevo">
+      <h1>1 · Cela</h1>
+      <p class="napoveda" aria-live="polite">Lampa u východu tě prozradí. Cvakni vypínač.</p>
+    </div>
+    <div class="vpravo">
+      <button class="tlacitko">Pauza</button>
+      <span class="stitek">Víčko 0/1</span>
+    </div>
+  </header>
+  <div class="zona" aria-hidden="true"><span class="stitek-zony" style="left:8px;top:8px">tady se objeví joystick</span></div>
+  <div class="joystick" aria-hidden="true"><i></i></div>
+  <button class="tlacitko herni prepni" aria-label="Přepnout na Hamleta"><svg class="ikona"><use href="/design-system/ikony.svg#kocka"/></svg>Hamlet</button>
+  <button class="tlacitko hlavni herni velke akce" aria-label="Akce: cvaknout vypínač">Cvaknout</button>
+</main>
+<script src="../spolecne/scena.js"></script>
+<script>
+function kresli() {
+  var cv = document.getElementById("platno"), s = 48, H = cv.clientHeight;
+  // kamera: aktivní kočka ve 40 % výšky, mapa svírá levý okraj
+  kresliScenu(cv, { meritko: 3, posun: [0, Math.round(H * .4 - 11.6 * s)],
+    naoko: { x: 1.6, y: 11.6, aktivni: true }, hamlet: { x: 1.5, y: 7.5, ceka: true }, ukryt: [1.5, 7.5],
+    pes: { x: 6.3, y: 9.5, smer: "vpravo" }, lampa: true, ven: true });
+}
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(kresli); addEventListener("resize", kresli);
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="cs" data-vetev="studio">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catlight · směr B · Jedním palcem (náčrt)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+/* Spodní pás: přepínač koček (Smaragd .prepinac, O3: výška 64 místo 44) */
+.pas { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+  padding: var(--m-3) calc(env(safe-area-inset-right) + var(--m-3)) calc(env(safe-area-inset-bottom) + var(--m-3)) calc(env(safe-area-inset-left) + var(--m-3)); }
+.pas .prepinac { max-width: 400px; margin: 0 auto; }
+.pas .prepinac button { min-height: 64px; display: flex; align-items: center; justify-content: center; gap: var(--m-2); font-size: var(--vel-ms); }
+.pas .prepinac .ikona { width: 24px; height: 24px; flex: none; }
+.pas .prepinac small { display: block; font-size: var(--vel-xs); color: var(--slabe); font-weight: 400; }
+.pas .prepinac span { text-align: left; line-height: 1.2; }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Catlight, úroveň 1 Cela">
+  <canvas id="platno" aria-hidden="true"></canvas>
+  <header class="hud" id="hud">
+    <div class="vlevo">
+      <h1>1 · Cela</h1>
+      <p class="napoveda" aria-live="polite">Hamlet drží tmu. Klepni na východ.</p>
+    </div>
+    <div class="vpravo">
+      <button class="tlacitko">Pauza</button>
+      <span class="stitek">Víčko 0/1</span>
+    </div>
+  </header>
+  <nav class="pas" id="pas" aria-label="Kočky">
+    <div class="prepinac" role="group" aria-label="Kterou kočku vedeš">
+      <button aria-pressed="true"><svg class="ikona"><use href="/design-system/ikony.svg#kocka"/></svg><span>Naoko<small>jde k východu</small></span></button>
+      <button aria-pressed="false"><svg class="ikona"><use href="/design-system/ikony.svg#kocka"/></svg><span>Hamlet<small>drží vypínač</small></span></button>
+    </div>
+  </nav>
+</main>
+<script src="../spolecne/scena.js"></script>
+<script>
+function kresli() {
+  var cv = document.getElementById("platno"), W = cv.clientWidth;
+  var horni = document.querySelector("#hud .napoveda").getBoundingClientRect().bottom + 8, dolni = document.getElementById("pas").getBoundingClientRect().top - 8;
+  // celá úroveň najednou: největší měřítko 2 / 1,5 / 1, které se vejde
+  var m = [2, 1.5, 1].find(function (k) { return 192 * k <= W - 4 && 256 * k <= dolni - horni; }) || 1;
+  var s = 16 * m, oy = Math.round(horni + (dolni - horni - 16 * s) / 2);
+  kresliScenu(cv, { meritko: m, posun: [Math.round((W - 12 * s) / 2), oy], lampa: false, vypinac: "1",
+    naoko: { x: 4.5, y: 12.5, aktivni: true }, hamlet: { x: 1.5, y: 12.5, lezi: true },
+    pes: { x: 7.2, y: 9.5, smer: "vpravo" }, cesta: [[4.5, 12.5], [7.5, 12.5], [7.5, 13.5], [8.5, 14.5]], ven: true });
+}
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(kresli); addEventListener("resize", kresli);
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* Catlight · náčrt směru · lepidlo rámu hry. Jen tokeny Smaragdu, žádné hex.
+   Pravidla mimo komponenty.css jsou v SMER.md a DETAIL.md jako návrhy odchylek (O1–O4). */
+html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.scena { touch-action: none; padding: 0; display: block; }
+.scena canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hud { position: absolute; left: 0; right: 0; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; gap: var(--m-2);
+  padding: calc(env(safe-area-inset-top) + var(--m-3)) calc(env(safe-area-inset-right) + var(--m-3)) 0 calc(env(safe-area-inset-left) + var(--m-3)); pointer-events: none; }
+.hud > * { pointer-events: auto; }
+.hud .vlevo { min-width: 0; max-width: 72%; }
+.hud h1 { font-size: var(--vel-l); }
+.napoveda { margin: var(--m-1) 0 0; padding: var(--m-2) var(--m-3); border-radius: var(--zaobleni-m); font-size: var(--vel-ms); line-height: 1.35;
+  background: var(--plocha); background: color-mix(in srgb, var(--noc) 82%, transparent); }
+.hud .vpravo { display: flex; flex-direction: column; align-items: flex-end; gap: var(--m-2); }
+/* O1: herní kulaté tlačítko 64 / 76 px (Smaragd má jen 44) */
+.herni { width: 64px; height: 64px; min-height: 64px; padding: 0; border-radius: 50%; flex-direction: column; gap: 0; font-size: var(--vel-xs); white-space: normal; line-height: 1.1; }
+.herni.velke { width: 76px; height: 76px; font-size: var(--vel-ms); }
+.herni .ikona { width: 24px; height: 24px; }
+.stitek-zony { position: absolute; font-size: var(--vel-xs); color: var(--slabe); }
