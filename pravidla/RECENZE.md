@@ -1,6 +1,6 @@
 # Pravidla recenze
 
-Verze 1.0 (16. 12. 2026). Každý nález se odkazuje na ID. **[A]** = měří `kontroly/` (recenzent výsledek jen převezme), **[R]** = posuzuje recenzent.
+Verze 1.1 (16. 12. 2026, + R9–R13 z pravidel rozložení Smaragdu 1.2). Každý nález se odkazuje na ID. **[A]** = měří `kontroly/` (recenzent výsledek jen převezme), **[R]** = posuzuje recenzent.
 
 Závažnost: **0** není problém · **1** kosmetika · **2** menší (zdrží, zmate) · **3** velký (úkol jde splnit jen s potížemi nebo ho člověk nedokončí) · **4** blokuje (úkol nejde, ztráta dat, rozpor nápovědy s chováním).
 
@@ -26,6 +26,11 @@ Závažnost: **0** není problém · **1** kosmetika · **2** menší (zdrží, 
 | R6 | Navigace 3–5 cílů, na všech obrazovkách stejná, je vidět, kde jsem, zpět vlevo nahoře | R | 3 |
 | R7 | Rozložení se přizpůsobí velikosti okna (kompaktní / střední / široká), na široké obrazovce není jen roztažený mobil; na skládačce a dvou displejích nic důležitého neleží přes pant | R | 2 |
 | R8 | Náhledový seznam nejvýš 3 položky + „Všechny“; dlouhý text sbalený | R | 2 |
+| R9 | Obrazovka odpovídá jedné ze 7 šablon README Smaragdu (Přehled, Seznam, Detail, Formulář, Projekt, Stav, Hra): pořadí bloků a „nepatří sem“. `data-sablona` na `.obrazovka` je doporučený. | R | 2 |
+| R10 | Na 360, 768 a 1280 px nic nepřetéká vodorovně a obsah nepřekročí max. šířku (čtení 720, přehled 1 040). Na 768 jsou karty ve 2 sloupcích s mezerou přes střed okna. | A | 2 |
+| R11 | Úvodní obrazovka (Přehled) se na 390 × 844 vejde do 1 obrazovky včetně lišty a safe area, dlaždice projektů jsou celé nad ohybem | A | 3 |
+| R12 | Přes pant a ohyb jde jen pozadí (text, ovládání ani obrázek s informací ne). Ověřuje se emulací Dua v Chrome DevTools a Android emulátorem skládačky (kniha i stolek). | R | 3 |
+| R13 | Navigace má 3–5 cílů a od 840 px je vlevo jako postranní panel; na každé šířce nejvýš 1 viditelné `.tlacitko.hlavni` | A | 2 |
 
 ## K · Konzistence
 | ID | Pravidlo | Typ | Výchozí závažnost |
