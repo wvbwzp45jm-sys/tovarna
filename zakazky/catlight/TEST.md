@@ -41,3 +41,25 @@ Jak jsem testovala: vlastní záložka, hra v `?test=1` (čas se posouvá jen `h
 3. Malé a těsné ovládání dole: Naoko a Hamlet 83×44 s mezerou 2 px, Akce 50 px vysoká a na 320 px malá scéna. Na iPhonu to Vojta pozná hned (11. 12. mu vadilo to samé).
 
 Snímky: `~/kod/tovarna/zakazky/catlight/snimky/2026-12-16-*.jpg`
+
+## Retest 17. 12. · vývojář po opravách K1–K7 · verze 534833c (cache catlight-8)
+Úrovně: Z1 ano (vložený prohlížeč, vlastní záložka, iframe 390×844, 320×568, 844×390, `?ovladani=a`) · Z2 ne · Z3 ne (iPhone zkouší Vojta). Pozor: retest dělal vývojář, ne cizí tester.
+
+Jak: `?test=1`, čas jen přes `hra.tik`, klepnutí jako PointerEvent `touch` na plátno a tlačítka (Mňau, Akce, Přepnout jen pointerdown, bez click). Hrát a jedno klepnutí do scény i skutečným klikem myší. Navíc simulace celé úrovně 3 v Node (falešný DOM, stejný hra.js) přes všechna načasování po 0,5 s.
+
+| # | Co | Výsledek |
+|---|---|---|
+| K2 | Úroveň 3, cvaknutí jističe +0 / +1,5 / +2,5 s po otočení psa dole doleva, jedno cvaknutí, hned Mňau | 3 ze 3 (390×844), 3 ze 3 (320×568). Od zobrazení „Teď!“ také 3 ze 3 na obou. Simulace: jedno cvaknutí projde od −6,5 do +4,0 s (10,5 s z 20,7 s oběhu, dřív ~1 s); s druhým cvaknutím při „Tma končí“ projde 42 ze 42 načasování. |
+| K2 | Nápověda po cvaknutí a po chycení | Po cvaknutí: „Tma! Teď Mňau…“, „Tma! Hamlet běží za Naoko.“, „Tma! Hamlet čeká, až pes přejde…“, „Tma končí. Cvakni jistič znovu…“. Chycení v úrovni 3 hned poprvé: „Naoko počká ve východu u jističe… Až půjde pes vpravo dolů, cvakni jistič a hned Mňau. Když tma končí, cvakni znovu.“ |
+| K2 | Kočka čeká na místě, kam pes dohlédne | Naoko poslaná na (10,12): 3 s před chycením nápověda „Pozor, sem pes za chvíli dohlédne. Klepni do tmy jinam.“ a v pásu „pozor!“. Klepnutí na jistič z dálky vede Naoko do východu, kde ji pes nevidí. |
+| K4 | Nápovědy | „Přepni na …“ jen při druhé kočce, při obou ve východu „Obě kočky jsou venku.“, pod Chycením „Pes tě viděl.“, přepnutí ukáže „Hraješ za Hamleta.“ |
+| K1 | `?ovladani=a` | Joystick vidět v klidu vlevo dole (64, 706 na 390×844). Klepnutí do scény pošle kočku (Naoko za bednu), tah z joysticku i tažení jinde kočkou hýbe, Přepnout jen pointerdown přepne. Nápověda „Táhni palcem joystick a dojdi za bednu…“, Jak hrát popisuje joystick. Úrovně 1–3 dohrány. |
+| K3 | Pás | Mezera Naoko–Hamlet 8 px, Akce–Mňau 8 px. 390: 80×44 a 88×50 (úroveň 3), 120×44 a 104×50 (úroveň 1). 320: 66×44, 79×50, 64×50 (úroveň 3, jeden řádek). A v úrovni 3: dva řádky, 145×44 / 96×44 (320), 176×44 / 117×44 (390). Nikde výpustka. 64 px čeká na O1. |
+| K5 | Čekání kočky | Text: „Kočka čeká, pes by ji teď viděl. Až přejde, půjde sama. Klepni znovu, jestli spěcháš.“ |
+| K6 | 320×568 | Úroveň 1 i 3 ×1,5. A v úrovni 1 ×1 (delší nápověda, 3 řádky), A v úrovni 3 ×1 (pás ve dvou řádcích). |
+| K7 | Jak hrát | Jedno viditelné `.tlacitko.hlavni`, Úvod pod listem `inert`. |
+| — | Úrovně 1–3 | Dohrány na 390×844, 320×568, 844×390 a 390×844 A, vždy 2 hvězdy (víčko jsem nesbírala), uloženo v `catlight.v1`. Konzole bez chyb. |
+
+**Nově objevené a opravené:** ovládání A v úrovni 3 mělo na 390 px volby Naoko a Hamlet jen 32 px široké (tři sloty v jednom řádku). Teď pás na výšku ve dvou řádcích.
+
+**Neověřeno:** skutečný iPhone (Safari, druhý prst na joysticku + tlačítko, zoom dvojklepem, lišta Safari), service worker a offline, `kontrola` prohlížečem (`prohlizec.js`) jsem znovu nespouštěla, rozměry jsem měřila přímo.

@@ -65,3 +65,8 @@ Drobnosti jedním řádkem. U zadání, směru, architektury a odchylek od Smara
 - **(6) Drobnosti:** hra.js:1402 blokuje touchmove všude, takže Jak hrát/Úrovně nejdou rolovat, kdyby přetekly na 568 × 320 na šířku (ověřit); manifest `orientation: portrait` odporuje rozložení na šířku (Android zamkne); v STAV doplnit, že hra z plochy má vlastní úložiště, hvězdy ze Safari se nepřenesou.
 - **Jak ověřeno:** čtení kódu, node --check, kontrola.py, curl 127.0.0.1:8765 (index, hra.js, sw.js, manifest, písma 200); iPhone a Tailscale neověřeny.
 - **Brána B4:** pustit s úpravou: (1) a (3) před ránem povinně, (4) doporučeno, (2) jako úkol Domova, (5)–(6) až podle Z3.
+
+## 2026-12-17 · Opravy po B5 (tester), změna úrovně 3
+- **Rozhodnuto:** K1–K7 opraveny (catlight-3 až -8). Úroveň 3: jistič přesunut vedle východu (9,14), tma 10 s místo 6, nápověda „Teď!“ ve správnou chvíli – okno pro jedno cvaknutí 10,5 s z 20,7 s oběhu (dřív ~1 s). Varování „Pozor…“ 3 s před chycením.
+- **Jak ověřeno:** vývojář klepáním v iframe 390/320/844×390 a ?ovladani=a, simulace v Node; Z3 (iPhone) dál neověřeno
+- **Rozhodla:** vedoucí (změna mapy úrovně 3 – Vojtovi na vědomí)
