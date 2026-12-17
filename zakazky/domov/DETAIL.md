@@ -106,6 +106,7 @@ Stav: 16. 12. 2026 večer, designér. **Oprava po bráně B3 (RECENZE-DETAIL.md,
 | 3a | Doma | `p.slabe` „Z Připomínek, jen ke čtení · odškrtni v Připomínkách · stav z 7:00“; skupiny `h3.oddil` + `.karta` s `.radek` (`.prosle`), vpravo datum | Po termínu (2) · Dnes (1, „19:00 dnes“) · Tento týden (5) · Opravit (2) · Později (14, sbalené `details`). Bez Couple goals 2022. |
 | 3b | Pro Vojtu | skupiny ze souboru `h3.oddil` + `.karta` s `label.ukol` > `input` + `span.na-dva-radky` (zaškrtávátko u 1. řádku, 1.3); text je **název** (pravidlo v oddílu 1), celé znění v `aria-label` a `title`, otázka 1 | U Macu – základ domácnosti (5) · Z mobilu (4) · Až bude čas (3, sbalené) · Hotovo (19, sbalené). Nadpis skupiny bez čísla pořadí a bez poznámky v závorce, počet jen jednou. |
 
+- **Celé znění (rozhodnutí 17. 12.):** úkoly Pro Vojtu se v Úkolech ukazují celé, bez `.na-dva-radky` (Vojta: „Celé“, ROZHODNUTI.md 2026-12-17 · Celé znění úkolů, Smaragd 1.4 schválen, stavba); zkrácený název zůstává jen v kartě Pro Vojtu na Přehledu.
 - **Klepnutí:** checkbox odškrtne (POST /api/ukol beze změny). Řádek Doma nic nedělá: nemá šipku ani checkbox, takže nevypadá jako úkol (K2).
 - **Kompaktní:** přepínač a jeden panel. **Střední, široká:** Doma | Pro Vojtu vedle sebe, bez přepínače, mezera přes ohyb.
 - **Přepínač (nález 4):** segmenty mají mezi sebou 2 px, je to vzor Smaragdu (`.prepinac`). Nechávám ho: špatný zásah jen přepne pohled, nic nezapíše a jde vrátit dalším klepnutím.
