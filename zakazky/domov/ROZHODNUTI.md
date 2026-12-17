@@ -169,3 +169,9 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Podle čeho:** Vojta přímo v relaci Továrna 17. 12. ráno: „Celé“ a „Ano“ (na otázky 2 a 3 z ranní zprávy)
 - **Rozhodnuto:** úkoly se v Úkolech ukazují celé (bez `.na-dva-radky`; na Přehledu v kartě Pro Vojtu zůstává zkrácení s celým zněním o úroveň dál). Smaragd 1.4 (D1–D4, D6 po posouzení správcem; D5 odmítnuto) se zapíše spolu s úpravou app.css Domova (podmínka kritika). Začíná fáze 4: nový Domov se staví vedle ostrého a přepne se až po B4/B5.
 - **Rozhodl:** Vojta
+
+## 2026-12-17 · Stavba A: otázky z vývoje (postaveno nejjednodušeji ze Smaragdu)
+- **Q1 Víceřádkový úkol s celým zněním (pro správce DS, návrh D7):** po rozhodnutí „celé“ mají úkoly v Úkolech › Pro Vojtu až 7 řádků. Smaragd `.ukol` má `align-items: center`, zaškrtávátko u 1. řádku dává jen `.ukol:has(> .na-dva-radky)`. Postaveno beze změny: zaškrtávátko je svisle uprostřed textu. Návrh: zaškrtávátko u 1. řádku pro každý víceřádkový `.ukol` (např. `.ukol { align-items: flex-start; padding-block: … }`). Dlouhé cesty v textu appka láme přes `<wbr>` za / . _ - (bez CSS), jinak přetékaly na 600 px o 35 px.
+- **Q2 Kalendář v kartě Dnes:** náčrt bral jen položky s časem; dnešní data mají jen celodenní „A: práce u Lenky“. Postaveno: celodenní položky jsou v Dnes bez času, předpona osoby se píše jménem („Anička: práce u Lenky“), „A+V:“ se vynechá. Vedoucí potvrdí, nebo celodenní položky vynechat.
+- **Q3 Offline a ustupování:** offline hláška na Přehledu v kroku 2 ustoupí stejně jako hláška o problému (jako v náčrtu) a souhrn dostane „· offline“. Bez toho by při 130 % na 390 i 360 dlaždice přetekly (684 px).
+- **Rozhodl:** vývojář (nejjednodušší varianta), čeká na vedoucí
