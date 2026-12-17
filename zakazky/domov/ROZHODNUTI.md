@@ -163,3 +163,9 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Podle čeho:** Vojta v appce Minie, doslova „Pravidlo zruš, rutiny poběží a budeme je přidávat“ a k trojce „ok“ (předala Minie)
 - **Rozhodnuto:** všech 5 featur schváleno. Pořadí stavby po B4 přestavby podle užitku: 1 → 4 → 3 → 5 → 2. Rutina pro 1 jde schvalovači hned, jak bude hotová (dál jen přes schvalovani/ a Vojtův kód).
 - **Rozhodl:** Vojta
+
+## 2026-12-17 · Celé znění úkolů, Smaragd 1.4 schválen, stavba
+- **Varianty:** 2) úkoly Pro Vojtu celé / 2 řádky; 3) zapsat Smaragd 1.4 / chci změny
+- **Podle čeho:** Vojta přímo v relaci Továrna 17. 12. ráno: „Celé“ a „Ano“ (na otázky 2 a 3 z ranní zprávy)
+- **Rozhodnuto:** úkoly se v Úkolech ukazují celé (bez `.na-dva-radky`; na Přehledu v kartě Pro Vojtu zůstává zkrácení s celým zněním o úroveň dál). Smaragd 1.4 (D1–D4, D6 po posouzení správcem; D5 odmítnuto) se zapíše spolu s úpravou app.css Domova (podmínka kritika). Začíná fáze 4: nový Domov se staví vedle ostrého a přepne se až po B4/B5.
+- **Rozhodl:** Vojta
