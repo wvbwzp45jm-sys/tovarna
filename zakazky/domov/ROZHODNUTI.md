@@ -234,3 +234,11 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
   2. Kdo hraje, Po týdnech a Celý přehled od Minie do jednoho sbaleného „Podrobnosti“: ~−200 px.
   3. Brzy výsledky jen v listu (řádek s počtem v kartě Celkem): ~−230 px.
   1 + 2 + 3 dá ~1,95 obrazovky na 390.
+
+## 17. 12. 2026 · Soutěže do 2 obrazovek (rozhodla vedoucí, postavil vývojář)
+- **Rozhodla vedoucí:** všechny tři možnosti z otázky výše.
+  1. „Všechny n“ v záhlaví karty (`.karta > h2 > .tlacitko`, Smaragd 1.3 O1) u Aničko, Vojto, K uplatnění a Výhry. Popisek „Všechny 6“ (≤ 12 znaků). Soutěže nemají zaškrtávátka, riziko z B3 (nález 4) tu není. Mezera záhlaví → 1. řádek je 8 px u všech karet, s tlačítkem i bez něj (Celkem). Záhlaví má 20–22 px, na 360 při 130 % 24 px, nic se nezalomilo.
+  2. Kdo hraje, Po týdnech a Celý přehled od Minie jsou v jednom sbaleném `details` „Podrobnosti“ (podnadpisy `h3`, Celý přehled dál jako vnořené `details`; odstup `h3` řeší D10).
+  3. Brzy výsledky jsou jen v listu. Na obrazovce zůstal řádek-odkaz „Brzy výsledky · 5 ›“ v kartě Celkem.
+- **Měření nejhoršího dne (`?test=1&souteze=nejhorsi&vyhry=1`, prohlizec.js, obrazovek = výška / okno):** 390: 1,95 (130 %: 2,35), 360: 2,14 (130 %: 2,58). Cíl ≤ 2 na 390 při 100 % je splněný. Tabulka je v STAV.md Domova.
+- Commit Domov bcd9dd6, cache domov-v27.
