@@ -58,3 +58,18 @@ Vývojář, 17. 12. 2026, featura 3 a 5 Domova. Návrh pro relaci Design systém
   ```
   Text vyplní řádek, `.vpravo` i šipka zůstanou vpravo a šipka se zarovná jako jinde. Pak by šla šipka vrátit jako přímé dítě `a.radek`.
 - **Ověření po zápisu:** Domov `?test=1&souteze=den&vyhry=1#souteze` na 390 a 360: termíny a štítky v Na vás a K uplatnění zarovnané vpravo pod sebou, šipky v jedné svislé řadě s ostatními `a.radek`.
+
+## D13 · Pole s akcí na jednom řádku (`.pole` + `.tlacitko.ikonove`)
+
+Vývojář, 17. 12. 2026, featura 2 Domova (Přidat na nákup). Návrh pro relaci Design systém, nic se nemění.
+
+- **Nález:** Smaragd 1.4 má `.pole` (popisek nad polem, `input` na 100 % šířky) a `.tlacitko.ikonove`, ale nic, co je dá vedle sebe. Šablona Seznam přitom počítá s polem „Přidat…“ (README, Seznam bod 3) a README říká „Přidávání řeší pole nahoře seznamu“. `.radek` je flex, ale `align-items: baseline`, takže ikonové tlačítko (jen SVG, bez textu) sedí o 5 px výš než pole (změřeno v iframe 390: pole 252–298, tlačítko 253–297 až s `.hlavicka-pod`, s `.radek` 256–302 proti 252–296).
+- **Kde je potřeba:** Domov, Nákupy › „Přidat na nákup“ (`~/kod/domov/app/app.js`, `polePridat`). Teď postaveno jako `<div class="pole"><span>Přidat na nákup</span><form class="hlavicka-pod">input + button</form></div>`, tedy třída hlavičky použitá na formulář (flex, na střed, mezera 4 px). Funguje, ale je to zneužití názvu.
+- **Návrh (k posouzení správcem):**
+  ```css
+  .pole-akce { display: flex; align-items: center; gap: var(--m-2); }
+  .pole-akce > input { flex: 1; min-width: 0; }
+  ```
+  Použití: `<label class="pole"><span>Přidat na nákup</span><span class="pole-akce"><input …><button class="tlacitko ikonove" …></button></span></label>` (nebo `form.pole-akce`). Mezera 8 jako u `.tlacitka`.
+- **Alternativa:** bez tlačítka, jen Enter (`enterkeyhint="send"`). Na mobilu funguje, ale na Macu a pro čtečku chybí viditelná akce; FEATURY 2.3 tlačítko chce.
+- **Ověření po zápisu:** Domov `?test=1&pripominky=1#nakupy` na 390 a 360, 100 a 130 %, světlý i tmavý: pole a plus na jedné ose (střed ± 1 px), plus 44 × 44, pole se nezúží pod ~200 px; prohlizec.js zelené.

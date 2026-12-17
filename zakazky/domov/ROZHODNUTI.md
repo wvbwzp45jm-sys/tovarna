@@ -216,3 +216,21 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Na vás ve vlastní mřížce za odpovědí**, odpověď pak v levém sloupci (bez úkonů zůstává rozložení po přestavbě A). Pořadí Celkem / Brzy / Kdo hraje jsem neměnila (schválené v B5).
 - **„ze včerejška“** je štítek v řádku `.slabe` pod nadpisem bloku, ne v `.oddil` (ten má verzálky).
 - **Otázka:** položka pro oba v obou kartách prodlužuje obrazovku (nejhorší den 3,1 / 3,5 obrazovky). Zkrátit na 3 + Všechny?
+
+## 17. 12. 2026 · Featura 2: Přidat na nákup (vývojář)
+- **Vrátit u přidání = nová operace `zrusit`** (FEATURY 2.4 zná jen `pridat`, kritérium 5 ale Vrátit chce). Dokud řádek čeká ve frontě, server ho z ní vyjme a do Připomínek se nic nedostane. Když ho rutina už vzala, zapíše se `zrusit` a rutina právě přidanou položku **odškrtne** podle id z odpovědi AppleScriptu (rutina nic nemaže, popis žádosti „nic nemaže“ platí). Kritérium 5 „nezanechá nic“ je tedy splněné jako „nic nesplněného“.
+- **Zapnutí pole:** nové pole `/api/prehled.pripominky_pridat` (FEATURY 2.4 říká „nic nového navíc“). Bez něj by server přijímal přidání, které dnes nainstalovaná rutina (verze z 8:33) zahodí jako neplatný řádek. Pole se ukáže, až rutina po schválení ohlásí `umi` v `stav/pripominky-zapis.json`.
+- **„AppleScript v textu“ = 400** i když text jde jen přes argv: server i rutina odmítnou `" \ « » ¬` zpětný apostrof a slova `do shell script`, `tell application`, `run script`, `osascript`, `on run`, `end tell`. V nákupu nemají co dělat, je to druhá pojistka.
+- **Duplicita = 409** (ne 400), aby appka odlišila toast duplicity od chyby. Rutina navíc nepřidá nesplněnou se stejným názvem (AppleScript porovnává bez velikosti písmen).
+- **Pole vedle tlačítka:** Smaragd nemá pole s akcí na jednom řádku. `.radek` zarovnává na účaří (tlačítko o 5 px výš než pole), proto zatím `form.hlavicka-pod` (flex, na střed). Návrh D13 v `navrhy-ds/smaragd-1.5.md`.
+- **Právě přidané** jsou `.ukol` s vypnutým zaškrtávátkem (jeden typ řádku v Nákupech); klepnutí řekne „Ještě se to zapisuje do Připomínek. Odškrtnout půjde potom.“
+- **Rozhodl:** vývojář, čeká na vedoucí
+
+## 17. 12. 2026 · Soutěže 3 + Všechny (vývojář, odpověď na otázku výše)
+- Na vás (Aničko, Vojto) a K uplatnění: 3 + „Všechny n“ pod kartou (`.tlacitka`, stejně jako Výhry a Brzy výsledky, schválené v B5).
+- **Cíl ≤ 2 obrazovky nesplněn:** nejhorší den 390 3,1 → 2,8; 360 3,5 → 3,1 (130 %: 3,8 → 3,3 a 4,1 → 3,7). Měření v STAV.md Domova.
+- **Otázka (vedoucí / Vojta), co dál, odhad na 390 v nejhorší den (chybí ~675 px):**
+  1. „Všechny n“ do záhlaví karty (`.karta > h2 > .tlacitko`, pravidlo Smaragdu pro kartu) místo `.tlacitka` pod ní u všech 5 karet: ~−280 px. Platilo by i pro Přehled, kde je to dnes taky pod kartou.
+  2. Kdo hraje, Po týdnech a Celý přehled od Minie do jednoho sbaleného „Podrobnosti“: ~−200 px.
+  3. Brzy výsledky jen v listu (řádek s počtem v kartě Celkem): ~−230 px.
+  1 + 2 + 3 dá ~1,95 obrazovky na 390.
