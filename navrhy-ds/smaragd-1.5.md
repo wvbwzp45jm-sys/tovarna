@@ -145,6 +145,17 @@ a upravit komentář nad ní. Volání (`radekUkonu`, `kartaUplatneni`, Brzy vý
 3. Přegenerovat `ukazka-samostatna.html` (`sestav.py`), do `ukazka.html` doplnit vypnutý `.ukol`, `h3` v kartě a `.pole-akce`.
 4. Domov (vývojář): `vpravoDal`, `polePridat`, cache `domov-v28`, ověření podle přílohy; prohlizec.js zelené.
 
+## Kritik (17. 12. 2026)
+
+**Rozhodnutí jednou větou:** 3 drobné nové vzhledy (D9, D10, D13) a 2 opravy chyb (D11, D12) v jedné verzi 1.5, ověřené v náhledu i na ostrém Domově. Přeměřeno v náhledu, 390 a 1024, světlý i tmavý: čísla návrhu sedí (D9 1,62 / 2,04 : 1, D10 0/12, D11 366 × 65, D12 122 → 32, D13 62 → 46).
+1. **D11, široké okno:** max-width je (`calc(100% - 24px)`), na 390 dlouhý text i URL bez mezer zůstanou v okně (366 px, nepřetéká). Ale na 1024 se dlouhý toast roztáhne na **1000 px** (dřív náhodou 512), řádek ~150 znaků. Když Domov běží na Macu/tabletu, pak je toast nečitelně dlouhá páska. Úprava: `max-width: min(calc(100% - 24px), 36rem)`, nebo zapsat, že toast má být krátký (README už říká 1 akce, délku ne).
+2. **D12, jiné řádky:** grep `.vpravo`: Domov (app.js ř. 111, 398, 746, 752, 766, 785, 809–816) má vždy text + `.vpravo` jako 2 děti, kde `margin-left: auto` nic nemění; ukázka (4 řádky) taky. Knižní nákupy používají `.vpravo` v `.pruh`, ne v `.radek` (návrh tam píše `div.radek`, oprav), na `.pruh` pravidlo nesahá. Riziko nevidím.
+3. **D10, selektor:** dnes nezasáhne nic nechtěného (`.md` je v Domově vlastní `div`, `h3.oddil` je mimo kartu). Ale `.karta > h3:not(:first-child)` má specificitu 0-2-1, takže přebije `.md h3` i `.oddil`, kdyby někdo dal `class="karta md"` nebo `.oddil` dovnitř karty. Věta návrhu „specificita je nepřebije“ platí jen pro vnořené `.md`. Úprava: obalit `:where(...)` nebo do README „h3 v kartě, ne `.md` na kartě“.
+4. **D9, kontrast:** 1,62 : 1 světlý je na hraně viditelnosti, ale čtvereček je v náhledu rozeznatelný a je to stejná výjimka jako `.tlacitko[disabled]`; s toastem „proč“ přijatelné.
+5. **Shrnutí pro Vojtu:** srozumitelné, ale „ok“ a „ok (chyba)“ čte jako „už schváleno“ a „v jednodušší podobě“ odkazuje na návrh vývojáře, který Vojta nezná; D13 („komponenta“, „styl hlavičky“) je řeč CSS. Navrhuju „nové“ / „oprava“ a u D13 „Pole Přidat na nákup bude o kus nižší a plus kousek dál od pole.“
+
+**Verdikt: pustit s úpravou** (shrnutí podle bodu 5, strop šířky toastu podle bodu 1, oprava zmínky o Knižních nákupech; bod 3 stačí poznámkou v README).
+
 ---
 
 ## Příloha: podněty vývojáře (17. 12. 2026, beze změny)
