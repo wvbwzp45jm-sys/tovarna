@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 1.5 · nálezy z featur Domova · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: páry před a po, přepínače šířky a režimu */
+.ovladani { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--m-2); margin: var(--m-3) 0; }
+.pary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--m-3); }
+.pary figure { margin: 0; }
+.pary figcaption { margin-bottom: var(--m-1); }
+.ram { overflow: hidden; border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-m); background: var(--pozadi); }
+.ram iframe { display: block; border: 0; transform-origin: 0 0; }
+.popis { margin: 0 var(--m-1) var(--m-2); }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 1.5</h1><p class="slabe">nálezy z featur Domova D9–D13 · návrh k OK · 17. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 1.4, vpravo s návrhem 1.5. Šířku a režim přepneš nahoře. Čísla pod každým náhledem a v tabulce na konci měří stránka sama.</div></div>
+<div class="ovladani">
+  <div class="prepinac" role="group" aria-label="Šířka náhledu"><button type="button" data-sirka="390" aria-pressed="true">390 px</button><button type="button" data-sirka="1024" aria-pressed="false">1024 px</button></div>
+  <div class="prepinac" role="group" aria-label="Režim"><button type="button" data-rezim="svetly" aria-pressed="true">Světlý</button><button type="button" data-rezim="tmavy" aria-pressed="false">Tmavý</button></div>
+</div>
+<div id="pripady"></div>
+<h2 class="oddil">Naměřeno</h2>
+<section class="karta" id="tabulka"><p class="slabe">Měřím…</p></section>
+</main>
+<script>
+// ===== Návrh Smaragd 1.5 (jen test, do komponenty.css se zatím nezapisuje) =====
+const NAVRH = `
+/* D9: vypnuté zaškrtávátko ztlumené jako vypnuté tlačítko (45 %); text řádku zůstává plně čitelný.
+   Bez pointer-events: none, klepnutí může říct, proč to nejde. :has() samostatně (pravidlo 1.3). */
+.ukol input:disabled { opacity: .45; cursor: default; }
+.ukol:has(> input:disabled) { cursor: default; }
+
+/* D10: podnadpis h3 v kartě je odsazený od předchozího bloku. První v kartě a hned pod summary bez odstupu. */
+.karta > h3:not(:first-child), .karta > details > :not(summary) + h3 { margin-top: var(--m-3); }
+
+/* D11 (oprava 1.1): toast široký podle textu; zalomí se až u okrajů okna (max-width zůstává) */
+.toast { width: max-content; }
+
+/* D12 (oprava 1.2): .vpravo vždy vpravo, i když za ním je šipka dal (a.radek se třemi dětmi) */
+.radek > .vpravo { margin-left: auto; }
+
+/* D13: pole s akcí na jednom řádku (šablona Seznam, pole „Přidat…“); uvnitř .pole, jako div nebo form */
+.pole-akce { display: flex; align-items: center; gap: var(--m-2); }
+.pole-akce > input { flex: 1; min-width: 0; }
+`;
+const ik = (n) => `<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#${n}"/></svg>`;
+// Pomocné funkce, které běží uvnitř náhledu (kontrast a měření)
+const POMOC = `
+const R=(e)=>e.getBoundingClientRect(), r1=(x)=>Math.round(x*10)/10;
+const rgb=(s)=>(s.match(/[\\d.]+/g)||[]).map(Number);
+const lum=(c)=>{const v=c.slice(0,3).map(x=>{x/=255;return x<=0.03928?x/12.92:Math.pow((x+0.055)/1.055,2.4)});return 0.2126*v[0]+0.7152*v[1]+0.0722*v[2]};
+const kontrast=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05)};
+const smichej=(c,bg,a)=>c.slice(0,3).map((x,i)=>a*x+(1-a)*bg[i]);
+const hotovo=(t)=>{const m=document.getElementById("mer");m.textContent=t;document.body.dataset.mer=t;};
+`;
+const PRIPADY = [
+  { id: "D9", nazev: "D9 · vypnuté zaškrtávátko", vyska: 380,
+    popis: "Před: vypnuté (2. a 4. řádek) vypadá stejně jako zapnuté. Po: čtvereček ztlumený na 45 % jako vypnuté tlačítko, text dál plně čitelný.",
+    html: `<main class="obrazovka"><div class="karta">
+<label class="ukol"><input type="checkbox" id="z"><span class="na-dva-radky">Vynést koš <span class="slabe">· dnes</span></span></label>
+<label class="ukol"><input type="checkbox" id="v" disabled><span class="na-dva-radky">Zalít kytky <span class="slabe">· každý týden</span> <span class="stitek">opakovaná</span></span></label>
+<label class="ukol hotovo"><input type="checkbox" checked><span>Koupit granule</span></label>
+<label class="ukol"><input type="checkbox" disabled><span>Kadeřník 15:30 <span class="slabe">· z kalendáře</span></span></label>
+</div><p class="slabe" id="mer"></p></main>`,
+    mer: `const z=document.getElementById("z"),v=document.getElementById("v"),cz=getComputedStyle(z),cv=getComputedStyle(v);
+const bg=rgb(getComputedStyle(document.querySelector(".karta")).backgroundColor), b=rgb(cv.borderTopColor);
+hotovo("vypnuté: neprůhlednost "+cv.opacity+" (zapnuté "+cz.opacity+") · rámeček "+kontrast(smichej(b,bg,+cv.opacity),bg).toFixed(2)+" : 1 (zapnuté "+kontrast(b,bg).toFixed(2)+" : 1) · kurzor "+getComputedStyle(v.closest(".ukol")).cursor);` },
+  { id: "D10", nazev: "D10 · podnadpis h3 v kartě", vyska: 580,
+    popis: "Před: podnadpis dne sedí stejně blízko předchozímu dni jako svým řádkům. Po: nad podnadpisem 12 px navíc; první v kartě a hned pod „Další dny“ beze změny.",
+    html: `<main class="obrazovka"><div class="karta">
+<h3>Dnes</h3><div class="radek"><span class="na-radek">Vánoční trhy s Aničkou</span><span class="vpravo">17:00</span></div><div class="radek"><span class="na-radek">Zavolat mámě</span><span class="vpravo">celý den</span></div>
+<h3>Zítra · pá 18. 12.</h3><div class="radek"><span class="na-radek">Kadeřník</span><span class="vpravo">15:30</span></div>
+<details open><summary>Další dny (3)</summary><h3>So 19. 12.</h3><div class="radek"><span class="na-radek">Návštěva u babičky</span><span class="vpravo">celý den</span></div>
+<h3>Ne 20. 12.</h3><div class="radek"><span class="na-radek">Pečení cukroví</span><span class="vpravo">10:00</span></div><div class="radek"><span class="na-radek">Koncert</span><span class="vpravo">19:00</span></div></details>
+</div><p class="slabe" id="mer"></p></main>`,
+    mer: `const h=[...document.querySelectorAll(".karta h3")];
+hotovo("mezera nad podnadpisy: "+h.map(x=>{const p=x.previousElementSibling;return p?Math.round(R(x).top-R(p).bottom):"–"}).join(" / ")+" px (Dnes / Zítra / So pod summary / Ne) · karta "+Math.round(R(document.querySelector(".karta")).height)+" px");` },
+  { id: "D11", nazev: "D11 · šířka toastu", vyska: 300,
+    popis: "Před: toast se zúží na polovinu okna a zalomí do mnoha řádků. Po: široký podle textu, zalomí se až u okrajů okna. Vrátit zůstává 44 px.",
+    html: `<main class="obrazovka"><div class="karta"><label class="ukol hotovo"><input type="checkbox" checked><span>Prima Vánoční cesta 18: waterdrop</span></label></div><p class="slabe" id="mer"></p></main>
+<div class="toast videt" id="t" role="status">${ik("hotovo")}<span id="ts">Zapsáno · Minie to ráno převezme do trackeru.</span><button type="button" id="b">Vrátit</button></div>`,
+    mer: `const t=document.getElementById("t"),s=document.getElementById("ts"),b=document.getElementById("b");
+const radky=Math.round(R(s).height/parseFloat(getComputedStyle(s).lineHeight));
+hotovo("toast "+Math.round(R(t).width)+" × "+Math.round(R(t).height)+" px z okna "+innerWidth+" · text na "+radky+" ř. · Vrátit "+Math.round(R(b).width)+" × "+Math.round(R(b).height)+" px · přetéká: "+(R(t).left<0||R(t).right>innerWidth?"ano":"ne"));` },
+  { id: "D12", nazev: "D12 · řádek-odkaz s hodnotou vpravo", vyska: 420,
+    popis: "Řádky 1 a 2: text, .vpravo a šipka jako tři děti. Před: krátký text posune hodnotu doprostřed. Po: hodnota vždy vpravo u šipky. Řádek 3 je dnešní obezlička Domova (šipka uvnitř .vpravo, sedí o 2–3 px výš), řádek 4 obyčejný a.radek pro srovnání.",
+    html: `<main class="obrazovka"><section class="karta">
+<a class="radek" href="#" id="r1"><span>Brzy výsledky</span><span class="vpravo">5</span>${ik("dal")}</a>
+<a class="radek" href="#" id="r2"><span class="na-dva-radky">Prima Vánoční cesta 18: waterdrop lahev <span class="slabe">· odpovědět</span></span><span class="vpravo"><span class="stitek pozor">do půlnoci</span></span>${ik("dal")}</a>
+<a class="radek" href="#" id="r3"><span>Life4you: beauty balíček</span><span class="vpravo">do 28. 12. ${ik("dal")}</span></a>
+<a class="radek" href="#" id="r4"><span>Všechny soutěže</span>${ik("dal")}</a>
+</section><p class="slabe" id="mer"></p></main>`,
+    mer: `const z=(i)=>{const a=document.getElementById(i),r=R(a),v=a.querySelector(".vpravo"),s=[...a.querySelectorAll("svg")].pop(),si=R(s);return {od:v?Math.round(r.right-R(v).right):null,posun:r1((si.top+si.bottom)/2-(r.top+r.bottom)/2)}};
+const a=z("r1"),b=z("r2"),c=z("r3"),d=z("r4");
+hotovo("hodnota od pravého kraje: ř. 1 "+a.od+" px, ř. 2 "+b.od+" px (správně 32) · šipka proti středu řádku: ř. 1 "+a.posun+", ř. 3 (obezlička) "+c.posun+", ř. 4 "+d.posun+" px");` },
+  { id: "D13", nazev: "D13 · pole s akcí na jednom řádku", vyska: 340,
+    popis: "Před: Domov si půjčuje .hlavicka-pod (mezera 4, navíc 2 × 8 px nad a pod). Po: .pole-akce, pole a plus na jedné ose, mezera 8 jako u .tlacitka.",
+    htmlPred: `<main class="obrazovka"><div class="pole"><span id="p">Přidat na nákup</span><form class="hlavicka-pod" id="f"><input type="text" aria-labelledby="p" placeholder="Co došlo? Třeba mléko"><button class="tlacitko ikonove" type="submit" aria-label="Přidat">${ik("plus")}</button></form></div>
+<section class="karta"><label class="ukol"><input type="checkbox"><span>Mléko</span></label></section><p class="slabe" id="mer"></p></main>`,
+    htmlPo: `<main class="obrazovka"><div class="pole"><span id="p">Přidat na nákup</span><form class="pole-akce" id="f"><input type="text" aria-labelledby="p" placeholder="Co došlo? Třeba mléko"><button class="tlacitko ikonove" type="submit" aria-label="Přidat">${ik("plus")}</button></form></div>
+<section class="karta"><label class="ukol"><input type="checkbox"><span>Mléko</span></label></section><p class="slabe" id="mer"></p></main>`,
+    mer: `const f=document.getElementById("f"),i=R(f.querySelector("input")),b=R(f.querySelector("button"));
+hotovo("střed pole − střed plus "+r1((i.top+i.bottom)/2-(b.top+b.bottom)/2)+" px · mezera "+Math.round(b.left-i.right)+" px · plus "+Math.round(b.width)+" × "+Math.round(b.height)+" · pole "+Math.round(i.width)+" px · blok "+Math.round(R(f).height)+" px");` },
+];
+let sirka = 390, rezim = "svetly";
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+function dokument(p, po) {
+  const telo = po ? (p.htmlPo || p.html) : (p.htmlPred || p.html);
+  return `<!DOCTYPE html><html lang="cs" data-rezim="${rezim}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">`
+    + `<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">`
+    + (po ? `<style>${NAVRH}</style>` : "") + `</head><body>${telo}<script>${POMOC}document.fonts.ready.then(()=>setTimeout(()=>{${p.mer}},150));<\/script></body></html>`;
+}
+function vykresli() {
+  document.getElementById("pripady").innerHTML = PRIPADY.map((p) => `<h2 class="oddil">${p.nazev}</h2><p class="slabe popis">${p.popis}</p><div class="pary">`
+    + [0, 1].map((po) => `<figure><figcaption><span class="stitek${po ? " aktivni" : ""}">${po ? "po · 1.5" : "před · 1.4"}</span></figcaption>`
+      + `<div class="ram" data-w="${sirka}" data-h="${p.vyska}"><iframe title="${po ? "po" : "před"}: ${p.nazev}" data-pripad="${p.id}" data-po="${po}" width="${sirka}" height="${p.vyska}" srcdoc="${esc(dokument(p, po))}"></iframe></div></figure>`).join("")
+    + "</div>").join("");
+  prizpusob();
+  document.getElementById("tabulka").innerHTML = '<p class="slabe">Měřím…</p>';
+  setTimeout(tabulka, 1200);
+}
+function tabulka() {
+  const mer = (id, po) => { const f = document.querySelector(`iframe[data-pripad="${id}"][data-po="${po}"]`); return (f && f.contentDocument && f.contentDocument.body && f.contentDocument.body.dataset.mer) || "…"; };
+  document.getElementById("tabulka").innerHTML = `<p class="slabe">${sirka} px · ${rezim === "tmavy" ? "tmavý" : "světlý"} režim</p>`
+    + PRIPADY.map((p) => `<h3>${p.id}</h3><div class="radek"><span>před</span><span class="vpravo" style="white-space:normal;text-align:right">${mer(p.id, 0)}</span></div><div class="radek"><span>po</span><span class="vpravo" style="white-space:normal;text-align:right">${mer(p.id, 1)}</span></div>`).join("");
+}
+// zmenší iframe na šířku sloupce, ať je vidět celý
+function prizpusob() { document.querySelectorAll(".ram").forEach((r) => { const w = +r.dataset.w, h = +r.dataset.h, s = Math.min(1, r.parentElement.clientWidth / w);
+  const f = r.querySelector("iframe"); f.style.transform = "scale(" + s + ")"; r.style.height = Math.ceil(h * s) + "px"; r.style.width = Math.ceil(w * s) + "px"; }); }
+document.querySelectorAll("[data-sirka], [data-rezim]").forEach((b) => b.addEventListener("click", () => {
+  if (b.dataset.sirka) sirka = +b.dataset.sirka; else rezim = b.dataset.rezim;
+  b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  vykresli();
+}));
+addEventListener("resize", prizpusob);
+vykresli();
+</script>
+</body></html>
