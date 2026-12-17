@@ -1,6 +1,6 @@
 # Návrh · Smaragd 1.4 · nálezy z detailu Domova (D1–D5)
 
-Správce DS, 16. 12. 2026 v noci. Stav: **návrh, nezapsáno.** Soubory Smaragdu jsem neměnila.
+Správce DS, 16. 12. 2026 v noci. Stav: **zapsáno 17. 12. 2026** (schválil Vojta ráno, „Ano“; `zakazky/domov/ROZHODNUTI.md`). D1–D4 podle návrhu, D6 po posouzení v upravené podobě (oddíl Zápis), D5 nezapsáno. Spolu s tím upraven ostrý Domov (podmínka kritika).
 Podklad: `zakazky/domov/DETAIL.md` (oddíl 12, měření v oddílu 9), náčrty `zakazky/domov/navrhy/detail/` (`generuj-detail.py`), `komponenty.css` 1.3, ostrý Domov `~/kod/domov/app` (jen čteno).
 Náhled před a po: `smaragd-1.4-nahled.html` (kopie v Domově: `/projekty/tovarna/smaragd-1.4/`). Každý náhled pod sebou vypíše, co sám naměřil.
 
@@ -25,7 +25,7 @@ D2 a D3 jsou čisté opravy a samy by stačily na 1.3.1. D1 a D4 ale přidávaj�
 | D3a | `.obrazovka` v `.aplikace` se na široké zúží | **ano, chyba 1.2**. Navíc v 1.2 záleží na pořadí lišty v kódu. | **oprava 1.2** | umístění v mřížce + `width: 100%` |
 | D3b | flexové komponenty přebijí `hidden` | **ano**, týká se přes 20 tříd, ne 3 | **obecná změna** (1 pravidlo v základu) | `[hidden] { display: none !important }` |
 | D4 | „Vrátit“ v toastu | ano. README Vrátit v toastu žádá, styl chybí. Ostrý Domov má v app.css chybu. | **přijímám** | `.toast > button` |
-| D6 | R12: obsah jen v levém sloupci `.mrizka` a rozcestník 3 \| 3 (z brány B3 Domova, doplnil designér) | ano, jinak jen obezličkami | **návrh designéra, správce DS ještě nerozhodl** | `.mrizka > .sloupec`, mezera mezi dvěma `.dlazdice.male` |
+| D6 | R12: obsah jen v levém sloupci `.mrizka` a rozcestník 3 \| 3 (z brány B3 Domova, doplnil designér) | ano, jinak jen obezličkami | **přijato v upravené podobě** (viz Zápis) | `.mrizka > .vlevo`, mezera a výška dvou `.dlazdice.male` |
 | D5 | „tis. Kč“ od 100 000 na dlaždicích | stav nenastává (dnes 2 950 Kč). „129 tis. Kč“ je delší než „128 950 Kč“. | **odmítám**. Platí ustupování (krok 2), podmínka návratu níže. | nic |
 
 ---
@@ -154,7 +154,7 @@ D2 a D3 jsou čisté opravy a samy by stačily na 1.3.1. D1 a D4 ale přidávaj�
 
 | Produkt | D1 `.ramec` | D2 | D3a `.aplikace` | D3b `[hidden]` | D4 toast |
 |---|---|---|---|---|---|
-| **Ostrý Domov** (načítá Smaragd přímo, změna se projeví hned) | nic (má `#ramec`) | Zpět a Obnovit zůstanou 44 px i při velkém písmu, podnadpis se dřív zalomí | nic (`.aplikace` nepoužívá) | nic vidět (vše s `hidden` už skryté je) | **viditelná drobnost:** pravidla se sečtou s `.toast button` z app.css. Vrátit dostane vnitřní okraj 8 px a posune se o 8 px doprava. Neviditelné tlačítko **zůstane**, dokud app.css nastavuje `pointer-events: auto` napořád. |
+| **Ostrý Domov** (načítá Smaragd přímo, změna se projeví hned) | nic (má `#ramec`) | Zpět a Obnovit zůstanou 44 px i při velkém písmu, podnadpis se dřív zalomí | nic (`.aplikace` nepoužívá) | nic vidět (vše s `hidden` už skryté je) | ve stejném kroku smazáno `.toast button` i `.toast.videt button` z app.css (pokrývá je Smaragd), cache v17. Neviditelné Vrátit opravil už a94be2c; naměřeno po zápisu níže. |
 | **Domov po přestavbě** | `iframe.ramec` místo inline stylu | Obnovit 44 × 44 (měření R11 se nezmění, šířka ne výška) | obal `div` už není nutný | `skryj()` → `hidden` | z app.css zmizí `#ramec` i `.toast button`. Zůstane jen `#obnovit.nacita`. |
 | Knižní nákupy | nic | jen pokud mají ikonové tlačítko ve flexu: přestane se smršťovat | nic | stejné pravidlo už mají, žádná změna | nic |
 | Náčrty Továrny (Domov A–C, Catlight), ukázka | nic | jako výše | náčrt detailu: šířky na široké se změní z 490 na 768 jen bez obalu, s obalem nic | nic, kromě míst se `style.display` | nic |
@@ -192,3 +192,28 @@ D2 a D3 jsou čisté opravy a samy by stačily na 1.3.1. D1 a D4 ale přidávaj�
 - **Námitka 3 (D3a):** Domov `.aplikace` nepoužívá a pravidla jsou jen v `@media (min-width: 840px)` pod `.aplikace >`, takže Domov na široké se nemění (ověřeno grepem, ne snímkem). Riziko je jen v náčrtech s obalem. `.aplikace > :not(.lista)` dá do sloupce 2 i toast nebo dialog, pokud by byly přímým dítětem `.aplikace` (fixed pozice to skryje, ale vznikne prázdný řádek mřížky). Úprava: README „toast a list mimo `.aplikace`“.
 - D1 a D5 bez námitek (D1 neměřeno v prohlížeči, Domov ho nepoužívá).
 - **Verdikt: pustit s úpravou** – zapsat 1.4 jen spolu s úpravou app.css Domova (smazat `.toast button`, cache v17) a změřit toast v ostrém Domově; opravit řádek Domova v tabulce dopadu; do README dvě věty k `hidden` a k dětem `.aplikace`.
+
+## Zápis (správce DS, 17. 12. 2026)
+
+**Zapsáno:** D1 `.ramec`, D2 `flex: none`, D3a mřížka `.aplikace` od 840, D3b `[hidden]:not([hidden="until-found"]) { display: none !important }` (a pryč `.list-pozadi[hidden]`), D4 `.toast > button`, D6 upraveně. D5 ne. README: věty k R12, `.aplikace` (toast a list mimo), Vrátit v toastu, `hidden` nejde přebít třídou, `iframe.ramec`, změnovník. Ukázka 1.4 (hláška `.vlevo`, rozcestník 3 | 3, toast s Vrátit), `ukazka-samostatna.html` přes `sestav.py`.
+
+**D6, posouzení:** princip platí, CSS designéra ne.
+- `.sloupec` přejmenováno na **`.vlevo`**: ostrý Domov už má `.sloupec` (sloupcový graf: `flex: 1; display: flex; height: 100%` v app.css), hláška s tou třídou by se rozbila. `.vlevo` odpovídá i funkci `vlevo()` v náčrtu.
+- Stačí `.mrizka > .vlevo { grid-column: auto; }` (stojí za pravidlem `:only-child`, stejná specificita). `max-width: none` je zbytečné: na střední je sloupec užší než 720 a na široké má jediný prvek šířku čtení jako karta.
+- **Chyba v mezeře:** `.dlazdice.male` má okraj 12 nahoře i dole a v mřížce se okraje nesčítají do sebe. Mezera pod sebou je 12 + 12 + 12 = 36 (naměřeno), s návrhem designéra (−4) by byla 20, ne 8. Zapsáno: `@media (max-width: 599px) { .mrizka > .dlazdice.male + .dlazdice.male { margin-top: calc(var(--m-2) - var(--mezera-mrizky) - var(--m-3)); } }` = −16, mezera 8. Okraje 12 kolem zůstávají, takže dva rozcestníky v `.mrizka` jsou náhrada jednoho bez dalších úprav.
+- **Doplněno `align-self: stretch`:** v `.mrizka` (`align-items: start`) měly poloviny různou výšku dlaždic, když jen jedna nese číslo (ukázka na 700: 88 vs. 63 px). Teď 88 / 88 jako v jednom rozcestníku.
+
+**D6, měření** (vlastní záložka, srcdoc iframe nad živým Smaragdem; `.aplikace` + `.obrazovka.prehledova`, hláška `.vlevo`, Dnes + Čeká, rozcestník, pole hledání `.vlevo`; počítá se každý prvek v obrazovce kromě `.mrizka`, `nav.dlazdice` a `.hlavicka` jako obalů bez pozadí):
+
+| Šířka | 1.3 (před), jeden rozcestník 6 | 1.3, dva rozcestníky + hláška/hledání bez D6 | 1.4 |
+|---|---|---|---|
+| 600 | prostřední dlaždice 211–389 přes střed 300, hláška a hledání 24–576 | hláška a hledání 24–576 | **0 prvků přes střed**, hláška a hledání 24–292, rozcestníky 24–292 \| 308–576 |
+| 700 | dlaždice 244–456 přes 350, hláška, hledání | hláška, hledání | **0**, 24–342 \| 358–676 |
+| 768 | hláška, hledání (dlaždice 6 v řadě, střed v mezeře) | hláška, hledání | **0**, 24–376 \| 392–744 |
+| 839 | hláška, hledání | hláška, hledání | **0**, 24–412 \| 428–815 |
+| 390 | – | mezera mezi rozcestníky 36 | **8** (jako uvnitř rozcestníku), odstup od karet a od hledání 12 |
+
+- Lišta dole na střední: prostřední cíl stojí na středu (tak je to od 1.2, mimo D6, neřešeno).
+- Široká: 840 s panelem = mřížka 1 sloupec, rozcestníky pod sebou s mezerou 48 (12 + 24 + 12). R12 tam neplatí, přijatelné; 1024: vedle sebe 288–628 \| 652–992.
+
+**Ostrý Domov po zápisu** (http://127.0.0.1:8765/, `toast("Odškrtnuto.","hotovo",{text:"Vrátit",fn})`): toast 204 × **44**, Vrátit 56 × **44** (`min-height` 44, okraj −10 −8 −10 4), během toastu `elementFromPoint` = Vrátit. 6,5 s po zobrazení: `videt` pryč, Vrátit `pointer-events: none`, `elementFromPoint` = odkaz lišty pod ním, `fn` nezavolána. Přehled před a po (390 v iframe a desktop 1024 × 768, poloha a velikost všech 165 prvků): beze změny, jediný rozdíl je obsah skrytého toastu z měření.
