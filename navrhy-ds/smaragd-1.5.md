@@ -233,3 +233,9 @@ Vývojář, 17. 12. 2026, featura 2 Domova (Přidat na nákup). Návrh pro relac
   Použití: `<label class="pole"><span>Přidat na nákup</span><span class="pole-akce"><input …><button class="tlacitko ikonove" …></button></span></label>` (nebo `form.pole-akce`). Mezera 8 jako u `.tlacitka`.
 - **Alternativa:** bez tlačítka, jen Enter (`enterkeyhint="send"`). Na mobilu funguje, ale na Macu a pro čtečku chybí viditelná akce; FEATURY 2.3 tlačítko chce.
 - **Ověření po zápisu:** Domov `?test=1&pripominky=1#nakupy` na 390 a 360, 100 a 130 %, světlý i tmavý: pole a plus na jedné ose (střed ± 1 px), plus 44 × 44, pole se nezúží pod ~200 px; prohlizec.js zelené.
+
+## Úpravy po kritikovi (vedoucí, 17. 12.)
+- **D11:** `.toast { width: max-content; max-width: min(calc(100% - 24px), 36rem); }`. Na velké obrazovce se toast roztáhne nejvýš přes zhruba půl šířky.
+- **D10:** selektor se obalí do `:where(.karta > h3:not(:first-child), .karta > details > :not(summary) + h3) { margin-top: var(--m-3); }`, aby měl nulovou specificitu a nepřepsal `.md h3` ani `.oddil`.
+- **D12:** v textu návrhu oprava `div.radek` → `.radek` (pravidlo zůstává `.radek > .vpravo { margin-left: auto; }`).
+- Shrnutí pro Vojtu je přepsané podle kritika: „nové“ a „oprava“ místo „ok“, bez CSS řeči.
