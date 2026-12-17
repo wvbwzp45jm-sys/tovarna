@@ -202,3 +202,10 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Q6 Zapnutí featury:** odškrtávání se v appce ukáže, až (1) schvalovač nainstaluje cz.minie.pripominky a (2) rutina při 1. běhu ověří AppleScript id = ZCKIDENTIFIER (stav/pripominky-overeni.txt „ano“). Do té doby ostrý Domov vypadá jako dřív. Kritérium 3 (opakované připomínky) se tím neověří samo: první den ho musí projít Vojta s testovací opakovanou připomínkou.
 - **Q7 Chyba bez opakování:** FEATURY má jen text „Zkusím to znovu za 15 minut…“. Konečná chyba (položka nenalezena, víc shod, 3 neúspěšné pokusy) má „Odškrtni to prosím v Připomínkách.“, aby hláška nelhala (PB3).
 - **Rozhodl:** vývojář, čeká na vedoucí
+
+## 2026-12-17 · Featura 1: pojistka opakovaných, Q5 → D9 (postaveno)
+- **Podle čeho:** rozhodnutí vedoucí 17. 12. (Q4, Q6, Q7 přijaty, jak jsou postavené).
+- **Pojistka:** opakovanost z databáze Připomínek (entita REMCDRecurrenceRule v ZREMCDOBJECT, ZREMINDER4; jen čtení), v datech `opakovana: true`. Server ji odmítne 400, appka ukáže vypnuté zaškrtávátko, rutina ji nezapíše. Odemyká `~/minie/stav/pripominky-opakovane-ok` (založí vedoucí po Vojtově testu kritéria 3). Export bez údaje o opakování = vše zamčené.
+- **Q5:** Smaragd vzhled vypnutého `.ukol input` nemá → D9 v `navrhy-ds/smaragd-1.5.md`; zatím jen `disabled`.
+- **Stav rutiny:** Vojta poslal kód k první žádosti (8:27), schvalovač v 8:33 nainstaloval starší verzi bez údaje o opakování. Ověření id při 1. běhu: „ano, 2/2 shod“, povolení Automatizace funguje. Dokud nepřijde kód k druhé žádosti (pripominky-2, 8:33), jsou v appce zamčené všechny položky (82/82).
+- **Rozhodl:** vedoucí, postavil vývojář
