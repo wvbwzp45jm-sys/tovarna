@@ -32,3 +32,29 @@ Vývojář, 17. 12. 2026, featura 4 Domova (Kalendář na týden). Návrh pro re
   První podnadpis v kartě zůstane u horní hrany (odstup dává `padding` karty). Druhý selektor pokryje dny ve sbaleném `details` (tam `h3` nejsou přímí potomci karty).
 - **Alternativa:** každý den jako samostatná karta s `.oddil`. Prodlouží sekci o okraje karet (na 360 px a 130 % je Doma v nejhorší den už 2,38 obrazovky) a rozbije „jedna skupina = jedna karta“ z FEATURY 4.2.
 - **Ověření po zápisu:** Domov `?test=1&kalendar=nejhorsi#ukoly-kalendar` na 390 a 360, 100 a 130 %, „Další dny“ rozbalené: mezi posledním řádkem dne a dalším podnadpisem je viditelně větší mezera než mezi podnadpisem a jeho řádkem; prohlizec.js zelené; Úkoly › Doma prodlouženy nejvýš o 12 px × (počet dnů − 1).
+
+## D11 · Toast se zalamuje do poloviny šířky okna
+
+Vývojář, 17. 12. 2026, featura 3 a 5 Domova (Soutěže). Návrh pro relaci Design systém, nic se nemění.
+
+- **Nález:** `komponenty.css` 1.4, `.toast` (ř. 184–189) má `position: fixed; left: 50%` a `max-width: calc(100% - 24px)`, ale žádnou šířku. Absolutně umístěný prvek s `left: 50%` a `right: auto` se zmenší na obsah nejvýš do zbytku šířky od `left`, tedy do 50 % okna. Na 390 px má toast nejvýš ~195 px a text „Zapsáno · Minie to ráno převezme do trackeru.“ s akcí Vrátit se zalomí do 5 řádků (ověřeno v iframe 390 × 844). Týká se i dnešních toastů featury 1 („Odškrtnuto · zapíšu do Připomínek.“ + Vrátit, 3 řádky).
+- **Kde je potřeba:** Domov, `toast()` v `~/kod/domov/app/app.js` (Soutěže: Odesláno, Vynechat, Uplatněno; Připomínky).
+- **Návrh (k posouzení správcem):**
+  ```css
+  .toast { width: max-content; }
+  ```
+  `max-width: calc(100% - 24px)` zůstává, takže dlouhý text se zalomí až u okrajů okna. Na střed dál `left: 50%` + `translate(-50%)`.
+- **Ověření po zápisu:** Domov `?test=1&souteze=nejhorsi#souteze` na 390 a 360, 100 a 130 %: Odesláno v listu → toast na 1–2 řádky, Vrátit klikatelné (44 px), nepřetéká okno.
+
+## D12 · Řádek-odkaz s hodnotou vpravo (`a.radek` + `.vpravo` + šipka)
+
+Vývojář, 17. 12. 2026, featura 3 a 5 Domova. Návrh pro relaci Design systém, nic se nemění.
+
+- **Nález:** `.radek` je `display: flex; justify-content: space-between`. `a.radek` má dvě děti (text, šipka `dal`), ale řádek s termínem vpravo (FEATURY 3.3 a 5.3: text, `.vpravo` „do 28. 12.“ nebo `.stitek`, šipka) má tři. S `space-between` se prostřední `.vpravo` posadí doprostřed volného místa, když je text krátký, protože text nemá `flex: 1`.
+- **Jak je to teď postavené (bez nového CSS):** šipka je uvnitř `span.vpravo` (`vpravoDal()` v app.js), takže řádek má zase dvě děti. Funguje, ale šipka pak sedí na účaří textu `.vpravo`, ne na středu řádku jako u ostatních `a.radek` (vizuálně o ~1 px výš, na 390 nepoznat).
+- **Návrh (k posouzení správcem):**
+  ```css
+  a.radek > :first-child { flex: 1; }
+  ```
+  Text vyplní řádek, `.vpravo` i šipka zůstanou vpravo a šipka se zarovná jako jinde. Pak by šla šipka vrátit jako přímé dítě `a.radek`.
+- **Ověření po zápisu:** Domov `?test=1&souteze=den&vyhry=1#souteze` na 390 a 360: termíny a štítky v Na vás a K uplatnění zarovnané vpravo pod sebou, šipky v jedné svislé řadě s ostatními `a.radek`.

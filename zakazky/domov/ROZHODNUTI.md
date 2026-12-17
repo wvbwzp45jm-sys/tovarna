@@ -209,3 +209,10 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 - **Q5:** Smaragd vzhled vypnutého `.ukol input` nemá → D9 v `navrhy-ds/smaragd-1.5.md`; zatím jen `disabled`.
 - **Stav rutiny:** Vojta poslal kód k první žádosti (8:27), schvalovač v 8:33 nainstaloval starší verzi bez údaje o opakování. Ověření id při 1. běhu: „ano, 2/2 shod“, povolení Automatizace funguje. Dokud nepřijde kód k druhé žádosti (pripominky-2, 8:33), jsou v appce zamčené všechny položky (82/82).
 - **Rozhodl:** vedoucí, postavil vývojář
+
+## 17. 12. 2026 · Featura 3 a 5 (vývojář)
+- **Výhra v den termínu v Dnes přímo ze statistik, ne přes kalendář** (vedoucí nechala na volbě). Důvod: méně závislostí (konektor Kalendáře, ranní souhrn, čerstvost kalendar-tyden.json, které se dnes nově bez dnešního souboru nepočítá), pokryje i „uplatnit do“ a nevznikne zdvojení akce a výhry. Relace proto akci do STALKING nezakládá (odchylka od FEATURY 5.2 a kritéria 5.4).
+- **Id výhry** = `RRRR-MM-DD_S-RRMMDD-NN` (datum výhry a ID soutěže z listu Výhry, jinak pořadí řádku).
+- **Na vás ve vlastní mřížce za odpovědí**, odpověď pak v levém sloupci (bez úkonů zůstává rozložení po přestavbě A). Pořadí Celkem / Brzy / Kdo hraje jsem neměnila (schválené v B5).
+- **„ze včerejška“** je štítek v řádku `.slabe` pod nadpisem bloku, ne v `.oddil` (ten má verzálky).
+- **Otázka:** položka pro oba v obou kartách prodlužuje obrazovku (nejhorší den 3,1 / 3,5 obrazovky). Zkrátit na 3 + Všechny?
