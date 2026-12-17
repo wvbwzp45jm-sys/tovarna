@@ -195,3 +195,10 @@ Drobnosti: Couple goals 2022 v Domově skrýt; TV Sony a soundbary z Nákupů pr
 ## 2026-12-17 · F3 Rodokmen při 130 %: mez, přepnutí ostrého Domova
 - **Rozhodnuto:** popisek „Rodokmen“ se při 130 % zkrátí třemi tečkami (plný název v aria-label) – mez přijatá už ve Smaragdu 1.3 (O4). Opravy po B4/B5 hotové, ostrý Domov se přepíná prepni.sh (návrat `./prepni.sh --zpet`).
 - **Rozhodla:** vedoucí; výsledek schvaluje Vojta
+
+## 2026-12-17 · Featura 1 postavena: otázky z vývoje (nejjednodušší varianta ze Smaragdu)
+- **Q4 Termín u `.ukol`:** Smaragd má `.vpravo` jen v `.radek`; v `.ukol` by bez nového CSS nestál vpravo. Postaveno: termín za textem jako `<span class="slabe"> · 15. 12.</span>`, štítek „po termínu“ / „zapisuji“ za ním. Pro správce DS: `.ukol > .vpravo` (D9?).
+- **Q5 Řádky bez id v jednom seznamu:** položky z kalendáře v Doma › Dnes a položky, které starší export nezná, jsou `.ukol` s vypnutým zaškrtávátkem (jeden typ řádku v seznamu); klepnutí řekne proč toastem. Smaragd nemá vzhled vypnutého `.ukol input`, takže vypadá stejně jako zapnuté.
+- **Q6 Zapnutí featury:** odškrtávání se v appce ukáže, až (1) schvalovač nainstaluje cz.minie.pripominky a (2) rutina při 1. běhu ověří AppleScript id = ZCKIDENTIFIER (stav/pripominky-overeni.txt „ano“). Do té doby ostrý Domov vypadá jako dřív. Kritérium 3 (opakované připomínky) se tím neověří samo: první den ho musí projít Vojta s testovací opakovanou připomínkou.
+- **Q7 Chyba bez opakování:** FEATURY má jen text „Zkusím to znovu za 15 minut…“. Konečná chyba (položka nenalezena, víc shod, 3 neúspěšné pokusy) má „Odškrtni to prosím v Připomínkách.“, aby hláška nelhala (PB3).
+- **Rozhodl:** vývojář, čeká na vedoucí
