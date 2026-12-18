@@ -191,3 +191,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## B5 po kroku 4 prošla (18. 12. večer)
 - **Co:** hratelná ukázka po kroku 4 (rytmus A, světlo a animace podle přesnosti, výběr souhvězdí, gesta, poloha, upozornění, 5 karet, ukázka bez čekání) prošla B5. Trojky #1 a #2 opraveny a ověřeny retestem; N1 (R13) opraven v 3ee2ecd s měřením prohlizec.js 6/6 (390 a 720, cs/ar/ja), jak tester podmínil.
 - **Zbývá:** #8 nereprodukováno; minimapa bez otočeného výřezu; jména hvězd jen latinkou; #13 fotky celého souhvězdí (rozhodnutí: zatím kreslit z dat); 83 dalších karet souhvězdí (~15 dní); kontrola překladů rodilými mluvčími (data/preklady/KONTROLA.md); upozornění na webu bez serveru nedoručí (až appka).
+
+## Poloha bez ptaní (18. 12. večer, uživatel v relaci Továrna)
+- **Doslova:** „Proč se ptát? Rovnou to zjisti prostě. vem si ty data“ (odpověď na otázku z uživatelského testu: kdy ukázat dialog o poloze).
+- **Co:** hra se na polohu sama neptá. Polohu bere bez dialogu z časového pásma a regionu zařízení (pásmo po 10°, jak bylo v zadání), což na oblohu stačí. Pokud už systém polohu povolil (Permissions API `granted`, v appce povolené dříve), hra si ji vezme tiše. Přesná poloha se dá zapnout v Nastavení. Systémový dialog jde vyvolat jen odtud.
+- **Proč ne GPS rovnou:** prohlížeč i Android/iOS vždy ukážou vlastní systémový dialog, nejde ho přeskočit. Poloha podle IP by poslala data ven, což porušuje „nic neodchází“.
+- **Jak ověřeno:** uživatelský test kolo 1, kde všechny 3 persony dialog po souhlasu s reklamou rušil.
