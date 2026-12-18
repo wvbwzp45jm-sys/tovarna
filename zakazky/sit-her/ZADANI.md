@@ -105,4 +105,15 @@ Vojta: „chceme Android a iOS“ [V5]; „chceme spíše síť aplikací navzá
 Zdůvodnění a co dalšího chybí: PRIJEM-POZNAMKY.md.
 
 ## Brána B0 (kritik)
-<doplní vedoucí po kritikovi>
+<jak naloženo doplní vedoucí>
+
+### Kritik B0 (18. 12., čistý kontext)
+**Shrnutí:** L se staví jako M1 (sdk + portály) a M2 (Android, 2 appky) souběžně, Hvězdárna pilotem obou, hub vyřazen.
+1. **Odpovědi 1–13 jsou věrně**, bez posunu. Jediná nejistota: V13 „mobily hned“ ZADANI čte jako jen Android, iOS dál až po H9/H6 (V7, P4). Množné číslo může znamenat i iOS → když to nepotvrdí Vojta, M2 může mít špatný rozsah.
+2. **Ztratilo se:** a) větev brány 60–120 „další hry do appek jako sady“ (P4, ROZBOR ř. 703) zmizela beze stopy; je to hub v malém, V12 ji nejspíš ruší, ale patří do PRIJEM b) a do otázky 2; b) ekonomika z P6: mobil je ve středu v roce 1 na nule, první výplata AdMob až v roce 2, síť se vyplácí levným vydáním, ne síťovým efektem → když chybí, bude se M3 číst jako neúspěch; jeden řádek do Rizik; c) mezikontrola webu ve 3. měsíci < 50 (drobnost, web odložen).
+3. **Přibylo:** nic věcného; „stavba her mimo rozsah“ a body [R9.8] v Co nevíme jsou podložené.
+4. **Odchylky PRIJEM b):** 1 (hub, V12) a 2 (mobil hned, V13) jsou doslova Vojtovy odpovědi. 3 (profil) není výklad: „MVP-2“ v P4 je ROZBOR ř. 90 = profil přes server a cloud-save; přenos kód/QR je v P1, P3.2 a MVP-2m. Vojta ho potvrzovat nemusí.
+5. **Otázky d):** 5, všechny jedním písmenem. Otázka 2 je skoro zbytečná: její a) už stojí v Cíli (H9 < 60) a rozhoduje se až za 3+ měsíce. Přepsat na „slabá brána a iOS“: a) < 60 vizitka, 60–120 jen třetí appka bez sad, iOS až po H9/H6 *(doporučuji)* b) jinak. Pokryje 2a i nejistotu z bodu 1, počet zůstane 5.
+6. **M1/M2 je rozumné.** Slabina: Hvězdárna je pilot M1 i appka 1 M2 a sama je zakázka zvlášť → když se zpozdí, stojí obě M. Pojistka: rozhraní sdk z kroku 1 zmrazit před souběhem a jádro M2 ověřit na testovací mini hře. Kritéria přijetí M1/M2 (PRIJEM a2) dopsat do ZADANI před stavbou.
+
+**Verdikt: pustit s úpravou** (2a do PRIJEM b) a otázky 2, 2b do Rizik, přepsat otázku 2, kritéria přijetí do ZADANI).
