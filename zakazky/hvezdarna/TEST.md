@@ -1,0 +1,64 @@
+# Test: Mirasky (Hvězdárna)
+
+## B5 po kroku 4
+
+**2026-12-18 · hratelná verze po kroku 4 · tester (Z1)**
+
+- **Adresa:** http://127.0.0.1:8765/projekty/tovarna/mirasky-hra/?ukazka=1. Upozornění jsem ověřoval na `?test=1&upoz=1&datum=2026-12-18-21`, protože na webu bez PWA se hra podle 11.5 neptá.
+- **Verze:**
+  - zdroj `~/kod/mirasky` 74b4697 a k tomu necommitnuté změny vývojáře;
+  - náhled `hra.js` se během testu přestavěl z md5 28ef4ff… na 4a0b3f7…, protože vývojář pracuje souběžně. Nálezy platí pro novější build, pokud není napsáno jinak.
+- **Úrovně:** Z1 ano. Z2 ne (simulátory se nespouštěly). Z3 ne.
+- **Jak:**
+  - Hra běžela ve vlastní záložce v iframe 390 × 760, 720 × 760 a 1024 × 760. Výška je 760, protože panel prohlížeče měří 1024 × 768. Emulaci jsem neměnil.
+  - Klepání byla skutečná kliknutí. Tahy přes hvězdy a pinch jsem simuloval syntetickými PointerEventy, protože nástroj umí táhnout jen rovně; u pinche jsem v iframe nahradil `setPointerCapture`.
+  - Uložení `mirasky` v localStorage jsem před testem zazálohoval a po testu vrátil.
+  - Snímky do `snimky/` jsem neukládal, protože commit má obsahovat jen TEST.md.
+
+| Hlavní úkol | Velikosti a jazyky | Výsledek |
+|---|---|---|
+| Tah, animace podle přesnosti, světlo | 390 cs, 720 ar, 1024 ja | Prošlo. 100 % dalo „Dokonalý tah!“, záři a částice a +100 (5 hvězd). 83 % dalo „Přesně!“ a +111 (7 hvězd). 9 % dalo „Spojeno.“, krátkou animaci a +24. Čísla odpovídají vzorci 3 + 17·p^1,5. Vadou je, že se kousek započítá celý bez ohledu na spojené hvězdy (#1). |
+| Rytmus A | 390 cs, 720 ar | Prošlo. Ve 2. návštěvě šly 3 kousky po sobě („Další kousek“ 2×, pak „Dobrou noc“). Mapa ukazuje „Další kousek za 45 min“. „Další návštěva“ v ukázce posune čas a hned začne tah. 1. návštěva byla Kasiopeja (1 kousek), takže „Další kousek“ v 1. návštěvě nešlo vyzkoušet (#16). |
+| Výběr na mapě a Spojit | 390 cs, 720 cs | Prošlo. Klepnutí na Andromedu nebo Býka ukáže řádek se stavem a „Spojit …“. S připraveným kouskem začne tah hned, bez něj se ukáže toast „Vybráno · další kousek za 45 min“. Funguje i Spojit z karty a 3 návrhy po 1. návštěvě (jsou v novém buildu). Vady #2–#4, #7. |
+| Kapsle +, −, sever a gesta na mapě | 390 cs | Prošlo. + přiblíží a ukáže sever. Pinch s otočením funguje, střelka se otáčí a popisky zůstávají vodorovně. Sever i klávesa `0` vrátí výchozí pohled. Prošly i dvojí klepnutí a klávesy `+`, `←`, `]`. Gesta na nebi a otáčení okrajem jsou podle STAV.md nedodělané, netestoval jsem je. |
+| Žádost o polohu | 390 cs | Ze 2/3 cest prošlo. Menu → Tvá obloha ukáže naši obrazovku s texty podle 11.6. „Použít polohu“ při zakázané poloze v prohlížeči ukáže toast „Polohu se nepodařilo zjistit…“ a podruhé se hra neptá. Přes minimapu se ale nezeptá (#9). |
+| Žádost o upozornění a Nastavení | 390 cs (`test=1&upoz=1`) | Prošlo. Po první Dobrou noc přijde obrazovka „Mám ti dát vědět…“ s texty podle 11.5. Po „Dávej mi vědět“ je v plánu 1 upozornění typu obloha na 21:00 další den (medián). Nastavení má sekci Upozornění se 3 spínači. V `?ukazka=1` na webu se hra neptá, což odpovídá 11.5. |
+| Karty 5 souhvězdí | 390 cs, 720 ar, 1024 ja | Prošlo. Ori, UMa, Cas, Sco a Cru načetly 9 fotek (200, `naturalWidth` 700), všechny mají alt, popisek a kredit „Foto: … · CC BY 4.0“. Výška na 390 je 2,46–2,92 obrazovky (≤ 3). Karta bez obsahu (Andromeda) ukazuje větu „Podrobnosti … ještě píšu“. Na 720 má dva sloupce. Vady #10, #13, #14. |
+| Atlas s rozbalením skupin | 390 cs | Prošlo. „Dnes nad tebou“ se rozbalí na 8 souhvězdí (✓ a „4 z 8“) a řádek otevře kartu. Zavřené skupiny ukazují cenu a podmínku. |
+
+**Automatické kontroly:**
+- `prohlizec.js` jsem pustil v iframe na 25 vykresleních (cs 390 a 720, ar 390 a 720, ja 1024; každé tah/mapa, mapa, atlas, karta, Nastavení). Všech 25 je zelených: žádné přetečení, malý dotyk, malé písmo, nízký kontrast, emoji ani prvek bez názvu a nejvýš 1 hlavní tlačítko.
+- `kontrola.py` jsem nespouštěl. Vývojář v STAV.md hlásí K1 9× ze starých nálezů.
+- Konzole hry: 0 chyb. Jediná chyba („setPointerCapture: No active pointer“) vznikla z mé syntetické události, ne ve hře.
+- Síť: všech 90 požadavků vrátilo 200 nebo 304.
+
+**Nálezy** (závažnost 0–4 podle pravidla/RECENZE.md):
+
+| # | Záv. | ID | Kroky k reprodukci | Očekávané | Skutečné |
+|---|---|---|---|---|---|
+| 1 | 3 | U5, DETAIL 1 (ř. 14, 35) | Nová hra v `?ukazka=1`, 30 s nekreslit. Nebo během tahu klepnout na minimapu či Menu → Tvá obloha. Nebo táhnout ledabyle přes 3 ze 7 hvězd. | Tah se uzavře s tím, co je spojené, a zbytek hvězd počká. | Kousek se započte celý. Kasiopeja měla 0/5 spojeno, 0 % a +15 světla a je hotová. Vozka měla 0/4 a +12 a postup je 4 z 8. Andromeda byla hotová po 3/7. V `jadro.dokonci` je `postup += plan.kousek.length` a světlo se počítá ze `spojeno.length` (všech hvězd, ne spojených). Čekáním nebo klepnutím na minimapu se dá projít atlas bez kreslení. |
+| 2 | 3 | U3, R3 | Během návštěvy otevřít mapu přes Menu → Tvá obloha nebo minimapu, když jsou kousky připravené („Připravené jsou 2 kousky.“). | Hlavní akce „Hrát“ nebo „Další kousek“. | Na mapě není žádné tlačítko ke hraní. Jediná cesta je najít souhvězdí na mapě a dát Spojit. Věta „klepni na jedno na mapě“ se ukazuje jen do 2. návštěvy. |
+| 3 | 2 | K2 | Mapa bez vybraného souhvězdí, například po návratu z tahu přes minimapu. | Řádek „Karta souhvězdí“ je jen u vybraného souhvězdí. | Řádek „Karta souhvězdí ›“ je vidět, ale klepnutí nic neudělá. Závažnost je 2, ne výchozí 3, protože úkol neblokuje. |
+| 4 | 2 | U1, K2 | Andromeda → Karta → „Spojit Andromeda“ bez připraveného kousku, pak Další návštěva, dohrát Andromedu a Dobrou noc. | Tlačítko se změní na „Vybráno · další kousek za …“ a hotové souhvězdí nejde vybrat. | Řádek „Andromeda · kousek 1 ze 2 · Spojit Andromeda“ zůstane i po dokončení. Klepnutí nastaví `vybrane = And` (hotové) a ukáže toast „Vybráno…“, ale „Další: Vozka“. |
+| 5 | 2 | K3 | Dohrát 1. kousek Andromedy nebo Býka a podívat se na výsledek. | „Andromeda · kousek 1 ze 2“. | „kousek 2 ze 2“ (ar „جزء 2 من 2“): výsledek ukazuje následující kousek. Ve starém buildu totéž ukazoval HUD během 1. kousku, nový build opravil jen HUD. Atlas navíc počítá hvězdy („4 z 8“), jinde se počítají kousky. |
+| 6 | 2 | O4, O1 | ja, dohrát kousek Býka a podívat se na větu ve výsledku. | Správná japonská interpunkce. | „Aldebaranは赤みを帯びて輝いています。, 南西の空.“ Věta se skládá přes `replace(/\.$/,"") + ", " + … + "."` a nepočítá s „。“ (ja, zh). Jména hvězd jsou latinkou. |
+| 7 | 2 | R4, U1 (11.3) | 390 px, mapa → klepnout na souhvězdí. | Souhvězdí je zvýrazněné a na mapě vidět. | Po rozbalení listu má mapa průměr ~110–150 px a vybrané souhvězdí není poznat. Zvýrazněná je dál „Další“ (Vozka limetkou), ne vybrané. |
+| 8 | 2 | U1 | ar 720: dohrát 1. kousek Býka, „Další kousek“, pak reload v ja na 1024 nebo 720. | Hotový kousek je nakreslený přes své hvězdy. | Plná čára má tvar mého tahu a leží ~120 px vedle hvězd. Nejspíš se kreslí stopa prstu v souřadnicích obrazovky, ne oblohy. Jistý si nejsem, proto závažnost nezvyšuji. |
+| 9 | 2 | DETAIL 11.6 | Nová hra, po Dobrou noc Další návštěva, během tahu klepnout na minimapu v HUD. | První vlastní otevření mapy (minimapa nebo menu) ukáže žádost o polohu. | Minimapa je jen v HUD tahu a tam tah ukončí bez žádosti (`zkusPolohu` se volá jen mimo tah). Žádost přijde až přes Menu → Tvá obloha. |
+| 10 | 2 | DETAIL 11.2 | Výsledek kousku Kasiopeji (má kartu). | V rozbalení výsledku je řádek „Karta souhvězdí“ a karta má `.pruh` kousků. | Řádek ve výsledku chybí a karta pruh kousků nemá, je tam jen „Zatím nespojené · 3 kousky“. |
+| 11 | 1 | O4, K3 | Hra v en → Menu → Nastavení → Jazyk → Čeština → Zpět. | Vše česky hned. | „Jazyk English“, „Applies when location is off…“, „Based on your phone's time zone…“ a nápověda „Drag one finger…“ zůstanou anglicky do dalšího otevření. Věta „Platí, když polohu vypneš nebo nepovolíš.“ je pod spínačem polohy, 11.6 ji má u ruční volby. |
+| 12 | 1 | R2 | 390, Nastavení nebo Karta. | Mezery 16 px. | Mezi sloupci `.mrizka` je 48 px (16 px margin karty + 16 px gap + 16 px margin). |
+| 13 | 1 | ROZHODNUTI (karta: fotky jen k objektům) | Karty Sco, Cru a Ori. | Fotky jen k objektům. | `ats.jpg` (obloha nad Paranalem), oba snímky Jižního kříže a `paranal_orion` ukazují celé souhvězdí. Rozhodne vedoucí. |
+| 14 | 1 | O4 | ar: mapa, karta Orion. | Náhradní anglický text izolovaný (`dir=ltr`). | „.Next piece in 13 min“ (tečka na začátku), „Visible tonight 6:10 م–5:10 ص, highest at 11:40 م in the الجنوب.“ Po překladu zmizí. Popisky na mapě ar se nahoře překrývají (ذات الكرسي). |
+| 15 | 1 | P5 | Mapa přiblížit, klávesnicí stisknout sever. | Fokus zůstane na kapsli. | Tlačítko se skryje a fokus spadne na `body`. |
+| 16 | 1 | K3, DETAIL 11.4 | Nová hra. | Podle náčrtů 1. návštěva Beran (6 hvězd, 2 kousky) a výsledek „Beran · celý“. | 1. návštěva je Kasiopeja (5 hvězd, 1 kousek) a výsledek „Kasiopeja · kousek 1 ze 1“. Se zapnutým upozorněním konec návštěvy dál ukazuje „Další kousek za 45 min“, ne „Dám ti vědět“. |
+
+**Co je dobře** (nerozbít):
+- animace a světlo za přesnost se plynule škálují;
+- rytmus A s „Další kousek“ v téže návštěvě;
+- gesta mapy (pinch s otočením, sever, klávesnice);
+- obě žádosti mají vlastní obrazovku s texty podle 11.5 a 11.6;
+- karty mají fotky s kredity a vejdou se pod 3 obrazovky;
+- všechna [A] jsou zelená ve třech jazycích a na třech šířkách.
+
+**Verdikt B5: NEPROŠLA.** [A] jsou zelená, ale nálezy #1 a #2 mají závažnost 3. #1 obchází jádro hry (souhvězdí se dá dokončit bez kreslení) a odporuje DETAIL 1. Dvojky #3–#10 potřebují opravu nebo zapsaný důvod. Po opravě #1 a #2 stačí krátký retest tahu, mapy a výběru.
