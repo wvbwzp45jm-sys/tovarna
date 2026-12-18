@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EEF1F3">
+<link rel="icon" href="znak/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokeny.css">
+<link rel="stylesheet" href="komponenty.css">
+<title>Revize Smaragdu a Domova · 18. 12. 2026</title>
+<meta name="claude:search" content="Revize rodinného design systému Smaragd a domácí appky Domov. Seřazené nálezy podle závažnosti se snímky obrazovek, moodboard barev s odkazy na podobné design systémy a srovnání, jak jiní řeší listy na tabletech, jazyky zprava doleva, tmavý režim a hustotu na mobilu. Design review, audit UI.">
+<style>
+  /* jen pro tuhle stránku */
+  .rezim { position: sticky; top: 0; z-index: 5; padding: calc(var(--m-2) + env(safe-area-inset-top)) 0 var(--m-2); background: var(--pozadi); }
+  .nalez { padding: var(--m-3) 0; }
+  .nalez + .nalez { border-top: var(--linka-sila) solid var(--linka); }
+  .nalez h3 { display: flex; gap: var(--m-2); align-items: baseline; margin: 0 0 var(--m-1); font-size: var(--vel-m); }
+  .nalez p { margin: var(--m-1) 0 0; }
+  .zav { flex: none; }
+  .snimky { display: flex; gap: var(--m-2); overflow-x: auto; padding: var(--m-2) 0; }
+  .snimky figure { margin: 0; flex: none; }
+  .snimky img { display: block; height: 260px; width: auto; border-radius: var(--zaobleni-s); border: var(--linka-sila) solid var(--linka); }
+  .snimky figcaption { font-size: var(--vel-xs); color: var(--slabe); margin-top: 4px; }
+  .vzorky { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: var(--m-2); margin: var(--m-2) 0; }
+  .vzorek { border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-s); overflow: hidden; background: var(--plocha); font-size: var(--vel-xs); }
+  .vzorek > div { height: 40px; }
+  .vzorek p { margin: 0; padding: 4px 6px; line-height: 1.3; }
+  .ref { display: grid; gap: var(--m-1); }
+  .srovnani { display: grid; grid-template-columns: 1fr; gap: var(--m-2); }
+  @media (min-width: 840px) { .srovnani { grid-template-columns: 1fr 1fr; } }
+  .srovnani .karta { margin: 0; }
+  .nas { background: var(--hlavni-mekka); border-radius: var(--zaobleni-m); padding: var(--m-3); }
+  .md a { word-break: break-word; }
+</style>
+</head>
+<body>
+<main class="obrazovka">
+  <div class="rezim"><div class="prepinac" id="rezim">
+    <button data-r="auto" aria-pressed="true">Auto</button><button data-r="svetly">Světlý</button><button data-r="tmavy">Tmavý</button>
+  </div></div>
+
+  <header class="hlavicka"><div>
+    <h1>Revize Smaragdu a Domova</h1>
+    <p class="slabe">18. 12. 2026 · Smaragd 1.7 · ostrý Domov · podle checklistu impeccable.style</p>
+  </div></header>
+
+  <section class="karta zvyraznena">
+    <h2>Ve zkratce</h2>
+    <div class="md">
+      <p>Projela jsem všech 7 obrazovek Domova na 390, 720 a 1280 px, světle i tmavě, a Přehled s Úkoly zprava doleva (arabština). K tomu kontrola továrny a vlastní kontrola podle 69 anti-patternů Impeccable.</p>
+      <ul>
+        <li><b>Řemeslo je v pořádku:</b> kontrast AA, dotyk 44 px, žádné malé písmo, nic nepřetéká, žádné emoji, žádný boční pruh, gradientový text, záře ani pulzující tečky.</li>
+        <li><b>Slabiny jsou v obsahu a rozložení:</b> dlouhé texty úkolů, hodně rámečků kolem jedné položky, prázdný Přehled na počítači, list zespodu na počítači a čísla, která se zprava doleva otočí.</li>
+        <li><b>Návrh Smaragdu 1.8:</b> 4 změny (izolace směru textu, škála zaoblení, list na široké obrazovce, Přehled na široké). Úprav Domova je 9.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="oddil">Nálezy podle závažnosti</p>
+  <section class="karta">
+    <h2>Nálezy <span class="stitek">14</span></h2>
+    <p class="slabe">Závažnost: 3 vadí při běžném používání · 2 zhoršuje dojem nebo čitelnost · 1 drobnost. Pravidlo v závorce: Impeccable (I) nebo Smaragd (S).</p>
+
+    <div class="nalez"><h3><span class="stitek chyba zav">3</span>Čísla a uživatelský text bez izolace směru</h3>
+      <p>Přehled (dlaždice Soutěže) a Úkoly (kalendář), zprava doleva. „550 Kč“ se ukáže jako „Kč 550“ a tečka u „Zítra · so 19. 12.“ přeskočí na začátek. Český obsah uvnitř arabského rozhraní potřebuje vlastní směr.</p>
+      <p class="slabe">S 1.6 D15 (lang a dir) · W3C inline bidi · I: Text occlusion / harden</p></div>
+
+    <div class="nalez"><h3><span class="stitek chyba zav">3</span>Soutěže rozsvítí v liště „Projekty“</h3>
+      <p>Soutěže, otevřené z dlaždice na Přehledu, zvýrazní v liště záložku Projekty. Člověk pak neví, kde je, a „Zpět“ vede jinam, než čeká.</p>
+      <p class="slabe">S navigace podle šířky (1.2) · I: layout „kam se dívat“</p></div>
+
+    <div class="nalez"><h3><span class="stitek chyba zav">3</span>Úkoly „Pro Vojtu“ jako celé odstavce</h3>
+      <p>Úkoly na 390 i 1280 px: položky mají 5–7 řádků a jedna obrazovka pojme 3 úkoly. Smaragd má <code>.na-dva-radky</code> (1.3), Domov ho tady nepoužívá.</p>
+      <p class="slabe">S 1.3 zkrácení textu · I: distill, Line length</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>Přehled na počítači je z ⅔ prázdný</h3>
+      <p>Na 1280 px zabírá obsah horní třetinu a 6 stejných malých dlaždic. Široká obrazovka nic navíc neukáže.</p>
+      <p class="slabe">I: Identical card grids, layout · S šablona Přehled (1.3)</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>List zespodu na počítači</h3>
+      <p>Na 1280 px vyjede list 560 px zespodu doprostřed obrazovky. Na počítači to působí jako telefon. Android i Material pro velké šířky doporučují boční list nebo dialog.</p>
+      <p class="slabe">S 1.7 D23 · Android Adapt layout</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>Nákupy: rámeček kolem každé jedné položky</h3>
+      <p>„Po termínu (1)“ a „S termínem (1)“ jsou každá ve vlastní kartě s nadpisem verzálkami. 56 položek „Bez termínu“ je jeden dlouhý seznam bez skupin podle obchodu.</p>
+      <p class="slabe">I: distill, Kicker above heading · AnyList (skupiny podle uličky)</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>Soutěže: dvě karty po jedné položce</h3>
+      <p>„Aničko“ a „Vojto“ jsou dvě karty, každá s jedním řádkem. Stačí jedna karta „Na vás“ a u řádku štítek osoby. Tak to dělají Cozi a sdílené Připomínky.</p>
+      <p class="slabe">S <code>.osoba</code> · I: Repeated container text</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>Formáty: datum ISO a přeplněný souhrn</h3>
+      <p>Soutěže, Výhry: „uplatnit do 2027-04-30“. Souhrnný řádek nahoře má 6 údajů oddělených tečkami na 3 řádky.</p>
+      <p class="slabe">S formáty (README) · I: clarify</p></div>
+
+    <div class="nalez"><h3><span class="stitek pozor zav">2</span>Zaoblení mimo škálu</h3>
+      <p>V <code>komponenty.css</code> je kromě 8/12/16/24 i 4, 5, 6, 7, 9, 11, 15 a 18 px (zaškrtávátko 7, odznak 9, „oba“ 11, pruh 4, bublina 18). Polovina jsou „pilulky“ zapsané ručně.</p>
+      <p class="slabe">I: Radius outside DESIGN.md</p></div>
+
+    <div class="nalez"><h3><span class="stitek zav">1</span>Verzálkové štítky oddílů</h3>
+      <p><code>.oddil</code> (12 px, verzálky, proklad 0,1 em) stojí nad každou skupinou. U „MINIE“ v Projektech je h2 menší než text pod ním. Jako štítek oddílu to obstojí a pro písma bez latinky má Smaragd od verze 1.6 výjimku. Nechávám to.</p>
+      <p class="slabe">I: Kicker above heading, All-caps, Flat type hierarchy</p></div>
+
+    <div class="nalez"><h3><span class="stitek zav">1</span>Papír ve větvi Dokumenty je béžový</h3>
+      <p><code>--papir #EEE9E0</code> je přesně „cream / beige“ z katalogu Impeccable. Je to záměr (dokumenty a tisk) a ve Smaragdu je to jediné místo. Pro rozhraní appek ho nepoužívat.</p>
+      <p class="slabe">I: Cream / beige palette</p></div>
+
+    <div class="nalez"><h3><span class="stitek zav">1</span>Rozmazaná lišta</h3>
+      <p><code>.lista</code> má <code>backdrop-filter: blur(16px)</code>. Je to jediný skleněný prvek, ne „sklo všude“. Beru jako v pořádku.</p>
+      <p class="slabe">I: Glassmorphism everywhere (nesplněno)</p></div>
+
+    <div class="nalez"><h3><span class="stitek zav">1</span>Přehled: ikona nad popiskem v dlaždici</h3>
+      <p>Dlaždice mají ikonu nad názvem. Impeccable hlídá dlaždice s ikonou na podkladu nad nadpisem. U nás je ikona bez podkladu a krátká navigační dlaždice to snese.</p>
+      <p class="slabe">I: Icon tile stacked above heading</p></div>
+
+    <div class="nalez"><h3><span class="stitek zav">1</span>Kontrola továrny měří uprostřed přechodu</h3>
+      <p>Po přepnutí do tmavého režimu hlásila tlačítko „Všechny úkoly“ s kontrastem 1,18 : 1. Měřila během 0,12s animace. Po jejím doběhnutí je kontrast v pořádku. Kontrola by měla před měřením vypnout přechody.</p>
+      <p class="slabe">továrna, kontroly/prohlizec.js</p></div>
+
+    <h3>Snímky</h3>
+    <div class="snimky">
+      <figure><img src="IMG:prehled-1280" alt="Přehled na 1280 px"><figcaption>Přehled 1280</figcaption></figure>
+      <figure><img src="IMG:ukoly-1280" alt="Úkoly na 1280 px"><figcaption>Úkoly 1280</figcaption></figure>
+      <figure><img src="IMG:list-1280" alt="List zespodu na 1280 px"><figcaption>List 1280</figcaption></figure>
+      <figure><img src="IMG:list-720" alt="List zespodu na 720 px"><figcaption>List 720 (1.7 v pořádku)</figcaption></figure>
+      <figure><img src="IMG:prehled-390-tmavy" alt="Přehled tmavě 390"><figcaption>Přehled 390 tmavě</figcaption></figure>
+      <figure><img src="IMG:nakupy-390-tmavy" alt="Nákupy tmavě 390"><figcaption>Nákupy 390</figcaption></figure>
+      <figure><img src="IMG:souteze-390-tmavy" alt="Soutěže tmavě 390"><figcaption>Soutěže 390</figcaption></figure>
+      <figure><img src="IMG:prehled-390-rtl" alt="Přehled zprava doleva"><figcaption>Přehled RTL („Kč 550“)</figcaption></figure>
+      <figure><img src="IMG:ukoly-390-rtl" alt="Úkoly zprava doleva"><figcaption>Úkoly RTL (tečky)</figcaption></figure>
+    </div>
+    <p class="slabe">V pořádku: 7 obrazovek × 390/720/1280 × světlý/tmavý. Kontrast, dotyk, písmo, přetečení i názvy prvků jsou zelené. RTL na Přehledu a v Úkolech nic nepřetéká a šipky se zrcadlí.</p>
+  </section>
+
+  <p class="oddil">Moodboard</p>
+  <section class="karta">
+    <h2>Naše barvy</h2>
+    <div class="vzorky">
+      <div class="vzorek"><div style="background:#186B43"></div><p>hlavní<br><code>#186B43</code></p></div>
+      <div class="vzorek"><div style="background:#5BD38E"></div><p>hlavní tmavě<br><code>#5BD38E</code></p></div>
+      <div class="vzorek"><div style="background:#7D8E9C"></div><p>srst<br><code>#7D8E9C</code></p></div>
+      <div class="vzorek"><div style="background:#2FB565"></div><p>oči<br><code>#2FB565</code></p></div>
+      <div class="vzorek"><div style="background:#C08A9A"></div><p>tlapky<br><code>#C08A9A</code></p></div>
+      <div class="vzorek"><div style="background:#EEF1F3"></div><p>pozadí<br><code>#EEF1F3</code></p></div>
+      <div class="vzorek"><div style="background:#142027"></div><p>text<br><code>#142027</code></p></div>
+      <div class="vzorek"><div style="background:#0E1418"></div><p>tmavé pozadí<br><code>#0E1418</code></p></div>
+    </div>
+    <h3>GOV.UK: nejbližší ověřená paleta</h3>
+    <div class="vzorky">
+      <div class="vzorek"><div style="background:#0f7a52"></div><p>zelená<br><code>#0f7a52</code></p></div>
+      <div class="vzorek"><div style="background:#0b5c3e"></div><p>zelená tmavší<br><code>#0b5c3e</code></p></div>
+      <div class="vzorek"><div style="background:#0b0c0c"></div><p>text<br><code>#0b0c0c</code></p></div>
+      <div class="vzorek"><div style="background:#484949"></div><p>sekundární<br><code>#484949</code></p></div>
+      <div class="vzorek"><div style="background:#f3f3f3"></div><p>podklad<br><code>#f3f3f3</code></p></div>
+    </div>
+    <p class="slabe">Barvy GOV.UK jsou z jejich stránky barev. U ostatních systémů barvy neuvádím, protože jsem je neověřila.</p>
+  </section>
+
+  <section class="karta">
+    <h2>Systémy a appky s podobným laděním</h2>
+    <div class="md"><ul>
+      <li><a href="https://design-system.service.gov.uk/styles/colour/">GOV.UK Design System</a>: jedna zelená a z ní odvozené odstíny, chladné šedé, stav nikdy jen barvou. Jsme nejblíž.</li>
+      <li><a href="https://www.radix-ui.com/colors">Radix Colors</a>: škály slate (šedomodrá), sage, jade a grass po 12 krocích s pevným významem: 9 je plná plocha, 11–12 text (<a href="https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale">vysvětlení škály</a>). Inspirace pro pojmenování tónů.</li>
+      <li><a href="https://m3.material.io/styles/color/system/how-the-system-works">Material 3</a>: tónové plochy (surface-container) místo stínů. Naše plocha a plocha-2 jsou totéž, jen ve dvou krocích.</li>
+      <li><a href="https://atlassian.design/foundations/color">Atlassian</a>: tokeny podle role a stavu, <a href="https://atlassian.design/foundations/spacing">mezery</a> na 8px mřížce s připravenou hustotou.</li>
+      <li><a href="https://primer.style/foundations/color">GitHub Primer</a>: funkční vrstva tokenů nad základními barvami a tlumené tmavé téma.</li>
+      <li><a href="https://developer.apple.com/design/human-interface-guidelines/dark-mode">Apple HIG, tmavý režim</a>: sémantické barvy, základní a zvýšené pozadí.</li>
+      <li><a href="https://cozi.com/feature/family-calendar/">Cozi</a>: rodinný kalendář, každý člen má svou barvu.</li>
+      <li><a href="https://www.anylist.com/">AnyList</a>: sdílený nákupní seznam se skupinami podle obchodu.</li>
+      <li><a href="https://www.home-assistant.io/blog/2023/05/03/release-20235/">Home Assistant</a>: dlaždice a pokročilé věci schované v nastavení.</li>
+    </ul></div>
+    <p class="slabe">Tody, Sweepy a OurHome se nenačetly. Material 3 a Apple vracejí jen titulek stránky, takže jejich popis je z paměti.</p>
+  </section>
+
+  <p class="oddil">Kdo už vyřešil, co řešíme</p>
+  <div class="srovnani">
+    <section class="karta"><h2>List zespodu na skládačce a tabletu</h2>
+      <div class="nas"><b>My (1.7):</b> do 703 px list uprostřed, 704–839 px v levém sloupci. Od 840 px zase uprostřed a zespodu (viz snímek z 1280).</div>
+      <div class="md"><ul>
+        <li><a href="https://developer.android.com/design/ui/mobile/guides/layout-and-content/adapt-layout">Android, Adapt layout</a>: komponentu neroztahovat, ale změnit její podobu. Spodní list se na velké šířce mění v boční.</li>
+        <li><a href="https://developer.android.com/develop/adaptive-apps/guides/canonical-layouts">Kanonická rozložení</a>: podpůrný panel je na úzkém displeji list zespodu, na středním půlka a na širokém boční panel.</li>
+        <li><a href="https://m3.material.io/components/side-sheets/overview">M3 side sheets</a>: boční list od střední šířky.</li>
+      </ul></div>
+      <p><b>Návrh:</b> do 839 px nechat, jak je. Od 840 px boční list vpravo (v RTL vlevo) široký 400 px na plnou výšku (D27).</p>
+    </section>
+
+    <section class="karta"><h2>20 jazyků a zprava doleva</h2>
+      <div class="nas"><b>My (1.6):</b> logické vlastnosti, <code>lang</code> a <code>dir</code> povinné, systémová písma pro 8 jazyků, výška řádku pro thajštinu. Chybí izolace smíšeného textu.</div>
+      <div class="md"><ul>
+        <li><a href="https://www.w3.org/International/articles/inline-bidi-markup/">W3C inline bidi</a>: <code>dir="auto"</code> nebo <code>&lt;bdi&gt;</code> pro uživatelský obsah. Přesně náš nález 1.</li>
+        <li><a href="https://rtlstyling.com/posts/rtl-styling/">RTL Styling</a>: zrcadlit šipky, souměrné ikony nechat, jedna číselná soustava.</li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat">Intl.NumberFormat</a>: číslice podle jazyka. Geist Mono nemá arabské číslice, potřebuje náhradní písmo.</li>
+      </ul></div>
+      <p><b>Návrh:</b> izolace na úrovni komponent (D24).</p>
+    </section>
+
+    <section class="karta"><h2>Tmavý režim</h2>
+      <div class="nas"><b>My:</b> tři tóny ploch (#0E1418 → #172027 → #1D2830), stíny vypnuté, světlejší hlavní zelená. Kontrasty AA máme ověřené.</div>
+      <div class="md"><ul>
+        <li><a href="https://m2.material.io/design/color/dark-theme.html">Material, tmavé téma</a>: výška se ukazuje světlejší plochou, sytost se tlumí.</li>
+        <li><a href="https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale">Radix</a>: každý krok škály má své místo i ve tmě.</li>
+        <li><a href="https://developer.apple.com/design/human-interface-guidelines/dark-mode">Apple</a>: základní a zvýšené pozadí.</li>
+      </ul></div>
+      <p><b>Návrh:</b> beze změny. Jsme v souladu.</p>
+    </section>
+
+    <section class="karta"><h2>Přehled pro dva</h2>
+      <div class="nas"><b>My:</b> štítek <code>.osoba</code> s iniciálou (V, A, oba). Soutěže ale mají místo štítků oddělené karty pro každého.</div>
+      <div class="md"><ul>
+        <li><a href="https://cozi.com/feature/family-calendar/">Cozi</a>: barva na člena rodiny v jednom společném pohledu.</li>
+        <li><a href="https://support.apple.com/guide/iphone/share-reminders-iph5a3ee9f4e/ios">Sdílené Připomínky</a>: jeden seznam pro oba, u položky je vidět, kdo ji má.</li>
+      </ul></div>
+      <p><b>Návrh:</b> jedna karta a štítek osoby u řádku, bez barvy na osobu (barva už znamená stav).</p>
+    </section>
+
+    <section class="karta"><h2>Soutěže, nákupy, úkoly</h2>
+      <div class="nas"><b>My:</b> skupiny podle termínu, „Bez termínu“ sbalené, toast s Vrátit.</div>
+      <div class="md"><ul>
+        <li><a href="https://www.anylist.com/">AnyList</a>: nákup podle oddělení obchodu.</li>
+        <li><a href="https://www.nngroup.com/articles/progressive-disclosure/">NN/g, postupné odkrývání</a>: nejvýš dvě úrovně, hotové sbalit.</li>
+      </ul></div>
+      <p><b>Návrh:</b> skupiny bez vlastních karet, když mají jednu položku. Nákup podle oddělení až s daty od Rohlíku.</p>
+    </section>
+
+    <section class="karta"><h2>Hustota na mobilu</h2>
+      <div class="nas"><b>My:</b> dotyk 44, řádek 44+, žádná volba hustoty.</div>
+      <div class="md"><ul>
+        <li><a href="https://atlassian.design/foundations/spacing">Atlassian</a>: malé mezery uvnitř prvků, velké mezi bloky. Hustota je připravená, ale volitelná.</li>
+        <li><a href="https://www.nngroup.com/articles/progressive-disclosure/">NN/g</a>: zkrátit a odkrýt na požádání.</li>
+      </ul></div>
+      <p><b>Návrh:</b> volbu hustoty nezavádět. Zkracovat texty (<code>.na-dva-radky</code>) a neobalovat zbytečně do karet. Většina hustoty se schovává tam.</p>
+    </section>
+  </div>
+
+  <p class="oddil">Co dál</p>
+  <section class="karta">
+    <h2>Smaragd 1.8 (návrh, čeká na OK)</h2>
+    <div class="md"><ul>
+      <li><b>D24 Izolace směru:</b> čísla s jednotkou, časy, data a štítky dostanou <code>unicode-bidi: isolate</code>. Uživatelský text v appkách <code>dir="auto"</code>.</li>
+      <li><b>D25 Škála zaoblení:</b> nové tokeny <code>--zaobleni-xs</code> (4 px) a <code>--zaobleni-plne</code> (pilulka). Zaškrtávátko 8 px. Ručně zapsané hodnoty zmizí.</li>
+      <li><b>D26 Přehled na široké:</b> od 1200 px dlaždice ve větší mřížce s číslem a třetí sloupec pro Soutěže a Rutiny.</li>
+      <li><b>D27 Boční list:</b> od 840 px boční list vpravo, 400 px, plná výška.</li>
+    </ul></div>
+    <p class="slabe">Podrobně: <code>~/kod/tovarna/navrhy-ds/smaragd-1.8.md</code>. Úpravy Domova jsou v <code>domov-upravy-1.8.md</code> a udělá je relace Domov.</p>
+  </section>
+</main>
+<script>
+  const r = document.getElementById("rezim");
+  r.addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    r.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    if (b.dataset.r === "auto") document.documentElement.removeAttribute("data-rezim");
+    else document.documentElement.dataset.rezim = b.dataset.r;
+  });
+</script>
+</body>
+</html>

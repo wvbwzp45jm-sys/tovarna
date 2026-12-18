@@ -1,0 +1,32 @@
+/* Smaragd · zkouška „Vzdušný“ (návrh 18. 12. 2026, Vojta: „Domov je moc nahňácaný… velké karty, větší spacingy“).
+   Vrstva NAD tokeny.css a komponenty.css (načíst jako poslední). Komponenty se nemění, jen tokeny a rozestupy.
+   Stav: náhled k porovnání, Smaragd beze změny. */
+
+:root {
+  --okraj: var(--m-4);              /* 12 → 16 na telefonu */
+  --mezera-mrizky: var(--m-4);      /* 12 → 16 */
+  --vel-karta: 19px;                /* nadpis karty 17 → 19 */
+  --zaobleni-l: 20px;               /* karty 16 → 20, ať velká karta nepůsobí hranatě */
+}
+@media (min-width: 600px) { :root { --okraj: var(--m-6); --mezera-mrizky: var(--m-5); } }
+@media (min-width: 840px) { :root { --okraj: var(--m-7); --mezera-mrizky: var(--m-6); } }
+
+/* Hlavička obrazovky: víc vzduchu nad i pod nadpisem */
+.hlavicka { padding: var(--m-6) var(--m-1) var(--m-4); }
+
+/* Karta: větší vnitřek a odstup mezi kartami */
+.karta { padding: var(--m-5); margin: var(--m-4) 0; }
+.karta > h2 { margin-bottom: var(--m-3); }
+.mrizka { row-gap: var(--mezera-mrizky); }
+
+/* Řádky a úkoly: 52 px místo 44, víc místa mezi položkami */
+.radek { padding: var(--m-3) 0; min-height: 52px; }
+.ukol { min-height: 52px; padding: var(--m-2) 0; }
+
+/* Štítky oddílů: dál od předchozího bloku */
+.oddil { margin: var(--m-6) var(--m-1) var(--m-3); }
+
+/* Dlaždice: vyšší karty, na telefonu dál 3 v řadě (přehled se vejde do prvního okna) */
+.dlazdice, .dlazdice.male { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: var(--m-3); }
+.dlazdice a, .dlazdice.male a { padding: var(--m-4) var(--m-3); min-height: 100px; gap: var(--m-2); font-size: var(--vel-ms); }
+.dlazdice a .ikona, .dlazdice.male a .ikona { width: 28px; height: 28px; }
