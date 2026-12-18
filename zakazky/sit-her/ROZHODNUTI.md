@@ -48,3 +48,9 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - Kde se tělo PREDAVKA rozchází s pozdější odpovědí Vojty (hub v záloze, mobil až po 2 hotových hrách), platí odpověď Vojty; seznam v PRIJEM-POZNAMKY.md (b).
 - Zakázka L se staví jako dvě M: sdk + portály a mobilní síť; od 18. 12. (15) je M2 Android + iOS, web není v žádné z nich (PRIJEM-POZNAMKY.md, c).
 - 18. 12.: odhad M2 přepočten na ~6–8 týdnů (R9.6, R8.5), kritéria přijetí M2 doplněna o iOS, mobilní kill kritéria přepsána podle 15.
+
+## B0 schválena (18. 12. 7:13)
+- **Rozhodnuto:** zadání se změnami 14–19 a pojistkou účtu (H11) schváleno.
+- **Zdroj:** Vojta, DM 18. 12. 7:13, doslova „A o“ jako odpověď na „Zadání se změnami a s touhle pojistkou schvaluješ? ano / ne“. Čteno jako „Ano“ (otázka byla jen ano/ne, nic jiného nebylo otevřené).
+- **Kdo ověřil:** vedoucí v DM, upozornila Minie.
+- **Dál:** fáze 1 Obsah, první krok Bridge vs. vlastní adaptéry a rozhraní sdk.
