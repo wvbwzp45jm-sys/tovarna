@@ -90,3 +90,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Proč:** cíle jsou Vojtovy (předávka), simulace ukázala, že je současné parametry nesplní; mechaniky B2 neotevírá.
 - **Dopad:** licence: HYG se nepoužívá, otázka na zveřejnění dat odpadá. Lidová jména ve v1 podle pokrytí Wikidata (CS 11/17; Kuřátka a Tři králové chybí, nedoplňujeme bez zdroje).
 - **Kdo:** vedoucí Továrny; Vojtovi se ukáže v předání kroku 2.
+
+## Rostoucí obtížnost přes nové prvky (18. 12., uživatel v relaci Továrna)
+- **Rozhodnuto:** tempo atlasu (9–15 měsíců) se nemá řešit jen čísly. Mechaniky se smí postupně ztěžovat a přidávat prvky: hledání na větší ploše oblohy, pozorování dalekohledem (přiblížení slabších hvězd) apod. Začít lehce, obtížnost přidávat postupně (po tierech / dnech).
+- **Zdroj:** zpráva uživatele v relaci Továrna 18. 12.: „Můžeme klidně ztížit postupně mechaniky, přidat nějaké prvky apod. Nutnost hledat na větší ploše, koukat dalekohledem apod. Začneme lehce a postupně přidáváme obtížnost“.
+- **Dopad:** ruší omezení „B2 neotevírá mechaniky“ pro křivku obtížnosti; designér ji zahrne do variant směru, krok 2 ji ověří simulací (tier 2 do 3. dne a lehký začátek musí zůstat).
