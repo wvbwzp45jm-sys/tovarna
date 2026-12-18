@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 1.6 · 20 jazyků · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: přepínače, mřížka náhledů, tabulka */
+.ovladani { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: var(--m-2); margin: var(--m-3) 0; }
+.jazyky { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--m-3); }
+.jazyky figure { margin: 0; }
+.jazyky figcaption { margin-bottom: var(--m-1); display: flex; gap: var(--m-2); align-items: baseline; }
+.ram { overflow: hidden; border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-m); background: var(--pozadi); }
+.ram iframe { display: block; border: 0; transform-origin: 0 0; }
+.han { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: var(--m-2); }
+.han div { background: var(--plocha-2); border-radius: var(--zaobleni-m); padding: var(--m-2); text-align: center; }
+.han b { display: block; font-size: 40px; font-weight: 400; line-height: 1.3; }
+.tab { width: 100%; border-collapse: collapse; font-size: var(--vel-s); }
+.tab th, .tab td { text-align: start; padding: 4px 6px; border-bottom: 1px solid var(--linka); vertical-align: top; }
+.tab th { color: var(--slabe); font-weight: var(--vaha-silna); font-size: var(--vel-xs); }
+.tab .zle { color: var(--chyba); font-weight: var(--vaha-silna); }
+.skryte { position: absolute; left: -99999px; top: 0; }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 1.6</h1><p class="slabe">20 jazyků: písma, řádkování, RTL, čísla · D14–D21 · návrh k OK · 18. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Každý rámeček je obrazovka slupky (Nastavení) v jednom jazyce s <code>&lt;html lang dir&gt;</code> jako v sit-sdk. Přepni šířku, režim a návrh (před = dnešní 1.5.1, po = 1.6). Tabulka dole měří stránka sama.</div></div>
+<div class="ovladani">
+  <div class="prepinac" role="group" aria-label="Šířka"><button type="button" data-sirka="390" aria-pressed="true">390 px</button><button type="button" data-sirka="1024" aria-pressed="false">1024 px</button></div>
+  <div class="prepinac" role="group" aria-label="Režim"><button type="button" data-rezim="svetly" aria-pressed="true">Světlý</button><button type="button" data-rezim="tmavy" aria-pressed="false">Tmavý</button><button type="button" data-rezim="studio" aria-pressed="false">Studio</button></div>
+  <div class="prepinac" role="group" aria-label="Návrh"><button type="button" data-navrh="0" aria-pressed="false">Před</button><button type="button" data-navrh="1" aria-pressed="true">Po (1.6)</button></div>
+</div>
+<div id="jazyky" class="jazyky"></div>
+
+<h2 class="oddil">Han: stejné znaky, jiný jazyk (D15)</h2>
+<section class="karta"><p class="slabe">Stejné kódy Unicode, systémové písmo vybírá podle <code>lang</code>. Bez něj by japonština a korejština dostaly čínské tvary.</p>
+<div class="han" id="han"></div></section>
+
+<h2 class="oddil">Naměřeno</h2>
+<section class="karta" id="tabulka"><p class="slabe">Měřím…</p></section>
+<section class="karta" id="shoda"><p class="slabe">Porovnávám češtinu a angličtinu před a po…</p></section>
+<div class="skryte" id="skryte" aria-hidden="true"></div>
+</main>
+<script>
+// ===== Návrh Smaragd 1.6 v testovací podobě (staré fyzické hodnoty se tu nulují, v souborech se nahradí) =====
+const NAVRH = `
+/* D14: jazyky, které Bricolage celé nepokryje, mají celé rozhraní v systémovém písmu (nic se nestahuje) */
+:is(:lang(zh), :lang(ja), :lang(ko), :lang(ru), :lang(ar), :lang(hi), :lang(th), :lang(vi)) { --pismo: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+/* D17: výška řádku nadpisů jako token; vysoká písma víc, velikost beze změny */
+:root { --radkovani-nadpis: 1.1; }
+:is(:lang(zh), :lang(ja), :lang(ko), :lang(ar), :lang(hi), :lang(th), :lang(vi)) { --radkovani-nadpis: 1.35; }
+:lang(th) { --radkovani: 1.7; }
+:lang(ko) { word-break: keep-all; }
+h1, h2, h3 { line-height: var(--radkovani-nadpis); }
+/* D16: proložení 0 pro písma bez latinky */
+:is(h1, h2, h3, .oddil, .karta > h2, .md th):is(:lang(zh), :lang(ja), :lang(ko), :lang(ar), :lang(hi), :lang(th)) { letter-spacing: 0; }
+/* D18: logické vlastnosti */
+.radek > .vpravo { margin-left: 0; margin-inline-start: auto; }
+.karta > h2 > .tlacitko { margin: calc(-1 * var(--m-3)) 0; margin-inline-start: auto; }
+.odznak { left: auto; inset-inline-start: calc(50% + 6px); }
+.pole select { padding-right: var(--m-3); padding-inline-end: 36px; }
+[dir="rtl"] .pole select { background-position: 13px 55%, 18px 55%; }
+.spinac input::after { left: auto; inset-inline-start: 3px; }
+[dir="rtl"] .spinac input:checked::after { transform: translateX(-20px); }
+.toast > button { margin: -10px 0; margin-inline: var(--m-1) calc(-1 * var(--m-2)); }
+.bublina { border-radius: 18px; border-end-start-radius: 6px; }
+.md ul, .md ol { padding-left: 0; padding-inline-start: 20px; }
+.md blockquote { padding-left: 0; border-left: 0; padding-inline-start: var(--m-3); border-inline-start: 3px solid var(--srst-svetla); }
+.md th { text-align: start; }
+.md th, .md td { padding: 6px 0; padding-inline-end: var(--m-2); }
+@media (min-width: 840px) { .aplikace > .lista { border-right: 0; border-inline-end: var(--linka-sila) solid var(--linka); } }
+[dir="rtl"] details[open] > summary::before { transform: rotate(-90deg); }
+[dir="rtl"] use:is([href$="#zpet"], [href$="#dal"]) { transform: scaleX(-1); transform-origin: center; }
+/* D19: čísla a kódy se v RTL nepřehazují */
+.mono, .cislice b { direction: ltr; unicode-bidi: isolate; }
+`;
+
+// [kód, dir, vlastní jméno, nadpis, věta, hrát, zvuk, jazyk, odměna, rekord, ve hře, uloženo]
+const J = [
+ ["en","ltr","English","Settings","Find every constellation before sunrise.","Play","Sound","Language","Watch an ad for a reward","Best","In game","Saved"],
+ ["zh-Hans","ltr","简体中文","设置","在日出之前找到所有星座。","开始游戏","声音","语言","看广告领奖励","最高分","游戏内","已保存"],
+ ["zh-Hant","ltr","繁體中文","設定","在日出之前找到所有星座。","開始遊戲","聲音","語言","看廣告領獎勵","最高分","遊戲內","已儲存"],
+ ["es","ltr","Español","Ajustes","Encuentra todas las constelaciones antes del amanecer.","Jugar","Sonido","Idioma","Ver un anuncio para ganar un premio","Récord","En el juego","Guardado"],
+ ["pt-BR","ltr","Português (Brasil)","Configurações","Encontre todas as constelações antes do amanhecer.","Jogar","Som","Idioma","Ver um anúncio para ganhar prêmio","Recorde","No jogo","Salvo"],
+ ["fr","ltr","Français","Paramètres","Trouve toutes les constellations avant l’aube.","Jouer","Son","Langue","Regarder une pub pour une récompense","Record","En jeu","Enregistré"],
+ ["de","ltr","Deutsch","Einstellungen","Finde alle Sternbilder vor Sonnenaufgang.","Spielen","Ton","Sprache","Werbung ansehen für Belohnung","Rekord","Im Spiel","Gespeichert"],
+ ["ja","ltr","日本語","設定","夜明けまでにすべての星座を見つけよう。","プレイ","サウンド","言語","広告を見て報酬をもらう","ベスト","ゲーム内","保存しました"],
+ ["ko","ltr","한국어","설정","해가 뜨기 전에 모든 별자리를 찾아보세요.","플레이","소리","언어","광고 보고 보상 받기","최고 기록","게임 내","저장됨"],
+ ["ru","ltr","Русский","Настройки","Найди все созвездия до рассвета.","Играть","Звук","Язык","Смотреть рекламу за награду","Рекорд","В игре","Сохранено"],
+ ["it","ltr","Italiano","Impostazioni","Trova tutte le costellazioni prima dell’alba.","Gioca","Suono","Lingua","Guarda un annuncio per un premio","Record","In gioco","Salvato"],
+ ["tr","ltr","Türkçe","Ayarlar","Gün doğmadan önce tüm takımyıldızları bul.","Oyna","Ses","Dil","Ödül için reklam izle","En iyi skor","Oyun içi","Kaydedildi"],
+ ["ar","rtl","العربية","الإعدادات","اعثر على كل الكوكبات قبل شروق الشمس.","العب","الصوت","اللغة","شاهد إعلانًا لتحصل على مكافأة","أفضل نتيجة","داخل اللعبة","تم الحفظ"],
+ ["hi","ltr","हिन्दी","सेटिंग्स","सूरज उगने से पहले सभी तारामंडल खोजो।","खेलें","आवाज़","भाषा","इनाम के लिए विज्ञापन देखें","सर्वश्रेष्ठ","खेल में","सहेजा गया"],
+ ["id","ltr","Bahasa Indonesia","Pengaturan","Temukan semua rasi bintang sebelum fajar.","Main","Suara","Bahasa","Tonton iklan untuk hadiah","Rekor","Dalam game","Tersimpan"],
+ ["th","ltr","ไทย","การตั้งค่า","ค้นหากลุ่มดาวทั้งหมดก่อนพระอาทิตย์ขึ้น ผู้ใหญ่ญี่ปุ่น","เล่น","เสียง","ภาษา","ดูโฆษณาเพื่อรับรางวัล","คะแนนสูงสุด","ในเกม","บันทึกแล้ว"],
+ ["vi","ltr","Tiếng Việt","Cài đặt","Hãy tìm tất cả các chòm sao trước khi bình minh.","Chơi","Âm thanh","Ngôn ngữ","Xem quảng cáo để nhận thưởng","Kỷ lục","Trong trò chơi","Đã lưu"],
+ ["pl","ltr","Polski","Ustawienia","Znajdź wszystkie gwiazdozbiory przed świtem.","Graj","Dźwięk","Język","Obejrzyj reklamę za nagrodę","Rekord","W grze","Zapisano"],
+ ["nl","ltr","Nederlands","Instellingen","Vind alle sterrenbeelden voor zonsopgang.","Spelen","Geluid","Taal","Bekijk een advertentie voor een beloning","Record","In het spel","Opgeslagen"],
+ ["cs","ltr","Čeština","Nastavení","Najdi všechna souhvězdí, než vyjde slunce.","Hrát","Zvuk","Jazyk","Odměna za reklamu","Rekord","Ve hře","Uloženo"],
+];
+
+let sirka = 390, rezim = "svetly", navrh = true;
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const ik = n => `<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#${n}"/></svg>`;
+
+function telo(j, po) {
+  const [kod, dir, jmeno, nadpis, veta, hrat, zvuk, jazyk, odmena, rekord, vehre, ulozeno] = j;
+  const nf = new Intl.NumberFormat(kod, po ? { numberingSystem: "latn" } : {});
+  const tf = new Intl.DateTimeFormat(kod, Object.assign({ hour: "numeric", minute: "2-digit" }, po ? { numberingSystem: "latn" } : {}));
+  return `<main class="obrazovka" data-sablona="formular" style="padding-bottom:16px">
+<header class="hlavicka-pod"><button class="tlacitko ikonove" type="button" aria-label="zpět">${ik("zpet")}</button><h1>${nadpis}</h1></header>
+<p class="slabe" id="veta">${veta}</p>
+<div class="cislice"><div><b id="skore">${nf.format(12840)}</b><span>${rekord}</span></div><div><b><span class="mono">AB12-CD34</span></b><span>ID</span></div></div>
+<h2 class="oddil">${vehre}</h2>
+<section class="karta">
+ <h2>${jazyk}<button class="tlacitko" type="button">${jmeno}</button></h2>
+ <label class="spinac"><span>${zvuk}</span><input type="checkbox" role="switch" checked></label>
+ <a class="radek" href="#"><span class="na-radek" id="radek">${veta}</span><span class="vpravo" id="cas">${tf.format(new Date(2026, 11, 18, 7, 30))}</span>${ik("dal")}</a>
+ <label class="pole"><span>${jazyk}</span><select><option>${jmeno}</option></select></label>
+ <details open><summary>${vehre}</summary><p>${veta}</p></details>
+</section>
+<div class="tlacitka"><button class="tlacitko hlavni" type="button">${hrat}</button><button class="tlacitko" type="button">${ik("hra")}${odmena}</button></div>
+<div class="toast videt" style="position:static;transform:none;margin:12px 0 0;max-width:100%">${ik("hotovo")}<span>${ulozeno}</span><button type="button">↶</button></div>
+</main>`;
+}
+
+// měření uvnitř rámečku: výsledek do body.dataset.mer (JSON)
+const POMOC = `
+function mer(){
+ const d=document, W=innerWidth, cs=e=>getComputedStyle(e), q=s=>d.querySelector(s), r=e=>e.getBoundingClientRect();
+ const h1=q("h1"), veta=q("#veta"), c=d.createElement("canvas").getContext("2d");
+ const ink=(el,txt)=>{const s=cs(el); c.font=s.fontWeight+" "+s.fontSize+" "+s.fontFamily; const m=c.measureText(txt); return (m.actualBoundingBoxAscent+m.actualBoundingBoxDescent)/parseFloat(s.fontSize);};
+ const lh=el=>{const s=cs(el); return parseFloat(s.lineHeight)/parseFloat(s.fontSize);};
+ const pret=[...d.querySelectorAll(".tlacitko,.prepinac button,h1,h2,.stitek,.cislice b")].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.className||e.tagName);
+ const o={vyska:Math.ceil(q("main").getBoundingClientRect().bottom+8), sirkaPretok:Math.max(0,d.documentElement.scrollWidth-W), pret,
+  inkH1:ink(h1,h1.textContent), lhH1:lh(h1), inkText:ink(veta,veta.textContent), lhText:lh(veta),
+  lsOddil:cs(q(".oddil")).letterSpacing, lsH1:cs(h1).letterSpacing, skore:q("#skore").textContent, pismo:cs(d.body).fontFamily.split(",")[0], cas:q("#cas").textContent};
+ if(d.documentElement.dir==="rtl"){
+  const a=q("a.radek"), v=q("#cas"), sip=a.querySelector(":scope > .ikona"), k=q(".karta"), b=q(".karta > h2 > .tlacitko");
+  o.rtlVpravo=Math.round(r(v).left-r(sip).right); o.rtlAkce=Math.round(r(b).left-r(k).left);
+  const sw=q(".spinac input"), sa=cs(sw,"::after"); o.rtlSpinac="left "+sa.left+", right "+sa.right+", "+sa.transform;
+  o.rtlSelect=cs(q(".pole select")).backgroundPosition; o.rtlZpet=cs(q("use")).transform;
+ }
+ d.body.dataset.mer=JSON.stringify(o);
+ parent.postMessage({id:d.documentElement.lang, po:${"$"}{0}},"*");
+}
+document.fonts.ready.then(()=>setTimeout(mer,200));`;
+
+function dokument(j, po) {
+  const atr = rezim === "studio" ? ` data-vetev="studio"` : ` data-rezim="${rezim}"`;
+  return `<!DOCTYPE html><html lang="${j[0]}" dir="${j[1]}"${atr}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">`
+    + `<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">`
+    + (po ? `<style>${NAVRH}</style>` : "") + `</head><body>${telo(j, po)}<script>${POMOC.replace("${0}", po ? 1 : 0)}<\/script></body></html>`;
+}
+
+function vykresli() {
+  document.getElementById("jazyky").innerHTML = J.map(j => `<figure><figcaption><b>${j[0]}</b><span class="slabe">${esc(j[2])}${j[1] === "rtl" ? " · RTL" : ""}</span></figcaption>`
+    + `<div class="ram"><iframe title="${j[0]}" data-kod="${j[0]}" width="${sirka}" height="900" srcdoc="${esc(dokument(j, navrh))}"></iframe></div></figure>`).join("");
+  document.getElementById("tabulka").innerHTML = `<p class="slabe">Měřím…</p>`;
+  porovnej();
+}
+
+// zmenší rámeček na šířku sloupce a výšku podle obsahu
+function prizpusob(f) {
+  const m = f.contentDocument && f.contentDocument.body && f.contentDocument.body.dataset.mer; if (!m) return;
+  const h = JSON.parse(m).vyska; f.height = h;
+  const ram = f.parentElement, s = Math.min(1, ram.parentElement.clientWidth / sirka);
+  f.style.transform = `scale(${s})`; ram.style.height = Math.ceil(h * s) + "px"; ram.style.width = Math.ceil(sirka * s) + "px";
+}
+
+const f1 = (x) => x.toFixed(2).replace(".", ",");
+function tabulka() {
+  const fr = [...document.querySelectorAll("#jazyky iframe")];
+  const data = fr.map(f => { const m = f.contentDocument && f.contentDocument.body && f.contentDocument.body.dataset.mer; return m ? [f.dataset.kod, JSON.parse(m)] : null; });
+  if (data.some(x => !x)) return;
+  fr.forEach(prizpusob);
+  const cov = pokryti();
+  const radky = data.map(([k, o]) => {
+    const zleH1 = o.inkH1 > o.lhH1 + 0.001, zleT = o.inkText > o.lhText + 0.001;
+    const rtl = o.rtlVpravo !== undefined ? `šipka↔čas ${o.rtlVpravo} px · akce od kraje ${o.rtlAkce} px · spínač ${esc(o.rtlSpinac)} · select ${esc(o.rtlSelect)} · zpět ${esc(o.rtlZpet)}` : "";
+    return `<tr><td><b>${k}</b></td><td>${o.vyska}</td><td class="${o.sirkaPretok || o.pret.length ? "zle" : ""}">${o.sirkaPretok ? o.sirkaPretok + " px" : "0"}${o.pret.length ? " · " + esc(o.pret.join(", ")) : ""}</td>`
+      + `<td class="${zleH1 ? "zle" : ""}">${f1(o.inkH1)} / ${f1(o.lhH1)}</td><td class="${zleT ? "zle" : ""}">${f1(o.inkText)} / ${f1(o.lhText)}</td>`
+      + `<td>${esc(o.lsH1)} · ${esc(o.lsOddil)}</td><td>${esc(o.skore)} · ${esc(o.cas)}</td><td>${esc(o.pismo)}</td><td>${esc(cov[k] || "–")}</td><td>${rtl}</td></tr>`;
+  }).join("");
+  document.getElementById("tabulka").innerHTML = `<p class="slabe">${sirka} px · ${rezim} · ${navrh ? "po (1.6)" : "před (1.5.1)"}. Inkoust = výška kresby textu v em (canvas measureText), řádek = line-height v em; červeně, když kresba přesahuje řádek.</p>
+  <div style="overflow-x:auto"><table class="tab" id="mereni"><thead><tr><th>jazyk</th><th>výška</th><th>přetečení</th><th>h1 inkoust / řádek</th><th>text inkoust / řádek</th><th>proložení h1 · oddíl</th><th>skóre · čas</th><th>písmo těla</th><th>znaky, které Bricolage nemá (kreslí je systém)</th><th>RTL</th></tr></thead><tbody>${radky}</tbody></table></div>`;
+}
+
+// které znaky textů Bricolage nemá (šířka s monospace vs serif jako záložním písmem se liší)
+let _cov = null;
+function pokryti() {
+  if (_cov) return _cov;
+  const c = document.createElement("canvas").getContext("2d"), w = (f, ch) => { c.font = "40px " + f; return c.measureText(ch).width; };
+  _cov = {};
+  // znak chybí, když se kresba s písmem shoduje se samotným záložním písmem (serif i monospace)
+  // proti několika záložním písmům (latinka a azbuka, CJK, arabské, dévanágarí, thajské); viz níž
+  const REF = ['"Courier New"', '"Times New Roman"', '"PingFang SC"', '"Hiragino Sans"', '"Apple SD Gothic Neo"', '"Geeza Pro"', '"Kohinoor Devanagari"', '"Thonburi"'];
+  // znak v písmu je, když se šířka liší aspoň u 5 z 8 záložních (systém občas vybere jiné záložní a liší se o zlomek)
+  const chybiZnak = (pismo, ch) => REF.filter(ref => Math.abs(w(`"${pismo}", ${ref}`, ch) - w(ref, ch)) > 0.01).length < 5;
+  for (const j of J) {
+    const zn = [...new Set([...j.slice(2).join("") + j.slice(3).join("").toUpperCase()])].filter(ch => ch.trim());
+    const chybi = zn.filter(ch => chybiZnak("Bricolage Grotesque", ch));
+    const vse = chybi.length === zn.length;
+    _cov[j[0]] = vse ? "všechny (" + zn.length + ")" : chybi.length ? chybi.length + " z " + zn.length + ": " + chybi.join(" ") : "nic";
+  }
+  return _cov;
+}
+
+// LTR beze změny: cs a en před a po, porovnání obdélníků všech prvků
+function porovnej() {
+  const sk = document.getElementById("skryte"); sk.innerHTML = "";
+  const par = ["cs", "en"].map(k => J.find(j => j[0] === k));
+  let hotovo = 0; const vys = {};
+  par.forEach(j => [0, 1].forEach(po => {
+    const f = document.createElement("iframe"); f.width = sirka; f.height = 900; f.srcdoc = dokument(j, !!po); sk.appendChild(f);
+    f.onload = () => setTimeout(() => {
+      f.contentDocument.fonts.ready.then(() => setTimeout(() => {
+        vys[j[0] + po] = [...f.contentDocument.body.querySelectorAll("*")].map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(v => Math.round(v * 10) / 10).join(","); });
+        if (++hotovo === 4) {
+          const t = par.map(j => { const a = vys[j[0] + 0], b = vys[j[0] + 1]; const roz = a.filter((x, i) => x !== b[i]).length; return `${j[0]}: ${a.length} prvků, rozdílných obdélníků ${roz}`; }).join(" · ");
+          document.getElementById("shoda").innerHTML = `<h2>LTR beze změny (D21)</h2><p>${t} (${sirka} px, ${rezim}).</p>`;
+        }
+      }, 300));
+    }, 50);
+  }));
+}
+
+addEventListener("message", () => { clearTimeout(window._t); window._t = setTimeout(tabulka, 300); });
+
+document.getElementById("han").innerHTML = ["zh-Hans", "zh-Hant", "ja", "ko"].map(k => `<div><b lang="${k}">直骨角説</b><span class="slabe">${k}</span></div>`).join("");
+
+document.querySelectorAll(".ovladani button").forEach(b => b.addEventListener("click", () => {
+  b.parentElement.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  if (b.dataset.sirka) sirka = +b.dataset.sirka;
+  if (b.dataset.rezim) rezim = b.dataset.rezim;
+  if (b.dataset.navrh) navrh = b.dataset.navrh === "1";
+  vykresli();
+}));
+document.fonts.load('40px "Bricolage Grotesque"', "aě").then(() => document.fonts.load('40px "Geist Mono"', "0")).then(vykresli);
+</script>
+</body></html>
