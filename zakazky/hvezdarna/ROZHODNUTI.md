@@ -79,3 +79,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Krok 0 (1b):** nové mechaniky zkusí jen Vojta a Anička.
 - **Lidová jména (2b):** už ve v1, ve všech jazycích z 20, kde je podložený zdroj s vhodnou licencí; kde zdroj chybí, jméno se vynechá (nevymýšlí se). Pokud by to v1 výrazně zvětšilo, zeptat se Vojty.
 - **Stále čeká:** schválení zadání (B0) a OK k instalaci JDK a Android nástrojů (otázky 1 a 4 ze zprávy 7:32).
+
+## B0 schválena (18. 12. 7:49)
+- **Rozhodnuto:** zadání Mirasky (Hvězdárna) včetně 4d schváleno; OK k instalaci JDK a Android command-line tools do uživatele hub (bez sudo, bez účtu).
+- **Zdroj:** Vojta, DM 18. 12. 7:49, doslova „1Ano2Ok“. Ověřila vedoucí.
+- **Dál:** krok 1 (data, jádro hry ve webu) souběžně s M1 krok 1 Sítě her (sit-sdk proti mocku, testovací mini hra); fáze 2 Směr Mirasky.
