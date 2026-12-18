@@ -1,0 +1,191 @@
+# Zadání: Hvězdárna (pracovní název)
+
+Velikost: L, stavba po krocích (viz PRIJEM-POZNAMKY.md, c; předávka navrhuje M) · Stav: návrh produkťáka 18. 12. 2026, čeká na B0 (kritik) a Vojtu · Repo: `~/kod/hvezdarna` (nové), `sit-sdk` se vkládá z `~/kod/sit` [P4]
+Podklady: `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/` (PREDAVKA-HVEZDARNA.md, KRITIK-PREDAVKA-HVEZDARNA-2026-12-18.md, SOUHVEZDI-, MECHANIKY-, NAZEV-2026-12-18.md, KONCEPTY.md oddíl 2, prototyp `prototyp/hvezdarna/index.html`, který Vojta hrál). Platforma: `zakazky/sit-her/` (B0 schválena 18. 12., ROZHODNUTI 1–19).
+
+**Značky zdroje:** [P1]–[P11] = oddíl PREDAVKA-HVEZDARNA.md (4a, 4b, 4c zvlášť), [V0] = zadání Vojty 18. 12. v PREDAVKA oddíl 1 a 11, [K1]–[K9] = úprava kritika předávky (oddíl 10), [S] = SOUHVEZDI, [M] = MECHANIKY, [SH-xx] = rozhodnutí Síť her (ROZHODNUTI.md, V1–V13 a D14–D19), [SH-Z] = sit-her ZADANI, [SH-O] = sit-her OBSAH.md (rozpracovaný, ne schválený). Text se zdrojem je převzatý 1:1, zkrácený bez změny obsahu. **[T]** = úprava produkťáka Továrny proti předávce, každá je v PRIJEM-POZNAMKY.md (b). **(N)** = návrh Výzkumu bez opory v datech, Továrna ho smí ladit v mezích kritérií přijetí [P1 hlavička].
+
+## Problém
+Hráči mobilních idle her chtějí klidnou hru na chvilku, ale lídři ničí krátké návštěvy vynucenými reklamami a popupy při otevření a v menu (63 % z 1 028 nízkých recenzí rušivé nebo vynucené reklamy, 14 % „nejde zavřít“). Hvězdárna je klidná hra „před spaním“ s pravidlem „chvilka“: odměna do 60 s, žádná reklama ani popup při vstupu a v menu, offline, jedna ruka. Jádro: za tvé nepřítomnosti se rozsvítí hvězdy a ty je jedním tahem spojíš do kousku skutečného souhvězdí tvé oblohy. [P1]
+
+Vojta 18. 12.: „Hvězdárna jako nápad se mi líbí, hrála se mi hezky. … začni stavět. Souhvězdí bude muset odpovídat lokaci uživatele, jeho jazyku/státu … Musíme sesbírat všechny souhvězdí, uživatel si to bude postupně odemykat v tierech/skupinách. Chtělo by to ještě vymyslet další 2–3 mechaniky ‚kreslení‘, ať ta hra není pořád repetitivní.“ [V0]
+
+Hvězdárna je **pilotní hra M1 Sítě her** (portály) a **první appka M2** (Android a iOS); `sit-sdk` se staví kolem ní. [P hlavička, SH-V13, SH-D14]
+
+## Pro koho a kdy
+| Kdo | Situace | Zařízení | Jak dlouho |
+|---|---|---|---|
+| Hráč klidných mobilních her (13+), unavený z reklam v idle hrách | před spaním v posteli, tmavá obrazovka | Android i iOS zároveň [SH-D15], na výšku, jedna ruka, bez zvuku | 30–60 s na návštěvu, ~3 návštěvy denně, ~2 min denně |
+| Tentýž hráč přes den | fronta, cesta, ráno v posteli | totéž, offline | 30–60 s |
+| Hráč z trhů bez jazyka lídrů (ID, VI, TH, AR, HI; 80–100 % lídrů chybí) | totéž; souhvězdí a jména podle jeho oblohy a jazyka | hlavně Android, levnější zařízení (N) | totéž |
+| Hráč jiné hry sítě | přijde přes označenou kartu „Další hry“ | Android, iOS | totéž |
+| Hráč na portálu (pilot M1) | CrazyGames, GameDistribution, GameMonetize | prohlížeč, mobil i desktop | sezení 5–15 min |
+[P2]
+
+## Hlavní úkoly (podle četnosti)
+Úkoly hráčů; procenta a dny jsou designové cíle (N), ne naměřená data. [P3, K3]
+1. **Otevřít hru a jedním tahem spojit hvězdy**, které přibyly za nepřítomnosti, do kousku souhvězdí (~3× denně, tah 10–20 s; od 2. týdne ~50 % návštěv).
+2. **Zahrát novou mechaniku místo základního tahu**, když ji rytmus nabídne: Mlhovina nebo Expozice (od 3.–5. dne; od 2. týdne ~polovina návštěv). Může zvolit „jen hvězdy“.
+3. **Utratit světlo za vylepšení, nebo přeskočit** (skoro každá návštěva, pár sekund).
+4. **Přečíst krátkou větu o souhvězdí** a jeho jménu ve svém jazyce (po dokončení kousku; ve v1 jen tiery 1–3).
+5. **Ráno „vyvolat“ snímek z noční expozice** (1× denně od 4.–5. dne, 3 s).
+6. **Podívat se do atlasu:** co má, co je „dnes nad tebou“, kolik zbývá do dalšího tieru (občas).
+7. **Pustit si dobrovolnou reklamu „jasná noc“** po tahu za dvojnásobek světla (občas; nikdy při vstupu).
+8. **Jednorázově nebo vzácně:** první spuštění bez návodu, souhlas s reklamou (UMP, na iOS ATT), ruční volba oblohy sever / rovník / jih, karta „Další hry“. [P3]
+9. **[T] Být v síti „ten samý hráč“:** při prvním startu převzít profil sourozence (jazyk, nastavení), přenést postup na jiný telefon kódem/QR (jen native). [SH-O úkoly X1–X3, SH-D15]
+
+## V rozsahu (v1)
+**Obloha a sbírka** [P4, S4]
+- Všech **88 souhvězdí IAU** podle skutečných dat (čáry ConstellationLines, hvězdy HYG), v **8 tierech podle oblohy hráče**: 1 Dnes nad tebou (8), 2 Zvěrokruh, 3 Kolem tvého pólu (na rovníku |φ| < 15° „Nejjasnější hvězdy“), 4 Tvá obloha: další měsíce, 5 Tvá obloha: celý rok, 6 Drobná na tvé obloze, 7 Druhá polokoule: velká, 8 Druhá polokoule: drobná (pro sever 8a a 8b po 12). Uvnitř tieru od nejkratšího tahu; souhvězdí se 2–3 body jako bonus ke „spolubydlícímu“; nejdelší (Hya, Eri, Sgr, Cen, UMa, Ori) na 2–3 kousky. Tiery se spočítají při prvním spuštění a zamknou; při cestování se mění jen štítek „dnes nad tebou“.
+- **Kritérium tieru 1 (N):** souhvězdí je „tvoje“ (≥ 80 % hvězd čáry má maxAlt ≥ 20°) a „v sezóně“ (sd ≤ 3 h od hvězdného času ve 21:00 dne prvního spuštění); řadit podle počtu hvězd čáry jasnějších než 3,0 mag sestupně, shoda = kratší tah; prvních 8. Méně než 8 → doplnit podle sd ≤ 6 h. Souhvězdí se 2–3 body do tieru 1 nepatří.
+- **Poloha bez GPS:** šířka z časového pásma zařízení (tzdb `zone1970.tab`), záloha z regionu v locale; uložit jen pásmo po 10°; v nastavení ruční volba sever / rovník / jih (město až v1.1). Žádné oprávnění k poloze. [P4, S2]
+
+**Mechaniky** [P4, M1, M3, K3]
+- **Základní tah** jako v prototypu: jeden nepřerušený tah, tolerance 28 px i podél úsečky, nejde pokazit.
+- **Mlhovina** (plošné hlazení, rozhrnutí prachu, mladé hvězdy; skutečné objekty, např. M42, Laguna, Severní Amerika, Carina, Rozeta; barevné filtry, ne bílá mlha; idle houstne hvězdami).
+- **Dlouhá expozice** (oblouk palcem kolem pólu, obloha stojí, rostou stopy; doexponuje se za nepřítomnosti, max 8 h; ráno „vyvolání“). Sever: kolem Polárky proti směru hodin. Jih: kolem jižního pólu (přes Jižní kříž) po směru hodin. Rovník (|φ| < 15°, N): kolem pólu polokoule hráče u obzoru, stopy jako půloblouky; když se na 375 × 812 neosvědčí, smí Továrna vzít nebeský rovník v nadhlavníku a zapíše to do ROZHODNUTI.
+- **Spouštěče (N), nezávislé na poloze a sezóně:** Mlhovina od 3. dne na první mlhovině katalogu v1 v souhvězdí, které hráč už má odemčené (tier 1, pak 2, pak 3); Expozice od 4.–5. dne koupí „Montáže dalekohledu“ kolem pólu viditelného z oblohy hráče. Nic se neodemyká konkrétním souhvězdím ani datem.
+- **Rytmus, tabulka priorit (N)** — při otevření platí první řádek, který sedí:
+
+| # | Podmínka | Návštěva |
+|---|---|---|
+| 1 | žádná nová mechanika ještě není odemčená, nebo hráč klepl na „jen hvězdy“ | základ |
+| 2 | první návštěva mezi 4:00 a 12:00 a závěrka je otevřená | vyvolání (3 s) + základ |
+| 3 | předchozí návštěva byla nová mechanika | základ |
+| 4 | 20:00–4:00, Expozice odemčená, poslední nová mechanika nebyla Expozice | Expozice |
+| 5 | Mlhovina odemčená, není ±3 dny kolem úplňku, poslední nová nebyla Mlhovina | Mlhovina |
+| 6 | Expozice odemčená, poslední nová nebyla Expozice | Expozice |
+| 7 | jinak | základ |
+
+  Konec návštěvy ohlásí, co přijde příště, podle téže tabulky. [P4]
+- **Společná pravidla tahů:** 10–30 s, cíle v dolních 2/3, nejde prohrát, bez zvuku plně hratelné, `prefers-reduced-motion` bez pohybu oblohy, náhradní ovládání „podrž prst“ (základní odměna). [P4]
+
+**Idle ekonomika (vše N, ladí se simulací)** [P4, K1]
+- Jediná měna **světlo**; „hvězdy“ jsou jen počet bodů v dalším tahu.
+- Přírůstek: hvězd za hodinu = 0,5 + 0,25 × úroveň dalekohledu; v tahu 3 + ⌊hodiny × rychlost⌋, min 3, max 7; první návštěva 5.
+- Světlo: základní tah 10 za spojenou, 3 za nespojenou, ×2 za přesný tah (9–140); Mlhovina 10 za nalezenou hvězdu (4–8 skrytých), ×2 za rozhrnuté jádro; Expozice ráno 15 × hodiny (max 8) × kvalita oblouku 0,5–1,0 (7–120).
+- **„Jasná noc“ (rewarded):** jen na konci návštěvy po tahu, ×2 světla z návštěvy (včetně vyvolání), max 1× za návštěvu a 3× denně; odmítnutí nic nestojí.
+- Vylepšení: Větší dalekohled úroveň 0–6 za 60 × 1,8ⁿ (60…2 041), +0,25 hvězd/h, strop 2,0; Montáž dalekohledu 250 (odemkne Expozici); další tier 2→8 za 100, 200, 350, 550, 800, 1 100, 1 500 a zároveň ≥ 5 dokončených souhvězdí předchozího tieru.
+- Žádná prestiž, reset ani druhá měna; mimo sezónu jde souhvězdí dokončit pomaleji, nic nezmizí.
+
+**Obsah a texty** [P4, S3]
+- „Dnešní noc“: jeden řádek na úvodu spočítaný offline (fáze Měsíce, co je vysoko), bez odpočtu.
+- Jen IAU souhvězdí, jména ve 20 jazycích (Wikidata) a jména hvězd IAU WGSN; krátká vlastní věta jen u tierů 1–3 (AI + kontrola, nekopírovat Wikipedii ani Stellarium); tiery 4–8 jen jméno; lidová jména jen česká (Kuřátka, Tři králové, Vůz). U HI a TH IAU jméno i tradiční jméno [T: předávka uvádí i BN, ta mezi 20 jazyky není]. Mýty opatrně.
+- **Jazyky:** EN, ZH-Hans, ZH-Hant, ES, PT-BR, FR, DE, JA, KO, RU, IT, TR, AR, HI, ID, TH, VI, PL, NL, CS; CJK, arabské písmo, dévanágarí a thajština ze systému, AR zprava doleva. [P4, SH-O 5]
+- **[T] Ilustrace souhvězdí (kresby postav) ve v1 nejsou:** jen čáry a hvězdy ze skutečných dat. [S1: obrázky IAU/S&T jen jako vzor]
+- Offline, bez serveru, bez účtu.
+
+**Síť her** [P4, SH-Z, SH-O]
+- `sit-sdk`: `ads.show('rewarded')` jen po tahu, nikdy při vstupu a v menu, žádný interstitial; `consent` (UMP, na iOS ATT); `save/load` lokálně; `promo` pro označenou kartu „Další hry“; události analytiky (viz PRIJEM a, rozpor s SH-O 4.4); i18n přes sdk. Nestavět API, které Hvězdárna nepoužije.
+- **[T] Slupka sítě** ze sdk (Nastavení, Jazyk, Profil a přenos, Další hry) podle SH-O; profil a přenos jen native; postup se vejde do kódu přenosu (QR do ~2 kB). [SH-O 4.1–4.2, 7]
+- **Tři módy, jeden build, mód při běhu:** **native** (AdMob rewarded, UMP/ATT, Další hry, Titulky s klikatelným odkazem na data CC BY-SA); **portal** (vypnuto AdMob, Další hry, odkazy ven, vlastní analytika, vlastní UMP/ATT; „jasná noc“ přes SDK portálu; ukládání modulem portálu nebo lokálně; Titulky jen textem; myš i dotyk); **síť** jen rozhraní (web odložen, SH-V1). [P4, K5]
+- **Vzhled:** Smaragd, větev Studio, tmavý režim; jasně jiný než Void Bloom; slupka nesmí působit jako šablona (Apple 4.3). [P4, P8]
+- **Platforma:** HTML5/Canvas, Capacitor pro Android i iOS zároveň, webový build pro portály. 13+, mimo Families. [P4, SH-D15]
+
+## Cíl (měřitelný)
+**Kritéria přijetí stavby** [P4a, K4; rozdělení do tří částí T, viz PRIJEM a2]
+
+*A. Továrna ověří sama, bez sdk* (kontroly v repu, simulace, emulace v prohlížeči):
+- **Data:** 88 souhvězdí, každé HR číslo z čar existuje v hvězdách, žádný z 20 jazyků nemá prázdné jméno; data v1 < 300 KB (bez písem a kódu); žádný zdroj NC/ND.
+- **Tiery, pevný test** 15. 1. 2027 21:00 místního času, `Europe/Prague`, `Australia/Sydney`, `Asia/Singapore`: každé z 88 právě jednou; tier 1 splňuje kritérium; Praha má v tieru 1 Ori, Tau, Aur; Sydney Ori a CMa; Praha nemá v tierech 1–6 Cru, Oct, Men; Sydney nemá v 1–6 UMi, Cas, Cep; Singapur nemá „Kolem tvého pólu“, má „Nejjasnější hvězdy“; po změně pásma se tiery nepřehází.
+- **Odemknutí:** 3 lokace × 12 dat (15. den měsíce 2027, 21:00): spouštěč Mlhoviny najde mlhovinu v tierech, které hráč 3. den podle simulace ekonomiky skutečně má [T: předávka „v tierech 1–3“]; Expozice má pól (nebo náhradní bod na rovníku).
+- **Rytmus:** simulace týdne (21 návštěv) a 30 dní: nikdy 2× po sobě stejná nová mechanika, ±3 dny kolem úplňku bez Mlhoviny, po 20:00 přednostně Expozice, „jen hvězdy“ vždy dostupné, základ ≥ 45 % od 2. týdne.
+- **Ekonomika:** 30 dní, 3 návštěvy (7:00, 13:00, 22:00), bot „průměrný“: tier 2 nejpozději 3. den, Montáž 4.–5. den, tier 3 do 14. dne; celý atlas 9–15 měsíců.
+- **Rozptyl dovednosti:** dobrý a ledabylý bot podle P4a, 200 oblohy na mechaniku, pevné seedy; poměr mediánu odměny 1,8–2,5× u každé mechaniky (pod 1,3× nebo nad 3× = nepřijato).
+- **Návrat:** po simulovaných 8 h přírůstek, vylepšení a „Dobrou noc“ do 60 s; 0 reklam a 0 popupů před prvním tahem a v menu.
+- **20 jazyků** bez přetečení na 320 × 568, bez chybějících glyfů v CJK, AR (RTL), HI, TH; snímky hlavních obrazovek ve 20 jazycích.
+- **Jedna ruka:** cíle v dolních 2/3, 375 × 812 pravým i levým palcem (dosahová maska), poloměr Expozice se přizpůsobí.
+- Tmavý režim, bez zvuku, reduced motion, „podrž prst“ u všech mechanik; offline (bez sítě) plně hratelné; žádné oprávnění k poloze.
+- **Licence v appce:** Titulky s HYG (CC BY-SA 4.0), ConstellationLines (CC BY 4.0), IAU WGSN, Wikidata, tzdb, zdroj mlhovin, písma (OFL) a celým textem licencí.
+
+*B. Továrna ověří sama, až bude zmrazené rozhraní `sit-sdk` a jádro M2* (mock mód, emulátory, testovací ID AdMob):
+- `ads.show()` se 3 stavy (zhlédnuto / přeskočeno / nedostupné), hra během reklamy pozastavená a ztlumená; `save/load` přežije restart a aktualizaci; karta „Další hry“ označená jako promo (s testovacím katalogem, se skutečným je u 1 appky skrytá [SH-O 7]); události podle sdk.
+- **Portal mód:** týž build bez AdMob, Dalších her, odkazů ven a vlastní analytiky (kontrola DOM a síťových požadavků v mocku portálu); testovací nástroje portálů, které jdou spustit bez účtu.
+- **Výkon (N):** v emulátoru s profilem low-end tah ≥ 50 fps, studený start do 3 s, maska Mlhoviny v nízkém rozlišení.
+- Podepsaný AAB sestavený lokálně (klíč sítě podle 4b).
+
+*C. Po krocích Vojty* (Továrna připraví, ověří se po jeho kroku):
+- **Krok 0, mechaniky na lidech:** hrubý HTML prototyp základu, Mlhoviny a Expozice hraje 5 lidí z okruhu 7 dní; přijato, když ≥ 3 z 5 chtějí obě nové mechaniky znovu a „jen hvězdy“ < 20 % nabídek. Jinak se mechaniky přepracují před krokem 2.
+- **První tah:** ≥ 4 z 5 lidí, kteří hru neviděli, udělají první tah do 10 s bez textového návodu.
+- UMP formulář a ATT s testovacími reklamami na skutečné appce AdMob [T: UMP potřebuje Vojtův účet AdMob]; archiv iOS podepsaný certifikátem z Vojtova Apple účtu a build v TestFlightu [T]; AAB v uzavřeném testu Google 12 × 14 dní.
+- Privacy manifest a App Privacy projdou při nahrání do App Store Connect; Data safety v Play Console.
+- Odkaz na zveřejněná data CC BY-SA funguje.
+- Skutečný iPhone a Android: jedna ruka, výkon, ATT/UMP, přenos profilu se sourozeneckou appkou (až bude) [SH-Z kritéria M2].
+- QA portálů, které vyžadují Vojtův účet. Vydání do produkce a App Store review se do přijetí nepočítají.
+
+**Cíl po spuštění** [P7]
+- 3 měsíce od vydání ≥ 120 organických instalací za měsíc (H9; od SH-D15 měřítko, ne podmínka).
+- D1 ≥ 22 % (H10) a návrat do 24 h stejně; D7 cíl ≥ 6 %, ≥ 2,5 aktivního dne na instalaci.
+- Medián ≥ 2 sezení za aktivní den, sezení 30–60 s.
+- ≥ 60 % hráčů 7. dne zkusí obě nové mechaniky; „jen hvězdy“ < 20 % nabídek.
+- Rewarded 1–2 % sezení; ARPDAU ≥ 0,8 centu při ≥ 50 DAU (H6).
+- Které z těchto čísel jde v v1 změřit, závisí na analytice sdk (PRIJEM a, d2).
+
+**Ukončit / omezit, když** (appka se nestahuje [SH-D15]; „ukončit“ = žádný další obsah, rozhoduje Vojta) [P7]:
+- H9 < 60 instalací/měs. po 3 měsících → nahlásit, žádný další obsah bez OK Vojty.
+- D7 < 3,5 % nebo D1 / návrat do 24 h < 15 % (N) po ≥ 500 instalacích (N) → oprava rytmu a ekonomiky, nebo konec obsahu.
+- < 30 % hráčů 7. dne zkusí novou mechaniku, nebo „jen hvězdy“ > 40 % → Mlhovinu případně nahradit Bludnou hvězdou.
+- Rewarded < 0,5 % sezení nebo ARPDAU < 0,5 centu při ≥ 50 DAU → přehodnotit premium nebo nákup „bez reklam“.
+
+## Účty, klíče a právo
+[P4b, SH-V2, SH-V9, SH-D16–D18]
+| Co | Kdo | Kde, záloha | Kdy |
+|---|---|---|---|
+| Repo `~/kod/hvezdarna`, předpočítávací skript, odvozená data | Továrna | Mac, git | od začátku |
+| HYG v4 (CC BY-SA 4.0): odvozený soubor hvězd zveřejnit pod CC BY-SA | Továrna připraví soubor a text, místo zveřejnění určí Vojta (PRIJEM d3) | `~/kod/hvezdarna/data/` + veřejná kopie | před uzavřeným testem |
+| ConstellationLines (CC BY 4.0), Wikidata (CC0), IAU WGSN, tzdb (PD), Natural Earth (PD) | Továrna, atribuce v Titulcích | repo | předpočet |
+| Data mlhovin (polohy, tvary, případně obrázky): zdroj a licence **nezkoumané**, jen výslovně komerční, NC/ND ne | Továrna vybere, Výzkum zkontroluje licenci (N) | repo | před krokem 2 |
+| Písma Smaragdu (OFL, latinka + čeština); systémová písma pro CJK, AR, HI, TH | Továrna; odchylku písma posoudí správce DS [SH-O 5] | appka | v1 |
+| Název a ochranné známky (USPTO, EUIPO, WIPO třídy 9 a 41, Google Play) | **Vojta** | – | před založením appky v obchodech |
+| Play Console (osobní), Apple Developer, AdMob, Firebase, testeři, zveřejnění jména a adresy (DSA) | **Vojta** zakládá a platí | podle sit-her | před uzavřeným testem a TestFlightem |
+| Podpisový klíč Android: stejný klíč u všech appek sítě (podpisový provider), sladit s Play App Signing, jedno rozhodnutí pro síť | Továrna vytvoří na Macu mimo git | záloha ve Vojtově správci hesel | před prvním AAB |
+| iOS certifikáty, profily, App ID, App Group a Keychain skupina sítě | Vojta vydá ve svém Apple účtu, soukromý klíč Továrna na Macu mimo git | záloha ve správci hesel | před TestFlightem |
+| Zásady soukromí, Data safety, App Privacy: Hvězdárna sama polohu nesbírá, jen lokální uložení; položky za AdMob/UMP/ATT podle sit-her [T, SH-O 6] | Továrna připraví text, správce údajů Vojta | Firebase `*.web.app` | před uzavřeným testem |
+| Právní kontrola GDPR/COPPA | Vojta s Minie; uzavřený test jen se zkušební reklamou | – | před ostrým vydáním |
+
+Továrna ani Výzkum účty nezakládají a nic neplatí. [P4b]
+
+## Kroky a strop spotřeby
+[P4c; úprava pořadí T, viz PRIJEM c]
+0. **Levná ověření:** a) Výzkum: ruční audit klíčových slov v Google Play ve 3–5 jazycích; b) Továrna: hrubý HTML prototyp Mlhoviny a Expozice nad dnešním prototypem, 5 lidí z okruhu 7 dní (Vojta). **[T] Blokuje jen krok 2**, ne datový skript a jádro.
+1. Vertikální řez: datový skript 88 + tiery 3 lokací + základní tah ve webovém buildu; Capacitor až s jádrem M2. [T: předávka „v Capacitoru na Androidu“]
+2. Mlhovina, Expozice, rytmus, ekonomika a simulace.
+3. 20 jazyků a texty tierů 1–3.
+4. Napojení na `sit-sdk` (3 módy), slupka sítě, AAB do testu Google, TestFlight, portálový build.
+- **Kritická cesta:** zmrazené rozhraní `sit-sdk` a jádro M2; lidé pro krok 0 a 12 testerů × 14 dní; podpisový klíč sítě před prvním AAB; Vojtovo ověření názvu; právní kontrola; review obchodů. [P4c]
+- **Strop spotřeby Claude (informace, N):** stavba bez sdk nejvýš ~25 % týdenního limitu účtu Naoko v týdnu a celkem nejvýš ~1,5 týdenního limitu; placené kredity nikdy. Kontrolní bod po kroku 1 nebo při 50 % stropu: vedoucí přepočte zbytek, při přetažení návrh škrtu Vojtovi (kandidáti: texty tierů 1–3 jen EN a CS, náhradní bod Expozice na rovníku). [P4c]
+
+## Mimo rozsah
+- **Do v1.1:** Meteorický roj (třetí mechanika, kalendář rojů, ověřit licenci), věty tierů 4–8, lidová jména mimo CS, volba města, album Expozice. [P4, K9]
+- **v2+:** čínská obloha a indické nakšatry (placený balíček); domorodé oblohy jen se svolením komunity a partnerem; al-Sufi (BY-ND) a kultury Stellaria NC/ND nikdy. [P4, S3]
+- Bludná hvězda, Terminátor, Ostrost; celý Messier 110; hranice souhvězdí v appce a plná obloha do 6,0 mag (volitelné). [P4]
+- Nákupy (bez reklam 2,99 $, balíček kultur 1,99 $) podle odpovědi na otázku 3 Výzkumu. [P4, P6]
+- Vlastní web sítě, notifikace, GPS, účty, cloud-save mimo portály, sdílený profil přes server, „Moje obloha 2027“. [P4]
+- Stavba `sit-sdk` (zakázka Síť her). [SH-Z]
+
+## Rizika
+- **Pre-mortem:** po týdnu omrzí (→ krok 0, boti); nikdo ji nenajde (→ audit klíčových slov, ASO na volné dotazy); není důvod se vrátit (→ návrat do 24 h, ohlášení „co přijde příště“); příjem u nuly (krátké sezení, jen rewarded). [P8]
+- Mlhovina je podobná Starry Sort (riziko střední); téma blízko Void Bloom → vzhled jasně jiný. [P8]
+- **Licence:** zapomenout zveřejnit odvozený soubor HYG = porušení; HYG vychází z Hipparcosu (NC), riziko nízké, nulové = CC0 přes Wikidata (neověřeno); licence WGSN nenalezena; mlhoviny a roje nezkoumané. [P8, S6]
+- Kvalita jmen v HI, TH, JA, AR, ZH bez rodilé kontroly (otázka 2 Výzkumu). [P8]
+- Ekonomika: mobil sítě v roce 1 na nule, ARPDAU bez interstitialu pod středem sítě, idle čísla (N) neověřená hraním. [P6, P8]
+- Mechaniky jsou z papíru: kruhové gesto u okraje pro levou ruku, Expozice na rovníku, výkon masky na starých Androidech. [P8]
+- Hrubá poloha ±5–8° ve velkých státech, ±1 h hvězdného času posune „dnes nad tebou“. [S6]
+- Pilot obou M: zpoždění Hvězdárny zdrží M1 i M2 (pojistka: jádro M2 na testovací mini hře). Portálová sezení (5–15 min) neodpovídají „chvilce“. [P8, SH-Z]
+- Apple 4.3 (appky sítě), pravidla Google o webview, podpisový klíč vs. Play App Signing. [P8]
+
+## Co nevíme
+[P8; doplněno T z příjmu]
+- ASO v Google Play, obsazenost názvů, známky v EUIPO, WIPO, JPO, CNIPA, konotace názvu.
+- Zda základ a 2 mechaniky baví déle než týden; zda se hráči vracejí bez notifikací; retence a ARPDAU jen s rewarded; zda ekonomika drží „atlas zhruba za rok“.
+- Pokrytí CC0 varianty hvězd a štítků 88 × 20 ve Wikidata; zdroj a licence mlhovin.
+- Jak Play App Signing dovolí sdílet klíč mezi appkami osobního účtu.
+- Kdo zkontroluje jména a texty v jazycích (otázka 2 Výzkumu); hodnota trhů ID, VI, TH, AR, HI.
+- Konečný název (otázka 1 Výzkumu).
+- [T] Které metriky cílů půjde v v1 měřit (analytika sdk, PRIJEM a).
+
+## Otázky pro Vojtu
+- **U Výzkumu otevřené** (neptáme se znovu): 1 název, 2 kontrola jmen a textů v jazycích, 3 peníze ve v1. [P11]
+- **Z příjmu:** PRIJEM-POZNAMKY.md, oddíl d), otázky 1–4.
+
+## Brána B0 (kritik)

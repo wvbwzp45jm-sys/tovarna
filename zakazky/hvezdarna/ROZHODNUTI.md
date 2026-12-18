@@ -1,0 +1,40 @@
+# Rozhodnutí: Hvězdárna
+
+Drobnosti jedním řádkem. U zadání, směru, architektury a odchylek od Smaragdu všech 5 polí.
+
+## 2026-12-18 · Rozhodnutí Vojty převzatá z předávky Výzkumu
+Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA.md` (oddíly 1, 7 hlavička a 11) a z rozhodnutí Síť her, na která předávka odkazuje. Doslovné citace v uvozovkách. Rozhodl: Vojta.
+
+| # | Co | Rozhodnutí Vojty | Zdroj |
+|---|---|---|---|
+| H1 | Nápad a prototyp | „Hvězdárna jako nápad se mi líbí, hrála se mi hezky.“ | PREDAVKA oddíl 1, 11 (odpověď 0) |
+| H2 | Převzetí do stavby | „Vyzkoumej ještě příhodný název (který funguje ve storu) a začni stavět.“ = převzetí. Předávka: skóre 68 je pásmo rozbor, výjimku z bran G2/G3 Výzkumu zapisuje vedoucí sem (viz níže). | PREDAVKA hlavička, oddíl 1, kritik bod 8 |
+| H3 | Obloha podle hráče | „Souhvězdí bude muset odpovídat lokaci uživatele, jeho jazyku/státu, aby tam byla správná lokace a správný kontext.“ | PREDAVKA oddíl 1 |
+| H4 | Sbírka a odemykání | „Musíme sesbírat všechny souhvězdí, uživatel si to bude postupně odemykat v tierech/skupinách.“ | PREDAVKA oddíl 1 |
+| H5 | Další mechaniky | „Chtělo by to ještě vymyslet další 2–3 mechaniky ‚kreslení‘, ať ta hra není pořád repetitivní.“ Výzkum: 2 ve v1 (Mlhovina, Expozice), třetí (Meteory) ve v1.1. | PREDAVKA oddíl 1, 4 |
+| H6 | Pilot sítě | První hra sítě je Hvězdárna (zakázka zvlášť), portály i mobil zároveň. | sit-her ROZHODNUTI 13 (V13) |
+| H7 | Druhá hra a pořadí | Druhou hru pro mobil vybere Výzkum; mezitím Továrna staví jádro a Hvězdárnu jako appku 1. | sit-her ROZHODNUTI 14 (D14) |
+| H8 | Platformy | „podporujeme hry mezi sebou iphone a android hned spolu“: Android i iOS zároveň, appky zůstávají i při slabé bráně. | sit-her ROZHODNUTI 15 (D15) |
+| H9 | Účty a klíče | Účty a platby (Play, Apple, AdMob, Firebase, portály) zakládá Vojta; podpisový klíč vytvoří Továrna na Macu mimo git, záloha ve Vojtově správci hesel. | sit-her ROZHODNUTI 2, 9, 16 |
+| H10 | Zveřejnění jména a adresy (DSA) | „Ano beru.“ | sit-her ROZHODNUTI 17 |
+| H11 | Právní kontrola | „Před ostrým vydáním“; uzavřený test jen se zkušební reklamou. | sit-her ROZHODNUTI 3, 18 |
+| H12 | Testeři | 12 testerů × 14 dní zajistí Vojta. | sit-her ROZHODNUTI 10 |
+| H13 | Vlastní web | Zatím ne (síť mód jen jako rozhraní). | sit-her ROZHODNUTI 1 |
+| H14 | Schvalování zadání | Vojta chce schvalovat zadání vždy (zkrácená B0 ne). | sit-her ROZHODNUTI 19 |
+
+**Otevřené u Výzkumu (čeká na Vojtu, neptat se znovu):** 1 název (doporučeno Mirasky), 2 kontrola jmen a textů v jazycích, 3 peníze ve v1 (doporučeno jen „jasná noc“, bez nákupů). PREDAVKA oddíl 11.
+
+## 2026-12-18 · Výjimka z bran G2/G3 Výzkumu
+- **Co:** Hvězdárna jde do stavby se skóre 68 (pásmo rozbor), bez ROZBOR a VALIDACE.
+- **Varianty:** a) stavět hned podle H2; b) nejdřív rozbor a validace.
+- **Podle čeho:** Vojta 18. 12. „začni stavět“ (H2); kritik předávky bod 8.
+- **Námitka kritika:** výjimku zapsat; levná ověření přesunuta do kroku 0 (audit klíčových slov, prototyp mechanik na 5 lidech).
+- **Jak ověřeno:** krok 0 a kritéria přijetí C v ZADANI.
+- **Rozhodl:** Vojta (produkťák zapsal podle předávky, vedoucí potvrdí).
+
+## 2026-12-18 · Zadání (návrh produkťáka, čeká na B0)
+- **Varianty:** otázky 1–4 v PRIJEM-POZNAMKY.md (d), doporučené volby a)
+- **Podle čeho:** PREDAVKA-HVEZDARNA oddíly 1–11, kritik předávky 18. 12., SOUHVEZDI, MECHANIKY, sit-her ZADANI a ROZHODNUTI 1–19
+- **Námitka kritika:** <doplní vedoucí po B0>
+- **Jak ověřeno:** B0 kritik; Vojta
+- **Rozhodl:** vedoucí, Vojta schválí (H14)
