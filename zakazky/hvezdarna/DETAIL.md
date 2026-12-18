@@ -225,3 +225,20 @@ Nejsou odchylkami: Jasná noc (`.tlacitko` + slabý řádek), pás 64 px (výjim
 | Správce DS 1.7 | výsledkové listy nad scénou (výsledek, reklama, offline, Santa, vyvolání, Za světlo) mají `role="region"`, modální zůstávají Menu, Jak hrát a souhlasy; `--mir-*` jsou definované jen na `.scena` a `obloha.js` je čte odtud; text na nebi neleží přes mlhovinu (pod nápovědou a HUD Mlhoviny ztmavení `MO.podText`, popisky mapy se skvrně Plejád vyhnou); Jak hrát = 4 × `.radek` s náhledem scény 88 × 64 (O-11 odmítnuto). |
 
 **Přeměřeno 18. 12.:** všech 35 stránek (32 `smer-c/` + Nastavení, Jazyk, Profil) × cs, ar, ja na 720 × 840 = 105 vykreslení: přetečení 0, dotyk pod 44 px 0, písmo pod 12 px 0, kontrast 0, bez názvu 0, nejvýš 1 hlavní tlačítko, JS chyby 0, **text ani ovládání přes střed okna 0** (jediný výpis byl text oříznutý elipsou v HUD stupně 5, jeho box končí na 334 px). Regrese: 35 stránek na 320 × 568 a 390 × 844 a 9 na 1280 × 800 zelené. `kontrola.py`: dál jen K1 6× (O-1, teď `ram.css` ř. 8 v bloku `.scena`) a falešný O1 v komentáři.
+
+## Recenze (B3) · konečný verdikt
+
+18. 12. 2026 · recenzent · přeměřeno po opravách (`ee448e2`) v iframe na 720 × 1024: všech 35 stránek × cs, ar, ja = 105 vykreslení. Text (s ohledem na oříznutí elipsou) ani ovládání přes střed okna 0, přetečení 0, dotyk pod 44 px 0, písmo pod 12 px 0, prvky bez názvu 0, nejvýš 1 hlavní tlačítko.
+
+| Nález | Ověřeno |
+|---|---|
+| #1 (3) slupka | Nastavení: levé karty 12–352 px (Sever/Rovník/Jih 32–332), pravá 368–708; Profil: vlevo profil, přenos a hlavní tlačítko 29–335, vpravo přezdívka 368–708; Jazyk: 2 sloupce 12–352 / 368–708. **Opraveno.** |
+| #2 HUD stupně 5 | `.hud .zacatek` 24–336 px, jméno i řádek `.na-radek`. Opraveno. |
+| #3 toast | 720 px: toast 384–696 (cs, ja), v ar 24–336, vždy ve stejné polovině jako list. Opraveno; obecné řešení u správce DS (D23). |
+| #4 vodítko | alfa 0,7, tah 2 px (`obloha.js` ř. 84, 276), ≈ 4 : 1. Opraveno. Kruh Expozice (ř. 189, 0,5 / 1,2 px) zůstal; je to vodítko oblouku, ne nález B3, doporučuji sjednotit. |
+| #5 stupeň 4 | text podle oddílu 4, výchozí `aria-pressed="false"`. Opraveno. |
+| #6 čísla vpravo | Mapa „otevřené 2 z 8“, „194 světla“; Mapa 88 „otevřené 8 z 8“. Opraveno. |
+| #7 podmínky | Atlas i Za světlo jedním vzorem „N světla · 5 z předchozí skupiny“, u nejbližší „· máš 1“. Opraveno. |
+| #16 (1) | neopraveno s důvodem (překlady v kroku 3, před B5). Přijato. |
+
+**Verdikt B3: PROŠLA.** [A] zelené (K1 jen O-mirasky-1 u správce DS), žádný nález 3–4, dvojky opravené, jednička #16 se zapsaným důvodem.
