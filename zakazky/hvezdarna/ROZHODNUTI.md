@@ -73,3 +73,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Věk:** Vojta „4+ cílíme“, je v rozporu se Sítí her (13+, mimo Families). Výzkum doptává, jestli jde o hodnocení obsahu, nebo o cílení na děti pod 13 (Families, certifikované SDK, COPPA). **Do odpovědi se věk nemění.**
 - **Zdroj:** zpráva relace Výzkum 18. 12.
 - **Věk (upřesněno 18. 12.):** Vojta „Ajo, tak 13+“. Platí 13+ jako u celé Sítě her: App Store ručně 13+, Google Play cílová skupina 13+, mimo Families. Rozpor vyřešen, ZADANI Sítě her beze změny. Zdroj: relace Výzkum.
+
+## Otázky d) 1 a 2 (18. 12., předal Výzkum)
+- **Doslova:** „1B 2B – cílíme na škálu rovnou“.
+- **Krok 0 (1b):** nové mechaniky zkusí jen Vojta a Anička.
+- **Lidová jména (2b):** už ve v1, ve všech jazycích z 20, kde je podložený zdroj s vhodnou licencí; kde zdroj chybí, jméno se vynechá (nevymýšlí se). Pokud by to v1 výrazně zvětšilo, zeptat se Vojty.
+- **Stále čeká:** schválení zadání (B0) a OK k instalaci JDK a Android nástrojů (otázky 1 a 4 ze zprávy 7:32).
