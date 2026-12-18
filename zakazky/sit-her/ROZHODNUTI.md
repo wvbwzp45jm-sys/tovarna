@@ -110,6 +110,6 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
   6. Zpět se v `mock` s `?test=1` simuluje klávesou Escape;
   7. `config.katalog` je interní místo pro katalog Dalších her v M2 (ROZHRANI: katalog v binárce).
 - **Proč:** ROZHRANI tyto hodnoty a návratové typy neurčuje; bez nich nejde napsat kontraktní test ani testovací hru.
-- **Dopad na hry a sourozence:** aditivní, žádná existující hodnota se nemění; hry, které je nepoužijí, nic nepoznají. Podle 24 minor; `sit-sdk` zatím hlásí `apiVersion 1.0.0`, zvednutí na 1.1.0 při vydání určí vedoucí.
+- **Dopad na hry a sourozence:** aditivní, žádná existující hodnota se nemění; hry, které je nepoužijí, nic nepoznají. Podle 24 minor: **apiVersion 1.1.0** (rozhodla vedoucí 18. 12.), `profileSchema` zůstává 1; hlavička ROZHRANI.md odkazuje sem.
 - **Odloženo do M2:** komprese kódu přenosu (OBSAH 4.2, QR do ~2 kB) – zatím nekomprimovaný base64url s kontrolním součtem.
 - **Rozhodl:** vedoucí (18. 12.), zapsal vývojář.

@@ -1,6 +1,6 @@
 # Rozhraní `sit-sdk` (návrh)
 
-Fáze 1, krok 1 M1 · produkťák a vývojář · 18. 12. 2026 · stav: **zmrazené v1.0 (`apiVersion 1.0.0`, `profileSchema 1`), 18. 12. 2026, obsah zmrazen v commitu 940d390**; každá další změna jen přes ROZHODNUTI.md (24) · úpravy po kritikovi F1 (body 1–7, oddíl na konci) zapracované. Úkoly a obrazovky v OBSAH.md. Rozhodnutí v ROZHODNUTI.md (20–24).
+Fáze 1, krok 1 M1 · produkťák a vývojář · 18. 12. 2026 · stav: **zmrazené v1.0 (`apiVersion 1.0.0`, `profileSchema 1`), 18. 12. 2026, obsah zmrazen v commitu 940d390; aktuálně `apiVersion 1.1.0` (`profileSchema 1` beze změny) s doplněním chování podle ROZHODNUTI.md 25**; každá další změna jen přes ROZHODNUTI.md (24) · úpravy po kritikovi F1 (body 1–7, oddíl na konci) zapracované. Úkoly a obrazovky v OBSAH.md. Rozhodnutí v ROZHODNUTI.md (20–25).
 
 ## 1. Rozhodnutí: vlastní tenké adaptéry, Bridge jako záloha
 
