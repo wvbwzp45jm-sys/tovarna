@@ -479,3 +479,36 @@ Commity v ~/kod/mirasky: cc33388 (A), 855a195 (B4), e64aee8 (B5, B6), d2c4d9b (B
 - Roj se v ukázce nabízí po každém kousku, dokud trvá (stávající chování).
 - Návrh M2 agenta pro `pause` s důvodem `back` (Zpět na Androidu) jsem nedělala, není v zadání.
 - Obsah pro Indii (Priya) a karta s magnitudou a spektrální třídou (Jonas) patří agentovi karet. Spektrální třídy už v datech jsou ve zdroji.
+
+## Karty dávka 2 (19. 12. v noci, vývojář karet)
+
+Commity v ~/kod/mirasky (nepushnuto): ea373ee (obsah cs/en a fotky), b278e1a (překlad 18 jazyků), 716e40a (indická obloha), ea5f36f (kontrola Sonnetem), 69896cc (citace v karty.json), poslední záznam stažení. Testy OK, `kontrola.py data/karty` bez nálezů.
+
+**Co je hotové**
+- **20 nových karet, celkem 25.** Zvěrokruh Ari, Tau, Gem, Cnc, Leo, Vir, Lib, Sgr, Cap, Aqr, Psc (Sco už byl) a severní Cyg, Lyr, Aql, Per, And, Peg, Aur, CMa, Boo. Každá má cs a en (Jak ho najít, historie, mýtus, 2–3 kultury) a 18 jazyků přes AI překlad. Sonnet překlady zkontroloval (zvlášť ar, ja, zh, hi a th) a opravil 68 míst v 16 jazycích. Strojová kontrola klíčů, struktury, čísel katalogů (M, NGC, HIP…), prázdných řetězců a záměny písma prošla ve všech 20 jazycích.
+- **Citace:** `data/karty/obsah-vzorek.json` → `data/karty/obsah.json`. Položky mají pole `tvrzeni`, celkem 622 tvrzení: každé má zdroj, URL a doslovnou citaci do 25 slov. Citace skript porovnal se staženými stránkami. Do hry se toto pole nekopíruje.
+  - Zdroje: Allen 1899, Hyginus (latinsky Bunte 1875 a OCR z archive.org, theoi.com vrací 403), Wikipedie jako zdroj faktů (texty jsou vlastní, ne převzaté), stránky ESO a ESA/Webb a Wikidata.
+  - Jména v originále (čínské domy, nakšatry, rāśi, arabská jména) jsou ze štítků Wikidat, s Q-id a jazykově neutrálním přepisem (IAST, pinyin).
+  - `karty.json` nově nese i `zdroje{id: plná citace}`.
+- **Fotky: 25 nových, ve hře 33.** Všechny jsou ESO s kreditem „ESO…“ nebo ESA/Webb, CC BY 4.0, a u každé je ověřené pole Constellation. Bez fotky jsou **Ari, Cnc, And a Boo**: ESO ani Webb tam vhodný snímek nemají, karta se kreslí z dat. Lib a Cap mají jen hvězdné pole (DSS2).
+- **Fakta:** plochy jsou z Wikidat (P2046), pořadí velikosti z 88 ploch, viditelnost z dat hry a hranic IAU pro 50° s. š. (Sgr jen část).
+- **Z UT (Indie):**
+  - UMa: Saptarishi (IAST Saptarṣi), Mizar je Vasištha a Alkor Arundhatí; svatební zvyk je doložen jen přes Wikipedii.
+  - hi „Jak ho najít“ u UMa začíná सप्तर्षि.
+  - Rāśi jsou u všech 12 znamení zvěrokruhu. Sco má nově indickou kulturu (Vṛścika, nakšatra Jyeṣṭhā).
+  - **Cas bez indické kultury:** jméno शर्मिष्ठा je jen štítek Wikidat a jeho původ nemá zdroj.
+- **Ověřeno v prohlížeči:** vlastní záložka, iframe 390 px na `…/mirasky-hra/?ukazka=1`, emulace beze změny, z localStorage jsem měnila jen jazyk hry a pak ho vrátila. Prošla jsem cs (Beran, Býk, Perseus) a ar (الحمل, الثور, حامل رأس الغول). Všechny oddíly jsou vidět, fotky se načtou a kredity sedí, nic nepřetéká (scrollWidth 390), ar je RTL. Do náhledu a dist jsem zkopírovala jen `karty.json`, `karty/` a `titulky.md`.
+
+**Požadavky na vývojáře hry (kód hry jsem neměnila)**
+1. **Orion, pás v kresbě karty (UT):** kresba je vlastní, z dat. Pás v ní je (čára 1948–1903–1852), ale na plátně 308 × 193 px se tři hvězdy slijí do jednoho shluku. Návrh: vyšší plátno karty, minimální velikost hvězdy podle magnitudy a případně zvýraznit asterismy z `data.asterismy` (Orionův pás). Fotka paranal_orion je obrácený Orion nad VLT a popisek to říká.
+2. `k_bez_karty` ve 20 jazycích pořád vyjmenovává jen 5 karet: přepsat obecně.
+3. Oddíl „Zdroje a licence“ ukazuje jen id (`wp-en-aries`). Plné citace jsou v `karty.json` → `zdroje`.
+4. `lang` u jména kultury: arabská jména jsou nově arabským písmem s přepisem, takže `ar-Latn` nesedí (stačí `ar`). U `egypt` je jméno latinkou.
+5. `karty.json` má teď 934 KB (25 karet × 20 jazyků). Pro 88 karet ho rozdělit po jazycích a načítat až při otevření karty (viz odhad výše).
+6. Volitelně nové klíče kultur `kultura_*` (Mezopotámie u zvěrokruhu, Japonsko). Dnes hra umí jen 7 klíčů, proto babylonské kořeny jsou jen v historii.
+
+**Co zbývá ověřit nebo dodělat**
+- **Rodilý mluvčí:** ar (hvězdy bez štítku Wikidat jsou psané bayerovsky), hi (ययाति, देवयानी…), th (přepisy), ru (Зубенешамали), id a tr (střídají se latinské a domácí tvary jmen) a zh-Hant (mísí se tchajwanské a pevninské přepisy).
+- 5 vzorových karet (Ori, UMa, Cas, Sco, Cru) zatím nemá `tvrzeni` po jednotlivých tvrzeních, citace mají jen nové indické věty.
+- Karta s magnitudou a spektrální třídou (Jonas) v této dávce není.
+- Fotky pro Ari, Cnc, And a Boo, až bude ověřený NOIRLab.
