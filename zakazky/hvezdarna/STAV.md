@@ -274,3 +274,23 @@ Commity v ~/kod/mirasky (nic nepushnuto): 1546892 (body 1–4 a 9), 5917de9 (5),
 | 9 Ukázka | hotovo | tlačítko „Další návštěva“ na mapě v ?ukazka=1 posune čas o plný zásobník. |
 
 Další drobnosti: Atlas na 704–839 px odsazený var(--okraj) jako Menu (32/32 px změřeno v LTR i RTL na 720). Nové texty (výběr, karta, poloha, kapsle, hodnocení) jsou jen cs a en, ostatních 18 jazyků padá na en: potřebují překlad.
+
+## Po uživatelském testu 1 (18. 12., vývojář)
+
+Commit 1e04d1a v ~/kod/mirasky (nepushnuto). Testy 57 OK, sestaveno do náhledu, kontrola hra K1 9× (stará základna), data/karty bez nálezů. Dialog o poloze beze změny (rozhoduje Vojta).
+
+| Signál | Oprava |
+|---|---|
+| 1 Jeden úsek „dokončí“ souhvězdí | Oslava kreslí jen spojené úseky, zbytek kousku zůstane čárkovaně. Místo „Spojeno.“ je „2 z 7 hvězd · dotáhni zbytek“, ve výsledku „Žirafa · 2 z 7 hvězd…“, buňky 2/7, přesnost „–“. Logika B5 #1 beze změny. |
+| 2 Souhlas v 1. návštěvě | Příčina: podmínka byla „ne první kousek“, takže se souhlas ukázal po „Další kousek“ ještě v 1. návštěvě. Nově počítadlo návštěv meta.navstevy (otevření appky, návrat po > 15 min, ukázka). Souhlas až od 2. návštěvy. Staré uložení s odehraným kouskem se při otevření počítá jako 2. návštěva. „Spravovat možnosti“ otevře volby (spínač „Reklamy podle zájmů“, Uložit volby / Odmítnout vše). |
+| 3 Škála přesnosti | 1–3 hvězdičky: ★ od 0,40, ★★ od 0,70, ★★★ od 0,90. Prahy jsou podle simulace: dobrý hráč má medián 0,95 (★★★), průměrný 0,83 (★★), ledabylý 0,25 (bez hvězdičky). Hvězdičky jsou vlastní symbol #hvezda, ne znak ★, kvůli kontrole K1. Osobní rekord za souhvězdí (nejlepší celý tah) je v meta.rekordy a v kartě jako „Tvůj rekord: ★★★ (100 %)“. |
+| 4 Dokončení bez odezvy | Výsledek „Hotovo: Beran · +1 na tvé obloze“, první buňka „1/88 Tvá obloha +1“, pruh skupiny „13 % · +1“. Mapa a atlas se počítají ze stavu, takže +1 mají hned. Oslava je o 0,8 s delší a má +40 částic, s Omezit pohyb zůstává 0,5 s bez částic. |
+| 5 Konec návštěvy | „Dobrou noc · další kousek od 18:45“ podle herního času. Tlačítko dělá to, co je na něm napsané. Toast zmizí při přechodu na jinou obrazovku (kromě úplně čerstvého). „Další kousek za N min“ se ukáže jen tehdy, když kousek opravdu není připravený. |
+| 6 Drobnosti | „změnit“ otevře seznam všech souhvězdí, která dnes jdou začít. Tah, který začne do 44 px od hvězdy kousku (1,6 × tolerance), se na ni přichytí a nebe se neposune. Jazyky jsou seřazené podle vlastního jména. cs akuzativ („Spojit Kasiopeju“, „Velkou medvědici“, 21 tvarů zkontrolováno). ar: 191 arabských jmen hvězd ze štítků Wikidat (CC0, nový krok stahni.py wd-jmena-hvezd), z karet zmizela latinka v závorkách, بنات نعش místo المغرفة الكبرى, veta_tier_1 „في موضع عالٍ“. |
+
+Měření (velikosti.html, cs a ar, 390 a 720 px, prohlizec.js): výsledek po 1. návštěvě, mapa, výsledek neúplného tahu, volby souhlasu, karta s rekordem. Všechno zelené: 1 hlavní tlačítko (na mapě s návrhy 0), bez přetečení, malých dotyků, kontrastu a emoji. Po „Dobrou noc“ žádný toast.
+
+Otevřené:
+- Nové texty v 17 jazycích (mimo cs, en, ar) jsem přeložila sama a druhý model je zatím nezkontroloval.
+- U hvězd, kde Wikidata nemají arabský štítek (142 ze 333), zůstává v ar latinka.
+- Syntetické tahy je potřeba ověřit na telefonu.
