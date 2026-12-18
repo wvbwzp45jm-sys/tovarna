@@ -105,3 +105,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodnuto:** obtížnost mohou zvyšovat i překážky na obloze: „vláček“ satelitů, oblačnost, mlha, letadla, sezónně Santa (Vánoce) apod. Přibývají postupně podle křivky obtížnosti.
 - **Zdroj:** zpráva uživatele 18. 12.: „Mechaniky může ztěžovat "vláček" spacex satelitů, oblačnost, mlha, letadla, santa apod“.
 - **Poznámka vedoucí:** ve hře a v obchodech bez značek a log (ne „SpaceX“ ani „Starlink“, jen „vláček satelitů“). Realismus oblohy platí i pro překážky (Santa je jediná nadsázka, sezónní).
+
+## Meteorický roj jako bonusová událost (18. 12., uživatel v relaci Továrna)
+- **Rozhodnuto:** meteorický roj je bonusová událost (odměna, ne překážka). Realisticky podle skutečných rojů a jejich dat (Perseidy, Geminidy, Kvadrantidy…), radiant ve správném souhvězdí.
+- **Zdroj:** zpráva uživatele 18. 12.: „A meteorický roj jako bonusová událost“.
+- **Otevřené:** předávka měla Meteory až ve v1.1. Jestli roj patří do v1, nebo v1.1, se rozhodne na B2 podle odhadu práce (designér uvede v SMER.md).
