@@ -8,6 +8,10 @@ minus jen jako ikona uvnitř hry (varianta b), Smaragd se nemění.
 - designérka: kontrola hra.css proti Smaragdu 2.0 (S1–S10, S9 kontrast nad Mléčnou dráhou) + úprava DETAIL 11.4–11.6 a náčrtů na rytmus A.
 - vývojář: simulace rytmů A/B/C (STAV „Rytmus A/B/C“).
 
+## Hotovo
+- designérka: hra.css srovnaná se Smaragdem 2.0 (mirasky 5464d95, minie c1472b8, tovarna 124ad83), DETAIL 11.4–11.6 na rytmus A.
+- Pro správce DS (až s Vojtou): modální list v komponenty.css na 704–839 px nemá sklo podle S5/S8.
+
 ## Další kroky (v tomto pořadí)
 1. Po simulaci: zapsat parametry rytmu A do ROZHODNUTI, vývojář je nastaví ve hře.
 2. Vývojář staví podle DETAIL oddíl 11:
