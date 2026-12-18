@@ -157,3 +157,25 @@ Celé texty v `data/licence/`, řádky v `data/vystup/TITULKY.md`.
 - **Hra je minimální:** chybí mapa (domov), minimapa, atlas, šipka „2 další“ u okraje (ve stupni 3–5 je asi 10 % cílů mimo výřez, hráč posune nebe), dvojí klepnutí na oddálení, podrž prst, zvuk, haptika, texty v dalších jazycích, ukládání přes `sit-sdk`, reklama „jasná noc“ (v jádře je, ve scéně tlačítko není). Mléčná dráha a obloha k okamžiku jsou v datech a ověřené, ve scéně se zatím kreslí jen okolí souhvězdí.
 - Mlhovinu, Expozici a roj zatím nikdo nehrál, jen boti a skript v prohlížeči.
 - Pro ROZHODNUTI: návrhy 1–4 výše; refrakce u obzoru ano/ne.
+
+## 2026-12-18 · Krok 3: obrazovky, hratelná verze, 20 jazyků, roje (vývojář)
+
+Repo `~/kod/mirasky`, commity `20b60b5` (data: roje, překlady jmen) a `8ce2503` (hra); nepushnuto. Testy: **55 OK, 1 očekávané selhání** (tier 2 ve 22:00 z kroku 2), parita JS = Python drží i s novým výpočtem rojů. `kontrola.py hra`: jen K1 6× = paleta O-mirasky-1 (schválená výjimka).
+
+**Hra:** http://127.0.0.1:8765/projekty/tovarna/mirasky-hra/ (Domov → Náhledy → „Mirasky · hra“), přes Tailscale http://100.71.171.78:8765/projekty/tovarna/mirasky-hra/. Build: `python3 -I hra/sestav_web.py` (dist/ a náhledy, 656 KB, bez CDN). Vývoj: `python3 -I hra/server.py` → http://localhost:18791/hra/, `hra/velikosti.html` ukáže 390 a 720 px vedle sebe (emulace se nemění).
+
+### Co je hotové
+- **Obrazovky podle DETAIL (směr C):** otevře se rovnou tah; HUD minimapa 56 + název/řádek + Menu; tah s vodítky podle stupně, posun nebe, dvojklep oddálí, „Kde jsou?“, šipka „N dalších“, dalekohled jako přepínač, podrž prst 1,5 s (bez ×2), překážky, duch prstu 3 s a nápověda po 5 s jen na první návštěvě, „Nové:“ řádek místo dialogů. Mlhovina, Expozice, ranní vyvolání, roj (Přeskočit). **Výsledek na mapě** (věta se skutečnou barvou a směrem hvězdy, číslice, pruh skupiny, Jasná noc, Dobrou noc), **mapa jako domov** (skutečná obloha nad hráčem pro jeho pásmo a čas, Mléčná dráha, stavy souhvězdí, radiant dnešního roje, popisky po klepnutí), **atlas po skupinách** (zvýraznění na mapě, zavřené s cenou a podmínkou, „uvidíš v …“), Menu, Za světlo, Nastavení (přepínače, polokoule, Jazyk, Soukromí, Titulky), Jazyk (20, nativní jména), Profil (přezdívka, 12 obrázků souhvězdí, přenos kódem s náhledem), Jak hrát (4 řádky s náhledy), načítání, poškozené uložení (záloha / začátek). RTL (ar) zrcadlí HUD a listy, obloha ne. Ověřeno na 390 × 844 a 720 × 840 (list zespodu / panel v koncové polovině podle Smaragdu 1.7) a 1024 × 768.
+- **sit-sdk** (`~/kod/sit/sdk/src`, kopíruje se do buildu): uložení `postup` + `zaloha`, jazyk, pauza/resume (> 15 min = nová návštěva, jinak „Pokračuj od X“), registerAudio, rewarded reklama, profil a přenos. **Souhlas:** první návštěva bez dialogů a reklam; druhá po tahu zástupce UMP → ATT jen na iOS → výsledek; Jasná noc až potom, 3× denně, offline skrytá, zhlédnuto/přeskočeno/nedostupné jako toast.
+- **Atlas obecně:** `hra/atlas.js` vrací katalog `{id, polozky, skupiny, hotovo}`, souhvězdí a roje přes stejné rozhraní; Messier jde přidat jako další katalog.
+- **20 jazyků:** `hra/texty/*.json` (196 klíčů). cs ručně, 19 jazyků AI překlad (Sonnet), pak kontrola druhým modelem (Opus): 31 oprav ve 12 jazycích (skládané věty, „montáž“, plurály, ATT text). Strojově ověřeno: stejné klíče a zástupné symboly. **Jména bez zdroje** (HI 14 a ID 3 souhvězdí, roje, mlhoviny) v `data/preklady/`, v datech `jmZdroj: "překlad"`, v Titulkách řádek; nejistá jména v `data/preklady/KONTROLA.md`.
+- **Roje:** maximum se počítá pro každý rok ze sluneční délky (`maximum_roje`, Meeus kap. 25, J2000); u rojů NASA 2018 je λ spočtená z času maxima. **Orionidy** (λ 208,0°, radiant 95° +16°, ZHR 20) a **Leonidy** (λ 235,27°, 152° +22°, ZHR 15) z: Rendtel J. (ed.), *2025 Meteor Shower Calendar*, IMO INFO(3.1-24), International Meteor Organization 2024, s. 16–17 a tab. 5. Test: Leonidy 2025 vycházejí 17. 11. 17:37 UT (IMO: kolem 18 h). Ve v1 je 10 rojů.
+
+### Co nefunguje nebo není ověřené
+1. **Tailscale adresa neověřená:** curl ze sandboxu vrací 502 (proxy) a otevření v prohlížeči čekalo na schválení v appce. Na 127.0.0.1:8765 hra běží celá (ověřeno i skutečným tahem myší). Mimo localhost sit-sdk přejde do nejpřísnějšího režimu: hraje se a ukládá lokálně, ale **Jasná noc se neukáže** (reklama nedostupná). Na telefonu je uložení vázané na adresu.
+2. **Nová návštěva po 15 minutách:** kdo otevírá hru každých 15 min, dostane další tah (hvězdy přibývají časem, takže jen pár hvězd). K posouzení v kroku 0.
+3. **Mlhoviny:** 363 jmen ve 19 jazycích zůstává v záložní podobě (katalogové označení nebo anglické jméno), překlady jsou jen tam, kde se liší.
+4. **Zvuk** je jen tichý tón při spojení hvězdy, hudba zatím není (přepínač existuje). Haptika není napojená.
+5. Pauza přes skutečné přepnutí aplikace ověřená jen v kódu a v mocku (`pause`/`resume`), ne na telefonu.
+6. Rodilí mluvčí: hindská jména souhvězdí a rojů, indonéské Pup, Pyx, Ret, přepisy rojů v th, tr, id, ar (KONTROLA.md).
+7. README v repu zatím popisuje stav kroku 2.
