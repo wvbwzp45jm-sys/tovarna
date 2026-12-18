@@ -137,3 +137,66 @@ Měření `prohlizec.js` na mapě s vybraným souhvězdím (Vozka) a 2 připrave
 | ja | 720 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
 
 Mapa bez výběru (cs 390 a 720): „Další kousek“ je vidět, 1 hlavní tlačítko, zelené.
+
+## B5 noc 19. 12.
+
+**2026-12-19 · noční změny po uživatelském testu 2 · tester (Z1)**
+
+- **Adresa:** http://localhost:8765/projekty/tovarna/mirasky-hra/?ukazka=1 (ne 127.0.0.1). Zdroj ~/kod/mirasky, verze podle STAV.md po UT2 (cc33388 až 7d54b70).
+- **Úrovně:** Z1 ano, Z2 a Z3 ne. Prohlížeč byl v tmavém režimu (emulaci jsem neměnil), světlý režim se netestoval.
+- **Jak:**
+  - Vlastní záložka, hra v iframe 390, 720 a 1024 × 760, jazyky cs, ar (RTL), hi. Klíče hry (sit:*, mirasky*) jsem před testem zazálohoval a po testu obnovil (9 z 9).
+  - Skutečná myš: neúplný tah (2 tahy z hvězdy na hvězdu), jednoprstový tah po prázdném nebi, Stačí, souhlas (Spravovat možnosti, Odmítnout, Odmítnout vše), přepínače zvuku a hudby, atlas, nákup skupiny, Nastavení, Sdílet, Poslat vývojářům.
+  - Syntetické PointerEventy (nástroj umí táhnout jen rovně): obloukový tah Expozice, hlazení prachu Mlhoviny, klepání na meteory, pinch s otočením, jednotlivé tahy přes hvězdy v matici šířek × jazyků.
+  - Testovací API (`mirasky.dohraj/nova/krok/kup`) jen na posun ukázkou. Roj jsem skutečným klikem nestihla (meteor žije 0,9 s), chycení 2 z 8 proběhlo syntetickým klepnutím.
+  - Sdílet a Poslat vývojářům: v headless iframe není Web Share ani schránka, hra šla na stažení souboru. Stažení jsem zachytila v JS (blob přečten, nic nestaženo), ve Stažených není nic nového.
+
+| Požadavek | Výsledek |
+|---|---|
+| Neúplný tah: kousek zůstane otevřený, kotva pulzuje, Stačí | Prošlo (cs, en). 2 ze 5 hvězd, nápověda „Pokračuj od Ruchbah.“, kroužek kotvy mění poloměr mezi snímky, Stačí uzavře s 2/5, +12 světla, přesnost „–“. Navazující tah spojil zbytek: 3/3, +50 světla, výsledek „Hotovo“. |
+| Jeden prst neposouvá nebe | Prošlo, s výhradou #2. Tah po prázdném nebi nebe nepohnul (začal čáru od prstu). Pinch dvěma prsty přiblížil a otočil (s 1,67, rot 0,59 rad), minimapa i šipka „← 4 další“ drží. |
+| Světlo NaN | Prošlo. Dva tahy v jednom kousku, Stačí, výsledky, nákupy a ~30 návštěv ukázkou: světlo vždy číslo (12, 62, 160, 1 929). |
+| Souhlas | Prošlo. 1. návštěva: žádný (ani po neúplném, ani po celém kousku). 2. návštěva: po neúplném kousku ne, po otevření Menu během tahu ne, po dokončeném kousku ano, nad listem výsledku. První úroveň Souhlasím / Odmítnout + „Spravovat možnosti“. |
+| Dobrou noc je vždy | Prošlo. Vedle „Další kousek“ i samotně. |
+| Jeden čas | Prošlo. „Další kousek za 44 min.“ jen jednou, bez „od …“. |
+| Vysvětlení světla a ★ | Prošlo. Řádek na prvním výsledku s hvězdičkami a v „Jak hrát“ odstavec o hvězdičkách a světle. |
+| Sdílení PNG | Prošlo. 1080 × 1350 PNG, „Moje obloha 1/88“ + souhvězdí, bez jména, polohy a data. Toast „Obrázek se stáhl.“ |
+| Barvy hvězd | Prošlo. Karty: Capella žlutavá, Betelgeuze oranžová, Rigel modrobílý, Antares červený, Vega bílá. Větu „Schedar svítí oranžově“ jsem viděla ve výsledku. |
+| Výška nad obzorem | Prošlo. „je teď nad obzorem“ (Kasiopeja), „pod obzorem, vyjde kolem 14:00“ (Beran), `veta_tier_1` zmizelo. |
+| Otevřít za N v atlasu | Prošlo s výhradou #5. |
+| Šířka po 5° | Prošlo s výhradou #4. Výběr 27 hodnot, 70° s. až 60° j., přepíše polohu a přeskupí skupiny. |
+| Zpětná vazba a statistiky | Prošlo. Spínač statistik, počet záznamů, Poslat vývojářům: Web Share → schránka (odmítnuta) → soubor `mirasky-zpetna-vazba.txt`. Smazat statistiky je přítomno (nemazala jsem). |
+| Zvuk a hudba | Prošlo. Web: Zvuky zapnuté, Hudba vypnutá. Přepínače jsou nezávislé (zvuky false při hudbě true a naopak), hudba přepne náladu na „zaklad“ po zapnutí. Kvalitu zvuku nikdo neposoudil. |
+| Minimapa a šipka N dalších | Prošlo. Výřez v minimapě je otočený podle pinche, šipka „→ 1 další“ a „← 4 další“ (cs), „→ 1 more“ (en). |
+| Mlhovina, roj, Expozice do 16 návštěv | **Neprošlo u Mlhoviny, #1.** Roj v 6. návštěvě, Expozice v 10. (+ vyvolání, „Napoj nové hvězdy“), Mlhovina až ve 20. Každou mechaniku jsem zahrála: roj 2 z 8 chyceno, Expozice oblouk 135° kvalita 0,70 +85 světla, Mlhovina 4/4 mladé hvězdy, +80. |
+| Poloha při 1. otevření mapy | Prošlo. Po první návštěvě a Dobrou noc se mapa otevřela bez dialogu a bez volání Geolocation i Permissions API (zachyceno hookem). |
+
+**Automatické kontroly (`prohlizec.js`):**
+- 9 kombinací jazyk × šířka (cs, ar, hi × 390, 720, 1024), na každé: úvodní tah, otevřený kousek se Stačí, výsledek, Tvá obloha, Nastavení (i po rolování dolů), Profil, Jak se ti hraje, Jak hrát. Všech ~80 měření je zelených (bez přetečení, malých dotyků, malého písma, kontrastu, emoji a prvků bez názvu, nejvýš 1 hlavní tlačítko).
+- Výjimka: výsledek ve 2. návštěvě se souhlasem má `hlavniTlacitka` = 2 (#3). Platí na všech 5 měřených kombinacích (ar 390/720, hi 390/720, cs 1024).
+- `kontrola.py` jsem nespouštěla (kód je v jiném repu, vývojář hlásí K1 9× ze staré základny).
+- Konzole hry: 0 chyb. Zbylé dvě chyby v konzoli jsou z mé záložky (404 na neexistující velikosti.html a výjimka v mém pomocném skriptu po výměně iframu).
+
+**Nálezy** (závažnost 1–4 podle pravidla/RECENZE.md):
+
+| # | Záv. | ID | Kroky k reprodukci | Očekávané | Skutečné |
+|---|---|---|---|---|---|
+| 1 | 3 | DETAIL ukázky (do 16 návštěv, UT2 A3), U1 | `?ukazka=1`, nová hra dnes (19. 12.), hrát návštěvu za návštěvou přes „Další kousek“ / „Dobrou noc“ / „Další návštěva“, nákupy hned jak jdou. | Mlhovina, roj a Expozice do 16 návštěv. | Roj 6., Expozice 10., **Mlhovina 20. návštěva** (herní 27. 12. 6:30). Mlhovina se odemkla ve dne 3, ale `rytmus` ji drží, dokud je `kolemUplnku` (±3 dny kolem úplňku 24. 12.), takže do dalšího týdne se hráč k Mlhovině v ukázce nedostane. Vojta a Anička ukázku budou hrát právě teď. STAV uvádí 5. návštěvu (start 18. 12. 19:00 mimo okno úplňku). |
+| 2 | 2 | B6, U3 | Nová hra, 390 × 760, cs nebo en. První tah: začít přímo na první hvězdě Kasiopeje (x = 19 px) a táhnout na druhou. | Tah se přichytí k první hvězdě (B6: do 88 px). | Začátek do 24 px od okraje se bere jako posun od okraje (`u_okraje` se vyhodnotí před přichycením), nebe se posune o vektor prstu a nic se nespojí (`tah` 0). Druhý pokus (hvězda už není u kraje) funguje. Je to první gesto hry. |
+| 3 | 2 | R3, R13 [A] | Hra v 2. návštěvě, dohrát celý kousek, `prohlizec.js` na výsledku. | Nejvýš 1 viditelné `.tlacitko.hlavni`. | Pod modálem souhlasu zůstává „Dobrou noc“ / „Další kousek“ jako `.hlavni` a v modálu „Souhlasím“ také. `hlavniTlacitka` = 2 na 5 z 5 kombinací. Uživatel vidí jen jedno (spodní je zastíněné), takže závažnost 2. Oprava: spodnímu listu při souhlasu dát `inert` a třídu skrýt, nebo odlišit modál. |
+| 4 | 2 | K3, U1 | Menu → Nastavení → Zeměpisná šířka → „35° jižní šířky“. | Popisek odpovídá volbě (35°). | Pod výběrem je „Podle časového pásma telefonu: 30° jižní šířky. Polohu nepotřebuju.“ a toast „Jsi pod jinou oblohou: 30° jižní šířky“. Hodnota je zaokrouhlená na pásmo 10° (`meta.prvniPasmo` −30) a text lže o zdroji (je to ruční volba). |
+| 5 | 2 | U9, K2 (C13) | Nová hra, 1. návštěva dohrát, atlas po skupinách, u „Zvěrokruh“ klepnout na „Otevřít za 50 světla“ při 62 světla. | Tlačítko ukáže, co chybí, nebo je neaktivní. | Tlačítko vypadá aktivní. Toast říká „Ještě ne: nejdřív dokonči souhvězdí z předchozí skupiny.“, ale podmínka v atlasu je „dokonči 3 souhvězdí (hotovo: 1)“, tedy 2 další. Text toastu (`nelze_koupit_podminka`) nezná počet. U ostatních skupin je věta „Otevřeš ji za 100 světla, až dokončíš 5…“, u první jiná („Otevře se, až…“). |
+| 6 | 1 | U8 | Expozice (10. návštěva), dokončit oblouk 135°, obrazovka „Fotka z noci“. | Na fotce je vidět oblouk. | Střed kružnic leží na spodním okraji obrázku, vidět je jen spodní půlka stop v tmavém rámu 216 × 84 px. Nejistá: nevím, jestli je to záměr kompozice. |
+| 7 | 1 | K3 | Dohrát jen část Kasiopeje (Stačí), pak „Další kousek“. | „Kousek 2 ze 2“. | Záhlaví druhého kousku je „kousek 1 ze 1“. |
+| 8 | 1 | O4 | Nastavení → Poslat vývojářům v en nebo cs. | Soubor v jazyce hry. | Soubor `mirasky-zpetna-vazba.txt` obsahuje „(bez zpětné vazby)“ a „analytika: 9 událostí“ česky i v en. Určeno vývojářům, proto jen 1. |
+| 9 | 1 | K3 | Menu → Jak hrát (cs). | Texty u ikon stejně zarovnané. | Text u 1. ikony je vlevo dole, u ostatních vpravo. Ikony jsou 60 × 44 px a texty sedí dole. |
+| 10 | 1 | K3 | Výsledek „Fotka z noci“ po Expozici. | Jednotná jednotka. | Dlaždice „0.7 / arc“ (kvalita) vedle „8 h“ a popisku „arc 135°“. Úhel a kvalita se jmenují stejně. |
+
+**Co je dobře** (nerozbít):
+- otevřený kousek: kotva, nápověda „Pokračuj od X“, Stačí a navazování po zvednutí prstu;
+- souhlas až na výsledku ve 2. návštěvě, první úroveň s Odmítnout, a PNG ke sdílení bez osobních údajů;
+- rodinné [A] kontroly zelené v cs, ar (RTL) i hi na 390, 720 i 1024.
+
+**Nezkoušela jsem:** světlý režim, 320 a 360 px, Android a iOS (Z2), skutečný dotyk, žádost o upozornění po Dobrou noc, Profil a avatary (jen [A]), hudbu poslechem, okno 3 dny před úplňkem u jiných startovních dat.
+
+**Verdikt B5: NEPROŠLA.** Všechny 3–4 z prvního kola jsou pryč (neúplný tah, NaN, souhlas, Dobrou noc, jeden čas, sdílení a poloha fungují), ale #1 (Mlhovina ve 20. návštěvě místo do 16, na dnešní datum) má závažnost 3 a [A] R13 je červené v modálu souhlasu (#3). Po opravě #1 (ukázka musí Mlhovinu spustit i kolem úplňku, nebo `?ukazka=1` úplněk ignoruje) a #3 stačí retest ukázky do Mlhoviny a jednoho měření `prohlizec.js` na souhlasu; dvojky #2, #4, #5 potřebují opravu nebo zapsaný důvod.
