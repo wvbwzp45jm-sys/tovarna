@@ -289,7 +289,7 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 
 ### 11.5 Upozornění
 
-- **Kdy se hra zeptá (rozhodnuto 18. 12.):** po první dokončené návštěvě, při Dobrou noc (`prvni-vysledek.html` → `notifikace.html` → `vyber.html`). Žádost o polohu se proto přesunula na první vlastní otevření mapy (11.6), takže žádné dvě žádosti nepřijdou naráz.
+- **Kdy se hra zeptá (rozhodnuto 18. 12.):** po první dokončené návštěvě, při Dobrou noc (`prvni-vysledek.html` → `notifikace.html` → `vyber.html`). O polohu se hra neptá vůbec (11.6).
 - **Naše obrazovka před systémovým dialogem:**
   - nadpis „Mám ti dát vědět, až přibudou hvězdy?“;
   - text „Nejvýš jednou denně a nikdy mezi 22:00 a 7:00. Vypnout to jde v Nastavení.“;
@@ -331,11 +331,7 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 
 ### 11.6 Poloha telefonu („Tvoje obloha“)
 
-- **Kdy (upraveno 18. 12.):** jednou, při prvním **vlastním** otevření mapy (klepnutí na minimapu v HUD nebo „Tvá obloha“ v menu), ne na mapě, kterou hra ukáže sama po Dobrou noc. Náčrt `poloha.html` → `mapa.html`. Nikdy při startu a nikdy před tahem. Dokud hráč mapu sám neotevře, platí obloha z časového pásma.
-- **Naše obrazovka před systémovým dialogem:**
-  - nadpis „Ukázat oblohu přesně nad tebou?“;
-  - text „Stačí mi přibližná poloha, zaokrouhlím ji na 1°. Zůstane jen v telefonu, nikam ji neposílám.“ a slabě „Bez polohy počítám oblohu podle časového pásma, teď 50° severní šířky. Změníš to v Nastavení.“;
-  - tlačítka „Použít polohu“ (hlavní, pak systémový dialog s přibližnou polohou) a „Teď ne“ (jemné).
+**Bez ptaní (upraveno 18. 12. večer, ROZHODNUTI „Poloha bez ptaní“):** hra se na polohu nikdy sama neptá, ani při prvním otevření mapy, ani jinde v toku hry. Oblohu počítá z časového pásma a regionu zařízení (pásmo po 10°). Když systém polohu už povolil (`navigator.permissions.query({name: "geolocation"})` vrátí `granted`, v appce povolení z dřív), vezme hra hrubou polohu tiše při spuštění, nejvýš 1× denně, zaokrouhlenou na 1° a jen v zařízení. Systémový dialog vyvolá jen spínač polohy v Nastavení. Když ho hráč vypne, hra polohu nebere ani tiše. Vlastní obrazovka před systémovým dialogem (`poloha.html`) se ruší.
 - **Text pro obchody:** iOS `NSLocationWhenInUseUsageDescription`: „Mirasky ukáže oblohu přesně nad tebou. Stačí přibližná poloha a zůstane jen v telefonu.“ Google Data safety: přibližná poloha, jen v zařízení, nesdílí se. Do 20 jazyků spolu s ostatními texty.
 - **Kdo nepovolí:** obloha z časového pásma (jako dnes), hra je jinak stejná. Na mapě se nic nepřipomíná, hra se sama znovu nezeptá.
 - **Nastavení** (`nastaveni.html`, karta Tvoje obloha):
@@ -347,7 +343,7 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 **Pořadí žádostí:**
 - 1. návštěva: tah → výsledek → Dobrou noc → **upozornění** → výběr dalšího souhvězdí;
 - 2. návštěva: tah → **UMP → ATT** → výsledek s Jasnou nocí → Dobrou noc → čekání;
-- **poloha** přijde, až hráč poprvé sám otevře mapu.
+- **poloha** se nikdy neptá sama (jen spínač v Nastavení).
 
 Žádost tak nikdy nepřijde dvakrát po sobě a vždy až po hraní.
 
