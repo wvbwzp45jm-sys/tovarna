@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Smaragd 2.1 · obrázek s kreditem a ikona minus · náhled</title>
+<title>Smaragd 2.1 · ikona minus a výjimky Mirasky · náhled</title>
 <link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
 <style>
 /* jen rám náhledu: páry před a po, přepínače šířky, režimu a směru */
@@ -13,7 +13,7 @@
 .popis { margin: 0 var(--m-1) var(--m-2); }
 </style></head><body>
 <main class="obrazovka prehledova">
-<header class="hlavicka"><div><h1>Smaragd 2.1</h1><p class="slabe">odchylky Mirasky O-13 a O-14 · návrh k OK · 18. 12. 2026</p></div></header>
+<header class="hlavicka"><div><h1>Smaragd 2.1</h1><p class="slabe">ikona minus (D32) · výjimky Mirasky O-12 a O-14 jen pro ukázku · po kritikovi · 18. 12. 2026</p></div></header>
 <div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 2.0, vpravo s návrhem 2.1. Šířku, režim a směr přepneš nahoře. Čísla pod náhledy a v tabulce na konci měří stránka sama.</div></div>
 <div class="ovladani">
   <div class="prepinac" role="group" aria-label="Šířka náhledu"><button type="button" data-sirka="320" aria-pressed="false">320</button><button type="button" data-sirka="390" aria-pressed="true">390</button><button type="button" data-sirka="720" aria-pressed="false">720</button></div>
@@ -63,14 +63,25 @@ const ri=R(im),cap=R(f.querySelector("figcaption")),mn=document.getElementById("
 const mez=Math.round(R(document.getElementById("f2")).top-R(f).bottom);
 hotovo("obrázek "+Math.round(ri.width)+" × "+Math.round(ri.height)+" px, od kraje obsahu karty "+Math.round(ri.left-obsahL)+" / "+Math.round(obsahP-ri.right)+" px · popisek "+Math.round(cap.top-ri.bottom)+" px pod obrázkem · mezi obrázky "+mez+" px · kredit "+kc.fontSize+", kontrast "+kontrast(rgb(kc.color),pozadi(kr)).toFixed(2)+" : 1, zaoblení "+getComputedStyle(im).borderRadius+" · přetéká "+(document.documentElement.scrollWidth>innerWidth+1?"ANO":"ne")+" · minus "+Math.round(R(mn).width)+" × "+Math.round(R(mn).height)+(mn.querySelector("svg")?" ikona, střed čáry proti plus "+(R(mn.querySelector("svg")).top-R(pl.querySelector("svg")).top).toFixed(1)+" px":" znak písma"));`;
 const PRIPADY = [
-  { id: "D31", nazev: "D31 · obrázek s popiskem a kreditem, D32 · ikona minus", vyska: 1060,
-    popis: "Karta šablony Detail s fotkou (16 : 10) a skenem dokumentu na výšku. Před: holý figure ze Smaragdu 2.0 má okraje prohlížeče 40 px a popisek bez úpravy, minus je znak písma. Po: figure.foto na šířku obsahu karty, název, popis, kredit 12 px slabě; minus ikonou se stejnou čárou jako plus.",
+  { id: "D31", nazev: "D32 · ikona minus (Smaragd) a O-14 obrázek s kreditem (jen Mirasky)", vyska: 1060,
+    popis: "Karta šablony Detail s fotkou (16 : 10) a skenem dokumentu na výšku. Před: holý figure ze Smaragdu 2.0 má okraje prohlížeče 40 px a popisek bez úpravy, minus je znak písma. Po: figure.foto (CSS zůstává v Mirasky, do Smaragdu nejde) na šířku obsahu karty, název, popis, kredit 12 px slabě; minus ikonou se stejnou čárou jako plus.",
     html: (po) => OBSAH(po), mer: MER },
+  { id: "O12", nazev: "O-12 · ovládání pohledu nad scénou (jen Mirasky)", vyska: 520, hra: true,
+    popis: "Mapa ve větvi Studio s jasnou hvězdou za ovládáním. Před: náčrt, 3 kruhy 64 px s plochou a čarou. Po: jedna kapsle ze skla, uvnitř 3 ikonová tlačítka 44 px bez vlastního skla. Počítá skleněné prvky (S10) a velikosti.",
+    html: (po) => `<div class="scena" style="background:radial-gradient(circle at 88% 50%, #fff 0 6px, transparent 7px), radial-gradient(ellipse at 70% 50%, #8A93A8, #06080D 60%)">`
+      + (po ? `<div class="pohled" id="pohled"><button class="tlacitko ikonove" type="button" aria-label="Přiblížit">${ik("plus")}</button><button class="tlacitko ikonove" type="button" aria-label="Oddálit">${ikN("minus")}</button><button class="tlacitko ikonove" type="button" aria-label="Zpět na sever a výchozí pohled">${ik("dal")}</button></div>`
+            : `<div class="pohled" id="pohled"><button class="tlacitko ikonove" type="button" aria-label="Přiblížit">${ik("plus")}</button><button class="tlacitko ikonove" type="button" aria-label="Oddálit">−</button><button class="tlacitko ikonove" type="button" aria-label="Zpět na sever a výchozí pohled">${ik("dal")}</button></div>`)
+      + `<p class="slabe" id="mer" style="position:absolute;inset-inline:var(--okraj);bottom:var(--m-2)"></p></div>`
+      + (po ? `<style>.pohled{position:absolute;z-index:2;inset-inline-end:var(--okraj);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;padding:4px;border-radius:var(--zaobleni-plne);background:var(--sklo);-webkit-backdrop-filter:var(--sklo-filtr);backdrop-filter:var(--sklo-filtr);box-shadow:var(--sklo-hrana),var(--sklo-stin)}.pohled .tlacitko.ikonove{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}</style>`
+            : `<style>.pohled{position:absolute;z-index:2;inset-inline-end:var(--okraj);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:var(--m-2)}.pohled .tlacitko{width:64px;height:64px;min-width:64px;padding:0;justify-content:center;border-radius:50%;background:var(--plocha);border:1px solid var(--linka)}</style>`),
+    mer: `const p=document.getElementById("pohled"),b=[...p.querySelectorAll("button")].map(x=>Math.round(R(x).width)+"×"+Math.round(R(x).height));
+const skla=[...document.querySelectorAll("body *")].filter(e=>(getComputedStyle(e).backdropFilter||"none")!=="none").length;
+hotovo("ovládání "+Math.round(R(p).width)+" × "+Math.round(R(p).height)+" px · tlačítka "+b.join(", ")+" · skleněných prvků "+skla+" · přetéká "+(document.documentElement.scrollWidth>innerWidth+1?"ANO":"ne"));` },
 ];
 let sirka = 390, rezim = "svetly", smer = "ltr";
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 function dokument(p, po) {
-  const vetev = rezim === "studio" ? ' data-vetev="studio"' : ` data-rezim="${rezim}"`;
+  const vetev = (p.hra || rezim === "studio") ? ' data-vetev="studio"' : ` data-rezim="${rezim}"`;
   return `<!DOCTYPE html><html lang="${smer === "rtl" ? "ar" : "cs"}" dir="${smer}"${vetev}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">`
     + `<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">`
     + (po ? `<style>${NAVRH}</style>` : "") + `<style>body{margin:0}</style></head><body>${po ? IKONY_NOVE : ""}${p.html(po)}<script>${POMOC}document.fonts.ready.then(()=>setTimeout(()=>{${p.mer}},250));<\/script></body></html>`;
