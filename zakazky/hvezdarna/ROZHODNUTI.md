@@ -124,3 +124,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Co:** detail směru C (DETAIL.md, 35 stránek) prošel B3 na druhé přeměření (recenzent, cee84cf); nález 3 (R12, slupka přes ohyb) a 6 dvojek opraveny (ee448e2, minie 7ce75f2).
 - **Zbývá:** #16 překlady ar/ja listů a slupky v kroku 3 před B5; kruh Expozice srovnat s vodítkem (alfa 0,7, tah 2 px); po Vojtově rozhodnutí o Smaragdu 1.7 přesunout toasty a listy na 704–839 px do počáteční půlky (D23 se změnila na levou). Podle kritika 1.7: v Mirasky posílat na koncovou stranu jen `.list-pozadi.nad-scenou` a `.pas` (generuj.py ř. 361), modální listy (Menu, Jak hrát, Atlas) nechat podle D23.
 - **Čeká na Vojtu:** DETAIL oddíl 9 (po 88 souhvězdích, kdy souhlas s reklamou, Santa) a Smaragd 1.7.
+
+## Detail, oddíl 9: odpovědi (18. 12.)
+- **Doslova:** „1. B 2. Na druhé session v appce, reklamy se zapnou až později 3. A“ (uživatel v relaci Továrna).
+- **1 Po 88 souhvězdích:** b) přijde nový cíl (ne jen pokračování). Jaký, navrhne designérka v DETAIL.md (bez nákupů, v rámci realistické oblohy); když půjde o novou mechaniku, ukáže se Vojtovi.
+- **2 Souhlas s reklamou (UMP → ATT):** při druhé návštěvě v appce, ne při první. Reklama „jasná noc“ se zapne až potom, první návštěva je bez reklamy i bez dialogů.
+- **3 Santa:** a) 25 světla jednou za rok, až po tahu.
