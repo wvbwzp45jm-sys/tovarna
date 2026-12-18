@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 1.7 · odchylky Mirasky · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: páry před a po, přepínače šířky, režimu a směru */
+.ovladani { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--m-2); margin: var(--m-3) 0; }
+.pary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--m-3); }
+.pary figure { margin: 0; }
+.pary figcaption { margin-bottom: var(--m-1); }
+.ram { overflow: hidden; border: var(--linka-sila) solid var(--linka); border-radius: var(--zaobleni-m); background: var(--pozadi); }
+.ram iframe { display: block; border: 0; transform-origin: 0 0; }
+.popis { margin: 0 var(--m-1) var(--m-2); }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 1.7</h1><p class="slabe">odchylky Mirasky O-5 a O-6 · návrh k OK · 18. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 1.6, vpravo s návrhem 1.7. Šířku, režim a směr přepneš nahoře. Čísla pod náhledy a v tabulce na konci měří stránka sama.</div></div>
+<div class="ovladani">
+  <div class="prepinac" role="group" aria-label="Šířka náhledu"><button type="button" data-sirka="320" aria-pressed="false">320</button><button type="button" data-sirka="390" aria-pressed="false">390</button><button type="button" data-sirka="720" aria-pressed="true">720</button><button type="button" data-sirka="1024" aria-pressed="false">1024</button></div>
+  <div class="prepinac" role="group" aria-label="Režim"><button type="button" data-rezim="svetly" aria-pressed="true">Světlý</button><button type="button" data-rezim="tmavy" aria-pressed="false">Tmavý</button><button type="button" data-rezim="studio" aria-pressed="false">Studio</button></div>
+  <div class="prepinac" role="group" aria-label="Směr"><button type="button" data-smer="ltr" aria-pressed="true">cs</button><button type="button" data-smer="rtl" aria-pressed="false">ar (RTL)</button></div>
+</div>
+<div id="pripady"></div>
+<h2 class="oddil">Naměřeno</h2>
+<section class="karta" id="tabulka"><p class="slabe">Měřím…</p></section>
+</main>
+<script>
+// ===== Návrh Smaragd 1.7 (jen test, do souborů Smaragdu se zatím nezapisuje) =====
+const NAVRH = `
+/* 1.7 (D23, oprava 1.4): list zespodu na střední v koncovém sloupci mřížky, přes střed okna nic nevede */
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi { padding-inline: calc(50% + var(--mezera-mrizky) / 2) var(--okraj); }
+}
+`;
+// D22: nové ikony (návrh do ikony.svg), mřížka 24, tah 2, kulaté konce
+const IKONY_NOVE = `<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="profil" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></symbol>
+<symbol id="hvezda" viewBox="0 0 24 24"><path d="M12 3.5l2.4 5.6 6.1.5-4.6 4 1.4 5.9L12 16.4l-5.3 3.1 1.4-5.9-4.6-4 6.1-.5z"/></symbol>
+</svg>`;
+const ik = (n) => `<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#${n}"/></svg>`;
+const ikN = (n) => `<svg class="ikona" aria-hidden="true"><use href="#${n}"/></svg>`;
+const POMOC = `
+const R=(e)=>e.getBoundingClientRect(), W=innerWidth, S=W/2;
+const rgb=(s)=>(s.match(/[\\d.]+/g)||[]).map(Number);
+const lum=(c)=>{const v=c.slice(0,3).map(x=>{x/=255;return x<=0.03928?x/12.92:Math.pow((x+0.055)/1.055,2.4)});return 0.2126*v[0]+0.7152*v[1]+0.0722*v[2]};
+const kontrast=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05)};
+const pozadi=(e)=>{while(e){const c=rgb(getComputedStyle(e).backgroundColor);if(c.length&&(c.length<4||c[3]>0))return c;e=e.parentElement}return [255,255,255]};
+const hotovo=(t)=>{const m=document.getElementById("mer");m.textContent=t;document.body.dataset.mer=t;};
+`;
+const PRIPADY = [
+  { id: "D23", nazev: "D23 · list zespodu na střední šířce", vyska: 560,
+    popis: "Domov s mřížkou dvou karet a otevřeným listem. Před: na střední (720) jde list 560 px přes střed okna, tedy přes ohyb rozložené skládačky (porušuje pravidlo 1.4). Po: list v koncovém sloupci mřížky. Na 320, 390 a 1024 beze změny.",
+    html: `<div class="aplikace"><nav class="lista" aria-label="Navigace"><a href="#" aria-current="page">${ik("dnes")}<span>Přehled</span></a><a href="#">${ik("nakupy")}<span>Nákupy</span></a><a href="#">${ik("soutez")}<span>Soutěže</span></a></nav>
+<main class="obrazovka prehledova"><header class="hlavicka"><div><h1>Soutěže</h1><p class="slabe">2 čekají na vás</p></div></header>
+<div class="mrizka"><section class="karta"><h2>Na vás · Anička</h2><a class="radek" href="#"><span class="na-radek">Prima Vánoční cesta</span>${ik("dal")}</a></section>
+<section class="karta"><h2>K uplatnění</h2><a class="radek" href="#"><span class="na-radek">Life4you balíček</span><span class="vpravo">28. 12.</span>${ik("dal")}</a></section></div><p class="slabe" id="mer"></p></main></div>
+<div class="list-pozadi"><div class="list" role="dialog" aria-modal="true" aria-labelledby="ln"><h2 id="ln">Prima Vánoční cesta</h2><p>Odpověz e-mailem do půlnoci.</p>
+<div class="radek"><span class="slabe">Komu</span><span>soutez@example.cz</span></div>
+<label class="ukol"><input type="checkbox"><span>Odesláno</span></label>
+<div class="akce-dole"><button class="tlacitko plne" type="button">Zavřít</button></div></div></div>`,
+    mer: `const l=R(document.querySelector(".list")),k=[...document.querySelectorAll(".mrizka > .karta")].map(R);
+const pres=l.left<S-1&&l.right>S+1, stredni=W>=600&&W<840, sl=k[1];
+hotovo("okno "+W+" · list x "+Math.round(l.left)+"–"+Math.round(l.right)+" ("+Math.round(l.width)+" px)"+(stredni?" · střed "+S+" · přes střed: "+(pres?"ANO":"ne")+" · koncový sloupec mřížky x "+Math.round(sl.left)+"–"+Math.round(sl.right):" · střední to není, pravidlo 1.4 neplatí"));` },
+  { id: "D22", nazev: "D22 · ikony menu, profil, hvezda", vyska: 520, hra: true,
+    popis: "Rám hry ve větvi Studio (náčrt Mirasky, scéna jen jako tmavá plocha). Před: Smaragd ikonu menu ani profilu nemá, tlačítko je slovem a řádek Profil bez ikony. Po: menu v HUD ikonově 44 px, Profil s ikonou jako Nastavení, hvězda v prázdném obrázku profilu. Pod tím sada vedle podobných ikon.",
+    htmlPred: `<div class="scena" style="background:var(--noc)"><div style="position:absolute;inset-inline:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:var(--m-2) var(--okraj)"><div><h1 style="font-size:var(--vel-l)">Orion</h1><p class="slabe" style="margin:0">kousek 1 ze 3</p></div><a class="tlacitko jemne" id="t-menu" href="#">Menu</a></div>
+<div style="position:absolute;inset-inline:var(--okraj);top:96px" class="karta"><h2>Menu</h2>
+<a class="radek" href="#">${ik("nastaveni")}<span style="flex:1">Nastavení</span>${ik("dal")}</a>
+<a class="radek" href="#" id="r-profil"><span style="flex:1">Profil</span>${ik("dal")}</a>
+<a class="radek" href="#">${ik("info")}<span style="flex:1">Jak hrát</span>${ik("dal")}</a>
+<div style="display:flex;gap:var(--m-4);margin-top:var(--m-3);align-items:center"><div id="avatar" style="width:72px;height:72px;border-radius:50%;background:var(--plocha-2);display:grid;place-items:center;color:var(--hlavni)" class="slabe">?</div><span class="slabe">obrázek profilu bez ikony</span></div></div>
+<p class="slabe" id="mer" style="position:absolute;inset-inline:var(--okraj);bottom:var(--m-2)"></p></div>`,
+    htmlPo: `${IKONY_NOVE}<div class="scena" style="background:var(--noc)"><div style="position:absolute;inset-inline:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:var(--m-2) var(--okraj)"><div><h1 style="font-size:var(--vel-l)">Orion</h1><p class="slabe" style="margin:0">kousek 1 ze 3</p></div><a class="tlacitko ikonove" id="t-menu" href="#" aria-label="Menu">${ikN("menu")}</a></div>
+<div style="position:absolute;inset-inline:var(--okraj);top:96px" class="karta"><h2>Menu</h2>
+<a class="radek" href="#">${ik("nastaveni")}<span style="flex:1">Nastavení</span>${ik("dal")}</a>
+<a class="radek" href="#" id="r-profil">${ikN("profil")}<span style="flex:1">Profil</span>${ik("dal")}</a>
+<a class="radek" href="#">${ik("info")}<span style="flex:1">Jak hrát</span>${ik("dal")}</a>
+<div style="display:flex;gap:var(--m-4);margin-top:var(--m-3);align-items:center"><div id="avatar" style="width:72px;height:72px;border-radius:50%;background:var(--plocha-2);display:grid;place-items:center;color:var(--hlavni)"><svg class="ikona" style="width:36px;height:36px" aria-hidden="true"><use href="#hvezda"/></svg></div>
+<div style="display:flex;gap:var(--m-3);color:var(--text)" id="sada">${ikN("menu")}${ik("nastaveni")}${ikN("profil")}${ik("kocka")}${ikN("hvezda")}${ik("soutez")}</div></div></div>
+<p class="slabe" id="mer" style="position:absolute;inset-inline:var(--okraj);bottom:var(--m-2)"></p></div>`,
+    mer: `const m=document.getElementById("t-menu"),r=R(m),p=document.getElementById("r-profil");
+const sym=["menu","profil","hvezda"].map(id=>{const s=document.querySelector("symbol#"+id);if(!s)return null;const t=document.createElementNS("http://www.w3.org/2000/svg","svg");t.setAttribute("viewBox","0 0 24 24");t.style.cssText="position:absolute;width:24px;height:24px;left:-99px";const g=document.createElementNS("http://www.w3.org/2000/svg","g");[...s.children].forEach(c=>g.appendChild(c.cloneNode()));t.appendChild(g);document.body.appendChild(t);const b=g.getBBox();t.remove();return id+" "+b.x.toFixed(1)+"–"+(b.x+b.width).toFixed(1)+" × "+b.y.toFixed(1)+"–"+(b.y+b.height).toFixed(1)}).filter(Boolean);
+const svg=m.querySelector("svg"),kon=svg?kontrast(rgb(getComputedStyle(svg).color),pozadi(m)):kontrast(rgb(getComputedStyle(m).color),pozadi(m));
+hotovo("tlačítko menu "+Math.round(r.width)+" × "+Math.round(r.height)+" px · kontrast "+(svg?"ikony":"textu")+" "+kon.toFixed(2)+" : 1 · řádek Profil "+Math.round(R(p).height)+" px"+(sym.length?" · kresba v mřížce 24: "+sym.join(", "):""));` },
+];
+let sirka = 720, rezim = "svetly", smer = "ltr";
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+function dokument(p, po) {
+  const telo = po ? (p.htmlPo || p.html) : (p.htmlPred || p.html);
+  const vetev = (p.hra || rezim === "studio") ? ' data-vetev="studio"' : ` data-rezim="${rezim}"`;
+  return `<!DOCTYPE html><html lang="${smer === "rtl" ? "ar" : "cs"}" dir="${smer}"${vetev}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">`
+    + `<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">`
+    + (po ? `<style>${NAVRH}</style>` : "") + `<style>body{margin:0}</style></head><body>${telo}<script>${POMOC}document.fonts.ready.then(()=>setTimeout(()=>{${p.mer}},200));<\/script></body></html>`;
+}
+function vykresli() {
+  document.getElementById("pripady").innerHTML = PRIPADY.map((p) => `<h2 class="oddil">${p.nazev}</h2><p class="slabe popis">${p.popis}</p><div class="pary">`
+    + [0, 1].map((po) => `<figure><figcaption><span class="stitek${po ? " aktivni" : ""}">${po ? "po · 1.7" : "před · 1.6"}</span></figcaption>`
+      + `<div class="ram" data-w="${sirka}" data-h="${p.vyska}"><iframe title="${po ? "po" : "před"}: ${p.nazev}" data-pripad="${p.id}" data-po="${po}" width="${sirka}" height="${p.vyska}" srcdoc="${esc(dokument(p, po))}"></iframe></div></figure>`).join("")
+    + "</div>").join("");
+  prizpusob();
+  document.getElementById("tabulka").innerHTML = '<p class="slabe">Měřím…</p>';
+  setTimeout(tabulka, 1500);
+}
+function tabulka() {
+  const mer = (id, po) => { const f = document.querySelector(`iframe[data-pripad="${id}"][data-po="${po}"]`); return (f && f.contentDocument && f.contentDocument.body && f.contentDocument.body.dataset.mer) || "…"; };
+  document.getElementById("tabulka").innerHTML = `<p class="slabe">${sirka} px · ${rezim} · ${smer}</p>`
+    + PRIPADY.map((p) => `<h3>${p.id}</h3><div class="radek"><span>před</span><span class="vpravo" style="white-space:normal;text-align:end">${mer(p.id, 0)}</span></div><div class="radek"><span>po</span><span class="vpravo" style="white-space:normal;text-align:end">${mer(p.id, 1)}</span></div>`).join("");
+}
+function prizpusob() { document.querySelectorAll(".ram").forEach((r) => { const w = +r.dataset.w, h = +r.dataset.h, s = Math.min(1, r.parentElement.clientWidth / w);
+  const f = r.querySelector("iframe"); f.style.transform = "scale(" + s + ")"; r.style.height = Math.ceil(h * s) + "px"; r.style.width = Math.ceil(w * s) + "px"; }); }
+document.querySelectorAll("[data-sirka], [data-rezim], [data-smer]").forEach((b) => b.addEventListener("click", () => {
+  if (b.dataset.sirka) sirka = +b.dataset.sirka; else if (b.dataset.rezim) rezim = b.dataset.rezim; else smer = b.dataset.smer;
+  b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  vykresli();
+}));
+addEventListener("resize", prizpusob);
+vykresli();
+</script>
+</body></html>
