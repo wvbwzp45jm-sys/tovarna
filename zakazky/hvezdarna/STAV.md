@@ -294,3 +294,62 @@ Otevřené:
 - Nové texty v 18 jazycích zkontroloval Sonnet (zvlášť ar, ja, zh, hi, th): 6 oprav v de, nl, pl, es, it, pt-BR, commit ef86d60.
 - U hvězd, kde Wikidata nemají arabský štítek (142 ze 333), zůstává v ar latinka.
 - Syntetické tahy je potřeba ověřit na telefonu.
+
+## Poloha bez ptaní (18. 12. večer, vývojář)
+
+Commit f0b5670 v ~/kod/mirasky (nepushnuto). Testy OK, kontrola K1 9×.
+- Vlastní dialog o poloze je pryč (minimapa, menu „Tvá obloha“, odložená žádost po tahu). Klíče zadost_poloha_* jsou smazané ze všech 20 jazyků.
+- Základ je obloha z časového pásma a regionu (pásmo po 10°). Při spuštění, nejvýš 1× denně: když `permissions.query` vrátí `granted` a hráč spínač nevypnul, hra vezme polohu tiše (1°, jen v zařízení). Neúspěšný tichý pokus nic nemění.
+- Systémový dialog vyvolá jen spínač „Podle polohy telefonu“ v Nastavení. Vypnutí uloží `vypnuto` a hra pak nebere polohu ani tiše.
+- sit polohu zatím nemá, proto hra volá `navigator.geolocation`, které funguje na webu i ve WebView Capacitoru. Když sit dostane API pro polohu, stačí vyměnit jedno místo v hra.js.
+- DETAIL 11.6 má nový odstavec „Bez ptaní“ a pořadí žádostí je upravené.
+- Ověřeno na 390 px v cs (localhost:18791): 1. návštěva → minimapa během tahu → mapa, Menu → Tvá obloha → mapa. Žádná žádost, meta.poloha zůstává null.
+
+## Noc 1: zvuk a hudba (vývojář)
+
+Commit e0dac06 (nepushnuto). Testy 58 OK (nový test_zvuk), kontrola K1 9×.
+- **hra/zvuk.js** (vše syntézou, 0 souborů):
+  - Hudba: 2 pady (detunované trojúhelníky přes low-pass), dron D2+A2 s pomalým LFO, řídké zvonky. Akord se mění po 8–16 s.
+  - 3 nálady: Základ, Mlhovina (teplejší pily, nižší filtr, jádro filtr otevře) a Expozice (silnější dron). Mezi nimi crossfade 3 s.
+  - Noční mix 20–5 h: −3 dB, méně zvonků, víc dronu.
+  - Dozvuk z šumu generovaného v kódu, master low-pass 5,5 kHz. Hudba 40 %, efekty 60 %.
+- **12 SFX z tabulky ZVUK-ANIMACE 2:**
+  - Každá další spojená hvězda zazní o stupeň výš v D dur pentatonice, jasnější hvězda hlasitěji. Mimo pořadí o oktávu níž a tišeji, žádný chybový zvuk.
+  - Dokončení je arpeggio a nádech, neúplné jen nádech. Mlhovina: hlazení šumem a pásmovou propustí, odhalená hvězda, jádro. Expozice: oblouk s výškou podle úhlu, vyvolání jako „rozbřesk“.
+  - Dále odemčení/nákup, tiché UI cvaknutí a Dobrou noc (3 tóny dolů a hudba za 4 s utichne).
+  - Nejvýš 6 hlasů, ±2 dB a ±10 centů náhody.
+- **Pravidla:**
+  - AudioContext vzniká až po dotyku. `navigator.audioSession.type = "ambient"` (iOS 17+ respektuje tichý režim a cizí hudbu).
+  - Při pauze ze sit `suspend()`, obnovu dělá sit (registerAudio). Spínače Zvuky (efekty) a Hudba v Nastavení platí hned.
+  - Posuvníky hlasitosti nejsou, protože Smaragd nemá komponentu range: návrh pro relaci Design systém.
+- **Výchozí stav (návrh, zapsaný v kódu):**
+  - Appka (sit.platform.mode native): hudba i efekty zapnuté potichu, jak rozhodnuto ve 4d.
+  - Web: jen efekty, hudba vypnutá, dokud ji hráč nezapne. Důvod: prohlížeč tichý režim telefonu obvykle nerespektuje a hra běží vedle jiných záložek, což byla Terezina poznámka. Stará uložení dostala hudbu podle nového výchozího stavu (meta.zvukV), protože dřív hudba nebyla a „true“ nebylo volbou hráče.
+- **Haptika:**
+  - Volám `sit.haptics?.impact('light'|'soft')`, `.notification('success')`, `.selection()`. **Požadavek na native agenta:** prosím tohle API v sit (podle stylu návrhu 28).
+  - Bez sit.haptics jen `navigator.vibrate` 10 ms / 2× 15 ms po aktivaci stránky. Na selection a soft na webu nic. Žádné Heavy.
+- **Ověřeno (localhost:18791, 390):**
+  - Bez dotyku `ctx` null. Po skutečném klepnutí `running` a nálada zaklad po zapnutí Hudby.
+  - Tah přes 3 hvězdy dal 3 hlasy, konzole bez chyb. Na webu je hudba výchozí vypnutá.
+  - Poslech nikdo neprovedl: kvalitu hudby („nezní lacině“) musí posoudit člověk.
+
+## Noc 2: minimapa s otočeným výřezem (vývojář)
+
+Commit d2dff8f (nepushnuto). Testy 60 OK (nový test_vyrez: inverze projekce v Pythonu i JS, zpáteční chyba < 0,05° a shoda Py↔JS na 1e-6), kontrola K1 9×.
+- Nová funkce `radecZProjekce` (jadro.js a jadro.py, parita) je inverze gnómonické projekce souhvězdí.
+- Minimapa v nebeských fázích (tah, roj, oslava, vyvolání, souhlas) kreslí výřez displeje: 40 bodů obvodu → svět → ra/dec → alt/az → projekce mapy. Limetkový obrys s 12% výplní, oříznutý kruhem. Body pod obzorem jsou přitažené na −30°.
+- Výřez se otáčí s nebem (gesto o 48° výřez otočí), mění se s přiblížením i posunem a protože je to skutečný obvod, není to obdélník. Ověřeno zvětšeným snímkem minimapy (720, cs) před otočením a po něm.
+- prohlizec.js na tahu: cs 390 a 720, ar 390 a 720 zelené. Minimapa je v ar vpravo nahoře (318/632 px).
+
+## Noc 3: šipka „N dalších“ a zbytek „Hra je minimální“ (vývojář)
+
+Commit 812781b (nepushnuto). Testy 60 OK, kontrola K1 9×.
+- **Šipka:**
+  - Dřív se ukázala jen při větší ploše výřezu (stupeň 3–5). Teď ji vidíš kdykoli během tahu základu, když jsou nespojené hvězdy kousku mimo displej, tedy i po přiblížení nebo otočení gesty.
+  - Je to tlačítko (44 px). Klepnutí posune nebe na zbylé hvězdy, a když se nevejdou, oddálí (nejvýš na výchozí měřítko). Otočení zůstane.
+  - Ověřeno v ar na 390 a 720: po přiblížení 4× a otočení o 0,39 rad šipka ukáže „← 6 أخرى“. Klepnutí vrátí 0 hvězd mimo (měřítko 1,00 a 1,23) a celý tah pak spojí 6/6. Kontrola v prohlížeči zelená.
+- **Stav seznamu „Hra je minimální“ (oddíl krok 2):**
+  - mapa (domov), minimapa (teď s výřezem), atlas, dvojí klepnutí, podrž prst, ukládání přes sit-sdk, Jasná noc, texty ve 20 jazycích a Mléčná dráha ve scéně: hotovo dřív;
+  - zvuk a haptika: hotovo v noci 1, haptika čeká na sit.haptics od native agenta;
+  - šipka: hotovo teď. Ze seznamu nic dalšího nechybí.
+- Požadavek agenta karet do kódu hry jsem ve STAV.md nenašla.
