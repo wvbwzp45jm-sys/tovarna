@@ -413,3 +413,69 @@ Výstupy: `~/kod/tovarna/zakazky/hvezdarna/snimky/` (ios-*/android-*: png, log, 
 **Pro vývojáře hry (nesahala jsem na hra/):**
 - Hra na `pause` s důvodem `back` nic neukáže (první Zpět na Androidu je „naprázdno“, druhé appku zavře). Navrhuji: `back` = zavřít otevřený list, jinak otevřít menu; zavřené menu a další Zpět = konec.
 - V native se ukazují vlastní zástupci UMP a ATT (`ukazSouhlas`), sdk ale už volá skutečné UMP a ATT → v appce by byly dvakrát. V native zástupce vynechat (`sit.platform.mode === 'native'`).
+
+## Po uživatelském testu 2 (19. 12., vývojář)
+
+Commity v ~/kod/mirasky: cc33388 (A), 855a195 (B4), e64aee8 (B5, B6), d2c4d9b (B7–C15), ac0d526 (překlady), 7d54b70 (vrstva souhlasu, avatary). Nic nepushnuto. Testy 63 OK, kontrola hra/ K1 9× (beze změny).
+
+**A. Blokující**
+- **A1 NaN světla.** Příčina: `slouc` v hra.js slučoval tahy bez `presnost`, takže `svetloZaTah(n, undefined)` dalo NaN. NaN pak prošel do `stav.svetlo` a `kup` tiše vracel false. Oprava:
+  - jádro má `sloucTahy`/`slouc_tahy` (parita) s přesností váženou počtem nově spojených hvězd;
+  - pojistky: `cistaPresnost` (NaN, chybějící a mimo 0–1 → 0), zisk NaN → 0 a uložení s NaN se opraví na 0 (`migruj` i `dokonci`);
+  - nákup, který nejde, řekne proč;
+  - test `testy/test_slouc.py` a `slouc_test.mjs` (Python i JS).
+- **A2 prázdná obrazovka po „Další kousek“ při 8/8.** `zacni` vrátí `zaklad` s `cil = null`, když jsou otevřené skupiny hotové. Oprava: „Další kousek“ se nabízí, jen když je cíl. Jinak se ukáže mapa s větou, a když jde další skupina koupit, otevře se nabídka.
+- **A3 ukázka.** „Další návštěva“ skáče na další návštěvu podle rytmu (6:30 → 20:30, vždy aspoň plný zásobník). Za čekání nejdřív zahraje mechaniku, která je na řadě. Ověřeno simulací ve hře (`mirasky.dohraj/ukazka/kup` v test API), start 18. 12. 19:00, nákupy hned, jak jdou: Mlhovina v 5. návštěvě (den 3), roj Ursid v 7. (den 4), Expozice v 8. (den 4), vyvolání v 10.
+
+**B. Silné signály**
+- **B4 souhlas** podle ROZHODNUTI 30:
+  - jen ve 2.+ návštěvě, na výsledku po dokončeném kousku (ne po neúplném, ne po zavření tahu menu nebo mapou, ne po návratu do appky);
+  - souhlas leží nad listem výsledku;
+  - první úroveň: Souhlasím / Odmítnout, pod nimi jemné „Spravovat možnosti“;
+  - v native se zástupce hry přeskočí (`sit.platform.mode === "native"`) a Jasná noc se tam řídí jen UMP/ATT v sdk.
+- **B5 otevřený kousek.** Po zvednutí prstu zůstane kousek otevřený a počítá se dál jen spojené:
+  - poslední spojená hvězda (kotva) pulzuje;
+  - dřívější tahy zůstanou vidět;
+  - výřez se vycentruje na zbytek i s kotvou;
+  - nápověda „Pokračuj od X“, a když hvězda nemá jméno, „od zvýrazněné hvězdy“;
+  - výsledek přijde po všech hvězdách nebo po vedlejším „Stačí“;
+  - strop 30 s platí na jeden tah a nečinnost kousek nezavírá. **Odchylka od DETAIL 1** („nečinnost 30 s uzavře tah“), podle rozhodnutí vedoucí k bodu 2.
+- **B6 tah mimo hvězdu.** Jeden prst během kousku nikdy neposouvá nebe:
+  - začátek se přichytí ke kotvě nebo další hvězdě v pořadí do 88 px, k ostatním do 44 px;
+  - jinde začne tah od prstu;
+  - posun jen dvěma prsty nebo od okraje (24 px);
+  - klepnutí nic nespojí ani neotevře, dvojí klepnutí přiblíží.
+- **B7:** Jak hrát má větu o hvězdičkách a světle a první výsledek jednou řádek „Hvězdičky = přesnost tahu. Světlo otvírá nové skupiny souhvězdí.“ Podmínky skupin jsou celé věty: „Otevře se, až dokončíš 3 souhvězdí z předchozí skupiny (hotovo 1)“.
+- **B8:**
+  - když zbývají kousky, je vedle „Další kousek“ vedlejší „Dobrou noc“;
+  - Jasná noc je pod tlačítky, jemná a menší;
+  - čas je jen jeden a relativní („Další kousek za 43 min.“), „od 2:30“ zmizelo.
+- **B9 Sdílet:** PNG 1080×1350 s nápisem „Moje obloha N/88“ a souhvězdím, bez přezdívky, polohy a data. Jde přes Web Share se souborem, jinak se stáhne. Tlačítko je na výsledku celého souhvězdí a v profilu (poslední dokončené souhvězdí).
+
+**C. Obsah a astronomie**
+- **C10 barvy.**
+  - Nový zdroj `wd-spektra` (Wikidata P215, CC0) → `data/zdroje/wikidata-spektra-hvezd.json` → `barvyHvezd` v datech (331 hvězd se jménem). Výsledky: Capella, Sadalsuud a Procyon žluté, Deneb Algedi bílý.
+  - Záloha B-V má hranice tříd (0,30 / 0,82 / 1,40).
+  - Řádek titulků je doplněný.
+  - Karty (data/karty) barvy uvádějí shodně, např. „žlutavá Capella“.
+- **C11:**
+  - věta pro skupinu 1 se řídí skutečnou výškou teď: vysoko nad 50°, nad obzorem, nízko, nebo pod obzorem s časem východu (krok 15 min);
+  - „dnes večer“ zmizelo a `veta_tier_1` je odstraněný ze všech jazyků.
+- **C12 Jungfrau:** nápověda pokračování brala u hvězdy bez jména jméno souhvězdí (`jmenoHv(i) || jmenoS(cil)`), v de „Jungfrau“. Teď je tam neutrální věta.
+- **C13:** atlas má u zavřené skupiny, kterou jde koupit, „Otevřít za N světla“. Když nákup nejde, řekne proč.
+- **C14:** Nastavení → Zeměpisná šířka po 5° (70° s. až 60° j.). Volba vypne polohu telefonu a při jiném pásmu přeskupí zavřené skupiny. Ze Smaragdu je použitý `.pole select`, posuvník Smaragd nemá.
+- **C15:** „Poslat vývojářům“ jde v pořadí Web Share (text) → schránka s toastem „Zkopírováno. Pošli to tomu, kdo ti hru dal.“ → až nakonec soubor.
+- **Navíc:** avatary v profilu se na 360 px vejdou (auto-fill), dřív se 6. sloupec ořízl (Priya).
+
+**Texty:** 32 nových nebo změněných klíčů je přeložených do 19 jazyků (Sonnet), placeholdery jsou zkontrolované skriptem. Ručně jsem prošla en, de, ar a hi.
+
+**Ověření (localhost, vlastní záložka, harness velikosti + vlastní iframe 360×780, emulace beze změny):**
+- cs, hi a ar na 390, 720 a 360: výsledek 1. návštěvy, otevřený kousek se Stačí a kotvou, výsledek po Stačí (2/7, +10 světla) a souhlas po celém kousku ve 2. návštěvě (ar);
+- profil (ar, 360);
+- v plném okně: sdílený obrázek, atlas, nákup s důvodem a ruční šířka.
+
+**Zbývá nebo k rozhodnutí:**
+- Šipka „↑ 1 další“ se na 720 px ukáže i u hvězdy v horní třetině displeje (je to pravidlo šipky z noci 3). Vysoký kousek se nevejde, protože výřez nejde oddálit pod výchozí měřítko.
+- Roj se v ukázce nabízí po každém kousku, dokud trvá (stávající chování).
+- Návrh M2 agenta pro `pause` s důvodem `back` (Zpět na Androidu) jsem nedělala, není v zadání.
+- Obsah pro Indii (Priya) a karta s magnitudou a spektrální třídou (Jonas) patří agentovi karet. Spektrální třídy už v datech jsou ve zdroji.
