@@ -113,3 +113,10 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Dopad na hry a sourozence:** aditivní, žádná existující hodnota se nemění; hry, které je nepoužijí, nic nepoznají. Podle 24 minor: **apiVersion 1.1.0** (rozhodla vedoucí 18. 12.), `profileSchema` zůstává 1; hlavička ROZHRANI.md odkazuje sem.
 - **Odloženo do M2:** komprese kódu přenosu (OBSAH 4.2, QR do ~2 kB) – zatím nekomprimovaný base64url s kontrolním součtem.
 - **Rozhodl:** vedoucí (18. 12.), zapsal vývojář.
+
+## 26. Slupka: hra smí začít bez úvodní obrazovky (18. 12., rozhodla vedoucí)
+- **Co:** úvod s Nastavením a Profilem v rozích (OBSAH ř. 104–113) je výchozí, ale není povinný. Hra může začít rovnou hraním, pokud má Nastavení a Profil v menu, které je odkudkoli na jedno klepnutí.
+- **Varianty:** úvod povinný pro všechny hry / úvod volitelný.
+- **Podle čeho:** Vojta vybral u Mirasky směr C (18. 12. 11:34): tah hned po otevření, bez úvodu (odchylka O-2).
+- **Námitka:** kritik Smaragdu 1.7 upozornil na rozpor se slupkou. Řeší ho tohle rozhodnutí; rozhraní `sit-sdk` se nemění.
+- **Jak ověřeno:** Mirasky DETAIL.md: menu (list) obsahuje Nastavení i Profil.
