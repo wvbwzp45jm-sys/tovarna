@@ -20,7 +20,7 @@
 9. **Osobní účet Google Play a DSA/trader:** předávka ani rozbor to nečetly (ROZBOR 9.8 č. 9). Appka s reklamou je v EU pravděpodobně „obchodník“ a Google pak u listingu ukazuje kontaktní údaje vývojáře; u osobního účtu by šlo o Vojtovy osobní údaje. Neověřeno, ale rozhoduje se před zaplacením 25 $. → otázka 4.
 10. **Ověření účtu Google** (totožnost, případně ověření zařízením s Androidem) a čas na něj v plánu chybí; neověřeno, ověří se při zakládání.
 11. **Cílová verze API:** předávka cituje „API 36 do 31. 8. 2026“, to už je za námi; pro vydání v roce 2027 ověřit aktuální požadavek při stavbě (drobnost, rozhodne vývojář).
-12. **iOS:** mimo tuto zakázku (až po H9/H6). Pro budoucnost chybí Xcode a simulátory na Macu (CLAUDE.md Továrny: „až budou nainstalované“) a Apple účet 99 $ (Vojta, V9).
+12. **iOS:** od 18. 12. součást M2 (D15). Chybí Xcode a simulátory na Macu (CLAUDE.md Továrny: „až budou nainstalované“) a Apple účet 99 $ (Vojta, V9); obojí je teď na kritické cestě M2.
 
 **Právo a soukromí**
 13. Kontrola GDPR/COPPA „před zapnutím reklam v EHP“ [V3] nemá termín vůči plánu. Mobil startuje hned [V13], takže kontrola je na kritické cestě první appky. → otázka 5.
@@ -36,17 +36,19 @@ Od Vojtových odpovědí nikde. Od textu oddílů 4 a 7 předávky na čtyřech 
 
 Jinak 1:1: problém, uživatelé, úkoly, MVP-1 a MVP-2m, cíle a kill kritéria, rizika, účty a peníze.
 
+5. **Mobilní kill kritéria (P7) a brána (P4)** po odpovědi Vojty 2 z 18. 12. (D15): H9, H6, H10 a H12 už neruší další appky ani iOS, jen se měří a hlásí; iOS není „až po H9/H6“ (P4, V7), ale hned. H11 (varování Googlu, dvojí odmítnutí Apple) ZADANI nechává jako pojistku účtu s rozhodnutím Vojty. To je změna podle Vojty, ne vlastní odchylka.
+
 ## c) Rozdělení L na dvě M a pořadí
 | Část | Obsah | Velikost (O, z PREDAVKA) | Závisí na |
 |---|---|---|---|
 | **M1 · sdk + portály** | rozhraní `sit-sdk` (ads, consent, user, save, promo, analytics, i18n), krok Bridge vs. vlastní adaptéry, adaptéry CrazyGames, GameDistribution, GameMonetize, portal/síť mód při běhu, kontrolní seznam portálů, pilot Hvězdárna | 5–8 týdnů | Hvězdárna (pilot); účty portálů (Vojta) až pro vydání |
-| **M2 · mobilní síť Android** | Capacitor šablona, adaptér `native` (AdMob + UMP), karta Další hry, přenos profilu kód/QR + provider, privacy a Data safety, app-ads.txt, podpis, měření instalací, 2 appky, uzavřený test 14 dní | 4–5 týdnů + 14 dní testu souběžně | rozhraní sdk z M1; 2 hry; účty Play, AdMob, Firebase, testeři a právní kontrola (Vojta) |
+| **M2 · mobilní síť Android + iOS** (od 18. 12., D15) | Capacitor šablona, adaptér `native` (AdMob + UMP + ATT), karta Další hry, přenos profilu kód/QR + provider + Keychain/App Group, privacy, Data safety, App Privacy a privacy manifest, app-ads.txt, podpis na obou platformách, měření instalací, 2 appky, uzavřený test 14 dní a TestFlight | ~6–8 týdnů (jádro 3–4, appky ~1, iOS review 2–3; R9.6, R8.5), M na horní hranici | rozhraní sdk z M1; 2 hry; účty Play, Apple, AdMob, Firebase, Xcode na Macu, testeři a právní kontrola (Vojta) |
 
-Mimo obě M: iOS (MVP-3m, po H9 a H6), vlastní web (MVP-0, s doménou), appky 3+ (po bráně 3 měsíce).
+Mimo obě M: vlastní web (MVP-0, s doménou) a appky 3 a další (síť roste dál po M2 jako samostatné drobné zakázky, D15).
 
 **Pořadí (souběh podle V13, štíhle podle PB6):**
 1. M1 krok 1 (1–2 dny): Bridge vs. vlastní adaptéry a **jedno rozhraní `sit-sdk`** včetně módu `native`. Bez něj by M2 stavěla vlastní API.
-2. Pak souběžně: M1 adaptéry portálů s Hvězdárnou a M2 jádro (Capacitor, AdMob testovací reklamy, UMP) s Hvězdárnou jako první appkou. Současně Vojta zakládá účty (Play, AdMob, Firebase) a sbírá testery, ať 14 dní testu začne, jakmile je první podepsaný build.
+2. Pak souběžně: M1 adaptéry portálů s Hvězdárnou a M2 jádro (Capacitor, AdMob testovací reklamy, UMP) s Hvězdárnou jako první appkou. Současně Vojta zakládá účty (Play, Apple, AdMob, Firebase), instaluje Xcode a sbírá testery, ať 14 dní testu začne, jakmile je první podepsaný build.
 3. Druhá appka, až bude druhá hra; podání s odstupem 2–4 týdny.
 **Pojistka (kritik B0):** rozhraní sdk z kroku 1 zmrazit před souběhem a jádro M2 ověřit na testovací mini hře, ne až na Hvězdárně (Hvězdárna je pilot obou M i samostatná zakázka; když se zpozdí, stály by obě).
 
@@ -66,3 +68,11 @@ Síť her přijata: jeden základ pro herní portály a samostatné hry na Andro
 3. Účet na reklamu a web se zásadami soukromí založíš ty spolu s Google Play; podpisový klíč vytvoříme na Macu a zálohu si dáš do správce hesel (a), nebo klíč jen u tebe (b)?
 4. Google možná u her s reklamou zveřejní tvé jméno a adresu: před zaplacením 25 $ to zkontroluješ a pak rozhodneš (a), nebo to bereš předem (b)?
 5. Test s 12 lidmi poběží jen se zkušební reklamou a kontrolu soukromí uděláme spolu před ostrým vydáním (a), nebo kontrola už před testem (b)?
+
+## Odpovědi Vojty (DM 18. 12. 7:11)
+Doslova: „1. A / 2. Necháváme, postupně budujeme tu síť, a podporujeme hry mezi sebou iphone a android hned spolu / 3. Správce hesel / 4. Ano beru / 5. Před ostrým vydáním / 6. B“. Zapsáno jako rozhodnutí 14–19 v ROZHODNUTI.md, zapracováno do ZADANI.
+
+## Zpráva pro Vojtu 2 (návrh, odešle vedoucí)
+Díky, zapracováno: síť roste dál i při slabších číslech, hry se navzájem propagují a iPhone jde hned s Androidem. Mobilní část se tím prodlouží zhruba na 6–8 týdnů.
+Pro tebe z toho plyne: založit a zaplatit Apple Developer (99 $ ročně), nainstalovat na Mac Xcode z App Store pod svým Apple ID a na iPhonu pozvat zkoušející přes TestFlight (tam stačí pár lidí, 12 lidí na 14 dní chce jen Google).
+Zadání se změnami takto schvaluješ? ano / ne

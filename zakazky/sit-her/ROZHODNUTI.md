@@ -23,6 +23,20 @@ Převzato 1:1 z `~/kod/vyzkum/prilezitosti/sit-her/PREDAVKA.md`. Otázky Výzkum
 
 Pozdější odpověď mění dřívější: 8 → 12 (hub ani jako záloha), 7 → 13 (portály a mobil zároveň, ne po sobě; iOS zůstává až po bráně podle PREDAVKA oddíl 4).
 
+## 2026-12-18 7:11 · Odpovědi Vojty na otázky z příjmu (14–19)
+Zdroj: DM Vojty 18. 12. 7:11, doslova „1. A / 2. Necháváme, postupně budujeme tu síť, a podporujeme hry mezi sebou iphone a android hned spolu / 3. Správce hesel / 4. Ano beru / 5. Před ostrým vydáním / 6. B“. Znění otázek: PRIJEM-POZNAMKY.md, „Zpráva pro Vojtu“ (1–5) a otázka 6 vedoucího o zkrácené B0. Rozhodl: Vojta.
+
+| # | Otázka (zkráceně) | Odpověď Vojty | Výklad pro zakázku |
+|---|---|---|---|
+| 14 | Druhá hra pro mobil | 1. A | druhou hru vybere Výzkum podle hledanosti; mezitím jádro a Hvězdárna |
+| 15 | Slabá brána a iOS | 2. „Necháváme, postupně budujeme tu síť, a podporujeme hry mezi sebou iphone a android hned spolu“ | appky zůstávají i při slabé bráně, síť roste dál, křížová propagace (karta Další hry); iOS hned spolu s Androidem. Odpověď 13 „mobily hned“ = Android i iOS. M2 = Android + iOS |
+| 16 | Účty a klíče | 3. „Správce hesel“ (= a) | AdMob, Firebase a Play zakládá Vojta; podpisový klíč vytvoří Továrna na Macu mimo git, záloha ve Vojtově správci hesel |
+| 17 | Zveřejnění jména a adresy (DSA) | 4. „Ano beru“ (= b) | zveřejnění bere předem, kontrola před zaplacením odpadá |
+| 18 | Právní kontrola a test | 5. „Před ostrým vydáním“ (= a) | uzavřený test jen se zkušební reklamou, kontrola soukromí před ostrým vydáním |
+| 19 | Zkrácená B0 (otázka vedoucího) | 6. B | Vojta chce zadání schvalovat vždy; týká se Továrny (pravidla), do zakázky jen tahle poznámka |
+
+Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a bránu H9 z PREDAVKA oddíl 4 a 7 (už neruší další appky ani iOS).
+
 ## 2026-12-18 · Zadání (návrh produkťáka, čeká na B0)
 - **Varianty:** otázky 1–5 v PRIJEM-POZNAMKY.md (d), doporučené volby a)
 - **Podle čeho:** PREDAVKA oddíly 1–8 a odpovědi Vojty 1–13, kritik předávky 17. 12. večer a 18. 12., ROZBOR 9
@@ -32,4 +46,5 @@ Pozdější odpověď mění dřívější: 8 → 12 (hub ani jako záloha), 7 �
 
 ## Drobnosti (produkťák, 18. 12.)
 - Kde se tělo PREDAVKA rozchází s pozdější odpovědí Vojty (hub v záloze, mobil až po 2 hotových hrách), platí odpověď Vojty; seznam v PRIJEM-POZNAMKY.md (b).
-- Zakázka L se staví jako dvě M: sdk + portály a mobilní síť Android; iOS a web nejsou v žádné z nich (PRIJEM-POZNAMKY.md, c).
+- Zakázka L se staví jako dvě M: sdk + portály a mobilní síť; od 18. 12. (15) je M2 Android + iOS, web není v žádné z nich (PRIJEM-POZNAMKY.md, c).
+- 18. 12.: odhad M2 přepočten na ~6–8 týdnů (R9.6, R8.5), kritéria přijetí M2 doplněna o iOS, mobilní kill kritéria přepsána podle 15.
