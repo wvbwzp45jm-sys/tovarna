@@ -1,12 +1,12 @@
 # Příjem: poznámky produkťáka · Hvězdárna
 
-2026-12-18 · porovnání PREDAVKA-HVEZDARNA.md (a podkladů SOUHVEZDI, MECHANIKY, KRITIK) se `sablony/ZADANI.md`, se zakázkou Síť her (ZADANI, ROZHODNUTI 1–19, rozpracovaný OBSAH.md) a s pravidly Továrny a Minie. Složku `zakazky/sit-her/` jsem jen četla.
+2026-12-18 · porovnání PREDAVKA-HVEZDARNA.md (a podkladů SOUHVEZDI, MECHANIKY, KRITIK) se `sablony/ZADANI.md`, se zakázkou Síť her (ZADANI, ROZHODNUTI 1–24, OBSAH.md, ROZHRANI.md v1.0) a s pravidly Továrny a Minie. Složku `zakazky/sit-her/` jsem jen četla.
 
 ## a) Co chybí nebo nesedí
 
 ### a1 · Vazba na Síť her
-1. **sit-sdk ještě neexistuje.** `~/kod/sit` není, ROZHRANI.md se právě píše, rozhraní není zmrazené (pojistka B0 Sítě her). Hvězdárna proto nesmí do kroku 4 volat sdk přímo, jen přes tenkou vlastní vrstvu s mockem (`?test=1`), kterou pak nahradí sdk. Platí i pro portal mód.
-2. **Jména rozhraní se rozcházejí.** Předávka píše `analytics.event()` a „návrat do 24 h“ od prvního buildu; sit-her OBSAH 4.4 má `events.emit()` s **pevným seznamem** (loading, gameplay, round_end, happy, promo_open, transfer) a v native módu **nic neodchází ze zařízení** (podmínka P10, Firebase Analytics vyloučené). Vlastní události Hvězdárny (návrat do 24 h, mechanika, „jen hvězdy“, rewarded na sezení) tam nejsou. Důsledek: z cílů oddílu 7 jde ve v1 změřit jen to, co dají konzole obchodů (instalace, D1, D7), zbytek jen v testech. → otázka d2 (stejnou věc má sit-her OBSAH 8.2 jako otevřenou; Vojtovi ji položit jednou, společně).
+1. ~~sit-sdk ještě neexistuje, rozhraní není zmrazené~~ *nahrazeno po B0:* rozhraní je zmrazené v1.0 (SH-24). Hvězdárna staví rovnou proti `sit-sdk` v `mock` módu (`?test=1`), kritéria B jdou ověřovat hned, emulátory s AdMob až s jádrem M2.
+2. **Jména rozhraní se rozcházejí.** Předávka píše `analytics.event()` a „návrat do 24 h“ od prvního buildu; sit-her OBSAH 4.4 má `events.emit()` s **pevným seznamem** (loading, gameplay, round_end, happy, promo_open, transfer) a v native módu **nic neodchází ze zařízení** (podmínka P10, Firebase Analytics vyloučené). Vlastní události Hvězdárny (návrat do 24 h, mechanika, „jen hvězdy“, rewarded na sezení) tam nejsou. Důsledek: z cílů oddílu 7 jde ve v1 změřit jen to, co dají konzole obchodů (instalace, D1, D7), zbytek jen v testech. *Po B0:* rozhodnuto SH-22 (MVP bez analytiky), cíle mechanik jen z kroku 0 a testů; otázka d2 vyřazena.
 3. **Křížová propagace (rozhodnutí 15):** Hvězdárna je appka 1, katalog „Další hry“ je u ní prázdný a karta se podle SH-O 7 skryje. Kritérium „karta označená jako promo“ jde ověřit jen s testovacím katalogem. Chybí, kdo Hvězdárnu zapíše do `sit-katalog.json` (id appky, ikona, popisek ve 20 jazycích) pro další appky. Rozhodne vedoucí s produkťákem Sítě her.
 4. **Přenos profilu (rozhodnutí 15, SH-O 4.1–4.2):** předávka profil a přenos jen zmiňuje. Chybí:
    - Hvězdárna při prvním startu převezme jazyk a nastavení ze sourozence (X1); postup se mezi hrami nepřenáší, jen identita.
@@ -40,7 +40,7 @@ Další mezery v kritériích:
 - Krok 0a (audit klíčových slov v Google Play) je práce Výzkumu, ne Továrny; Továrna na něj nečeká kromě názvu.
 
 ### a4 · Data souhvězdí a licence
-- **Hvězdy:** HYG v4 (CC BY-SA, copyleft na odvozený soubor) nebo CC0 přes Wikidata, pokud pokrytí ≥ 95 %. Ověření pokrytí je levné (jeden SPARQL dotaz) a rozhodne, jestli je vůbec co zveřejňovat. Má jít jako první úkol kroku 1. Místo zveřejnění u HYG → otázka d3.
+- **Hvězdy:** HYG v4 (CC BY-SA, copyleft na odvozený soubor) nebo CC0 přes Wikidata, pokud pokrytí hvězd z čar 100 % (po B0; pozadí ≥ 95 %). Ověření pokrytí je levné (jeden SPARQL dotaz) a rozhodne, jestli je vůbec co zveřejňovat. Má jít jako první úkol kroku 1. Místo zveřejnění u HYG → otázka d3, až podle výsledku dotazu.
 - **Čáry:** ConstellationLines CC BY 4.0, v pořádku. Čísla HR z Yale BSC jen jako identifikátory (soubor BSC nepoužít).
 - **Hranice IAU (VI/49):** v appce volitelné (ZADANI: mimo v1). Ale **předpočet je potřebuje**, aby se mlhovina přiřadila k souhvězdí (spouštěč „mlhovina v souhvězdí, které hráč má“), pokud to katalog mlhovin nemá jako pole. Licence CDS „s poděkováním“ je jen znalost (Z). Použít jen při sestavení, atribuce v Titulcích.
 - **Mlhoviny:** zdroj poloh, tvarů a případných obrázků nezkoumaný (P4b). Kandidáti z obecné znalosti (Z, neověřeno): polohy z otevřených katalogů (např. OpenNGC, CC BY-SA), obrázky NASA (volné dílo) nebo ESA/ESO (CC BY 4.0), případně tvary kreslené procedurálně. Musí se rozhodnout před krokem 2; licenci zkontroluje Výzkum.
@@ -68,14 +68,14 @@ Další mezery v kritériích:
 Od Vojtových rozhodnutí nikde. Proti textu předávky (v ZADANI značka [T]):
 1. **Velikost L místo M (N):** podle pravidel Továrny je nový produkt L (2 platformy + portál, 88 souhvězdí, 20 jazyků, 3 gesta). Prakticky: B2 se 3 variantami směru a kritik k architektuře. Stavba po krocích 0–4 zůstává.
 2. **Kritéria přijetí ve třech částech** (A, B, C místo dvou); přesunuté: archiv iOS a UMP do C, výkon na zařízení do C (v B jen emulátor), reklamy a portal mód do B.
-3. **Spouštěč Mlhoviny** se kontroluje v tierech, které hráč 3. den má, ne v tierech 1–3.
+3. **Spouštěč Mlhoviny** (po B0): od 3. dne a zároveň otevřený tier 2, kontrola v tierech 1–2 (předávka: od 3. dne, tiery 1–3); přepočet „tier 2 do 3. dne“ skriptem v kroku 1.
 4. **Krok 0 blokuje jen krok 2**, ne datový skript a jádro.
 5. **Krok 1 ve webovém buildu**, Capacitor až s jádrem M2 (předávka: „v Capacitoru na Androidu“). Důvod: jádro M2 se ověřuje na testovací mini hře (pojistka Sítě her) a Hvězdárna se na něj napojí v kroku 4.
 6. **BN vypuštěna** z „IAU i tradiční jméno“ (není mezi 20 jazyky).
 7. **Privacy:** místo „žádná Location v štítku“ „Hvězdárna sama polohu nesbírá, štítek podle sit-her (AdMob)“.
 8. **Přidáno ze Sítě her** (předávka nemá): úkol 9 (profil a přenos), slupka sítě, postup do 2 kB, karta Další hry s testovacím katalogem.
-9. **Bez ilustrací postav** ve v1 (předávka mlčí, výslovně zapsáno).
-10. Analytika: místo `analytics.event()` odkaz na rozpor se sit-her (d2); cíle oddílu 7 převzaté beze změny, jen poznámka, co jde měřit.
+9. **Bez ilustrací postav** ve v1 (předávka mlčí; zapsáno jako drobnost v ROZHODNUTI).
+10. Analytika: místo `analytics.event()` jen události sdk (SH-22, MVP bez analytiky); cíle oddílu 7 převzaté beze změny, měří se jen konzole, krok 0 a testy.
 Jinak 1:1: problém, uživatelé, úkoly, tiery, mechaniky, rytmus, ekonomika, módy, účty, kill kritéria, rizika, v1.1 a mimo rozsah.
 
 ## c) Velikost a pořadí vůči M1 a M2 Sítě her
@@ -89,20 +89,31 @@ Jinak 1:1: problém, uživatelé, úkoly, tiery, mechaniky, rytmus, ekonomika, m
 - krok 3: texty CS + EN, 20 jazyků přes `texty/<jazyk>.json` ve formátu SH-O 5;
 - vlastní tenká vrstva `hra → sit` s mockem (reklama 3 stavy, save, consent), aby šlo pak jen vyměnit.
 
-**Čeká na rozhraní sit-sdk (zmrazené ROZHRANI.md, M1 krok 1):** `ads`, `consent`, `save/load` přes adaptéry, `promo`, události, slupka sítě (Nastavení, Jazyk, Profil, Další hry), portal mód, přenos profilu.
+**Proti `sit-sdk` v1.0 (zmrazeno, SH-24) v mocku hned:** `ads`, `consent`, `save/load`, `promo`, události, slupka sítě, portal mód, přenos profilu. **Čeká na adaptéry M1:** skutečné SDK portálů.
 **Čeká na jádro M2:** Capacitor šablona, AdMob + UMP + ATT, podpis (klíč sítě), privacy manifest.
 **Čeká na Vojtu:** lidé pro krok 0, účty, Xcode, testeři, název a známky, místo zveřejnění dat.
 
 **Pořadí:**
 1. Teď souběžně: M1 krok 1 (Bridge vs. adaptéry, rozhraní sdk) ‖ Hvězdárna krok 0b a krok 1. M1 a M2 do té doby jedou na testovací mini hře (pojistka B0 Sítě her), ne na Hvězdárně.
-2. Hvězdárna kroky 2–3 ‖ M1 adaptéry portálů ‖ M2 jádro.
-3. Až je webový build Hvězdárny hratelný (konec kroku 2): **pilot M1** — portal mód a QA portálů (bez Vojtových účtů, kde to jde). Portály jsou dřív než mobil, protože nečekají na účty obchodů.
+2. Hvězdárna krok 1 hotový → pilot M1 (bod 3) ‖ Hvězdárna kroky 2–3 ‖ M2 jádro.
+3. ~~Pilot M1 po kroku 2~~ *nahrazeno po B0:* **pilot M1 na vertikálním řezu po kroku 1** (základní tah + „jasná noc“, portal mód, QA portálů bez Vojtových účtů). Nečeká na krok 0 (7 dní lidí) ani krok 2; Mlhovina a Expozice přijdou na portál dalšími buildy.
 4. Až je jádro M2 ověřené na mini hře: Hvězdárna krok 4 jako **appka 1 M2** (AAB, TestFlight). Druhá appka až s druhou hrou (D14).
 
 ## d) Otázky pro Vojtu
-Neopakuji otázky Výzkumu 1–3 (název, kontrola jmen v jazycích, nákupy ve v1).
+Neopakuji otázky Výzkumu (název; kontrola jmen a nákupy už Vojta zodpověděl a, a). **Po B0 zbývají 1 a 4.** Otázka 2 vyřazena (SH-22), otázka 3 odložena: položí se, až dotaz na Wikidata v kroku 1 ukáže, že je co zveřejnit.
 
 1. **Krok 0: kdo zkusí nové mechaniky.** Hrubý prototyp Mlhoviny a Expozice má 7 dní hrát 5 lidí; podle toho se mechaniky staví, nebo přepracují. a) 5 lidí z okruhu zajistíš ty, prototyp dostanou jako jeden HTML soubor (funguje offline, nic neodesílá), po týdnu ti pošlou krátký kód se souhrnem a odpoví na 3 otázky; datový skript a základ se staví mezitím *(doporučuji: nic nečeká a nic se nezveřejňuje)* b) jen ty a Anička (rychlejší, ale 2 lidé nejsou 5) c) krok 0 vynechat, mechaniky ověří až uzavřený test.
-2. **Co ve hře měřit.** Síť her teď ze zařízení neposílá nic (bez cookies a osobních údajů). Instalace, D1 a D7 dají obchody, ale cíle Hvězdárny jako „návrat do 24 h“, „zkusí obě mechaniky“ a „podíl reklam na sezení“ ne. a) ve v1 nic neodesílat, tyto cíle měřit jen v kroku 0 a v uzavřeném testu (souhrn v appce), po právní kontrole se vrátit *(doporučuji: drží soukromí a nic nebrzdí; tutéž otázku má Síť her, stačí odpovědět jednou)* b) přidat anonymní počty událostí bez ID zařízení (potřebuje místo, kam je posílat, a právní kontrolu dřív).
-3. **Kde zveřejnit odvozená data hvězd** (licence CC BY-SA to vyžaduje, jinak ji porušíme). a) Továrna nejdřív ověří volnou variantu z Wikidata (CC0); když pokryje ≥ 95 % hvězd, nic zveřejňovat netřeba; jinak soubor na stránce vedle zásad soukromí na Firebase `*.web.app`, kterou stejně zakládáš *(doporučuji: žádný další účet ani veřejné repo)* b) veřejné repo na GitHubu.
+2. ~~**Co ve hře měřit.** Síť her teď ze zařízení neposílá nic (bez cookies a osobních údajů). Instalace, D1 a D7 dají obchody, ale cíle Hvězdárny jako „návrat do 24 h“, „zkusí obě mechaniky“ a „podíl reklam na sezení“ ne. a) ve v1 nic neodesílat, tyto cíle měřit jen v kroku 0 a v uzavřeném testu (souhrn v appce), po právní kontrole se vrátit *(doporučuji: drží soukromí a nic nebrzdí; tutéž otázku má Síť her, stačí odpovědět jednou)* b) přidat anonymní počty událostí bez ID zařízení.~~ *vyřazeno, SH-22*
+3. *(odloženo po kroku 1)* **Kde zveřejnit odvozená data hvězd** (licence CC BY-SA to vyžaduje, jinak ji porušíme). a) Továrna nejdřív ověří volnou variantu z Wikidata (CC0); když pokryje 100 % hvězd z čar (a ≥ 95 % pozadí), nic zveřejňovat netřeba; jinak soubor na stránce vedle zásad soukromí na Firebase `*.web.app`, kterou stejně zakládáš *(doporučuji: žádný další účet ani veřejné repo)* b) veřejné repo na GitHubu.
 4. **„Kontext podle jazyka a státu“ ve v1.** Psal jsi, že souhvězdí mají odpovídat lokaci, jazyku i státu. V1 dá: oblohu a pořadí podle šířky z časového pásma, jména souhvězdí ve 20 jazycích, lidová jména jen česká; lidová jména DE, PL, ES, JA jsou ve v1.1, čínská a indická obloha ve v2. a) tak to nech *(doporučuji: škrt kritika, aby pilot sítě nebyl moc velký)* b) lidová jména DE, PL, ES, JA už ve v1 (~+1 den textů a kontroly).
+
+## Po B0 (18. 12.)
+Kritik B0: pustit s úpravou. Zapracováno do ZADANI (značka [B0-n]) a ROZHODNUTI (Drobnosti po B0):
+1. Spouštěč Mlhoviny = od 3. dne + otevřený tier 2 (zdůvodnění v ROZHODNUTI); přepočet tieru 2 v kroku 1.
+2. Vráceno: „nic neodchází“ pro native (jen AdMob/UMP) i portal (jen sdk portálu) v kritériích A/B; riziko 6 vs. 8 tierů a Expozice → tier 3 v Rizicích; postup ≤ 2 kB a kamera QR v kritériích B a v řádku soukromí.
+3. Bez kreseb postav jako drobnost v ROZHODNUTI; B2 neotevírá mechaniky ani tiery.
+4. `sit-sdk` v1.0 zmrazené (SH-24): kritéria B proti mocku hned; odkazy 1–19 → 1–24.
+5. Hvězdy čar 100 % z Wikidata, jinak HYG; VI/49 v tabulce licencí a Titulcích; kamera a pásmo šířky v zásadách soukromí.
+6. Otázky: zbývají d1 a d4; d2 vyřazena (SH-22), d3 odložena; řádky o měření přepsány na „krok 0 a testy“.
+7. Pilot M1 na vertikálním řezu po kroku 1.
+Navíc: odpovědi Vojty Výzkumu (překlad a), nákupy a)) promítnuty do ZADANI.

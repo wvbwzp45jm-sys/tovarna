@@ -33,9 +33,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodl:** Vojta (produkťák zapsal podle předávky, vedoucí potvrdí).
 
 ## 2026-12-18 · Zadání (návrh produkťáka, čeká na B0)
-- **Varianty:** otázky 1–4 v PRIJEM-POZNAMKY.md (d), doporučené volby a)
-- **Podle čeho:** PREDAVKA-HVEZDARNA oddíly 1–11, kritik předávky 18. 12., SOUHVEZDI, MECHANIKY, sit-her ZADANI a ROZHODNUTI 1–19
-- **Námitka kritika:** <doplní vedoucí po B0>
+- **Varianty:** otázky 1 a 4 v PRIJEM-POZNAMKY.md (d), doporučené volby a)
+- **Podle čeho:** PREDAVKA-HVEZDARNA oddíly 1–11, kritik předávky 18. 12., SOUHVEZDI, MECHANIKY, sit-her ZADANI a ROZHODNUTI 1–24
+- **Námitka kritika:** B0 18. 12. pustit s úpravou, body 1–6 (a pokyn vedoucí 1–7) zapracovány, viz Drobnosti po B0
 - **Jak ověřeno:** B0 kritik; Vojta
 - **Rozhodl:** vedoucí, Vojta schválí (H14)
 
@@ -44,3 +44,12 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Nákupy ve v1:** a) ve v1 jen dobrovolná reklama „jasná noc“, nákupy později.
 - **Název:** otevřený (Vojta se ptá, jestli je Mirasky univerzální). Bundle ID na názvu nezávisí, stavbu neblokuje.
 - **Zdroj:** zpráva relace Výzkum 18. 12.; Vojtova slova jsou v její relaci.
+
+## Drobnosti po B0 (produkťák, 18. 12.)
+- **Bez kreseb postav ve v1:** jen čáry a hvězdy ze skutečných dat. Důvod: obrázky IAU/S&T jen jako vzor, ilustrace Stellaria pod Free Art License (copyleft), generická AI grafika proti VKUS. Kdyby je designér chtěl, jde to přes nový zápis a vlastní kresbu. (kritik B0 bod 2)
+- **Spouštěč Mlhoviny:** od 3. dne **a zároveň otevřený tier 2**, ne pevný záložní objekt. Varianty: a) tier 2 *(zvoleno)*; b) pevný objekt (např. M42). Proč a): Zvěrokruh má v každé lokaci Střelec (Laguna) nebo Býka (Plejády), takže mlhovina leží vždy v souhvězdí, které hráč má, a platí pravidlo předávky „mechaniky přidávají kousky jen odemčeným souhvězdím“; pevný objekt by v jarních měsících padl do zamčeného tieru. Cena: Mlhovina přijde až s tierem 2, proto se „tier 2 do 3. dne“ přepočítá skriptem už v kroku 1. (kritik B0 bod 1)
+- **Fáze 2 (B2) neotevírá mechaniky, tiery, rytmus ani ekonomiku:** ty jsou dané zadáním; varianty směru se liší strukturou a navigací (PB8). (kritik B0 bod 2)
+- **Hvězdy:** CC0 z Wikidata jen při 100 % pokrytí hvězd z čar, jinak HYG a zveřejnění odvozeného souboru; na místo zveřejnění se Vojty zeptat až podle výsledku dotazu v kroku 1. (kritik B0 bod 4–5)
+- **Měření:** podle SH-22 bez analytiky; cíle mechanik jen z kroku 0 a testů. Otázka d2 z příjmu vyřazena. (kritik B0 bod 5)
+- **Pilot M1** na vertikálním řezu po kroku 1, nečeká na krok 0. (kritik B0 bod 6)
+- **Překlad a nákupy** podle odpovědí Vojty (výše) promítnuty do ZADANI.
