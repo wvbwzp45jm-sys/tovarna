@@ -164,3 +164,8 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Kontraktní test:** povrch a výčty v `test/pomocne/kontrakt.js`, `test/analytika.test.js` (čistá data, limit, smazání, vypnutí přežije restart, portál vypnutý, sdílení, žádné volání sítě) a test, že každý název je v tomto oddílu.
 - **Dopad na hry a sourozence:** aditivní. Mirasky je první hra, která to používá (STAV hvězdárny „Zpětná vazba a analytika“). Ostatní hry mohou začít rovnou.
 - **Rozhodne:** vedoucí, před ostrým vydáním Vojta (služba a endpoint, 27). Zapsal vývojář.
+
+## 30. Potvrzení sit-sdk 1.2.0 a souhlas v Mirasky (19. 12. noc, rozhodla vedoucí)
+- **Co:** návrh 28 (`notifications`) a `haptics` (impact, notification, selection; mimo native `null`) jsou přijaté jako minor verze 1.2.0. Na ně navazuje 1.3.0 (návrh 29 feedback/analytics), která je přijatá jen jako lokální, transport zůstává vypnutý až do rozhodnutí Vojty a kontroly soukromí (18).
+- **Rozpor ROZHRANI 3.6 (UMP hned při startu) a Mirasky:** v Mirasky platí Vojtova odpověď „Na druhé session v appce“, tedy souhlas až ve 2. návštěvě. Uživatelský test kolo 2 navíc ukázal, že dialog uprostřed akce (tah, menu) je téměř důvod k opuštění. Souhlas se proto ukáže ve 2. návštěvě **až na obrazovce výsledku po dohraném kousku**, nikdy uprostřed tahu ani při otevření menu. „Odmítnout“ je na první úrovni vedle „Souhlasím“, pokud to UMP dovolí. ROZHRANI 3.6 dostane výjimku „hra smí odložit, sdk vyžádá před první reklamou“. V native se herní zástupce souhlasu vynechá a ukáže se jen skutečné UMP/ATT.
+- **Před vydáním:** odebrat SCHEDULE_EXACT_ALARM (omezení Play), stačí nepřesné alarmy.

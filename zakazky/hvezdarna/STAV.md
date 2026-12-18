@@ -389,3 +389,27 @@ Commity: ~/kod/sit 2dee0bf (sit-sdk 1.3.0, testy 58/58) a ~/kod/mirasky 317706a 
   - Text exportu je v SDK česky, protože je pro vývojáře.
   - Odesílání čeká na Vojtovu volbu služby a na kontrolu soukromí (27, 18).
   - Návrh 29 potvrzuje vedoucí.
+
+## Android a iOS (18. 12. noc, vývojář M2)
+**Projekt:** Capacitor 9.2 v `~/kod/mirasky` (commity 869c97c, 709162d). `appId` **cz.sitter.mirasky** je NÁVRH, finální jméno balíčku a předponu sítě rozhodne Vojta (sit-her ROZHRANI 3.5: předpona podle jména vývojáře v Play). `webDir` = `dist/native` (`python3 -I skripty/sestav_native.py`: web build + Smaragd do `/design-system/`, protože index.html ho odkazuje absolutně; bez toho by appka neměla styly ani ikony). Pluginy: app, haptics, local-notifications, preferences, status-bar, @capacitor-community/admob 9.1. Jen na výšku, iOS jen iPhone. minSdk 26, compileSdk a targetSdk 37 (výchozí Capacitoru, Play chce ≥ 36).
+**AdMob:** jen testovací App ID a rewarded ID Googlu (Android manifest, iOS Info.plist `GADApplicationIdentifier`), `NSUserTrackingUsageDescription` zatím anglicky (20 jazyků s textem hry v B), `SKAdNetworkItems` jen Google. Žádný účet.
+**Ikona a splash:** ZÁSTUPCI ze Smaragdu (ikona Studia: oranžová, kočka; adaptivní ikona Androidu = kočka na #F2992E; splash = kočka srst-světlá na --noc #121A2A). **Pro designérku:** skutečná ikona a splash Mirasky (1024 px iOS bez průhlednosti, adaptivní foreground 108 dp s bezpečnou zónou 66 dp, monochromatická ikona Androidu 13+, malá ikona upozornění Androidu – zatím výchozí).
+
+**Ověřeno**
+- `./gradlew assembleDebug` → `android/app/build/outputs/apk/debug/app-debug.apk` (19 MB), balík cz.sitter.mirasky, v APK `public/hra.js` se sit-sdk a `public/design-system/`. Oprávnění z pluginů: INTERNET, VIBRATE, POST_NOTIFICATIONS, **SCHEDULE_EXACT_ALARM** (local-notifications; Play ho omezuje – před vydáním odebrat přes `tools:node="remove"`, upozornění nejsou na minutu), AD_ID a READ_BASIC_PHONE_STATE (AdMob; do Data safety).
+- Hra s native adaptérem v prohlížeči přes falešný most Capacitoru (viz sit/STAV.md M2): start, tah, haptika přes plugin, uložení do Preferences, pokračování po restartu, 2× Zpět = konec.
+- `npx cap sync ios` projde (SPM, 6 pluginů).
+
+**Neověřené a proč**
+- **Emulátor Androidu v sandboxu nejde:** stáhla jsem emulator 37.3.10 a AOSP obraz `system-images;android-36;default;arm64-v8a` (oba licence android-sdk-license, SHA1 sedí), AVD `mirasky36` je připravené. `qemu-system-aarch64-headless` ale hned při startu spadne na SIGILL (`EXC_BAD_INSTRUCTION` v `init_cache_info`, instrukce `mrs x9, ctr_el0`), ještě před virtuálním strojem; `-accel-check` hlásí Hypervisor.Framework OK. adb navíc chce `~/.android` (obejito `HOME=~/kod/nastroje/android-home`). Obrazy google_apis a playstore chtějí `android-sdk-arm-dbt-license` → nebrala jsem. V AOSP obrazu bez Google Play bude reklama `unavailable`.
+- **iOS build v sandboxu nejde:** xcodebuild nedosáhne na CoreSimulatorService, SwiftPM spouští `sandbox-exec` pro manifest (vnořený sandbox nejde) a binárky GoogleMobileAds 13.13.0 a UMP 3.1.0 stahuje přes URLSession, který proxy sandboxu neprojde (ani mirror na 127.0.0.1 nebo file://). Binárky jsem stáhla curlem a SHA256 sedí s Package.swift Googlu (`~/kod/nastroje/spm-binarky`).
+- Tah, uložení po restartu, Zpět a haptika na skutečném WebView a pluginech; ATT/UMP formulář; upozornění.
+
+**Pro Vojtu (Terminál, jako hub, mimo sandbox, bez sudo, nic se neodesílá):**
+1. `bash ~/kod/mirasky/skripty/ios-simulator.sh` – web build, `cap sync ios`, xcodebuild pro simulátor bez podpisu, boot nejnovějšího iPhonu, instalace, spuštění, snímek, restart, snímek, klíče `sit:` z UserDefaults před a po restartu.
+2. `bash ~/kod/mirasky/skripty/android-emulator.sh` – APK, emulátor `mirasky36`, instalace, spuštění, tah (2 swipe ve spodních 2/3), snímky, Zpět 1× a 2×, restart, `CapacitorStorage.xml` před a po, logcat.
+Výstupy: `~/kod/tovarna/zakazky/hvezdarna/snimky/` (ios-*/android-*: png, log, klíče). Ráno je vyhodnotím ze snímků a logů. Když emulátor spadne i mimo sandbox na SIGILL, je to emulátor 37.3.10 na macOS 27 a zkusíme jinou verzi.
+
+**Pro vývojáře hry (nesahala jsem na hra/):**
+- Hra na `pause` s důvodem `back` nic neukáže (první Zpět na Androidu je „naprázdno“, druhé appku zavře). Navrhuji: `back` = zavřít otevřený list, jinak otevřít menu; zavřené menu a další Zpět = konec.
+- V native se ukazují vlastní zástupci UMP a ATT (`ukazSouhlas`), sdk ale už volá skutečné UMP a ATT → v appce by byly dvakrát. V native zástupce vynechat (`sit.platform.mode === 'native'`).

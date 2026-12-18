@@ -63,3 +63,32 @@ Metoda: hra v iframe o šířce zařízení, rovné tahy přes left_click_drag, 
 - 127.0.0.1:8765 sdílí localStorage s Domovem. Persony mají dostat jen původy bez Domova a mazat jen klíče hry.
 - Okno má výšku 768, iframe na 844 a 915 se musí posouvat.
 - Lomené tahy jsou syntetické, takže nálezy k tahu ověřit na telefonu.
+
+## Kolo 2 (18.–19. 12. noc, mirasky 317706a, ?ukazka=1)
+
+### Tereza znovu (kalibrace oprav) · iPhone 390 · cs · SUS 60 (z ≈50) · NPS 6 (ze 3) · nevzdala, těsně u kroku 9
+- **Opravy fungují:**
+  - neúplný tah ukazuje „1 z 5 · dotáhni zbytek“;
+  - dokončení dá „+1 na tvé obloze“;
+  - výběr přes „změnit“ jde.
+- **Výtky:**
+  1. Souhlas s reklamou se objeví ve 2. návštěvě uprostřed jiné akce (Menu → Tvá obloha). Velké „Souhlasím“, „Odmítnout“ je až v druhé úrovni. Těsně před opuštěním.
+  2. Ťuk na hvězdu při skládání otevře kartu souhvězdí místo spojení.
+  3. Nápověda „Veď prst…“ je dole a dá se přehlédnout. Krajní hvězda u okraje je špatně dosažitelná palcem.
+  4. „Dobrou noc“ chybí, dokud zbývají připravené kousky (jen „Další kousek“ a „Jasná noc ×2 · reklama“). Hra drží.
+  5. „Další návštěva“ rovnou spustí Berana, „změnit“ je drobné a šedé. Chtěla by výběr 2–3 souhvězdí.
+  6. „Přesně!“ při 2/3 hvězdičkách, 0 hvězdiček bez vysvětlení, „od 2:30“ vs. „za 43 min“.
+- **Potěšilo:** tah a zelené souhvězdí, glóbus, karta „Jak ho najít“ a „Ukázat na obloze“.
+- **Recenze:** ★★★ „Spojování hvězd je hrozně uklidňující … Hned druhý večer na mě ale vyskočil souhlas s reklamou … tlačítko Dobrou noc jsem pak nemohla najít.“
+
+### Priya (nová, okrajová) · Redmi 360 · hi · SUS 50 · NPS 4 · v reálu by skončila po ~5 min
+- **Výtky:**
+  1. Zvednutí prstu ukončí pokus, ale text říká „बाकी पूरा करो“ (dokonči zbytek). Další dotek pak hned otevře výsledek 2/5, a to dvakrát. Hrozí opuštění v první minutě.
+  2. Navazování po neúplném pokusu: hvězda na konci čáry zmizí a nedá se chytit, tah posouvá nebe a poslední hvězda je mimo 360 px.
+  3. Souhlas s reklamou vyskočil uprostřed tahu a pokus spadl na 0/1.
+  4. Světlo a ★ nejsou vysvětlené v „Jak hrát“. „पिछले समूह से 3 · तुम्हारे पास 1“ je nesrozumitelné.
+  5. Není čím se pochlubit: profil má jen přezdívku a avatar, žádné sdílení. 6. sloupec avatarů je na 360 px uříznutý.
+  6. Indický obsah je tenký. Saptarishi je zamčený (100 světla), karta má jednu větu s českým přepisem „Saptarši“ a „बिग डिपर ढूँढो“. Chybí Arundhatí. Cassiopeia nemá Indii.
+- **Potěšilo:** hindská jména a राशि चक्र, plně spojené souhvězdí s jiskrami (+120).
+- **Přání:** sdílet obrázek svého nebe, rashi podle data narození, žebříček s kamarádkami.
+- **Artefakt testu:** 50° š. podle časového pásma Macu.
