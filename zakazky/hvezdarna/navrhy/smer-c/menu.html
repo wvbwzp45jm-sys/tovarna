@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Menu</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi"><div class="list" role="dialog" aria-labelledby="n">
+  <h2 id="n">Menu</h2>
+  <a class="radek" href="mapa.html"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#mapa"/></svg><span style="flex:1">Mapa a atlas</span><span class="vpravo">8 z 88</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="../spolecne/nastaveni.html"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nastaveni"/></svg><span style="flex:1">Nastavení</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="../spolecne/profil.html"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#profil"/></svg><span style="flex:1">Profil</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="#" onclick="ukazToast('Jak hrát: 4 obrázky bez textu, náčrt v detailu.'); return false;"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><span style="flex:1">Jak hrát</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <div class="tlacitka"><a class="tlacitko jemne" href="tah.html">Pokračovat</a></div>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p, { ridke: true }); MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36 });
+});
+</script>
+</body>
+</html>

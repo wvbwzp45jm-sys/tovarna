@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · B · Dalekohled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="obrazovka" data-sablona="seznam" style="height:100%;overflow:auto">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="uvod.html" aria-label="Zpět do hvězdárny"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Dalekohled</h1><span class="svetlo">354 <small>světla</small></span></header>
+  <section class="karta">
+    <h2>Větší dalekohled</h2>
+    <p class="slabe">Úroveň 2 ze 6 · 1 hvězda za hodinu</p>
+    <div class="pruh"><span>Další úroveň: 1,25 hvězdy za hodinu</span><span class="vpravo">194</span><div class="stopa"><div style="width:33%"></div></div></div>
+  </section>
+  <section class="karta">
+    <h2>Kolem tvého pólu</h2>
+    <p class="slabe">Nový oddíl atlasu, 7 souhvězdí. Chce 200 světla a 5 dokončených ze Zvěrokruhu, máš 1.</p>
+  </section>
+  <section class="karta">
+    <h2>Montáž dalekohledu</h2>
+    <p class="slabe">Koupeno 4. den · otevírá Expozici kolem Polárky.</p>
+  </section>
+  <div class="akce-dole" style="position:sticky;bottom:0;padding:var(--m-3) 0"><button class="tlacitko hlavni plne" type="button" onclick="ukazToast('Koupeno. Zbývá 160 světla.')">Koupit úroveň 3 · 194</button></div>
+  <p style="text-align:center"><a class="tlacitko jemne" href="uvod-mlhovina.html">Dobrou noc</a></p>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+</body>
+</html>

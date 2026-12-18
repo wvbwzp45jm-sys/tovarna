@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · A · Dobrou noc</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="dobrou-noc"><h1>Dobrou noc</h1><p>Příště: Mlhovina v Býku.<br>Nové hvězdy asi za 3 hodiny.</p></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p, { jas: 0.6 }); MO.tah(p, { hotovo: true, cele: true }); MO.ztlum(p, 0.55);
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'mlhovina.html'; });
+</script>
+</body>
+</html>

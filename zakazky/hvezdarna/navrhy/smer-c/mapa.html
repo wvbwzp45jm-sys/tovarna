@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Mapa</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Tvá obloha</h2>
+  <p class="slabe">8 z 88 · nad obzorem teď 45 souhvězdí</p>
+  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <div class="pruh"><span>Zvěrokruh</span><span class="vpravo">1 z 9</span><div class="stopa"><div style="width:11%"></div></div></div>
+  <a class="radek" href="#" onclick="ukazToast('Dalekohled: list zespodu jako ve variantě A.'); return false;"><span>Dalekohled · úroveň 3</span><span class="vpravo">194</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-3)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p, { ridke: true });
+MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, popisky: true, mlhovina: true });
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'mlhovina.html'; });
+</script>
+</body>
+</html>

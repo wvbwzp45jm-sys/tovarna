@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · B · Úvod s novinkou</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.uvod { position: absolute; z-index: 2; inset-inline: 0; bottom: 0; padding: 0 var(--okraj) calc(env(safe-area-inset-bottom) + var(--m-4)); max-width: 440px; margin: 0 auto; }
+.uvod h1 { font-size: var(--vel-xl); }
+.uvod .tlacitko.hlavni { width: 100%; margin-top: var(--m-3); }
+.uvod .dlazdice { margin-top: var(--m-3); grid-template-columns: 1fr 1fr; }
+.uvod .jak { display: flex; justify-content: center; margin-top: var(--m-1); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, úvod">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="konec"><a class="tlacitko ikonove" href="../spolecne/profil.html" aria-label="Profil"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#profil"/></svg></a></div><div class="konec"><a class="tlacitko ikonove" href="../spolecne/nastaveni.html" aria-label="Nastavení"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nastaveni"/></svg></a></div></header>
+<section class="uvod" data-sablona="hra">
+  <h1>Mirasky</h1>
+  <p class="slabe">Měsíc couvá · Orion nad jihem</p>
+  <div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg><span><b>Nové od dnešní noci:</b> pozorovací dalekohled. Slabé hvězdy uvidíš jen v jeho kruhu.</span></div>
+  <p><b>6 nových hvězd</b> · Orion, kousek 2 ze 3</p>
+  <a class="tlacitko hlavni" href="tah-dalekohled.html">Spojit hvězdy</a>
+  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 23 z 88"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#mapa"/></svg>Atlas<span>23 z 88</span></a><a href="dalekohled.html"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</a></div></section>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p); MO.tah(p, { spojeno: 0, box: { x: 70, y: 90, w: p.W - 140, h: p.H * 0.26 } });
+});
+</script>
+</body>
+</html>

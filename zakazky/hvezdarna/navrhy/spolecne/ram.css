@@ -1,0 +1,54 @@
+/* Mirasky · náčrty směru · rám hry kolem scény. Jen tokeny a komponenty Smaragdu 1.6.
+   Co Smaragd nemá, je označené O-mirasky-n a popsané v SMER.md (návrhy odchylek, ne změna DS). */
+html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+/* O-mirasky-1: pozadí scény tmavší než --noc (OLED, postel). Jediné barvy mimo tokeny; jen v canvasu a pod ním. */
+:root { --mir-nebe: #06080D; --mir-nebe-obzor: #0B1220; --mir-mapa: #0C1426; --mir-mlhovina: #5F8CFF; --mir-prach: #261E28; --mir-mrak: #16161C; }
+.scena { touch-action: none; padding: 0; display: block; background: var(--mir-nebe); }
+.scena > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* HUD: nejvýš 3 údaje v rozích (šablona Hra), logicky podle směru textu */
+.hud { position: absolute; inset-inline: 0; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; gap: var(--m-2);
+  padding: calc(env(safe-area-inset-top) + var(--m-2)) var(--okraj) 0; pointer-events: none; }
+.hud > * { pointer-events: auto; }
+.hud .zacatek { min-width: 0; display: flex; flex-direction: column; gap: 2px; padding-top: var(--m-2); }
+.hud .konec { display: flex; align-items: center; gap: var(--m-1); }
+.hud h1 { font-size: var(--vel-l); }
+.hud .slabe { margin: 0; }
+.svetlo { display: inline-flex; align-items: baseline; gap: var(--m-1); font-size: var(--vel-cislo); font-weight: var(--vaha-nadpis); line-height: 1.1; }
+.svetlo small { font-size: var(--vel-s); font-weight: var(--vaha-text); color: var(--slabe); }
+
+/* Nápověda a řádek „Dnešní noc“: text přímo na nebi, bez plochy */
+.napoveda { position: absolute; z-index: 2; inset-inline: var(--okraj); bottom: calc(env(safe-area-inset-bottom) + var(--m-5)); margin: 0;
+  text-align: center; color: var(--slabe); font-size: var(--vel-ms); pointer-events: none; }
+.dnesni-noc { position: absolute; z-index: 2; inset-inline: var(--okraj); top: calc(env(safe-area-inset-top) + 76px); margin: 0; text-align: center; color: var(--slabe); font-size: var(--vel-s); }
+
+/* Pás herního ovládání u spodního okraje: výjimka 64 px (Smaragd 1.5.1) */
+.pas { position: absolute; z-index: 2; inset-inline: 0; bottom: 0; display: flex; justify-content: center; gap: var(--m-2);
+  padding: var(--m-3) var(--okraj) calc(env(safe-area-inset-bottom) + var(--m-3)); }
+.pas .tlacitko { min-height: 64px; min-width: 64px; }
+.scena:has(.pas) .napoveda { bottom: calc(env(safe-area-inset-bottom) + 64px + var(--m-5)); }
+
+/* Středová karta (výsledek, pauza, Dobrou noc): nejvýš 400, uprostřed */
+.stred { position: absolute; z-index: 3; inset: 0; display: grid; place-items: center; padding: var(--okraj); }
+.stred.ztmavit { background: var(--zatemneni); }
+.stred > .karta { width: 100%; max-width: 400px; margin: 0; }
+.stred .tlacitka, .list .tlacitka { display: flex; flex-direction: column; gap: var(--m-2); margin-top: var(--m-4); }
+.stred .karta p, .list p { line-height: var(--radkovani); }
+
+/* List zespodu nad scénou: v náčrtu otevřený, bez zatemnění celé scény (scéna má zůstat vidět) */
+.list-pozadi.nad-scenou { background: transparent; pointer-events: none; }
+.list-pozadi.nad-scenou .list { pointer-events: auto; }
+
+/* O-mirasky-3: tlačítko „Jasná noc“ nese druhý řádek s označením reklamy */
+.tlacitko.dvourade { flex-direction: column; gap: 0; padding-block: var(--m-2); line-height: 1.2; }
+.tlacitko.dvourade small { font-size: var(--vel-xs); font-weight: var(--vaha-text); color: var(--slabe); }
+
+/* Dobrou noc: jen text na ztlumeném nebi */
+.dobrou-noc { position: absolute; z-index: 2; inset-inline: var(--okraj); top: 38%; text-align: center; }
+.dobrou-noc h1 { font-size: var(--vel-xl); }
+.dobrou-noc p { color: var(--slabe); }
+
+/* Pomocné pro čtečky */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

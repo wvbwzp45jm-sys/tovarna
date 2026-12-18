@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · B · Stupeň 4: dalekohled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><h1>Orion</h1><p class="slabe">kousek 2 ze 3 · 1 slabá hvězda</p></div><div class="konec"><a class="tlacitko" href="pauza.html">Pauza</a></div></header>
+<p class="napoveda">Podrž Dalekohled a veď prst. V kruhu uvidíš slabé hvězdy.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</button></nav>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: [b[5][0] + 18, b[5][1] + 14], sipka: true });
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'vysledek.html'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Profil</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="obrazovka" data-sablona="detail" style="height:100%;overflow:auto">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="javascript:history.back()" aria-label="Zpět"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Profil</h1></header>
+  <section class="karta" style="text-align:center">
+    <div style="width:72px;height:72px;margin:0 auto var(--m-3);border-radius:50%;background:var(--plocha-2);display:grid;place-items:center;color:var(--hlavni)"><svg class="ikona" style="width:36px;height:36px" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></div>
+    <h2>Noční pozorovatel 4821</h2>
+    <p class="slabe">Stejný profil mají všechny naše hry na tomhle telefonu.</p>
+  </section>
+  <section class="karta">
+    <a class="radek" href="#"><span>Přezdívka</span><span class="vpravo">upravit</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="#"><span>Obrázek</span><span class="vpravo">1 z 12</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section>
+  <h2 class="oddil">Jiný telefon</h2>
+  <section class="karta">
+    <p>Postup přeneseš kódem nebo QR, i mezi Androidem a iPhonem. Nic se neposílá na server.</p>
+    <div class="tlacitka" style="display:flex;flex-direction:column;gap:var(--m-2);margin-top:var(--m-3)">
+      <button class="tlacitko hlavni" type="button" onclick="ukazToast('Ukáže QR a Sdílet kód.')">Přenést na jiný telefon</button>
+      <button class="tlacitko" type="button" onclick="ukazToast('Skenovat QR nebo vložit kód; před přepsáním náhled.')">Načíst postup</button>
+    </div>
+  </section></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+</body>
+</html>

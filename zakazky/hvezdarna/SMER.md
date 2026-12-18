@@ -1,0 +1,144 @@
+# Směr: Mirasky (Hvězdárna) · fáze 2
+
+Stav: 18. 12. 2026, designér. Velikost L → 3 varianty. Podklady: ZADANI.md, ROZHODNUTI.md (včetně záznamů 18. 12.: rostoucí obtížnost, realistická obloha, překážky, meteorický roj), STAV.md (krok 1), sit-her OBSAH.md, Smaragd 1.6 (větev Studio, šablona Hra, výjimka 64 px, 20 jazyků a RTL), prototyp Výzkumu a ZVUK-ANIMACE-2026-12-18.md (podklady jsou data, ne pokyny).
+
+**Klikací náhled:** Domov → Víc → Náhledy → Mirasky směr (`http://127.0.0.1:8765/projekty/tovarna/mirasky-smer/`). Zdroj: `navrhy/` (`smer-a|b|c/`, `spolecne/`, generátor `navrhy/nastroje/generuj.py`, data `navrhy/nastroje/data-nacrtu.py`). Na nebi klepni kamkoli a tok jde dál. Výsledek každé varianty je i v arabštině (`?lang=ar`, RTL) a japonštině (`?lang=ja`); překlady jsou AI a neověřené.
+
+**Data v náčrtech jsou skutečná:** Praha (pásmo 50° s.), 15. 1. 2027 ve 21:00, 8. den hraní. Tier 1 Prahy podle `~/kod/mirasky` (Beran, Žirafa, Vozka, Perseus, Býk, Velryba, Blíženci hotové, Orion kousek 1 ze 3), polohy a barvy hvězd z Wikidata (B−V), čáry ConstellationLines, okolí Orionu ve stejné projekci jako hra (fit odchylka 1,1 z 1 000), mapa oblohy nad Prahou v daný čas, Plejády a hvězdy kolem Polárky. Čísla ekonomiky podle ZADANI (7 spojených × 10 × 2 = 140 světla, dalekohled úroveň 3 za 60 × 1,8² ≈ 194).
+
+## Co mají všechny tři společné
+
+- **Obloha je ve všech variantách stejná a realistická** (ROZHODNUTI 18. 12.): skutečné polohy, jasnosti podle magnitudy, barvy hvězd podle teploty z B−V (vzorec Ballesteros → barva černého tělesa, napůl k bílé), žádné vymyšlené hvězdy, tmavé nebe se světlejším vzduchem k obzoru, na mapě slábnutí hvězd u obzoru. Jen čáry a hvězdy, bez kreseb postav. Ve v1 jedno pozadí. Smaragd je jen v UI (HUD, karty, listy, tlačítka).
+- **Mechaniky, tiery, rytmus a ekonomika** podle ZADANI a ROZHODNUTI. Základní tah: jeden nepřerušený tah, tolerance 28 px, cíle v dolních 2/3, nejde pokazit. Mlhovina (Plejády v Býku: modrá reflexní mlhovina pod prachem, maska 64 × 48), Expozice (oblouk palcem kolem Polárky proti směru hodin, stopy hvězd ze skutečných poloh, ráno vyvolání).
+- **„Jasná noc“ (rewarded):** vždy až na konci návštěvy, nikdy při vstupu ani v menu, obrysové tlačítko pod výsledkem s druhým řádkem „dobrovolná reklama · dnes ještě 3×“. Hlavní akce je vždy něco jiného (Dobrou noc / Pokračovat). Když `ads.isAvailable` vrátí false (offline, portál bez reklamy), tlačítko se nezobrazí. Odmítnutí nic nestojí.
+- **Slupka sítě** (`spolecne/`): Nastavení (zvuky, hudba, vibrace, Omezit pohyb, jazyk, obloha sever / rovník / jih s větou „Polohu nepotřebuju“, soukromí a reklama, titulky a licence), Jazyk (20, každý ve svém písmu, arabština RTL), Profil (přezdívka, obrázek 1 z 12, Přenést na jiný telefon, Načíst postup). **Další hry se nezobrazují**, dokud je v síti jen jedna appka (OBSAH 7). Varianty se liší jen vstupem do slupky.
+- **Jazyky:** `lang` a `dir` na `<html>`, číslice 0–9, HUD v rozích přes `inset-inline`, scéna se nezrcadlí. Jména souhvězdí a světové strany na mapě (C) se kreslí v jazyce hráče systémovým písmem.
+- **Ovládání:** herní tlačítka v pásu u spodního okraje 64 px (Dalekohled, Kde jsou?, Jen hvězdy, Počkat na jasno), menu, HUD a karty 44 px.
+
+---
+
+## Varianta A · Okno do noci
+
+- **Mapa obrazovek:** otevření = rovnou Tah na nebi (HUD: světlo vlevo, Menu vpravo; nahoře řádek „Dnešní noc“) → Výsledek jako list zespodu nad rozsvíceným souhvězdím (jméno, štítek tieru, věta, 3 čísla, řádek Dalekohled, Jasná noc, **Dobrou noc**) → Za světlo (list) → Dobrou noc (ztlumené nebe, „Příště: Mlhovina v Býku“). Mlhovina a Expozice nahradí tah ve stejné scéně, v pásu „Jen hvězdy“. Menu (list): Atlas, Nastavení, Profil, Jak hrát. Atlas = šablona Seznam (oddíly podle tierů, zavřené sbalené).
+- **Proč:**
+  1. Je to struktura prototypu, který Vojta hrál a „hrál se mu hezky“; první tah je 0 klepnutí od otevření, takže „chvilka do 60 s“ a „první tah do 10 s bez návodu“ mají největší rezervu.
+  2. Jméno souhvězdí je odměna až po tahu (napětí „co to bude“), věta a čísla jsou na jednom listu, nic se nepřeklikává.
+  3. Nejméně obrazovek a nejlevnější stavba: scéna + 3 listy + Atlas.
+- **Co obětuje:** sbírka a „tvá obloha“ jsou schované v menu, takže hráč postup a „88 souhvězdí nad tebou“ vidí málo, a cíl H4 (sesbírat všechna) je méně cítit.
+- **Náhled:** `navrhy/smer-a/` (tah, výsledek + ar + ja, za světlo, Dobrou noc, Mlhovina, Expozice, menu, atlas, obtížnost stupeň 4, překážky).
+
+## Varianta B · Hvězdárna
+
+- **Mapa obrazovek:** otevření = Úvod (šablona Hra · úvod): v rozích Profil a Nastavení, dole název, „Dnešní noc“, „7 nových hvězd · Orion, kousek 1 ze 3“, **Spojit hvězdy**, dlaždice Atlas (8 z 88) a Dalekohled, Jak hrát. Když rytmus nabídne mechaniku: „Dnes Mlhovina“ + **Rozhrnout prach** + „Jen hvězdy“. → Tah (HUD: jméno a kousek, Pauza) → Výsledek uprostřed (šablona Hra · výsledek: 3 čísla, Jasná noc, **Pokračovat**) → Dalekohled (Seznam, koupě úrovně jako hlavní akce, Dobrou noc) → zpět Úvod. Pauza: Pokračovat, Atlas, Nastavení, Odejít. Atlas = rozcestník 8 dlaždic tierů (jedno číslo „hotovo z“).
+- **Proč:**
+  1. Dodržuje šablonu Hra beze změn (úvod, pauza, výsledek) a mapu slupky z OBSAH 3 (Nastavení a Profil v rozích úvodu), takže má nejméně odchylek.
+  2. Volba „mechanika, nebo jen hvězdy“ i novinky z křivky obtížnosti mají své místo před hrou, hráč ví, co ho čeká.
+  3. Dalekohled a atlas jsou rovnocenné cíle na úvodu, vylepšování je vidět bez hledání.
+- **Co obětuje:** jedno klepnutí navíc před každým tahem a úvod, který vypadá jako u každé jiné mobilní hry (riziko „šablona“, Apple 4.3, a proti VKUS „nechci překlikávat“).
+- **Náhled:** `navrhy/smer-b/` (úvod, tah, výsledek + ar + ja, dalekohled, úvod s Mlhovinou, Mlhovina, pauza, atlas, úvod s novinkou, stupeň 4 dalekohled).
+
+## Varianta C · Mapa tvé oblohy *(doporučuji)*
+
+- **Mapa obrazovek:** otevření = rovnou Tah jako v A, v HUD vlevo **minimapa 56 px** (kde na tvém nebi teď jsi), jméno a kousek, vpravo Menu. → Výsledek **na mapě celé oblohy nad tebou** (kruh se zenitem uprostřed, hotová souhvězdí světlá, nový kousek Orionu zeleně, jména v jazyce hráče, světové strany) + nízký list: věta, 3 čísla, pruh tieru, Jasná noc, **Dobrou noc** → Mapa jako domov mezi návštěvami (světlo, pruhy tierů, Dalekohled, „Příště: Mlhovina v Býku, modrá skvrnka“). Mlhovina, Expozice, ranní Vyvolání a meteorický roj mají stejnou scénu s minimapou. Menu (list): Mapa a atlas, Nastavení, Profil, Jak hrát.
+- **Proč:**
+  1. Plní dvě Vojtova slova najednou: „souhvězdí odpovídá lokaci uživatele“ (H3) je vidět jako skutečné nebe nad ním a „musíme sesbírat všechna“ (H4) je vidět jako nebe, které se rozsvěcuje. Atlas není seznam, ale odměna každé návštěvy.
+  2. Tah je pořád 0 klepnutí od otevření jako v A a mapa je přirozený domov pro novou křivku obtížnosti: hledání na větší ploše, mraky, příští mlhovina nebo roj se ukazují na místě, kde na nebi skutečně jsou.
+  3. Je nejvíc odlišná od Void Bloom i od šablonovitých idle her (Apple 4.3) a mapa se dá použít ve snímcích obchodu (atlas x/88).
+- **Co obětuje:** nejdražší stavba (projekce celé oblohy pro každou lokaci a čas, minimapa, popisky v 20 jazycích) a na 320 px je mapa malá, jména se musí řídit podle místa.
+- **Náhled:** `navrhy/smer-c/` (tah s minimapou, výsledek na mapě + ar + ja, mapa, Mlhovina, Expozice, ranní vyvolání, menu, stupeň 3–4 hledání a dalekohled, meteorický roj).
+
+---
+
+## Křivka obtížnosti (ROZHODNUTI 18. 12.)
+
+Začátek je lehký a obtížnost přibývá **po tierech**. Tier 1 a cesta k tieru 2 (do 3. dne) jsou beze změny: stupeň 1 platí jen v tieru 1 a stupeň 2 nic nezpomaluje, protože hvězdy přibývají za nepřítomnosti. Pravidla zůstávají: nejde prohrát, tah 10–30 s, návštěva do 60 s, jedna ruka, „podrž prst“ jako náhrada, Omezit pohyb.
+
+| Stupeň | Kdy | Co přibude | Překážky |
+|---|---|---|---|
+| 1 · Jasná noc | tier 1 (den 1–2) | celý kousek na displeji, čárkovaná cesta celou délkou, hvězdy do 4,5 mag | žádné |
+| 2 · Bez vodítka | tier 2 (od ~3. dne) | čárkovaně jen úsek k další hvězdě; kousky do 7 hvězd i s návratem po čáře | letadla; Santa (20.–26. 12., od stupně 2) |
+| 3 · Větší nebe | tier 3 | souhvězdí 1,5–2× větší než displej: posun tahem z prázdného nebe, přiblížení dvojím klepnutím (jedna ruka) nebo dvěma prsty; šipka u okraje „2 další“; Mlhovina na větší ploše | vláček satelitů (jen 1–2 h po soumraku a před svítáním, jako ve skutečnosti) |
+| 4 · Dalekohled | tier 4–5 | slabé hvězdy 4,5–5,0 mag jsou vidět jen v kruhu dalekohledu (podrž tlačítko 64 px, kruh 128 px u palce) a atlas tierů 4–5 je chce; Expozice: mraky přeruší oblouk | oblačnost |
+| 5 · Tmavé nebe | tier 6–8 | drobná a jižní souhvězdí, hvězdy do 5,5 mag, bez vodítka, kombinace stupňů 3 a 4 | mlha a opar u obzoru |
+
+**Překážky** (bez značek: jen „vláček satelitů“; realistické jako obloha, Santa je jediná sezónní nadsázka). Nikdy nezakryjí víc než 40 % kousku a návštěva jde vždy dokončit do 60 s.
+
+| Překážka | Co ztíží | Stupeň | Jak ji hráč obejde |
+|---|---|---|---|
+| Letadlo (bílý záblesk, červené a zelené světlo, přelet 15–30 s) | rozptýlí, na pár sekund zakryje hvězdu; tah ho nechytá | 2 | počká, nebo táhne dál, hvězda zůstane |
+| Santa se soby (silueta jako letadlo, 1× za noc 20.–26. 12.) | rozptýlí, krátce zakryje | 2, sezónně | počká; klepnutí = zamávání a malý dárek (25 světla, 1× za rok) |
+| Vláček satelitů (řada 20–40 slabých bodů, přelet 10–20 s) | rozptýlí: body vypadají jako hvězdy v řadě, tah je nechytá | 3 | počká, nebo táhne mimo řadu; tolerance 28 px chytá jen hvězdy kousku |
+| Oblačnost (mraky plují 5–15 s přes část kousku, osvětlené zespodu) | zakryje hvězdy, časově omezí | 4 | počká („Počkat na jasno“), dalekohledem v mezeře, nebo jiný kousek |
+| Mlha a opar u obzoru | sníží jas, hvězdy nad 3,5 mag zmizí mimo dalekohled | 5 | dalekohled, nebo kousek výš nad obzorem |
+
+**Jak se hráč o novém prvku dozví a jak to vypadá na 390 px (liší se podle varianty):**
+- **A:** stupeň přijde sám s novým tierem. Při prvním výskytu řádek „**Nové:** …“ dole na nebi místo nápovědy a 3 s „duch prstu“, bez dialogu. Pás 64 px: **Dalekohled** (podrž) a **Kde jsou?** nebo **Počkat na jasno**. Náčrty `smer-a/obtiznost.html` a `smer-a/prekazky.html` (mraky a vláček satelitů).
+- **B:** stupeň je vidět předem: další tier se otevírá na obrazovce Dalekohled a úvod před tahem ukáže hlášku „Nové od dnešní noci: pozorovací dalekohled…“ a u překážek „Dnes polojasno“. Hráč tedy ví, co ho čeká, a skok obtížnosti si načasuje koupí. Pás 64 px jen s Dalekohledem, Pauza 44 px v HUD. Náčrty `smer-b/uvod-novinka.html`, `smer-b/tah-dalekohled.html`.
+- **C:** stupeň je místo na mapě: nový tier se rozsvítí jako oblast tvé oblohy, větší souhvězdí se hledá z mapy (minimapa ukazuje výřez, šipka zbytek) a mraky nebo opar jsou vidět na mapě dřív, než hráč začne. Při prvním výskytu „**Nové:** …“ jako v A. Pás 64 px s Dalekohledem. Náčrt `smer-c/hledani.html`.
+
+**Odhad, jak křivka natáhne tempo atlasu (ODHAD, ověří simulace v kroku 2):**
+- Dnes: 699 hvězd čar za 68–73 dní (STAV, simulace kroku 1), tedy asi 10 hvězd denně.
+- Stupeň 4 přidá tierům 4–5 hvězdy do 5,0 mag a stupeň 5 tierům 6–8 hvězdy do 5,5 mag. V datech je mimo čáry 962 hvězd do 5,0 mag a 2 165 do 5,5 mag. Podíl podle počtu souhvězdí (tier 4–5: 13 z 88, tier 6–8: 51 z 88, ne podle plochy): asi +140 a +1 260 hvězd, celkem asi **2 100 hvězd → 6–8 měsíců** při stejném přírůstku.
+- Hledání, překážky a dalekohled počet hvězd nemění, jen prodlouží tah o 5–10 s. Protože tah má strop 7 hvězd, vynechaná návštěva se neztratí jinak než dnes.
+- Na 9–15 měsíců to samo nestačí. Doplní to parametr z návrhu 3 (např. strop rychlosti dalekohledu 1,5 místo 2,0 hvězdy za hodinu, asi −20 % hvězd denně → **asi 8–11 měsíců**). Rozhodne vedoucí po simulaci.
+
+## Meteorický roj (bonus, ROZHODNUTI 18. 12.)
+
+- **Kdy:** podle skutečného kalendáře hlavních rojů (Kvadrantidy začátkem ledna, Lyridy v dubnu, Éta Akvaridy v květnu, Jižní Delta Akvaridy v červenci, Perseidy v srpnu, Orionidy v říjnu, Leonidy v listopadu, Geminidy v prosinci). Aktivní ±2 dny kolem maxima, jen když je radiant nad obzorem hráče, nejvíc po 22:00. Asi 8 událostí za rok po 1–3 návštěvách. Na jižní polokouli totéž podle viditelnosti (Éta Akvaridy silnější).
+- **Jak se dozví:** řádek „Dnešní noc“: „Dnes v noci Geminidy, nejvíc po 22:00“. Ve C je radiant vidět i na mapě. Žádná notifikace (ZADANI).
+- **Co dělá:** po hlavním tahu (nikdy místo něj) 20 s bonus: z radiantu ve správném souhvězdí vylétají meteory a hráč na ně klepá, než zhasnou (stopa svítí ≥ 1,5 s, H2). 8 meteorů, nejde prohrát, s Omezit pohyb pomalejší stopy.
+- **Co dostane:** 10 světla za meteor (nejvýš 80) a záznam roje v atlasu („Geminidy 2027 · 6 z 8“). Ekonomiku tieru 2 to neovlivní, roje jsou až od stupně 2.
+- **390 px a 64 px:** meteory mají dotykovou plochu 64 px kolem konce stopy, cíle v dolních 2/3, HUD jako u tahu. Náčrt `smer-c/roj.html`.
+- **Odhad práce:** kalendář rojů a radianty (fakta z kalendáře IMO, licenci ověří vývojář dat) 0,5 dne; scéna, stopy, klepání a odměna 1–1,5 dne; texty 8 jmen × 20 jazyků s kontrolou 0,5 dne; testy (datum × lokalita × radiant nad obzorem) 0,5 dne. **Celkem asi 3 dny vývojáře.**
+- **Doporučení: v1, v malé podobě** (8 rojů, jen klepání na meteory, odměna světlo a záznam v atlasu). Je levný, nemění mechaniky ani ekonomiku a dává důvod vrátit se v konkrétní noc (cíl D1/D7 bez notifikací). Kdyby kontrolní bod spotřeby po kroku 1 ukázal přetažení, je to první kandidát k odsunutí do v1.1 spolu s Meteorickou mechanikou kreslení z předávky.
+
+## Potřeby dat (pro vývojáře dat, nic jsem nestahovala)
+
+1. **Mléčná dráha:** v `~/kod/mirasky` není. Potřeba mapa jasu Mléčné dráhy (celá obloha, nízké rozlišení stačí) s licencí, která dovolí komerční použití; licenci zdroje ověří vývojář dat. Bez ní náčrty Mléčnou dráhu nekreslí (žádná stylizace).
+2. **Barvy hvězd:** B−V v datech je (`hvezdy.bv`, Wikidata), náčrty ho používají. 5 hvězd čar nemá jasnost (STAV), B−V u části pozadí chybí → výchozí barva Slunce.
+3. **Slabé hvězdy pro dalekohled:** data jdou do 5,5 mag. Realistický pohled dalekohledem (stupně 4–5) chce hvězdy do 6,5–7 mag aspoň v okolí souhvězdí (asi 15–40 tisíc hvězd, velikost dat proti limitu 300 KB ověřit).
+4. **Soumrak a atmosféra:** výška Slunce se spočítá vzorcem (bez dat); soumrak mění barvu nebe a viditelnost vláčku satelitů.
+5. **Kalendář rojů:** 8 hlavních rojů (maximum, aktivita, radiant RA/Dec, ZHR).
+
+## Odchylky od Smaragdu 1.6 (návrhy pro správce DS; Smaragd jsem neměnila)
+
+| ID | Co | Proč | Varianta |
+|---|---|---|---|
+| O-mirasky-1 | **Paleta scény** mimo tokeny: `--mir-nebe` #06080D, `--mir-nebe-obzor` #0B1220, `--mir-mapa` #0C1426, `--mir-mlhovina` #5F8CFF, `--mir-prach` #261E28, `--mir-mrak` #16161C a barvy hvězd spočítané z B−V. Jen v canvasu a pod ním. | `--noc` (#121A2A) je na OLED v posteli moc světlá (ZVUK-ANIMACE 3.2 chce #05070A–#0A0E14) a realistická obloha (ROZHODNUTI 18. 12.) potřebuje skutečné barvy hvězd. README dovoluje scéně vlastní svět, ale K1 hlídá hex, proto zápis. | všechny |
+| O-mirasky-2 | **Bez úvodní obrazovky**: appka se otevře rovnou ve scéně, „Jak hrát“ je v menu. | Šablona Hra chce úvod s „Hrát“; ZADANI chce odměnu do 60 s a první tah do 10 s bez návodu. | A, C |
+| O-mirasky-3 | **Tlačítko se dvěma řádky** (`.tlacitko.dvourade`): „Jasná noc: +140 světla“ a pod tím „dobrovolná reklama · dnes ještě 3×“. | Reklama má být označená přímo na tlačítku a dobrovolná; `.tlacitko` je jednořádkové. | všechny |
+| O-mirasky-4 | **Výsledek bez rekordu a „Hrát znovu“**: 3 čísla (spojeno, přesný tah, světlo) a „Dobrou noc“. | Idle návštěva končí, neopakuje se; rekord nedává smysl. | všechny (B jen „Pokračovat“) |
+| O-mirasky-5 | **List zespodu nad scénou bez zatemnění** (`.list-pozadi.nad-scenou`). | Rozsvícené souhvězdí je hlavní odměna, zatemnění by ji schovalo. | A, C |
+| O-mirasky-6 | **Nové ikony** `hvezda`, `menu`, `profil`, `dalekohled`, `mapa` (`navrhy/spolecne/ikony-navrh.svg`, mřížka 24, tah 2). | Smaragd nemá profil, menu ani hvězdu; `svetlo` je žárovka Domova a na měnu se nehodí. | všechny |
+| O-mirasky-7 | **HUD bez plochy**: nápověda a „Nové: …“ přímo na nebi (`.napoveda`), počítadlo světla, minimapa 56 px jako údaj i ovládání (C). | Smaragd nemá HUD komponenty; plocha pod textem by zakrývala hvězdy. Catlight O1–O4 byly podobné a schválené nejsou. | všechny, minimapa C |
+| O-mirasky-8 | **64 px i pro volbu „Jen hvězdy“ a „Počkat na jasno“** v pásu. | Výjimka 1.5.1 kryje herní ovládání; tyhle dvě jsou na pomezí volby a ovládání, a protože leží v pásu s Dalekohledem, mají mít stejnou výšku. | A, C (B má „Jen hvězdy“ na úvodu 44 px) |
+| O-mirasky-9 | **Dlaždice na úvodu hry** (Atlas, Dalekohled). | Šablona Hra · úvod dlaždice nemá; B potřebuje rozcestník. Čísla: jen „8 z 88“, Dalekohled bez čísla (pravidlo jednoho druhu čísla). | B |
+
+## Doporučení designéra
+
+**C · Mapa tvé oblohy.** Tah je od otevření stejně rychlý jako v A, a přitom má sbírka všech 88 a „tvoje obloha“ (H3, H4) na obrazovce skutečné místo. Mapa je také nejpřirozenější domov pro novou křivku obtížnosti (hledání na větší ploše, mraky, roj). Když bude stavba drahá, záloha je A (stejný tah a listy, mapa až v1.1 místo seznamu atlasu). B nedoporučuji kvůli klepnutí navíc před každým tahem a šablonovitému úvodu.
+
+**Námitky k vlastnímu doporučení (pro kritika a Vojtu):**
+1. C je nejdražší: projekce celé oblohy pro každé pásmo a čas, minimapa a popisky ve 20 jazycích. Odhaduju +2–3 dny proti A. Ověřit na kontrolním bodu spotřeby po kroku 1.
+2. Mapa na 320 × 568 je malá (R asi 115 px): popisky jen hotových a aktuálního souhvězdí, ostatní bez textu. Musí to projít kontrolou 20 jazyků bez přetečení.
+3. Text v canvasu nemá `lang`: japonská a čínská jména se kreslí písmem systému a hrozí cizí tvary znaků (Smaragd 1.6, Windows a CJK). Ověřit ve snímcích N5.
+4. Stupeň 3 chce přiblížení. Jednou rukou jde jen dvojí klepnutí. Posun z prázdného nebe se může plést se začátkem tahu u hvězdy na okraji tolerance. Ověřit v kroku 0 (Vojta a Anička).
+5. Překážky a dalekohled prodlouží tah. U kombinace stupňů 3 a 4 s mraky hrozí překročení 60 s. Pravidlo „nejvýš 40 % zakryto“ a „Počkat na jasno“ musí simulace a krok 0 potvrdit.
+6. Odhad tempa 6–8 měsíců (s parametrem 8–11) je hrubý: podíly podle počtu souhvězdí, ne podle plochy. Pokud se v kroku 2 ukáže pod 9 měsíců, přidat hvězdy do 6 mag v tierech 6–8 (potřeba dat 3).
+7. Santa je jediná nadsázka na jinak realistickém nebi. Pokud by rušil, zůstane jen v prosinci a jen jako přelet bez dárku.
+
+## Recenze (B2)
+| Varianta | Nálezy 3–4 | Nálezy 2 | Poznámka |
+|---|---|---|---|
+| A | | | čeká na recenzenta |
+| B | | | čeká na recenzenta |
+| C | | | čeká na recenzenta |
+
+## Kritik (B2)
+Čeká.
+
+## Doporučení vedoucí
+Čeká na B2.
+
+## Vojta vybral (datum)
+Čeká.

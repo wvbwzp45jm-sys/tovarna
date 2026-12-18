@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · A · Stupeň 4: dalekohled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">1 240 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda"><b>Nové:</b> slabé hvězdy uvidíš jen dalekohledem. Podrž ho a veď prst dál.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</button><button class="tlacitko" type="button" onclick="ukazToast('Šipka u okraje ukáže, kde je zbytek.')"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#hledat"/></svg>Kde jsou?</button></nav>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: [b[5][0] + 18, b[5][1] + 14], sipka: true });
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'vysledek.html'; });
+</script>
+</body>
+</html>

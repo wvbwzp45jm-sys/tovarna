@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · B · Tah</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><h1>Orion</h1><p class="slabe">kousek 1 ze 3</p></div><div class="konec"><a class="tlacitko" href="pauza.html">Pauza</a></div></header>
+<p class="napoveda">Veď prst jedním tahem od hvězdy ke hvězdě.</p>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p); MO.tah(p, { spojeno: 4, prst: true });
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'vysledek.html'; });
+</script>
+</body>
+</html>

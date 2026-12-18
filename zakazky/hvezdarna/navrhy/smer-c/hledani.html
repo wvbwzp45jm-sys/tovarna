@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Stupeň 3–4: hledání a dalekohled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Orion</h1><p class="slabe">kousek 2 ze 3 · 2 hvězdy mimo</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda"><b>Nové:</b> souhvězdí je větší než displej. Posuň nebe prstem z prázdného místa.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</button></nav>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: [b[5][0] + 18, b[5][1] + 14], sipka: true });
+var mm = document.getElementById('minimapa'); if (mm) { var q = MO.platno(mm); MO.mapa(q, { cx: q.W / 2, cy: q.H / 2, R: q.W / 2 - 1, zvyraznit: 'Ori', svetove: ['', '', '', ''] }); }
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'vysledek.html'; });
+</script>
+</body>
+</html>

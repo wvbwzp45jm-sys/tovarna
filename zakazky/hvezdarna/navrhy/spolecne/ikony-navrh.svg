@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <!-- O-mirasky-6: návrh nových ikon pro Mirasky (mřížka 24, tah 2, kulaté konce jako Smaragd). Do ikony.svg jen přes správce DS. -->
+  <symbol id="hvezda" viewBox="0 0 24 24"><path d="M12 3.5l2.4 5.6 6.1.5-4.6 4 1.4 5.9L12 16.4l-5.3 3.1 1.4-5.9-4.6-4 6.1-.5z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="profil" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></symbol>
+  <symbol id="dalekohled" viewBox="0 0 24 24"><path d="M3.5 13.5l13-6.5 2 4-13 6.5zM16.5 7l1-.5 2 4-1 .5M9 16.5l-2.5 4.5M11 15.5l2.5 5"/></symbol>
+  <symbol id="mapa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 9.5l3 2 2.5-3 3 2.5M7.5 15l3.5 1 2-1.5"/></symbol>
+</svg>

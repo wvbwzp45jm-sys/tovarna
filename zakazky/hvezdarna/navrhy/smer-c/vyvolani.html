@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Ranní vyvolání</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">469 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="dialog" aria-labelledby="n">
+  <h2 id="n">Snímek z noci</h2>
+  <p class="slabe">Polárka · 7 h 20 min · oblouk 110°</p>
+  <div class="cislice"><div><b>7:20</b><span>expozice</span></div><div><b>0,9</b><span>kvalita oblouku</span></div><div><b>+99</b><span>světla</span></div></div>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="tah.html">Spojit nové hvězdy</a></div>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p, { ridke: true }); MO.expozice(p, { uhel: 110, cy: p.H * 0.32, vyvolano: true });
+});
+</script>
+</body>
+</html>

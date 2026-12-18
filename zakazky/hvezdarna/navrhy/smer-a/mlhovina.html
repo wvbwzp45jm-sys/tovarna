@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · A · Mlhovina</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><h1>Plejády</h1><p class="slabe">v Býku · 3 ze 6 hvězd</p></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda">Hlaď prach prstem. Schovávají se pod ním mladé hvězdy.</p>
+<nav class="pas" aria-label="Volba návštěvy"><a class="tlacitko jemne" href="tah.html">Jen hvězdy</a></nav>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p); MO.mlhovina(p, { nalezene: [0, 1, 2], stopa: [[.3,.4],[.36,.45],[.42,.5],[.48,.52],[.55,.5],[.5,.42],[.44,.38],[.62,.46]], prst: [.62, .46] });
+});
+document.getElementById('platno').addEventListener('click', function () { location.href = 'expozice.html'; });
+</script>
+</body>
+</html>

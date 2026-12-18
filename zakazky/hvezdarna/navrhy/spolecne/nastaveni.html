@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Nastavení</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="obrazovka" data-sablona="formular" style="height:100%;overflow:auto">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="javascript:history.back()" aria-label="Zpět"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Nastavení</h1></header>
+  <section class="karta">
+    <label class="spinac">Zvuky<input type="checkbox" checked></label>
+    <label class="spinac">Hudba<input type="checkbox" checked></label>
+    <label class="spinac">Vibrace<input type="checkbox" checked></label>
+    <label class="spinac">Omezit pohyb<input type="checkbox"></label>
+  </section>
+  <section class="karta">
+    <a class="radek" href="jazyk.html"><span>Jazyk</span><span class="vpravo">Čeština</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <div class="radek" style="display:block"><span>Tvoje obloha</span>
+      <div class="prepinac" role="group" aria-label="Tvoje obloha" style="margin-top:var(--m-2)"><button aria-pressed="true">Sever</button><button aria-pressed="false">Rovník</button><button aria-pressed="false">Jih</button></div>
+      <p class="slabe">Podle časového pásma telefonu: 50° severní šířky. Polohu nepotřebuju.</p></div>
+  </section>
+  <section class="karta">
+    <a class="radek" href="#" onclick="ukazToast('Otevře formulář souhlasu Google (jen v appce).'); return false;"><span>Soukromí a reklama</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="#" onclick="ukazToast('Titulky: data hvězd, čar a jmen s licencemi.'); return false;"><span>Titulky a licence</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · A · Vylepšení</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="n">
+  <h2 id="n">Za světlo</h2>
+  <p class="slabe">Máš 354 světla.</p>
+  <div class="radek"><span>Větší dalekohled · úroveň 3<br><span class="slabe">1,25 hvězdy za hodinu místo 1</span></span><button class="tlacitko" type="button" onclick="ukazToast('Koupeno. Zbývá 160 světla.')">Koupit · 194</button></div>
+  <div class="radek"><span>Kolem tvého pólu<br><span class="slabe">7 souhvězdí · chce 5 dokončených ze Zvěrokruhu, máš 1</span></span><button class="tlacitko" type="button" disabled>200</button></div>
+  <div class="tlacitka"><a class="tlacitko jemne" href="noc.html">Přeskočit</a></div>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true, box: { x: 70, y: 64, w: p.W - 140, h: p.H * 0.30 } });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · A · Atlas</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="obrazovka" data-sablona="seznam" style="height:100%;overflow:auto">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="menu.html" aria-label="Zpět do menu"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Atlas</h1><span class="slabe">8 z 88</span></header>
+  <p class="slabe" style="margin:0 var(--m-1)">Tvá obloha z 50° severní šířky. Pořadí je od nejkratšího tahu.</p>
+  <h2 class="oddil">Dnes nad tebou · 7 z 8</h2>
+  <section class="karta">
+    <div class="pruh"><span>Hotovo</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+    <div class="radek"><span>Orion</span><span class="vpravo">kousek 1 ze 3</span></div>
+    <div class="radek"><span>Beran, Žirafa, Vozka, Perseus, Býk, Velryba, Blíženci</span><span class="vpravo"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#hotovo"/></svg></span></div>
+  </section>
+  <h2 class="oddil">Zvěrokruh · 1 z 9</h2>
+  <section class="karta">
+    <div class="pruh"><span>Hotovo</span><span class="vpravo">1 z 9</span><div class="stopa"><div style="width:11%"></div></div></div>
+    <div class="radek"><span>Rak</span><span class="vpravo"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#hotovo"/></svg></span></div>
+    <div class="radek"><span>Panna, Váhy, Kozoroh, Vodnář, Lev, Štír, Ryby, Střelec</span><span class="vpravo">zbývá 8</span></div>
+  </section>
+  <h2 class="oddil">Zavřené · 6 oddílů, 71 souhvězdí</h2>
+  <section class="karta">
+    <div class="radek"><span>Kolem tvého pólu<br><span class="slabe">7 · otevře se za 200 světla a 5 ze Zvěrokruhu</span></span></div>
+    <div class="radek"><span>Tvá obloha: další měsíce<br><span class="slabe">3 · za 350 světla</span></span></div>
+    <details><summary class="slabe">Další 4 oddíly</summary>
+      <div class="radek"><span>Tvá obloha: celý rok · 10</span></div><div class="radek"><span>Drobná na tvé obloze · 10</span></div>
+      <div class="radek"><span>Druhá polokoule: velká · 22</span></div><div class="radek"><span>Druhá polokoule: drobná · 19</span></div>
+    </details>
+  </section>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+
+</body>
+</html>

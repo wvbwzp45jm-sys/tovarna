@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · B · Pauza</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><h1>Orion</h1><p class="slabe">kousek 1 ze 3</p></div><div class="konec"></div></header>
+<div class="stred ztmavit"><section class="karta" aria-labelledby="n">
+  <h2 id="n">Pauza</h2>
+  <div class="tlacitka">
+    <a class="tlacitko hlavni" href="tah.html">Pokračovat</a>
+    <a class="tlacitko" href="atlas.html">Atlas</a>
+    <a class="tlacitko" href="../spolecne/nastaveni.html">Nastavení</a>
+    <a class="tlacitko jemne" href="uvod.html">Odejít do hvězdárny</a>
+  </div>
+</section></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p); MO.tah(p, { spojeno: 4 });
+});
+</script>
+</body>
+</html>
