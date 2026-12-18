@@ -149,3 +149,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Kontrola oblohy lidmi zatím ne (18. 12.)
 - **Doslova:** „Nic nepřipravuj, zatím to kontrolujeme automaticky s internetem“ (uživatel v relaci Továrna).
 - **Platí:** žádná prosba hvězdárně ani kroužku. Obloha se ověřuje automaticky proti nezávislým zdrojům (Astropy, kalendář IMO, další veřejné katalogy) jako součást testů v každém kroku.
+
+## První hraní v telefonu: přání (18. 12. odpoledne, uživatel v relaci Továrna)
+- **Doslova:** „1. Noční obloha - chci zoomovat a chci otáčet. 2. Proč si nemůžu otevřít další znamení? 3. Každé znamení má mít svou bohatou kartu - popis, historie, astronomické fotky, význam pro jiné kultury (sdílení a škálování mezi jazyky)“.
+- **1 Přiblížení a otáčení oblohy:** na mapě i na nebi dvěma prsty přiblížit (pinch) a otočit, jedním prstem posun mimo tah. Tah jedním prstem zůstává; gesta se nesmí plést s tahem (tah začíná jen na hvězdě aktuálního kousku). Navrhne designérka, postaví vývojář.
+- **2 Další souhvězdí:** odpověď čeká na upřesnění (viz relace); dnes je kousek za návštěvu a další návštěva až po pauze.
+- **3 Karta souhvězdí:** ke každému z 88 (a později Messier) bohatá karta: popis, historie, astronomické fotky, význam v jiných kulturách. Texty jednou, sdílené ve všech 20 jazycích (AI překlad + kontrola druhým modelem). Fotky jen s licencí pro komerční použití (např. ESO, NASA, NOIRLab CC BY nebo PD), texty vlastní z ověřených faktů (ne převzaté CC BY-SA), kultury jen ze zdrojů s vhodnou licencí a bez NC/ND (pravidlo ZADANI). Rozsah a odhad dní předloží designérka a vývojář; zařazení do v1 nebo aktualizace rozhodne Vojta podle odhadu.
