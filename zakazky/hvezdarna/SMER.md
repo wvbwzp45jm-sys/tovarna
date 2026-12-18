@@ -135,7 +135,15 @@ Začátek je lehký a obtížnost přibývá **po tierech**. Tier 1 a cesta k ti
 | C | | | čeká na recenzenta |
 
 ## Kritik (B2)
-Čeká.
+18. 12. 2026 · náčrty ověřené v prohlížeči, všech 38 stránek v iframe 390 × 844 a 320 × 568 (včetně ar RTL a ja: `lang` a `dir` sedí, přetečení do šířky žádné).
+1. **Varianty a cena:** C = A (tah 0 klepnutí, stejné listy) + mapa jako domov a minimapa; strukturně jiná je jen B. Vojta tedy volí hlavně „úvod ano/ne“ a „atlas seznam/mapa“. Cena není celá: oceněné je jen C +2–3 dny a roj 3 dny, ale křivka obtížnosti (posun a přiblížení, dalekohled, 5 překážek, hvězdy do 6,5–7 mag proti limitu 300 KB) je ve všech variantách a je nejdražší kus. Úprava: odhad dní křivky do SMER před zprávou Vojtovi.
+2. **C na 320 × 568 schová odměnu:** list výsledku začíná asi 135 px od vrchu a zakryje mapu i zelený Orion (A na 320 totéž); popisky mapy se na 320 překrývají (Býk, Blíženci, Vozka, Perseus). Když odměna C na malém telefonu není vidět, pak neplatí důvod 1 pro C ani O-mirasky-5. Úprava: pod výškou 700 px list jen se jménem, pruhem a 2 tlačítky (věta a čísla rozbalením), mapa aspoň 60 % výšky; ověřit snímkem 320 × 568 ve 20 jazycích.
+3. **60 s ve stupních 4–5 neobstojí:** tah 30 s + hledání 5–10 s + mraky 5–15 s + výsledek asi 8 s = 48–63 s, s rojem (20 s) 68–83 s. Pak se „chvilka“ rozbije právě věrným hráčům. Úprava: tah má strop 30 s včetně hledání a překážek, nejvýš 1 překážka na návštěvu, mrak nezakryje další hvězdu tahu déle než 5 s (zakrytou hvězdu tah chytí podle polohy), roj se vejde do 60 s (15 s, jen když tah skončil do 30 s) a jde přeskočit.
+4. **Férovost:** letadlo a vláček satelitů jsou férové (tah je nechytá, hvězda zůstane). Neférové: dalekohled „podrž tlačítko“ a zároveň jeden nepřerušený tah jednou rukou nejde (palec buď drží, nebo kreslí) a mlha ve stupni 5 bez něj skryje většinu kousku → dalekohled přepínačem (klepnutí zapne, kruh jede za prstem tahu). „Jiný kousek“ a „kousek výš nad obzorem“ v A a C nemají kde vybrat → škrtnout. Santa „klepni = zamávej“ uprostřed tahu tah přeruší → až po tahu. Náčrt roje má cíle 44 px (kruh r 22) a jeden v horní třetině, SMER slibuje 64 px v dolních 2/3 → meteory smí začínat kdekoli, stopa jen míří od radiantu.
+5. **Odchylky:** nutné O-1 (scéna), O-2 (první tah do 10 s), O-4 (idle bez rekordu), O-6 jen `menu`, `profil`, `hvezda` (Dalekohled a Mapa stačí textem), O-7 jen minimapa (text na nebi je `.napoveda`). Existujícími prvky: O-3 (`.tlacitko` a pod ním řádek slabým textem), O-8 (pás už kryje výjimka 1.5.1, není to odchylka), O-9 (`.dlazdice` existují, jde jen o obsah šablony). O-5 až po úpravě bodu 2.
+6. **Zpráva pro Vojtu:** v SMER.md krátká zpráva chybí, dokument je na mobil dlouhý a cenu křivky nezmíní. Návrh zprávy předán vedoucí.
+**Komu ublíží:** A hráči po měsíci (sbírka schovaná v menu, H4 slabé); B každému hned první večer (klepnutí navíc před každým tahem, šablonovitý úvod, riziko 4.3); C hráči na 320 px (bod 2) a rozpočtu (nejdražší, popisky ve 20 jazycích).
+**Verdikt: pustit s úpravou.** Vybrala bych C, ale až s body 2–4 zapracovanými v náčrtech a s oceněnou křivkou; záloha A s mapou ve v1.1 platí.
 
 ## Doporučení vedoucí
 Čeká na B2.
