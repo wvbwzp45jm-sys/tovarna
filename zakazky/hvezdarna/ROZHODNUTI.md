@@ -168,3 +168,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Ukázka:** náhled v Domově běží s `?ukazka=1`: „Dobrou noc“ posune herní čas o 8 h a hned začne další návštěva (mirasky, ověřeno na Macu). Ve hře pro obchody se to nezapíná.
 - **Výběr souhvězdí:** dnes hra vybírá sama a hráč to nepozná. Designérka navrhne, jak si hráč vybere další souhvězdí (z mapy nebo atlasu) a jak je to poznat napoprvé.
 - **Karta souhvězdí, zdroje (rozhodla vedoucí):** kultury psát vlastními slovy z literatury s citacemi, CC BY-SA a NC/ND nepoužívat; fotky jen ESO a ESA/Webb (CC BY 4.0), NOIRLab a ESA/Hubble až po ověření licence; celé souhvězdí kreslit z dat hry, fotky jen k objektům. Odhad 88 karet asi 15 dní (vývojář, 3326bf7).
+
+## „Tvoje obloha“ podle polohy telefonu (18. 12., uživatel v relaci Továrna)
+- **Doslova:** „Your sky - budeme brát podle Geo telefonu“.
+- **Co:** mění ZADANI (GPS mimo rozsah, poloha z časového pásma). Obloha a „dnes nad tebou“ se počítají z polohy telefonu.
+- **Podmínky (vedoucí):** jen hrubá poloha (Android `ACCESS_COARSE_LOCATION`, iOS „přibližná poloha“, web Geolocation s nízkou přesností), zaokrouhlit na 1° a uložit jen v zařízení, nikam neposílat. Žádost o povolení s vysvětlením až v kontextu (při první mapě nebo v Nastavení), ne při startu. Bez povolení nebo při chybě platí dnešní výpočet z časového pásma a ruční volba. Do obchodů: popis použití polohy (iOS `NSLocationWhenInUseUsageDescription`, Google Data safety: přibližná poloha, jen v zařízení). Kontrola soukromí před vydáním to zahrne.
+- **Dopad:** sit-sdk nebo hra potřebuje `location` (na webu Geolocation API, v appce Capacitor Geolocation); tiery „tvoje obloha“ se přepočítají z polohy (pásmo po 10° zůstává pro tiery, přesná poloha jen pro vykreslení oblohy).
