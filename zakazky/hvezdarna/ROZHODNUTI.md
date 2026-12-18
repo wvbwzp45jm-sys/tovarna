@@ -64,3 +64,11 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - 6 název v obchodech: a) „{NAME}: Constellation Idle“ + „Connect the Stars Before Sleep“ *(doporučeno)* · b) jen „{NAME}“ + „Calm Constellation Idle“;
   - 7 věk v App Store: a) ručně 13+ *(doporučeno)* · b) podle dotazníku (nejspíš 4+).
 - **Zdroj:** PREDAVKA-HVEZDARNA.md oddíl 4d a 11; pokyn vedoucí 18. 12.
+
+## Odpovědi Vojty na otázky Výzkumu 4–7 a název (18. 12., předal Výzkum)
+- **Název:** Mirasky. V obchodech „Mirasky: Constellation Idle“, podtitul „Connect the Stars Before Sleep“.
+- **Hudba:** procedurální v kódu, 0 $ (záložní placený balík se nekupuje).
+- **Zvuky a animace:** podle 4d ok.
+- **Zvuk při prvním spuštění:** zapnutý potichu.
+- **Věk:** Vojta „4+ cílíme“, je v rozporu se Sítí her (13+, mimo Families). Výzkum doptává, jestli jde o hodnocení obsahu, nebo o cílení na děti pod 13 (Families, certifikované SDK, COPPA). **Do odpovědi se věk nemění.**
+- **Zdroj:** zpráva relace Výzkum 18. 12.
