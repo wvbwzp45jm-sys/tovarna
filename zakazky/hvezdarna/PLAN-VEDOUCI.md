@@ -23,3 +23,11 @@ minus jen jako ikona uvnitř hry (varianta b), Smaragd se nemění.
    - ukázka (?ukazka=1): na mapě tlačítko „Další návštěva“ místo času.
 3. B4: automatické kontroly + kritik; B5: recenzent a tester (390, 720, 1024, ar, ja).
 4. Hlášení uživateli: krátce, co jde vyzkoušet v Domově → Náhledy → Mirasky · hra.
+
+## Noc 18.–19. 12. (Vojta: „pokračuj v přípravě celou noc, pracuj, vymýšlej, testuj, ověřuj“)
+Limity ve 22:10 jsou 5h 21 % a týden 56 % (reset 19. 12. v 18:00). Strop noci je týden 80 %, pak už jen levné kontroly.
+1. Vývojář: poloha bez dialogu (běží), potom zvuk a hudba podle ZADANI (procedurální ambient, 12 SFX, stoupající pentatonika) a minimapa s otočeným výřezem.
+2. Karty: druhá dávka, aby měla karty skupina 1 a 2 (Dnes nad tebou a Zvěrokruh, asi 20 souhvězdí) v cs a en, s fotkami ESO a ESA/Webb nebo vlastní kresbou, potom překlad a kontrola druhým modelem. Samostatný agent, jen data/karty.
+3. Uživatelský test kolo 2 po opravách: Tereza znovu (kalibrace oprav) a 2 nové persony, z toho jedna „po týdnu“ (Mlhovina, Expozice, nákupy, atlas).
+4. Tester a recenzentka: B5 na noční změny.
+5. Ráno souhrn pro Vojtu v 7:00, ne dřív (ticho 22–7).
