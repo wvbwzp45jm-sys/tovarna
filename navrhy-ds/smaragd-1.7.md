@@ -130,7 +130,13 @@ Změřeno v náhledu (Domov, 2 karty v `.mrizka` + otevřený list):
 
 ## Kritik
 
-Čeká. Návrh jde kritikovi před odesláním Vojtovi (postup správce DS).
+Shrnutí: 3 ikony do sady, list na 600–839 px do koncového sloupce, 5 výjimek jen v Mirasky, O-11 odmítnuto.
+1. **D23 je na 600 px užší než nejmenší telefon.** List 268 px (obsah ~236) proti 320 (288), na kterých je Domov ověřený. Když se otevře list Soutěže s e-mailem (`.radek` Komu / Předmět / Odpověď vedle sebe, dlouhá adresa), pak se stlačí víc než kdekoli jinde a nikdo to neviděl. Ověřit: skutečný list Soutěže (nejdelší adresa a odpověď) a „Všechny“ na 600 a 720 px. Když 600 neobstojí: koncový sloupec až od šířky, kde list má ≥ 320, pod ní celá šířka jako zapsaná výjimka 1.4.
+2. **„Na telefonu se nic nemění“ neplatí.** Telefon na šířku (SE 667, mini 812, Android ~800) je střední: list Domova i Jak hrát v Catlightu (`hra.js` ř. 1337, `.list` 400) tam vyjede do pravé půlky. Totéž iPad na výšku, který v 5 řádcích pro Vojtu chybí. Opravit bod 2 a změřit 667 × 375.
+3. **`hvezda` nemá druhé skutečné použití.** Catlight „2 ze 3“ potřebuje získanou a nezískanou hvězdu, sada je jen `stroke`, plný stav chybí; hvězdy v Mirasky kreslí canvas. Buď navrhnout plný stav (`fill: currentColor`), nebo `hvezda` odložit do 2. použití. `menu` a `profil` obstojí ve 20 jazycích i v RTL (bez textu, souměrné), `menu` se od `nastaveni` liší.
+Drobnosti: Catlight má Pauzu na střední vlevo (`hra.css` ř. 63, fyzické `padding-left`) a Jak hrát nově vpravo, v jedné hře dvě strany. Na 721–839 px u obrazovek se stropem 720 list nesedí na sloupec (na 800: konec 776 proti 736). `.list-pozadi.stred` D23 nepřebije (vyšší specifičnost); Mirasky nově dostane `padding-inline-end`.
+Otázka pro Vojtu: volba a) svazuje 1.7 s 5 výjimkami a schvaluje O-2, i když spor se slupkou Sítě her (úvod s Profilem) je otevřený u vedoucí. Rozdělit na ikony / list na střední (s 268 px a telefonem na šířku) / výjimky Mirasky, c) „chci změny“ nahradit konkrétní volbou (např. D23 odložit).
+**Verdikt: pustit s úpravou** – změřit list Soutěží na 600 a 667 × 375, opravit bod 2 pro Vojtu, rozhodnout plnou hvězdu nebo ji odložit, rozdělit otázku.
 
 ## Otázka pro Vojtu
 
