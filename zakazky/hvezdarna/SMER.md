@@ -183,7 +183,7 @@ Odchylky zúžené na O-1, O-2, O-4, O-5, O-6 (menu, profil, hvezda), O-7 (minim
 **Verdikt: pustit s úpravou.** Vybrala bych C, ale až s body 2–4 zapracovanými v náčrtech a s oceněnou křivkou; záloha A s mapou ve v1.1 platí.
 
 ## Doporučení vedoucí
-Čeká na B2.
+C, s roj ve v1 v malé podobě; záloha A s mapou ve v1.1.
 
-## Vojta vybral (datum)
-Čeká.
+## Vojta vybral (18. 12. 11:34)
+C · Mapa tvé oblohy („Jdeme variantou C“). Zápis v ROZHODNUTI.md, B2.

@@ -110,3 +110,12 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodnuto:** meteorický roj je bonusová událost (odměna, ne překážka). Realisticky podle skutečných rojů a jejich dat (Perseidy, Geminidy, Kvadrantidy…), radiant ve správném souhvězdí.
 - **Zdroj:** zpráva uživatele 18. 12.: „A meteorický roj jako bonusová událost“.
 - **Otevřené:** předávka měla Meteory až ve v1.1. Jestli roj patří do v1, nebo v1.1, se rozhodne na B2 podle odhadu práce (designér uvede v SMER.md).
+
+## B2: směr C · Mapa tvé oblohy (18. 12. 11:34)
+- **Co:** směr Mirasky je varianta C: tah hned po otevření, minimapa v HUD, výsledek a atlas na mapě skutečné oblohy nad hráčem, mapa jako domov mezi návštěvami.
+- **Varianty:** A Okno do noci (atlas jako seznam), B Hvězdárna (úvod před každým tahem), C Mapa tvé oblohy (doporučila designérka, kritik i vedoucí).
+- **Podle čeho:** H3, H4 (sbírka 88 a „tvoje obloha“ mají místo na obrazovce), tah 0 klepnutí od otevření, mapa nese křivku obtížnosti (hledání na větší ploše, mraky, roj).
+- **Námitka kritika:** C je nejdražší (+2–3 dny proti A) a mapa na 320 px je malá. Záloha: A s mapou ve v1.1, rozhodne kontrolní bod spotřeby.
+- **Jak ověřeno:** kritik B2 „pustit s úpravou“, všech 9 úprav zapracováno (578e97d). Volba doslova: „Jdeme variantou C“ (uživatel v relaci Továrna, 18. 12. 11:34).
+- **Meteorický roj (rozhodla vedoucí podle SMER):** ve v1 v malé podobě (8 rojů, jen klepání, světlo a záznam v atlasu, 15 s, přeskočitelný). První kandidát k odsunutí do v1.1, když kontrolní bod spotřeby ukáže přetažení.
+- **Dál:** fáze 3 Detail (designér, DETAIL.md), krok 2 herní jádro a simulace křivky (vývojář), data pro realistickou oblohu (Mléčná dráha, hvězdy do 6,5 mag, kalendář rojů), odchylky O-1, O-2, O-4, O-5, O-6, O-7 ke správci DS (změna Smaragdu jen po Vojtově OK).
