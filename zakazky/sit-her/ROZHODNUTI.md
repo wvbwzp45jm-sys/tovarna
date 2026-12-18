@@ -120,3 +120,9 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Podle čeho:** Vojta vybral u Mirasky směr C (18. 12. 11:34): tah hned po otevření, bez úvodu (odchylka O-2).
 - **Námitka:** kritik Smaragdu 1.7 upozornil na rozpor se slupkou. Řeší ho tohle rozhodnutí; rozhraní `sit-sdk` se nemění.
 - **Jak ověřeno:** Mirasky DETAIL.md: menu (list) obsahuje Nastavení i Profil.
+
+## 27. Zpětná vazba od hráčů a analytika od začátku (18. 12., uživatel v relaci Továrna)
+- **Doslova:** „Systém na sběr zpětné vazby od uživatelů + analytika od začátku. - zapiš si to pro další kola vývoje“.
+- **Co:** mění rozhodnutí 22 (MVP bez analytiky). V dalších kolech mají všechny hry sítě od první verze: a) sběr zpětné vazby ve hře (krátký formulář nebo hodnocení v menu, bez účtu), b) analytiku událostí (návštěvy, tahy, odchody, D1/D7, reklama), aby šly měřit H4 a ekonomika.
+- **Podmínky (vedoucí):** jen se souhlasem tam, kde ho zákon chce (UMP/ATT tok, souhlas při 2. návštěvě), bez osobních údajů, bez reklamního ID, data nejlépe na vlastním úložišti rodiny. Kontrola soukromí (rozhodnutí 18 bod 5) před ostrým vydáním platí dál. Volbu nástroje a místa pro data předloží Výzkum nebo vývojář s cenou; účet ani předplatné nezakládáme bez Vojty.
+- **Dopad:** rozšíření `sit-sdk` o `feedback` a `analytics` → minor verze rozhraní podle 24 (zápis do ROZHODNUTI, kontraktní test). V Mirasky se přidá do kroku 4 spolu se slupkou sítě.
