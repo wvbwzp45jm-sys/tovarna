@@ -1,7 +1,7 @@
 # Smaragd 2.0 „Sklo“ (D30) · návrh
 
 Vojta 18. 12.: „Domov nadesignuj v novém Apple Liquid Glass, včetně UX pravidel a guidelines.“
-Stav: náhled na živém Domově (vrstva `sklo.css` + `sklo.js` nad Smaragdem 1.10). Smaragd ani Domov se nezměnily. Čeká na OK.
+Stav: SCHVÁLENO 18. 12. večer („Ano, zaveď“), zavedeno jako Smaragd 2.0 (Domov cache v35). Kritik neběžel.
 
 Je to převzetí principů Liquid Glass (iOS 26 a další), ne kopie Applu: písmo zůstává Bricolage, barvy a ikony Smaragdu, žádné SF Symbols ani prvky Applu.
 Zdroje: Apple HIG, Materials (developer.apple.com/design/human-interface-guidelines/materials) a přehled Liquid Glass z WWDC 2025. Shrnutí níž je z mé znalosti těch materiálů, stránky jsem dnes neotvírala (Apple je skládá JavaScriptem, minule vrátily jen titulek).
