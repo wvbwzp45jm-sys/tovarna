@@ -25,6 +25,7 @@ Píšeme česky a stručně, Vojta čte na mobilu. Pravidla Minie (`~/minie/CLAU
 | Recenzent designu | `recenzent.md` | Sonnet | brány B2, B3, B5 (čistý kontext) |
 | Kritik | `kritik.md` | Opus | brány B0, B2, B4 a retrospektiva (čistý kontext) |
 | Tester | `tester.md` | Sonnet | fáze 5 a po každé viditelné změně |
+| Uživatel (syntetický) | `uzivatel.md` | Opus | po každé hratelné/proklikatelné verzi (náhledy fáze 3, B5, větší změna flow): 3 persony, user testing, ne QA |
 | Zvěd trendů | `zved.md` | Sonnet | jednou měsíčně, `TRENDY.md` |
 
 Když relace neběží v téhle složce, agenti se nenačtou sami. Pak zavolej obecného agenta s pokynem „přečti a řiď se ~/kod/tovarna/.claude/agents/<role>.md“, se zadáním a modelem podle tabulky.
@@ -40,7 +41,7 @@ Postup je ve skillech (`.claude/skills/`). Dokumenty zakázky jsou v `zakazky/<n
 | 2 Směr | `varianty-smeru` | SMER.md + náhledy variant | B2 recenzent + kritik → ✋ Vojta: směr |
 | 3 Detail | `varianty-smeru` | DETAIL.md + náhledy všech obrazovek a stavů | B3 recenzent, správce DS |
 | 4 Stavba | (vývojář) | kód, commity | B4 `automaticke-kontroly` (+ kritik u L) |
-| 5 Ověření | `test-na-zarizeni`, `recenze-designu` | TEST.md, RECENZE.md, snímky | B5 tester + recenzent |
+| 5 Ověření | `test-na-zarizeni`, `recenze-designu`, `uzivatelsky-test` | TEST.md, RECENZE.md, UZIVATELE.md, snímky | B5 tester + recenzent; silné signály uživatelů vyřešit nebo zdůvodnit |
 | 6 Předání | | 3–6 řádků, snímky, odkaz | ✋ Vojta: výsledek |
 | 7 Retrospektiva | `retrospektiva` | RETRO.md, změny PLAYBOOK/pravidel | změny DS jen po OK Vojty |
 

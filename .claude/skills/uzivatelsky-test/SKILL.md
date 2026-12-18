@@ -1,0 +1,43 @@
+---
+name: uzivatelsky-test
+description: Uživatelský test se syntetickými uživateli (role `uzivatel`). Použij po každé hratelné/proklikatelné verzi: náhledy fáze 3, B5 a po větší změně. Persony ze zadání, think-aloud, SEQ, SUS, místa opuštění, feedback hlasem uživatele. Není to QA.
+---
+# Uživatelský test (syntetičtí uživatelé)
+
+Rešerše a zdroje: `pravidla/UZIVATELE-ZDROJE.md`.
+
+## Kdy
+- Po prvních proklikatelných náhledech (fáze 3), na B5 a po každé větší změně flow (nová obrazovka, nový rytmus, onboarding).
+- U her i po 1. „dni“ a po „týdnu“ (v ukázce bez čekání), protože nadšení a únava jsou různé.
+
+## Kolik a kdo
+- **3 persony** naráz (paralelně, každá svůj agent, čistý kontext, nevidí ostatní). Persony vybírá vedoucí ze ZADANI (Uživatelé a kontext) a každé dá jiný rys:
+  1. **typický** uživatel z hlavní řádky zadání;
+  2. **netrpělivý / skeptický** (málo času, už smazal podobné appky, čte jen nadpisy);
+  3. **okrajový** (jiný jazyk nebo RTL, slabší zařízení, Omezit pohyb, první kontakt s žánrem, starší člověk nebo dítě, pokud k zadání patří).
+- Rotuj: v dalším kole aspoň jedna persona nová. Seznam použitých person je v `zakazky/<nazev>/UZIVATELE.md` nahoře.
+
+## Persona (vedoucí ji napíše do zadání agenta, 5–8 řádků)
+Jméno a věk, země a jazyk, zařízení a velikost, kde a kdy (situace, světlo, jedna ruka), nálada a kolik má času, proč to otevřel, co má rád a co ho štve u podobných produktů, **kdy to vzdá** (konkrétní práh).
+
+## Průběh sezení
+1. **Prvních 10 s:** co vidím, co si myslím, že to je a dělá, co mi není jasné.
+2. **Úkoly** (2–4 z hlavních úkolů zadání, formulované jako cíl persony, ne jako návod: „chceš si před spaním na chvilku zahrát a zjistit, co se ti odemkne“).
+3. **Log kroků:** č. | přemýšlení nahlas (vidím / čekám / mate mě) | akce | SEQ 1–7 + jedna věta.
+4. **Události s časem:** zmatení, frustrace, radost, „aha“, opuštění, návrat.
+5. **Návrat:** u produktů s návštěvami simuluj další návštěvu (ukázka bez čekání) a řekni, jestli by ses vrátil a proč.
+6. **Konec:** splnil / nesplnil / vzdal (kde). SUS (10 otázek, skóre 0–100), NPS 0–10.
+7. **Hlasem persony:** recenze do obchodu (hvězdičky + 2–4 věty) a co by řekl kamarádovi.
+8. **Pro továrnu:** aspoň 3 výtky a 2 věci, co potěšily, každá s místem v rozhraní (obrazovka, prvek, krok), dopadem (opuštění / zdržení / mrzutost / radost) a nápadem, co by personě pomohlo. Plus „co bych chtěl dál“ (přání, ne nálezy).
+
+## Výstup
+`zakazky/<nazev>/UZIVATELE.md`, nahoru oddíl „Kolo N (datum, verze)“: tabulka person, pak každé sezení podle šablony `sablony/UZIVATEL.md`, a nakonec **souhrn vedoucího**:
+- místa, kde se zasekly ≥ 2 persony (silný signál);
+- místa jen jedné persony (hypotéza);
+- SUS/NPS průměr a rozptyl;
+- co předat designérce a co Vojtovi jako otázku.
+
+## Jak s tím zacházet
+- Je to **hypotéza, ne důkaz** (NN/g: syntetičtí uživatelé jsou příliš racionální, chválí a zplošťují rozdíly). Silný signál jde jako nález do DETAIL nebo do fronty vývojáře. Slabý signál jde do testovací karty pro Vojtu (Z3) jako otázka.
+- **Kalibrace:** když Vojta nebo Anička projdou stejný úkol, zapiš do UZIVATELE.md, která místa syntetičtí našli a která ne. Podle toho upravuj persony a tento skill (retrospektiva).
+- Brána B5 se uživatelským testem neblokuje. Vedoucí ale musí každý silný signál vyřešit, nebo zapsat důvod, proč ho nechává.

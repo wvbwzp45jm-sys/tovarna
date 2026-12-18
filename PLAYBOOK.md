@@ -19,3 +19,9 @@ Krátká závazná pravidla z vlastní zkušenosti. Každé má ID, datum, půvo
 | PB13 | Na přílohy v iMessage nespoléhat: Zprávy v macOS je tiše zahazují (ani 644, ani kopie ve stav/imessage/ nepomohly, 16. 12.). Náhledy posílat jako odkaz do Domova (Víc → Náhledy) a ve zprávě popsat varianty tak, aby se dalo vybrat i bez obrázků. Až Minie přílohy opraví, ověřit doručení u Vojty. | vedoucí před odesláním | Domov 16. 12., směr: snímky nedorazily 2× |
 
 - **Zpětná vazba a analytika od začátku (Vojta, 18. 12.):** každá nová hra nebo appka má od první verze sběr zpětné vazby od uživatelů a analytiku událostí (se souhlasem, bez osobních údajů). U Sítě her viz zakazky/sit-her/ROZHODNUTI.md 27.
+
+## Syntetičtí uživatelé (Vojta, 18. 12.)
+Vojta: „Chtěl bych do továrny přidat uživatele … Agenta, který se chová, uvažuje jako uživatel … Není to testing, je to user testing.“
+- Role `uzivatel`, skill `uzivatelsky-test`, šablona `sablony/UZIVATEL.md` a zdroje v `pravidla/UZIVATELE-ZDROJE.md`.
+- Pouští se po každé hratelné verzi, vždy se 3 personami a v každém kole aspoň s jednou novou.
+- Výsledek je hypotéza: silné signály jdou do návrhu, slabé jako otázka do testovací karty pro Vojtu.
