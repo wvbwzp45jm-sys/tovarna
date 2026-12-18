@@ -72,3 +72,4 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Zvuk při prvním spuštění:** zapnutý potichu.
 - **Věk:** Vojta „4+ cílíme“, je v rozporu se Sítí her (13+, mimo Families). Výzkum doptává, jestli jde o hodnocení obsahu, nebo o cílení na děti pod 13 (Families, certifikované SDK, COPPA). **Do odpovědi se věk nemění.**
 - **Zdroj:** zpráva relace Výzkum 18. 12.
+- **Věk (upřesněno 18. 12.):** Vojta „Ajo, tak 13+“. Platí 13+ jako u celé Sítě her: App Store ručně 13+, Google Play cílová skupina 13+, mimo Families. Rozpor vyřešen, ZADANI Sítě her beze změny. Zdroj: relace Výzkum.
