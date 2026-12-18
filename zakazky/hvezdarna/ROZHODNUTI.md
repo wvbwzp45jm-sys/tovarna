@@ -100,3 +100,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodnuto:** obloha co nejrealističtější (skutečné polohy, jasnosti a barvy hvězd, Mléčná dráha, přirozený soumrak a atmosféra). Ve v1 jedno pozadí a jedna reálná obloha; kupovaná pozadí až do budoucna. Ovládání a UI prvky zůstávají ve Smaragdu, jen obloha je realistická scéna (canvas), ne stylizace Smaragdu.
 - **Zdroj:** zpráva uživatele 18. 12.: „obloha ať je co nejvíc realistická… teď jedno pozadí a jedna reálná obloha. Prvky zůstávají ve smaragdu, ale obloha je reál“.
 - **Dopad:** varianty směru se liší UI a křivkou obtížnosti, ne stylem oblohy. Mléčná dráha a barvy hvězd potřebují zdroj s licencí (ověří vývojář dat).
+
+## Překážky na obloze (18. 12., uživatel v relaci Továrna)
+- **Rozhodnuto:** obtížnost mohou zvyšovat i překážky na obloze: „vláček“ satelitů, oblačnost, mlha, letadla, sezónně Santa (Vánoce) apod. Přibývají postupně podle křivky obtížnosti.
+- **Zdroj:** zpráva uživatele 18. 12.: „Mechaniky může ztěžovat "vláček" spacex satelitů, oblačnost, mlha, letadla, santa apod“.
+- **Poznámka vedoucí:** ve hře a v obchodech bez značek a log (ne „SpaceX“ ani „Starlink“, jen „vláček satelitů“). Realismus oblohy platí i pro překážky (Santa je jediná nadsázka, sezónní).
