@@ -64,13 +64,13 @@ TEXTY_VYSLEDEK = """{
    c1: "نجوم موصولة", c2: "خط دقيق", c3: "ضوء", dal: "تلسكوب أكبر", dal2: "المستوى 3 · نجوم أكثر كل ساعة",
    jasna: "ليلة صافية ×2", jasna2: "إعلان · 3 مرات أخرى اليوم", vice: "المزيد عن الكوكبة", noc: "تصبح على خير", dale: "متابعة",
    toast: "هنا سيُعرض إعلان لمدة 30 ثانية تقريبًا. بعد المشاهدة ‎+140 ضوء.", tier1: "فوقك الليلة · 7 من 8",
-   menu: "القائمة", svetla: "ضوء", sv: "ش,ج,ق,غ", mapa: "سماؤك" },
+   menu: "القائمة", svetla: "ضوء", sv: "ش,ج,ق,غ", mapa: "سماؤك", karta: "بطاقة الكوكبة" },
  ja: { _titulek: "Mirasky · 結果", nazev: "オリオン座", tier: "今夜の空", kus: "3つのうち1つ目",
    veta: "三つ星のベルトを締めた狩人。足もとのリゲルは青白く、肩のベテルギウスはオレンジ色に輝きます。",
    c1: "つないだ星", c2: "正確な線", c3: "光", dal: "大きな望遠鏡", dal2: "レベル3 · 1時間あたりの星が増える",
    jasna: "晴れた夜 ×2", jasna2: "広告 · 今日はあと3回", vice: "星座についてもっと", noc: "おやすみなさい", dale: "続ける",
    toast: "ここで約30秒の広告が流れます。見終わると光 +140。", tier1: "今夜の空 · 8つ中7つ",
-   menu: "メニュー", svetla: "光", sv: "北,南,東,西", mapa: "あなたの空" }
+   menu: "メニュー", svetla: "光", sv: "北,南,東,西", mapa: "あなたの空", karta: "星座カード" }
 }"""
 
 # Toast na střední šířce v polovině u konce řádku, jako list (Smaragd 1.7 D23; B3 nález 3)
@@ -412,6 +412,7 @@ def smer_c():
   <details class="vice"><summary><h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2></summary>
   <p data-t="veta">{VETA}</p>
   {CISLICE}
+  <a class="radek" href="karta.html"><span data-t="karta">Karta souhvězdí</span>{ik("dal")}</a>
   </details>
   {PRUH_TIER}
   <div class="tlacitka">{JASNA}<a class="tlacitko hlavni" href="mapa.html" data-t="noc">Dobrou noc</a></div>
@@ -523,7 +524,7 @@ def smer_c_detail():
         hud(SVETLO(100), menu) + vysledek_list("Beran", "5 ze 6 hvězd",
             '<p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p>' + cislice(5, "×2", "+100"),
             pruh("Dnes nad tebou", "0 z 8", 0),
-            dobrou.replace("mapa.html", "mapa-prvni.html"))),
+            dobrou.replace("mapa.html", "poloha.html"))),
         VICE_JS + kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true });"), styl=STYL_C))
 
     zapis(d + "mapa-prvni.html", stranka("Mirasky · C · Mapa první den (prázdný stav)", scena(
@@ -543,7 +544,7 @@ def smer_c_detail():
     zapis(d + "druha-vysledek.html", stranka("Mirasky · C · Druhý výsledek, Jasná noc zapnutá", scena(
         hud(SVETLO(160), menu) + vysledek_list("Beran", "hotovo",
             '<p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p>' + cislice(3, "×2", "+60"),
-            pruh("Dnes nad tebou", "1 z 8", 12.5), JASNA + dobrou)),
+            pruh("Dnes nad tebou", "1 z 8", 12.5), JASNA + dobrou.replace("mapa.html", "notifikace.html"))),
         VICE_JS + kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true });"), styl=STYL_C))
 
     # --- Souhlasy: UMP → ATT, jednou při druhé návštěvě po tahu (ne při vstupu, ne při první návštěvě)
@@ -621,7 +622,7 @@ def smer_c_detail():
     radky = []
     for i, (n, v, pct, pod) in enumerate(tiery, 1):
         podt = f'<br><span class="slabe">{pod}</span>' if pod else ""
-        radky.append(f'<a class="radek" href="atlas.html?tier={i}" data-tier="{i}"><span style="flex:1">{n}{podt}</span><span class="vpravo">{v}</span>{ik("dal")}</a>')
+        radky.append(f'<a class="radek" href="{"atlas-skupina.html" if i == 1 else f"atlas.html?tier={i}"}" data-tier="{i}"><span style="flex:1">{n}{podt}</span><span class="vpravo">{v}</span>{ik("dal")}</a>')
     zapis(d + "atlas.html", stranka("Mirasky · C · Mapa a atlas (skupiny)", scena(
         hud(SVETLO(354), menu) + f"""
 <div class="list-pozadi nad-scenou pocatek"><div class="list atlas" role="region" aria-labelledby="n">
@@ -746,13 +747,23 @@ def slupka():
     <label class="spinac">Hudba<input type="checkbox" checked></label>
     <label class="spinac">Vibrace<input type="checkbox" checked></label>
     <label class="spinac">Omezit pohyb<input type="checkbox"></label>
+    <label class="spinac">Tlačítka přiblížení a otočení<input type="checkbox"></label>
   </section>
   <section class="karta">
-    <div class="radek" style="display:block"><span>Tvoje obloha</span>
-      <div class="prepinac" role="group" aria-label="Tvoje obloha" style="margin-top:var(--m-2)"><button aria-pressed="true">Sever</button><button aria-pressed="false">Rovník</button><button aria-pressed="false">Jih</button></div>
-      <p class="slabe">Podle časového pásma telefonu: 50° severní šířky. Polohu nepotřebuju.</p></div>
+    <label class="spinac">Podle polohy telefonu<input type="checkbox" checked></label>
+    <p class="slabe">Teď přibližně 50° severní šířky. Poloha zůstává jen v telefonu.</p>
+    <div class="radek" style="display:block"><span>Bez polohy ručně</span>
+      <div class="prepinac" role="group" aria-label="Bez polohy ručně" style="margin-top:var(--m-2)"><button aria-pressed="true">Sever</button><button aria-pressed="false">Rovník</button><button aria-pressed="false">Jih</button></div>
+      <p class="slabe">Platí, když polohu vypneš nebo nepovolíš. Výchozí je podle časového pásma.</p></div>
   </section>
   </div><div>
+  <section class="karta" aria-labelledby="upoz">
+    <label class="spinac" id="upoz">Upozornění<input type="checkbox" checked></label>
+    <label class="spinac">Obloha je připravená<input type="checkbox" checked></label>
+    <label class="spinac">Roj dnes v noci<input type="checkbox" checked></label>
+    <label class="spinac">Tmavá noc kolem novu<input type="checkbox" checked></label>
+    <p class="slabe">Nejvýš jednou denně, nikdy mezi 22:00 a 7:00.</p>
+  </section>
   <section class="karta">
     <a class="radek" href="jazyk.html"><span>Jazyk</span><span class="vpravo">Čeština</span>{ik("dal")}</a>
     <a class="radek" href="#" onclick="ukazToast('Otevře formulář souhlasu Google (jen v appce).'); return false;"><span>Soukromí a reklama</span>{ik("dal")}</a>
@@ -791,6 +802,223 @@ def slupka():
     <a class="radek" href="#"><span>Obrázek</span><span class="vpravo">1 z 12</span>{ik("dal")}</a>
   </section>
   </div></div>"""), scena=False, styl=STYL_SLUPKA, skripty='<script src="../spolecne/jazyk.js"></script>'))
+
+
+# ---------------------------------------------------------------- Přání z telefonu (18. 12.): pohled, karta, čekání, upozornění
+STYL_PRANI = """
+/* Ovládání pohledu (přiblížení, otočení, sever): svislý sloupec u konce řádku, 64 px (výjimka 1.5.1 jako pás) */
+.pohled { position: absolute; z-index: 2; inset-inline-end: var(--okraj); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: var(--m-2); }
+.pohled.nad-mapou { top: calc(64px + var(--m-6)); transform: none; }
+.pohled .tlacitko { width: 64px; height: 64px; min-width: 64px; padding: 0; justify-content: center; border-radius: 50%; background: var(--plocha); border: 1px solid var(--linka); }
+.pohled .tlacitko .ikona { width: 24px; height: 24px; }
+@media (min-width: 600px) and (max-width: 839px) { .pohled.u-listu { inset-inline-end: calc(50% + var(--okraj)); } }
+@media (min-width: 840px) { .pohled.u-listu { inset-inline-end: calc(400px + 2 * var(--okraj)); } }
+"""
+STYL_KARTA = """
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+"""
+
+TEXTY_KARTA = """{
+ ar: { _titulek: "Mirasky · بطاقة الجبار", nazev: "الجبار", zpet: "رجوع", portretL: "الجبار: شكل الكوكبة، جزء واحد من 3 مكتمل",
+   stav: "الجزء 1 من 3", kdy: "يُرى اليوم من 17:40 إلى 3:10، وأعلى ارتفاع له في 22:50 فوق الجنوب.", pruhT: "أجزاؤك", pruhV: "1 من 3", ukaz: "أرني إياه في السماء", spojit: "صِل الجبار",
+   jakH: "كيف تجده", jak: "ابحث عن ثلاثة نجوم في صف واحد، هي حزام الجبار. فوقه منكب الجوزاء البرتقالي، وتحته رِجل الجبار الأبيض المزرق. يشير الحزام إلى الشعرى اليمانية.",
+   coH: "ماذا سترى فيه", f1: "M42 · سديم الجبار العظيم", f1t: "مهد للنجوم على بعد 1300 سنة ضوئية، في السيف تحت الحزام. يُرى بالعين المجردة.",
+   f1k: "صورة: ESO، CC BY 4.0 · بديل في المسودة", f1L: "سديم الجبار العظيم، صورة", f2: "سديم رأس الحصان", f2t: "غبار داكن أمام هيدروجين متوهج، قرب نجم النطاق. يظهر في الصور فقط.",
+   f2k: "صورة: NOIRLab، CC BY 4.0 · بديل في المسودة", f2L: "سديم رأس الحصان، صورة", h1: "منكب الجوزاء", h1v: "عملاق أحمر فائق", h2: "رِجل الجبار", h2v: "عملاق أزرق فائق",
+   pribehH: "الحكاية", pribeh: "رأى فيه الإغريق الصياد أوريون. تقول إحدى الروايات إن عقربًا قتله، فوضعته الآلهة في الجهة المقابلة من السماء: حين يشرق العقرب يغرب الجبار.",
+   kultH: "في سماوات أخرى", k1: "مصر القديمة", k1t: "ساح، المرتبط بالإله أوزوريس", k2: "الصين", k2t: "شِن، أحد منازل القمر الثمانية والعشرين",
+   k3: "شعب لاكوتا", k3t: "الحزام ورِجل الجبار يشكلان «اليد»", k4: "شعب يولنغو (شمال أستراليا)", k4t: "جولبان، زورق فيه ثلاثة إخوة",
+   zdrojeH: "المصادر والتراخيص", zdroje: "النصوص من تأليفنا اعتمادًا على مصادر موثقة. الصور: ESO وNOIRLab ‏(CC BY 4.0). الخطوط: ConstellationLines، النجوم: HYG." },
+ ja: { _titulek: "Mirasky · オリオン座のカード", nazev: "オリオン座", zpet: "戻る", portretL: "オリオン座の形、3つのうち1つ完成",
+   stav: "3つのうち1つ目", kdy: "今日は17:40〜3:10に見え、22:50に南の空で最も高くなります。", pruhT: "あなたのかけら", pruhV: "3つ中1つ", ukaz: "空で見る", spojit: "オリオン座をつなぐ",
+   jakH: "見つけ方", jak: "一列に並ぶ3つの星、オリオンのベルトを探しましょう。上にオレンジ色のベテルギウス、下に青白いリゲル。ベルトはシリウスを指しています。",
+   coH: "この星座で見られるもの", f1: "M42 · オリオン大星雲", f1t: "1300光年先の星のゆりかご。ベルトの下の剣の部分にあり、肉眼でも見えます。",
+   f1k: "写真：ESO、CC BY 4.0 · 下書きの仮画像", f1L: "オリオン大星雲の写真", f2: "馬頭星雲", f2t: "光る水素の前にある暗いちり。アルニタクの近く。写真でしか見えません。",
+   f2k: "写真：NOIRLab、CC BY 4.0 · 下書きの仮画像", f2L: "馬頭星雲の写真", h1: "ベテルギウス", h1v: "赤色超巨星", h2: "リゲル", h2v: "青色超巨星",
+   pribehH: "物語", pribeh: "ギリシャ人はここに狩人オリオンを見ました。ある話ではサソリに殺されたため、神々は彼を空の反対側に置きました。さそり座が昇るとオリオン座は沈みます。",
+   kultH: "ほかの空では", k1: "古代エジプト", k1t: "サフ、オシリス神と結びつく", k2: "中国", k2t: "参（しん）、二十八宿のひとつ",
+   k3: "ラコタ族", k3t: "ベルトとリゲルで「手」の形", k4: "ヨルング族（オーストラリア北部）", k4t: "ジュルパン、3人の兄弟が乗るカヌー",
+   zdrojeH: "出典とライセンス", zdroje: "文章は確認済みの資料をもとにした独自のものです。写真：ESO、NOIRLab（CC BY 4.0）。線：ConstellationLines、星：HYG。" }
+}"""
+
+TEXTY_POHLED = """{
+ ar: { _titulek: "Mirasky · خريطة مكبّرة", nazev: "الجبار", kus: "الجزء 1 من 3", kdy: "فوق الجنوب الشرقي، وأعلى ارتفاع في 22:50.", karta: "بطاقة الكوكبة", spojit: "صِل الجبار · الجزء جاهز",
+   mensi: "تصغير", vetsi: "تكبير", sever: "العودة إلى الشمال والعرض الأصلي", menu: "القائمة", svetla: "ضوء" },
+ ja: { _titulek: "Mirasky · 拡大した地図", nazev: "オリオン座", kus: "3つのうち1つ目", kdy: "南東の空、22:50に最も高くなります。", karta: "星座カード", spojit: "オリオン座をつなぐ · かけらの準備完了",
+   mensi: "縮小", vetsi: "拡大", sever: "北と元の表示に戻る", menu: "メニュー", svetla: "光" }
+}"""
+
+
+def smer_c_prani():
+    d = "smer-c/"
+    menu = f'<a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu">{ik("menu", True)}</a>'
+    zpet_k = lambda href: f'<a class="tlacitko ikonove" href="{href}" aria-label="Zpět" data-t-label="zpet">{ik("zpet")}</a>'
+
+    def pohled(rot, trida="", plus_minus=True):
+        pm = (f'<button class="tlacitko ikonove" type="button" aria-label="Oddálit" data-t-label="mensi" onclick="ukazToast(\'Oddálí o krok (−, klávesa −).\')">{ik("minus", True)}</button>'
+              f'<button class="tlacitko ikonove" type="button" aria-label="Přiblížit" data-t-label="vetsi" onclick="ukazToast(\'Přiblíží o krok (+, klávesa +).\')">{ik("plus")}</button>') if plus_minus else ""
+        return (f'\n<div class="pohled {trida}" role="group" aria-label="Pohled">{pm}'
+                f'<button class="tlacitko ikonove" type="button" aria-label="Zpět na sever a výchozí pohled" data-t-label="sever" onclick="ukazToast(\'Zpět na sever a výchozí pohled.\')">'
+                f'<svg class="ikona" aria-hidden="true" style="transform:rotate({rot}deg)"><use href="../spolecne/ikony-navrh.svg#sever"/></svg></button></div>')
+
+    def hud_c(nazev, pod):
+        return hud(f'<a href="mapa.html" aria-label="Tvá obloha" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1 class="na-radek">{nazev}</h1><p class="slabe na-radek">{pod}</p></div>', menu).replace('class="zacatek"', 'class="zacatek s-mapou"', 1)
+
+    # --- 1 Pohled: mapa přiblížená a otočená, vybrané souhvězdí
+    zapis(d + "mapa-pohled.html", stranka("Mirasky · C · Mapa přiblížená a otočená", scena(
+        hud(SVETLO(354), menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n"><span data-t="nazev">Orion</span> · <span class="slabe" data-t="kus">kousek 1 ze 3</span></h2>
+  <p class="slabe" data-t="kdy">Nad jihovýchodem, nejvýš ve 22:50.</p>
+  <a class="radek" href="karta.html"><span data-t="karta">Karta souhvězdí</span>{ik("dal")}</a>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="tah.html" data-t="spojit">Spojit Orion · kousek připravený</a></div>
+</div></div>""" + pohled(-35, "nad-mapou u-listu")),
+        kresli("""MO.pozadi(p, { ridke: true });
+var m = MO.oblast(p, { max: p.W * 0.40 }), z = 2.4, a = -35 * Math.PI / 180, s = MIR.souhvezdi.filter(function (x) { return x.id === 'Ori'; })[0].stred;
+var qx = s[0] * Math.cos(a) - s[1] * Math.sin(a), qy = s[0] * Math.sin(a) + s[1] * Math.cos(a), R = m.R * z;
+MO.mapa(p, { cx: m.cx - qx * R, cy: m.cy - qy * R, R: R, rot: -35, zvyraznit: 'Ori', popisky: true, popiskyVse: true, mlhovina: true, jazyk: window.JAZYK, svetove: ['S', 'J', 'V', 'Z'] });"""),
+        styl=STYL_C + STYL_PRANI, texty=TEXTY_POHLED))
+
+    # --- 1 Pohled: tah na přiblíženém a otočeném nebi (tlačítka pohledu zapnutá v Nastavení)
+    zapis(d + "tah-pohled.html", stranka("Mirasky · C · Tah na přiblíženém nebi", scena(
+        hud_c("Orion", "kousek 2 ze 3 · přiblíženo 1,35×") +
+        '\n<p class="napoveda"><b>Nové:</b> dvěma prsty nebe přiblížíš a otočíš. Tah začíná jen na hvězdě.</p>' + pohled(20)),
+        kresli("""MO.pozadi(p); var w = p.W - 112, h = p.H * 0.38, z = 1.35;
+MO.kus(p, { id: 'Ori', n: 9, spojeno: 4, prst: true, voditko: 'usek', rot: 20, box: { x: 56 - w * (z - 1) / 2, y: p.H * 0.40 - h * (z - 1) / 2, w: w * z, h: h * z } }); MO.podText(p);
+var mm = document.getElementById('minimapa'); if (mm) { var q = MO.platno(mm); MO.mapa(q, { cx: q.W / 2, cy: q.H / 2, R: q.W / 2 - 1, zvyraznit: 'Ori', svetove: ['', '', '', ''] }); }""", "karta.html"),
+        styl=STYL_C + STYL_PRANI))
+
+    # --- 2 Karta souhvězdí (Orion; ar, ja)
+    def obrazovka_karta(titulek, obsah, js, texty=None, soubor="karta.html"):
+        skripty = ((f"<script>window.TEXTY = {texty};</script>\n" if texty else "") + '<script src="../spolecne/jazyk.js"></script>\n'
+                   '<script src="../spolecne/data.js"></script>\n<script src="../spolecne/obloha.js"></script>\n'
+                   "<script>(function () { function go() {\n" + js + "\n} (document.fonts ? document.fonts.ready : Promise.resolve()).then(go); addEventListener('resize', go); })();</script>")
+        zapis(d + soubor, stranka(titulek, f'<main class="obrazovka karta-souhvezdi" data-sablona="detail">{obsah}</main>', scena=False,
+                                  styl=STYL_SLUPKA + STYL_KARTA, skripty=skripty))
+
+    def fig(cid, nazev, text, kredit, label, k):
+        return (f'<figure class="foto"><canvas id="{cid}" role="img" aria-label="{label}" data-t-label="{k}L"></canvas>'
+                f'<figcaption><b data-t="{k}">{nazev}</b><span class="slabe" data-t="{k}t">{text}</span><small class="slabe" data-t="{k}k">{kredit}</small></figcaption></figure>')
+
+    def r2(k, nazev, pod):
+        return f'<div class="radek"><span><span data-t="{k}">{nazev}</span><br><span class="slabe" data-t="{k}t">{pod}</span></span></div>'
+
+    obrazovka_karta("Mirasky · Karta souhvězdí Orion", f"""
+  <header class="hlavicka-pod">{zpet_k("javascript:history.back()")}<h1 data-t="nazev">Orion</h1></header>
+  <div class="mrizka"><div>
+  <section class="karta" aria-labelledby="stav">
+    <canvas class="portret" id="portret" role="img" aria-label="Orion: tvar souhvězdí, 1 ze 3 kousků hotový" data-t-label="portretL"></canvas>
+    <h2 id="stav" data-t="stav">Kousek 1 ze 3</h2>
+    <p data-t="kdy">Dnes vidět 17:40–3:10, nejvýš ve 22:50 nad jihem.</p>
+    <div class="pruh"><span data-t="pruhT">Tvoje kousky</span><span class="vpravo" data-t="pruhV">1 ze 3</span><div class="stopa"><div style="width:33%"></div></div></div>
+    <div class="tlacitka" style="margin-top:var(--m-4)"><a class="tlacitko hlavni plne" href="tah.html" data-t="spojit">Spojit Orion</a><a class="tlacitko jemne plne" href="mapa-pohled.html" data-t="ukaz">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil" data-t="jakH">Jak ho najít</h2>
+  <section class="karta"><p data-t="jak">Najdi tři hvězdy v řadě, Orionův pás. Nad ním svítí oranžová Betelgeuze, pod ním modrobílý Rigel. Pás ukazuje dolů na Sirius.</p></section>
+  </div><div>
+  <h2 class="oddil" data-t="coH">Co v něm uvidíš</h2>
+  <section class="karta">
+    {fig("f1", "M42 · Velká mlhovina v Orionu", "Porodnice hvězd 1 300 světelných let daleko, v meči pod pásem. Je vidět i pouhým okem.", "Foto: ESO, CC BY 4.0 · zástupce v náčrtu", "Velká mlhovina v Orionu, fotka", "f1")}
+    {fig("f2", "Koňská hlava", "Tmavý prach před svítícím vodíkem, u hvězdy Alnitak. Uvidíš ji jen na fotkách.", "Foto: NOIRLab, CC BY 4.0 · zástupce v náčrtu", "Mlhovina Koňská hlava, fotka", "f2")}
+    {r2("h1", "Betelgeuze", "červený veleobr")}{r2("h2", "Rigel", "modrobílý veleobr")}
+  </section>
+  <h2 class="oddil" data-t="pribehH">Příběh</h2>
+  <section class="karta"><p data-t="pribeh">Řekové v něm viděli lovce Óriona. Podle jedné verze ho zabil štír, a tak ho bohové dali na opačnou stranu nebe: když Štír vychází, Orion zapadá.</p></section>
+  <h2 class="oddil" data-t="kultH">Na jiných oblohách</h2>
+  <section class="karta">{r2("k1", "Starý Egypt", "Sah, spojovaný s bohem Usirem")}{r2("k2", "Čína", "Šen (参), jeden z 28 domů Měsíce")}{r2("k3", "Lakotové", "pás a Rigel tvoří Ruku")}{r2("k4", "Jolngu (sever Austrálie)", "Djulpan, kánoe se třemi bratry")}</section>
+  <details class="karta"><summary data-t="zdrojeH">Zdroje a licence</summary><p class="slabe" data-t="zdroje">Texty jsou vlastní, z ověřených zdrojů. Fotky: ESO, NOIRLab (CC BY 4.0). Čáry: ConstellationLines, hvězdy: HYG.</p></details>
+  </div></div>""",
+        """MO.portret(MO.platno(document.getElementById('portret')), { id: 'Ori', hotovo: 1 });
+MO.foto(MO.platno(document.getElementById('f1')), { seed: 11, barvy: ['#c8507e', '#3fa7a0', '#e0a060'] });
+MO.foto(MO.platno(document.getElementById('f2')), { seed: 5, barvy: ['#c0304a', '#5060a0'], silueta: true });""", texty=TEXTY_KARTA)
+
+    # Karta nezačatého souhvězdí v zavřené skupině: obsah je vidět hned, chybějící oddíly se neukazují
+    obrazovka_karta("Mirasky · Karta souhvězdí Malý lev (nezačaté)", f"""
+  <header class="hlavicka-pod">{zpet_k("javascript:history.back()")}<h1>Malý lev</h1></header>
+  <div class="mrizka"><div>
+  <section class="karta" aria-labelledby="stav">
+    <canvas class="portret" id="portret" role="img" aria-label="Malý lev: tvar souhvězdí, zatím 0 ze 3 kousků"></canvas>
+    <h2 id="stav">0 ze 3 kousků</h2>
+    <p>Dnes nízko nad severovýchodem, nejlíp kolem 2:00. Skupina Drobná na tvé obloze se otevře za 800 světla.</p>
+    <div class="tlacitka" style="margin-top:var(--m-4)"><a class="tlacitko hlavni plne" href="mapa-pohled.html">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil">Jak ho najít</h2>
+  <section class="karta"><p>Mezi Velkou medvědicí a Lvem. Jen tři slabé hvězdy, potřebuješ tmavé nebe a chvíli na přivyknutí očí.</p></section>
+  </div><div>
+  <h2 class="oddil">Co v něm uvidíš</h2>
+  <section class="karta"><div class="radek"><span>Praecipua<br><span class="slabe">nejjasnější hvězda, oranžový obr</span></span></div></section>
+  <h2 class="oddil">Příběh</h2>
+  <section class="karta"><p>Novodobé souhvězdí, zavedl ho Johannes Hevelius roku 1687. Starší příběh nemá.</p></section>
+  <details class="karta"><summary>Zdroje a licence</summary><p class="slabe">Texty jsou vlastní, z ověřených zdrojů. Čáry: ConstellationLines, hvězdy: HYG.</p></details>
+  </div></div>""", "MO.portret(MO.platno(document.getElementById('portret')), { id: 'LMi', hotovo: 0 });", soubor="karta-nova.html")
+
+    # Atlas: skupina → souhvězdí → karta
+    zapis(d + "atlas-skupina.html", stranka("Mirasky · C · Atlas, souhvězdí skupiny", scena(
+        hud(SVETLO(354), menu) + f"""
+<div class="list-pozadi nad-scenou pocatek"><div class="list atlas" role="region" aria-labelledby="n">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="atlas.html" aria-label="Zpět na atlas">{ik("zpet")}</a><h2 id="n" style="margin:0">Dnes nad tebou · 7 z 8</h2></header>
+  <section id="radky"></section>
+</div></div>"""), kresli("""MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 });
+MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, tier: 1, popisky: true });
+var sec = document.getElementById('radky'); if (!sec.children.length) MIR.tiery[0].ids.forEach(function (id) {
+  var s = MIR.souhvezdi.filter(function (x) { return x.id === id; })[0], a = document.createElement('a'), v = s.hotovo ? '3 ze 3' : id === 'Ori' ? '1 ze 3' : '0 ze 3';
+  a.className = 'radek'; a.href = id === 'Ori' ? 'karta.html' : '#'; if (id !== 'Ori') a.onclick = function () { ukazToast('Náčrt má celou kartu jen pro Orion a Malého lva.'); return false; };
+  a.innerHTML = '<span>' + s.jm.cs + '</span><span class="vpravo">' + v + '</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg>'; sec.appendChild(a); });"""), styl=STYL_C))
+
+    # --- 3 Čekání (rytmus, varianta A doporučená) a upozornění
+    zapis(d + "cekani.html", stranka("Mirasky · C · Čekání na další kousek", scena(
+        hud(SVETLO(212), menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Tvá obloha · 8 z 88</h2>
+  <div class="pruh"><span>Další kousek</span><span class="vpravo">za 38 min</span><div class="stopa"><div style="width:37%"></div></div></div>
+  <p class="slabe">Plná obloha (3 kousky) za 2 h 08. Dám ti vědět.</p>
+  <a class="radek" href="mlhovina.html"><span>Mlhovina v Býku<br><span class="slabe">jednou za čekání, kousky nečerpá</span></span>{ik("dal")}</a>
+  <a class="radek" href="karta.html"><span>Karta souhvězdí · Orion</span>{ik("dal")}</a>
+  <a class="radek" href="atlas.html"><span>Atlas</span><span class="vpravo">otevřené 2 z 8</span>{ik("dal")}</a>
+</div></div>"""), kresli("""MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 });
+MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ori', popisky: true });"""), styl=STYL_C))
+
+    zapis(d + "poloha.html", stranka("Mirasky · C · Žádost o polohu (první mapa)", scena(
+        hud(SVETLO(100), '') + """
+<div class="list-pozadi"><div class="list" role="dialog" aria-modal="true" aria-labelledby="n">
+  <h2 id="n">Ukázat oblohu přesně nad tebou?</h2>
+  <p>Stačí mi přibližná poloha, zaokrouhlím ji na 1°. Zůstane jen v telefonu, nikam ji neposílám.</p>
+  <p class="slabe">Bez polohy počítám oblohu podle časového pásma, teď 50° severní šířky. Změníš to v Nastavení.</p>
+  <div class="tlacitka">
+    <a class="tlacitko hlavni" href="vyber.html" onclick="ukazToast('Teď se zeptá systém. Přibližná poloha stačí.')">Použít polohu</a>
+    <a class="tlacitko jemne" href="vyber.html">Teď ne</a>
+  </div>
+</div></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true }); MO.ztlum(p, 0.3);"),
+        styl=STYL_C))
+
+    navrhy = [("Býk", "10 hvězd · vysoko nad jihem"), ("Perseus", "9 hvězd · skoro nad hlavou"), ("Orion", "30 hvězd · nad jihovýchodem")]
+    zapis(d + "vyber.html", stranka("Mirasky · C · Vyber si další souhvězdí (1. den)", scena(
+        hud(SVETLO(120), menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Beran je celý · 1 z 88</h2>
+  <p class="slabe">Co spojíš dál? Oranžová souhvězdí jsou dnes nad tebou, klepni na jedno na mapě nebo vyber tady.</p>
+  {''.join(f'<a class="radek" href="tah.html"><span>{n}<br><span class="slabe">{v}</span></span>{ik("dal")}</a>' for n, v in navrhy)}
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">První kousek je připravený hned.</p>
+</div></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: 'nic', tier: 1, popisky: true });"),
+        styl=STYL_C))
+
+    zapis(d + "notifikace.html", stranka("Mirasky · C · Žádost o upozornění (konec 2. návštěvy)", scena(
+        hud(SVETLO(100), '') + """
+<div class="list-pozadi"><div class="list" role="dialog" aria-modal="true" aria-labelledby="n">
+  <h2 id="n">Mám ti dát vědět, až přibudou hvězdy?</h2>
+  <p>Nejvýš jednou denně a nikdy mezi 22:00 a 7:00. Vypnout to jde v Nastavení.</p>
+  <div class="tlacitka">
+    <a class="tlacitko hlavni" href="cekani.html" onclick="ukazToast('Teď se zeptá systém (iOS, Android 13+).')">Dávej mi vědět</a>
+    <a class="tlacitko jemne" href="cekani.html">Teď ne</a>
+  </div>
+</div></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true }); MO.ztlum(p, 0.3);"),
+        styl=STYL_C))
 
 
 # ---------------------------------------------------------------- Rozcestník náčrtů
@@ -838,6 +1066,14 @@ def index():
             R("reklama-zhlednuto.html", "Jasná noc · zhlédnuto"), R("reklama-preskoceno.html", "Jasná noc · přeskočeno"), R("reklama-nedostupna.html", "Jasná noc · nedostupná"),
             R("offline.html", "Výsledek offline"), R("pauza.html", "Návrat po skrytí appky"), R("nacitani.html", "Načítání"), R("chyba.html", "Chyba načtení postupu")]),
     ])
+    c += karta("C · Přání z telefonu (18. 12.)", "Přiblížení a otočení oblohy, karta souhvězdí, výběr dalšího souhvězdí, kratší čekání, upozornění a poloha. Popis v DETAIL.md, oddíl Přání z telefonu.", [
+        R("mapa-pohled.html", "Mapa přiblížená a otočená, výběr", "64 px"), R("mapa-pohled.html?lang=ar", "Mapa přiblížená · arabsky", "RTL"),
+        R("tah-pohled.html", "Tah na přiblíženém nebi, tlačítka pohledu", "64 px"),
+        R("karta.html", "Karta souhvězdí · Orion"), R("karta.html?lang=ar", "Karta · arabsky", "RTL"), R("karta.html?lang=ja", "Karta · japonsky"),
+        R("karta-nova.html", "Karta · Malý lev, nezačaté", "prázdné oddíly"), R("atlas-skupina.html", "Atlas · souhvězdí skupiny → karta"),
+        R("poloha.html", "Žádost o polohu (první mapa)"), R("vyber.html", "Vyber si další souhvězdí (1. den)"),
+        R("cekani.html", "Čekání na další kousek (varianta A)"), R("notifikace.html", "Žádost o upozornění (konec 2. návštěvy)"),
+        radek("spolecne/nastaveni.html", "Nastavení · upozornění a tlačítka pohledu")])
     s = karta("Společné · slupka sítě", "Stejná ve všech variantách, liší se jen vstup (A a C z menu, B z rohů úvodu). Další hry jsou skryté, dokud je v síti jen jedna appka.", [
         radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")])
     zapis("index.html", f"""<!DOCTYPE html>
@@ -859,5 +1095,5 @@ def index():
 
 
 if __name__ == "__main__":
-    smer_a(); smer_b(); smer_c(); smer_c_detail(); slupka(); index()
+    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); slupka(); index()
     print("hotovo:", KOREN)

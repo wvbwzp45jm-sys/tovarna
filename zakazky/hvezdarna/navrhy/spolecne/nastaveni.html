@@ -32,13 +32,23 @@
     <label class="spinac">Hudba<input type="checkbox" checked></label>
     <label class="spinac">Vibrace<input type="checkbox" checked></label>
     <label class="spinac">Omezit pohyb<input type="checkbox"></label>
+    <label class="spinac">Tlačítka přiblížení a otočení<input type="checkbox"></label>
   </section>
   <section class="karta">
-    <div class="radek" style="display:block"><span>Tvoje obloha</span>
-      <div class="prepinac" role="group" aria-label="Tvoje obloha" style="margin-top:var(--m-2)"><button aria-pressed="true">Sever</button><button aria-pressed="false">Rovník</button><button aria-pressed="false">Jih</button></div>
-      <p class="slabe">Podle časového pásma telefonu: 50° severní šířky. Polohu nepotřebuju.</p></div>
+    <label class="spinac">Podle polohy telefonu<input type="checkbox" checked></label>
+    <p class="slabe">Teď přibližně 50° severní šířky. Poloha zůstává jen v telefonu.</p>
+    <div class="radek" style="display:block"><span>Bez polohy ručně</span>
+      <div class="prepinac" role="group" aria-label="Bez polohy ručně" style="margin-top:var(--m-2)"><button aria-pressed="true">Sever</button><button aria-pressed="false">Rovník</button><button aria-pressed="false">Jih</button></div>
+      <p class="slabe">Platí, když polohu vypneš nebo nepovolíš. Výchozí je podle časového pásma.</p></div>
   </section>
   </div><div>
+  <section class="karta" aria-labelledby="upoz">
+    <label class="spinac" id="upoz">Upozornění<input type="checkbox" checked></label>
+    <label class="spinac">Obloha je připravená<input type="checkbox" checked></label>
+    <label class="spinac">Roj dnes v noci<input type="checkbox" checked></label>
+    <label class="spinac">Tmavá noc kolem novu<input type="checkbox" checked></label>
+    <p class="slabe">Nejvýš jednou denně, nikdy mezi 22:00 a 7:00.</p>
+  </section>
   <section class="karta">
     <a class="radek" href="jazyk.html"><span>Jazyk</span><span class="vpravo">Čeština</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
     <a class="radek" href="#" onclick="ukazToast('Otevře formulář souhlasu Google (jen v appce).'); return false;"><span>Soukromí a reklama</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>

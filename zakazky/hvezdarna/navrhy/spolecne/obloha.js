@@ -102,6 +102,8 @@
   /* Mapa oblohy z Prahy: zenit uprostřed, obzor kruh, sever nahoře, východ vlevo. */
   function mapa(p, o) {
     o = o || {}; var c = p.c, M = window.MIR, cx = o.cx, cy = o.cy, R = o.R;
+    var ro = (o.rot || 0) * Math.PI / 180, cr = Math.cos(ro), sr = Math.sin(ro);
+    var rt = function (b) { return [b[0] * cr - b[1] * sr, b[0] * sr + b[1] * cr]; }; // otočení mapy (gesto dvěma prsty)
     var g = c.createRadialGradient(cx, cy, R * 0.2, cx, cy, R);
     g.addColorStop(0, rgba(B.mapa, 1)); g.addColorStop(1, rgba(B.obzor, 1));
     c.fillStyle = g; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill();
@@ -109,8 +111,8 @@
     c.save(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.clip();
     var ag = c.createRadialGradient(cx, cy, R * 0.75, cx, cy, R); ag.addColorStop(0, rgba(B.obzor, 0)); ag.addColorStop(1, rgba(B.srst, 0.22));
     c.fillStyle = ag; c.fillRect(cx - R, cy - R, 2 * R, 2 * R);
-    M.pozadi.forEach(function (s) { var alt = 90 * (1 - Math.hypot(s[0], s[1])), ext = Math.max(0.15, Math.min(1, alt / 25));
-      if (s[2] < 5.0) hvezda(c, cx + s[0] * R, cy + s[1] * R, s[2], s[3], { r: Math.max(0.5, velikost(s[2]) * 0.55), jas: jasMag(s[2]) * ext, zare: velikost(s[2]) * 1.6 }); });
+    M.pozadi.forEach(function (s) { var alt = 90 * (1 - Math.hypot(s[0], s[1])), ext = Math.max(0.15, Math.min(1, alt / 25)), q = rt(s);
+      if (s[2] < 5.0) hvezda(c, cx + q[0] * R, cy + q[1] * R, s[2], s[3], { r: Math.max(0.5, velikost(s[2]) * 0.55), jas: jasMag(s[2]) * ext, zare: velikost(s[2]) * 1.6 }); });
     var hot = function (s) { return o.hotovo === "vse" ? true : o.hotovo === "nic" ? false : s.hotovo; };
     M.souhvezdi.forEach(function (s) {
       var akt = s.id === o.zvyraznit, barvaC, sir;
@@ -119,29 +121,29 @@
       else if (hot(s)) { barvaC = rgba(B.text, 0.6); sir = 1.3; }
       else if (s.tier <= 3) { barvaC = rgba(B.srst, 0.38); sir = 1; }
       else { barvaC = rgba(B.srst, 0.16); sir = 1; }
-      s.cary.forEach(function (cr) { cara(c, cr.map(function (b) { return [cx + b[0] * R, cy + b[1] * R]; }), barvaC, sir, akt); });
+      s.cary.forEach(function (ca) { cara(c, ca.map(function (b) { var q = rt(b); return [cx + q[0] * R, cy + q[1] * R]; }), barvaC, sir, akt); });
     });
     c.restore();
     if (o.vyrez) { // výřez displeje kolem souhvězdí (minimapa ve stupni 3)
       var vz = M.souhvezdi.filter(function (s) { return s.id === o.vyrez[0]; })[0], vw = o.vyrez[1] * R, vh = o.vyrez[2] * R;
       c.strokeStyle = B.text; c.lineWidth = 1.5; c.strokeRect(cx + vz.stred[0] * R - vw / 2 + (o.vyrez[3] || 0) * R, cy + vz.stred[1] * R - vh / 2, vw, vh); }
-    if (o.radiant) { var ra = o.radiant; c.strokeStyle = rgba(B.text, 0.7); c.lineWidth = 1.2;
+    if (o.radiant) { var ra = rt(o.radiant); c.strokeStyle = rgba(B.text, 0.7); c.lineWidth = 1.2;
       for (var k2 = 0; k2 < 6; k2++) { var an = k2 * Math.PI / 3 + 0.3; c.beginPath(); c.moveTo(cx + ra[0] * R + Math.cos(an) * 5, cy + ra[1] * R + Math.sin(an) * 5); c.lineTo(cx + ra[0] * R + Math.cos(an) * 12, cy + ra[1] * R + Math.sin(an) * 12); c.stroke(); } }
     var obsazeno = [];
     if (o.mlhovina) { // Plejády v Býku: malá skvrna; text přes ni nesmí (Smaragd 1.7, O-1)
-      var t = M.souhvezdi.filter(function (s) { return s.id === "Tau"; })[0], b = t.cary[0][7];
+      var t = M.souhvezdi.filter(function (s) { return s.id === "Tau"; })[0], b = rt(t.cary[0][7]);
       var x = cx + b[0] * R, y = cy + b[1] * R; obsazeno.push({ x0: x - 16, x1: x + 16, y0: y - 16, y1: y + 16 }); var gg = c.createRadialGradient(x, y, 0, x, y, 14);
       gg.addColorStop(0, rgba(B.mlhovina, 0.7)); gg.addColorStop(1, rgba(B.mlhovina, 0)); c.fillStyle = gg; c.beginPath(); c.arc(x, y, 14, 0, 7); c.fill();
     }
     c.font = "600 12px " + pismo(); c.fillStyle = B.slabe; c.textAlign = "center"; c.textBaseline = "middle";
     var sv = o.svetove || ["S", "J", "V", "Z"];
-    c.fillText(sv[0], cx, cy - R - 10); c.fillText(sv[1], cx, cy + R + 10); c.fillText(sv[2], cx - R - 10, cy); c.fillText(sv[3], cx + R + 10, cy);
+    [[0, -1], [0, 1], [-1, 0], [1, 0]].forEach(function (b, i) { var q = rt(b); c.fillText(sv[i], cx + q[0] * (R + 10), cy + q[1] * (R + 10)); });
     if (o.popisky) {
       c.font = "12px " + pismo();
-      var kand = M.souhvezdi.filter(function (s) { return (hot(s) || s.id === o.zvyraznit || (o.tier && s.tier === o.tier)) && s.alt >= 8; })
+      var kand = M.souhvezdi.filter(function (s) { return (o.popiskyVse || hot(s) || s.id === o.zvyraznit || (o.tier && s.tier === o.tier)) && s.alt >= 8; })
         .sort(function (a, b) { return (b.id === o.zvyraznit) - (a.id === o.zvyraznit) || b.alt - a.alt; });
       kand.forEach(function (s) {
-        var t = s.jm[o.jazyk || "cs"], x = cx + s.stred[0] * R, y = cy + s.stred[1] * R, w = c.measureText(t).width + 6, h = 16;
+        var q = rt(s.stred), t = s.jm[o.jazyk || "cs"], x = cx + q[0] * R, y = cy + q[1] * R, w = c.measureText(t).width + 6, h = 16;
         var bx = { x0: x - w / 2, x1: x + w / 2, y0: y - h / 2, y1: y + h / 2 };
         if (obsazeno.some(function (q) { return bx.x0 < q.x1 && bx.x1 > q.x0 && bx.y0 < q.y1 && bx.y1 > q.y0; })) return;
         obsazeno.push(bx); c.fillStyle = s.id === o.zvyraznit ? B.text : rgba(B.text, 0.7); c.fillText(t, x, y);
@@ -265,11 +267,14 @@
   /* Tah na kousku z dat. o.id, o.n (kolik bodů), o.spojeno, o.prst, o.voditko 'cele' | 'usek', o.mezMag (mlha), o.lupa [x, y] (dalekohled), o.duch (3 s „duch prstu“) */
   function kus(p, o) {
     var c = p.c, W = p.W, H = p.H, M = window.MIR, K = kusZDat(o.id, o.n);
+    var ro = (o.rot || 0) * Math.PI / 180, mx = 0, my = 0; K.forEach(function (k) { mx += k[0] / K.length; my += k[1] / K.length; });
+    var rk = function (b) { var dx = b[0] - mx, dy = b[1] - my; return [mx + dx * Math.cos(ro) - dy * Math.sin(ro), my + dx * Math.sin(ro) + dy * Math.cos(ro)].concat(b.slice(2)); };
+    K = K.map(rk);
     var box = o.box || { x: 56, y: Math.max(H * 0.40, 190), w: W - 112, h: H * 0.78 - Math.max(H * 0.40, 190) };
     var u = umisti(K, box), body = K.map(u.f), L = o.lupa, RL = 64, mez = o.mezMag || 5.0;
     var vLupe = function (q) { return L && Math.hypot(q[0] - L[0], q[1] - L[1]) < RL; };
     if (L) { c.fillStyle = rgba(B.mapa, 0.5); c.beginPath(); c.arc(L[0], L[1], RL, 0, 7); c.fill(); }
-    M.pozadi.forEach(function (h) { var q = u.f([h[0] * 1000, h[1] * 1000]); if (q[0] < -10 || q[0] > W + 10 || q[1] < -10 || q[1] > H + 10) return;
+    M.pozadi.forEach(function (h) { var q = u.f(rk([h[0] * 1000, h[1] * 1000])); if (q[0] < -10 || q[0] > W + 10 || q[1] < -10 || q[1] > H + 10) return;
       if (h[2] > mez && !vLupe(q)) return; hvezda(c, q[0], q[1], h[2], h[3]); });
     var n = o.spojeno || 0;
     var zbyva = o.voditko === "usek" ? body.slice(Math.max(0, n - 1), n + 1) : body.slice(Math.max(0, n - 1));
@@ -322,6 +327,33 @@
     return { cx: (x0 + x1) / 2, cy: top + (dole - top) / 2, R: R };
   }
 
+  /* Karta souhvězdí: celé souhvězdí z dat (všechny čáry), hotové kousky limetkou, zbytek čárkovaně */
+  function portret(p, o) {
+    var c = p.c, W = p.W, H = p.H, M = window.MIR, s = M.souhvezdi.filter(function (x) { return x.id === o.id; })[0];
+    c.fillStyle = B.nebe; c.fillRect(0, 0, W, H);
+    var body = []; s.cary.forEach(function (ca) { body = body.concat(ca); });
+    var x0 = Math.min.apply(null, body.map(function (b) { return b[0]; })), x1 = Math.max.apply(null, body.map(function (b) { return b[0]; }));
+    var y0 = Math.min.apply(null, body.map(function (b) { return b[1]; })), y1 = Math.max.apply(null, body.map(function (b) { return b[1]; }));
+    var k = Math.min((W - 48) / (x1 - x0 || 1), (H - 48) / (y1 - y0 || 1)), ox = W / 2 - (x0 + x1) / 2 * k, oy = H / 2 - (y0 + y1) / 2 * k;
+    var f = function (b) { return [ox + b[0] * k, oy + b[1] * k]; };
+    M.pozadi.forEach(function (h) { var q = f(h); if (q[0] < 0 || q[0] > W || q[1] < 0 || q[1] > H || h[2] > 5.2) return; hvezda(c, q[0], q[1], h[2], h[3], { r: Math.max(0.6, velikost(h[2]) * 0.8) }); });
+    var hot = o.hotovo || 0, vse = s.cary[0].length;
+    s.cary.forEach(function (ca) { var b = ca.map(f), n = Math.round(b.length * hot / 3);
+      if (n > 1) cara(c, b.slice(0, n), B.limetka, 2, true);
+      c.setLineDash([3, 7]); cara(c, b.slice(Math.max(0, n - 1)), rgba(B.slabe, 0.7), 2); c.setLineDash([]);
+      b.forEach(function (q) { hvezda(c, q[0], q[1], 2.5, 0.6, { r: 3.2, zare: 12, jas: 0.9 }); }); });
+    return vse;
+  }
+  /* Zástupce astronomické fotky v náčrtu (skutečné fotky ESO/NASA/NOIRLab vybírá vývojář podle licence) */
+  function foto(p, o) {
+    var c = p.c, W = p.W, H = p.H, r = rng(o.seed || 7); c.fillStyle = B.nebe; c.fillRect(0, 0, W, H);
+    (o.barvy || ["#c45a8a", "#3fa7a0"]).forEach(function (b, i) { for (var j = 0; j < 7; j++) {
+      var x = W * (0.3 + r() * 0.4), y = H * (0.3 + r() * 0.4), rr = Math.min(W, H) * (0.18 + r() * 0.3), g = c.createRadialGradient(x, y, 0, x, y, rr);
+      g.addColorStop(0, rgba(b, 0.30 - i * 0.08)); g.addColorStop(1, rgba(b, 0)); c.fillStyle = g; c.fillRect(0, 0, W, H); } });
+    if (o.silueta) { c.fillStyle = B.nebe; c.beginPath(); c.moveTo(W * 0.42, H); c.lineTo(W * 0.44, H * 0.55); c.quadraticCurveTo(W * 0.5, H * 0.32, W * 0.6, H * 0.4); c.lineTo(W * 0.56, H * 0.5); c.lineTo(W * 0.6, H); c.fill(); }
+    for (var i = 0; i < 160; i++) hvezda(c, r() * W, r() * H, 3 + r() * 3, r() * 1.4, { r: 0.4 + r() * 0.9, zare: 0 });
+  }
+
   // Pod text na nebi (nápověda, HUD) ztmaví scénu, aby text neležel přes mlhovinu (≥ 4,5 : 1)
   function podText(p) {
     var c = p.c, cv = c.canvas.getBoundingClientRect();
@@ -333,7 +365,7 @@
   }
   function ztlum(p, a) { p.c.fillStyle = "rgba(0,0,0," + a + ")"; p.c.fillRect(0, 0, p.W, p.H); }
 
-  window.MO = { podText: podText, kus: kus, kusZDat: kusZDat, letadlo: letadlo, mlha: mlha, santa: santa, oblast: oblast, platno: platno, pozadi: pozadi, hvezda: hvezda, tah: tah, mapa: mapa, mlhovina: mlhovina, expozice: expozice, hledani: hledani, prekazky: prekazky, meteory: meteory, ztlum: ztlum, B: B };
+  window.MO = { portret: portret, foto: foto, podText: podText, kus: kus, kusZDat: kusZDat, letadlo: letadlo, mlha: mlha, santa: santa, oblast: oblast, platno: platno, pozadi: pozadi, hvezda: hvezda, tah: tah, mapa: mapa, mlhovina: mlhovina, expozice: expozice, hledani: hledani, prekazky: prekazky, meteory: meteory, ztlum: ztlum, B: B };
 
   // Spustí kreslení po načtení písma a při změně velikosti
   window.MO.kresli = function (fn) {

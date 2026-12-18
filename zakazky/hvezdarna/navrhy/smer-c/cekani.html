@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Čekání na další kousek</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+/* Střední (skládačka rozložená) a široká: list jako panel nejvýš 400 px, na střední celý v polovině u konce řádku,
+   aby přes ohyb nešel text ani ovládání (Smaragd 1.4); scéna smí přes ohyb, HUD je v rozích. */
+@media (min-width: 600px) {
+  .list-pozadi { padding: var(--okraj); }
+  .list-pozadi .list { max-width: 400px; border-radius: var(--zaobleni-xl); }
+}
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
+  .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
+  .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
+  .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+}
+@media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+}
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
+}
+
+.list.atlas { max-height: 52dvh; }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
+.zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
+.zamavat:focus-visible { outline: 2px solid var(--hlavni); }
+.system { max-width: 320px; }
+.system .slabe { font-size: var(--vel-s); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">212 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Tvá obloha · 8 z 88</h2>
+  <div class="pruh"><span>Další kousek</span><span class="vpravo">za 38 min</span><div class="stopa"><div style="width:37%"></div></div></div>
+  <p class="slabe">Plná obloha (3 kousky) za 2 h 08. Dám ti vědět.</p>
+  <a class="radek" href="mlhovina.html"><span>Mlhovina v Býku<br><span class="slabe">jednou za čekání, kousky nečerpá</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="karta.html"><span>Karta souhvězdí · Orion</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="atlas.html"><span>Atlas</span><span class="vpravo">otevřené 2 z 8</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 });
+MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ori', popisky: true });
+});
+</script>
+</body>
+</html>

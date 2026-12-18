@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Karta souhvězdí Orion</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+@media (min-width: 600px) and (max-width: 839px) {
+  .obrazovka > .hlavicka-pod, .obrazovka > .uvod-vlevo { max-inline-size: calc((100% - var(--mezera-mrizky)) / 2); }
+}
+.mrizka > div > .karta:last-child, .mrizka > div > .karta { margin-bottom: var(--mezera-mrizky); }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
+}
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+<main class="obrazovka karta-souhvezdi" data-sablona="detail">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="javascript:history.back()" aria-label="Zpět" data-t-label="zpet"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 data-t="nazev">Orion</h1></header>
+  <div class="mrizka"><div>
+  <section class="karta" aria-labelledby="stav">
+    <canvas class="portret" id="portret" role="img" aria-label="Orion: tvar souhvězdí, 1 ze 3 kousků hotový" data-t-label="portretL"></canvas>
+    <h2 id="stav" data-t="stav">Kousek 1 ze 3</h2>
+    <p data-t="kdy">Dnes vidět 17:40–3:10, nejvýš ve 22:50 nad jihem.</p>
+    <div class="pruh"><span data-t="pruhT">Tvoje kousky</span><span class="vpravo" data-t="pruhV">1 ze 3</span><div class="stopa"><div style="width:33%"></div></div></div>
+    <div class="tlacitka" style="margin-top:var(--m-4)"><a class="tlacitko hlavni plne" href="tah.html" data-t="spojit">Spojit Orion</a><a class="tlacitko jemne plne" href="mapa-pohled.html" data-t="ukaz">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil" data-t="jakH">Jak ho najít</h2>
+  <section class="karta"><p data-t="jak">Najdi tři hvězdy v řadě, Orionův pás. Nad ním svítí oranžová Betelgeuze, pod ním modrobílý Rigel. Pás ukazuje dolů na Sirius.</p></section>
+  </div><div>
+  <h2 class="oddil" data-t="coH">Co v něm uvidíš</h2>
+  <section class="karta">
+    <figure class="foto"><canvas id="f1" role="img" aria-label="Velká mlhovina v Orionu, fotka" data-t-label="f1L"></canvas><figcaption><b data-t="f1">M42 · Velká mlhovina v Orionu</b><span class="slabe" data-t="f1t">Porodnice hvězd 1 300 světelných let daleko, v meči pod pásem. Je vidět i pouhým okem.</span><small class="slabe" data-t="f1k">Foto: ESO, CC BY 4.0 · zástupce v náčrtu</small></figcaption></figure>
+    <figure class="foto"><canvas id="f2" role="img" aria-label="Mlhovina Koňská hlava, fotka" data-t-label="f2L"></canvas><figcaption><b data-t="f2">Koňská hlava</b><span class="slabe" data-t="f2t">Tmavý prach před svítícím vodíkem, u hvězdy Alnitak. Uvidíš ji jen na fotkách.</span><small class="slabe" data-t="f2k">Foto: NOIRLab, CC BY 4.0 · zástupce v náčrtu</small></figcaption></figure>
+    <div class="radek"><span><span data-t="h1">Betelgeuze</span><br><span class="slabe" data-t="h1t">červený veleobr</span></span></div><div class="radek"><span><span data-t="h2">Rigel</span><br><span class="slabe" data-t="h2t">modrobílý veleobr</span></span></div>
+  </section>
+  <h2 class="oddil" data-t="pribehH">Příběh</h2>
+  <section class="karta"><p data-t="pribeh">Řekové v něm viděli lovce Óriona. Podle jedné verze ho zabil štír, a tak ho bohové dali na opačnou stranu nebe: když Štír vychází, Orion zapadá.</p></section>
+  <h2 class="oddil" data-t="kultH">Na jiných oblohách</h2>
+  <section class="karta"><div class="radek"><span><span data-t="k1">Starý Egypt</span><br><span class="slabe" data-t="k1t">Sah, spojovaný s bohem Usirem</span></span></div><div class="radek"><span><span data-t="k2">Čína</span><br><span class="slabe" data-t="k2t">Šen (参), jeden z 28 domů Měsíce</span></span></div><div class="radek"><span><span data-t="k3">Lakotové</span><br><span class="slabe" data-t="k3t">pás a Rigel tvoří Ruku</span></span></div><div class="radek"><span><span data-t="k4">Jolngu (sever Austrálie)</span><br><span class="slabe" data-t="k4t">Djulpan, kánoe se třemi bratry</span></span></div></section>
+  <details class="karta"><summary data-t="zdrojeH">Zdroje a licence</summary><p class="slabe" data-t="zdroje">Texty jsou vlastní, z ověřených zdrojů. Fotky: ESO, NOIRLab (CC BY 4.0). Čáry: ConstellationLines, hvězdy: HYG.</p></details>
+  </div></div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script>window.TEXTY = {
+ ar: { _titulek: "Mirasky · بطاقة الجبار", nazev: "الجبار", zpet: "رجوع", portretL: "الجبار: شكل الكوكبة، جزء واحد من 3 مكتمل",
+   stav: "الجزء 1 من 3", kdy: "يُرى اليوم من 17:40 إلى 3:10، وأعلى ارتفاع له في 22:50 فوق الجنوب.", pruhT: "أجزاؤك", pruhV: "1 من 3", ukaz: "أرني إياه في السماء", spojit: "صِل الجبار",
+   jakH: "كيف تجده", jak: "ابحث عن ثلاثة نجوم في صف واحد، هي حزام الجبار. فوقه منكب الجوزاء البرتقالي، وتحته رِجل الجبار الأبيض المزرق. يشير الحزام إلى الشعرى اليمانية.",
+   coH: "ماذا سترى فيه", f1: "M42 · سديم الجبار العظيم", f1t: "مهد للنجوم على بعد 1300 سنة ضوئية، في السيف تحت الحزام. يُرى بالعين المجردة.",
+   f1k: "صورة: ESO، CC BY 4.0 · بديل في المسودة", f1L: "سديم الجبار العظيم، صورة", f2: "سديم رأس الحصان", f2t: "غبار داكن أمام هيدروجين متوهج، قرب نجم النطاق. يظهر في الصور فقط.",
+   f2k: "صورة: NOIRLab، CC BY 4.0 · بديل في المسودة", f2L: "سديم رأس الحصان، صورة", h1: "منكب الجوزاء", h1v: "عملاق أحمر فائق", h2: "رِجل الجبار", h2v: "عملاق أزرق فائق",
+   pribehH: "الحكاية", pribeh: "رأى فيه الإغريق الصياد أوريون. تقول إحدى الروايات إن عقربًا قتله، فوضعته الآلهة في الجهة المقابلة من السماء: حين يشرق العقرب يغرب الجبار.",
+   kultH: "في سماوات أخرى", k1: "مصر القديمة", k1t: "ساح، المرتبط بالإله أوزوريس", k2: "الصين", k2t: "شِن، أحد منازل القمر الثمانية والعشرين",
+   k3: "شعب لاكوتا", k3t: "الحزام ورِجل الجبار يشكلان «اليد»", k4: "شعب يولنغو (شمال أستراليا)", k4t: "جولبان، زورق فيه ثلاثة إخوة",
+   zdrojeH: "المصادر والتراخيص", zdroje: "النصوص من تأليفنا اعتمادًا على مصادر موثقة. الصور: ESO وNOIRLab ‏(CC BY 4.0). الخطوط: ConstellationLines، النجوم: HYG." },
+ ja: { _titulek: "Mirasky · オリオン座のカード", nazev: "オリオン座", zpet: "戻る", portretL: "オリオン座の形、3つのうち1つ完成",
+   stav: "3つのうち1つ目", kdy: "今日は17:40〜3:10に見え、22:50に南の空で最も高くなります。", pruhT: "あなたのかけら", pruhV: "3つ中1つ", ukaz: "空で見る", spojit: "オリオン座をつなぐ",
+   jakH: "見つけ方", jak: "一列に並ぶ3つの星、オリオンのベルトを探しましょう。上にオレンジ色のベテルギウス、下に青白いリゲル。ベルトはシリウスを指しています。",
+   coH: "この星座で見られるもの", f1: "M42 · オリオン大星雲", f1t: "1300光年先の星のゆりかご。ベルトの下の剣の部分にあり、肉眼でも見えます。",
+   f1k: "写真：ESO、CC BY 4.0 · 下書きの仮画像", f1L: "オリオン大星雲の写真", f2: "馬頭星雲", f2t: "光る水素の前にある暗いちり。アルニタクの近く。写真でしか見えません。",
+   f2k: "写真：NOIRLab、CC BY 4.0 · 下書きの仮画像", f2L: "馬頭星雲の写真", h1: "ベテルギウス", h1v: "赤色超巨星", h2: "リゲル", h2v: "青色超巨星",
+   pribehH: "物語", pribeh: "ギリシャ人はここに狩人オリオンを見ました。ある話ではサソリに殺されたため、神々は彼を空の反対側に置きました。さそり座が昇るとオリオン座は沈みます。",
+   kultH: "ほかの空では", k1: "古代エジプト", k1t: "サフ、オシリス神と結びつく", k2: "中国", k2t: "参（しん）、二十八宿のひとつ",
+   k3: "ラコタ族", k3t: "ベルトとリゲルで「手」の形", k4: "ヨルング族（オーストラリア北部）", k4t: "ジュルパン、3人の兄弟が乗るカヌー",
+   zdrojeH: "出典とライセンス", zdroje: "文章は確認済みの資料をもとにした独自のものです。写真：ESO、NOIRLab（CC BY 4.0）。線：ConstellationLines、星：HYG。" }
+};</script>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>(function () { function go() {
+MO.portret(MO.platno(document.getElementById('portret')), { id: 'Ori', hotovo: 1 });
+MO.foto(MO.platno(document.getElementById('f1')), { seed: 11, barvy: ['#c8507e', '#3fa7a0', '#e0a060'] });
+MO.foto(MO.platno(document.getElementById('f2')), { seed: 5, barvy: ['#c0304a', '#5060a0'], silueta: true });
+} (document.fonts ? document.fonts.ready : Promise.resolve()).then(go); addEventListener('resize', go); })();</script>
+</body>
+</html>

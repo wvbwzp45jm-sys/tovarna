@@ -186,6 +186,190 @@ Roje za celý rok jako samostatný cíl nenavrhuji: roje už běží podle skute
 - Mléčná dráha chybí (potřeba dat 1 v SMER.md), opar a mraky jsou procedurální.
 - Odkaz v Náhledech (`nahledy/index.html`) se jmenuje pořád „Mirasky · směr A / B / C“; soubor je mimo složku, do které smím psát, odkaz ale funguje a vede na detail C.
 
+## 11. Přání z telefonu (18. 12. odpoledne)
+
+Podklad: ROZHODNUTI.md, oddíly „První hraní v telefonu: přání“, „Tempo je moc pomalé, přidat notifikace“ (s upřesněním „čekačka může být, ale ne tak dlouhá“), „Ukázka bez čekání a výběr souhvězdí“ a „Tvoje obloha podle polohy telefonu“. Zdroje ke kartě souhvězdí jsou ve STAV.md, oddíl „Karta souhvězdí: zdroje“. Náčrty jsou v rozcestníku v kartě „C · Přání z telefonu“. Smaragd je teď 2.0 (Sklo); náčrty berou živé tokeny a komponenty.
+
+### 11.1 Přiblížení a otočení oblohy (mapa i nebe)
+
+| Gesto | Co udělá | Kdy |
+|---|---|---|
+| 1 prst začne do 28 px od hvězdy aktuálního kousku, která je na řadě (na začátku kterákoli hvězda kousku) | **tah** | jen na nebi; rozhoduje první dotyk, ne pohyb |
+| 1 prst začne jinde, pohyb > 8 px | posun | nebe i mapa |
+| 2 prsty | přiblížení (pinch) a otočení zároveň; otočení se rozjede až po 12°, aby pinch neotáčel náhodou; v ±6° od severu se přichytí | nebe i mapa |
+| 1 prst po okraji mapy (prstenec 32 px) | otočení jedním prstem jako u otočné mapy hvězd; náhrada vícebodového gesta (WCAG 2.5.1) | mapa |
+| klepnutí na souhvězdí (< 8 px, < 300 ms; cíl je obal čar, nejméně 44 px) | výběr: zvýraznění a list se jménem, „Karta souhvězdí“ a „Spojit …“ (`mapa-pohled.html`) | mapa |
+| dvojí klepnutí | střídá výchozí pohled a 2× přiblížení na místo klepnutí (nahrazuje dnešní „dvakrát klepni“ stupně 3) | nebe i mapa |
+
+- **Tah má přednost:** jakmile tah začne, další prsty se ignorují a tah se nezruší. Pinch tah nikdy neukončí. U okraje (pás 48 px) se při tahu nebe samo posouvá, když je přiblížené nebo když je kousek větší než displej.
+- **Meze:** nebe od „celé souhvězdí na displeji“ (nejméně 0,5×) do 4×. Mapa od 1× (celá polokoule) do 6× (Malý lev přes půl šířky). Posun nepustí okraj mapy dál než do středu displeje. Otáčení je volné o 360°. Popisky zůstávají vodorovně a při přiblížení přibývají (překrývající se dál vynechá). Velikost hvězd se s přiblížením nemění, roste jen jejich rozestup.
+- **Zpět na sever a výchozí pohled:** kulaté tlačítko 64 px se střelkou `sever`, která ukazuje, kde je teď sever (otáčí se s pohledem). Je vidět jen tehdy, když se pohled liší od výchozího. Klepnutí vrátí pohled za 300 ms, při Omezit pohyb skokem. `aria-label` „Zpět na sever a výchozí pohled“.
+- **+ a −:** na mapě vždy, ve sloupci 64 px u konce řádku pod HUD (`.pohled`, v náčrtu i se severem). Na nebi jen se spínačem v Nastavení „Tlačítka přiblížení a otočení“, který se sám zapne, když běží VoiceOver, TalkBack nebo Ovládání přepínači (`tah-pohled.html`). Na střední šířce je sloupec u ohybu v půlce s mapou, na široké vedle panelu listu.
+- **Klávesnice (web, Android s klávesnicí):** `+` a `−` přiblížení, šipky posun, `[` a `]` otočení o 15°, `0` sever.
+- **Omezit pohyb:** bez setrvačnosti posunu a bez animace návratu, kroky přiblížení skokem.
+- **Ve stupních:**
+  - stupeň 3 (větší nebe): pinch a posun nahrazují nápovědu „dvakrát klepni“, „Kde jsou?“ a šipka u okraje zůstávají;
+  - stupeň 4–5 (dalekohled): kruh dalekohledu je v souřadnicích obrazovky (r 64 px) a na přiblížení nezávisí. **Přiblížení neukáže slabší hvězdy**, mez jasnosti se nemění (realisticky: zvětšení obrazovky není dalekohled). Stupeň 4 tak zůstává smysluplný.
+  - minimapa v HUD ukazuje výřez jako otočený obdélník.
+- **Kdy se to hráč dozví:** na nebi jednou řádkem „**Nové:** dvěma prsty nebe přiblížíš a otočíš. Tah začíná jen na hvězdě.“ (`tah-pohled.html`) při první návštěvě, kde je kousek větší než výchozí pohled, nejpozději ve stupni 3. Na mapě bez nápovědy: tlačítka + a − gesto ukazují sama.
+- **Odhad:** vývojář 3–4 dny (rozhodování gesta, meze, otočení mapy i nebe, minimapa, tlačítka a klávesnice, Omezit pohyb, test na iOS, Androidu a webu).
+
+### 11.2 Karta souhvězdí
+
+**Šablona Smaragdu Detail** (`karta.html`, ar, ja; nezačaté souhvězdí v zavřené skupině `karta-nova.html`), obrazovka slupky jako Nastavení, ne list nad scénou. Pořadí:
+1. `.hlavicka-pod`: zpět a jméno v jazyce hráče.
+2. Odpověď: vykreslení celého souhvězdí z dat hry (hotové kousky limetkou, zbytek čárkovaně; bez licence a stejné jako nebe), stav „Kousek 1 ze 3“, kdy je dnes vidět („Dnes vidět 17:40–3:10, nejvýš ve 22:50 nad jihem“; časy přes `Intl`) a `.pruh` kousků.
+3. Hlavní akce **„Spojit Orion“** (vybere souhvězdí, viz 11.3), vedle jemně „Ukázat na obloze“ (mapa přiblížená na souhvězdí). U zavřené skupiny nebo souhvězdí pod obzorem je jen „Ukázat na obloze“ a proč („Skupina Drobná na tvé obloze se otevře za 800 světla“, „Nad obzorem od března“).
+4. Podrobnosti v oddílech: Jak ho najít · Co v něm uvidíš (fotky jen k objektům, 0–2 na kartu, s popiskem a kreditem; jasné hvězdy jako řádky) · Příběh (historie a mýtus) · Na jiných oblohách (2–4 kultury, každá jako řádek: kultura a jedna věta).
+5. Sbalené `details` „Zdroje a licence“.
+
+- **Na střední šířce** jsou dva sloupce `.mrizka`: vlevo odpověď a akce, vpravo podrobnosti. Hlavička je jen nad levým sloupcem.
+- **Prázdné oddíly se neukazují** (pravidlo karty Smaragdu). Malý lev nemá fotku ani kultury, má jen „Novodobé souhvězdí, zavedl ho Hevelius 1687. Starší příběh nemá.“
+- **Otevření:**
+  - z atlasu: skupina → seznam souhvězdí (`atlas-skupina.html`) → karta;
+  - z mapy: klepnutí na souhvězdí → list → „Karta souhvězdí“ (`mapa-pohled.html`);
+  - z výsledku: řádek „Karta souhvězdí“ v rozbalení (`vysledek.html`).
+- **20 jazyků a RTL:**
+  - text v obrázcích žádný; fotky ani vykreslení souhvězdí se v RTL nezrcadlí (nebe je nebe), šipka zpět ano;
+  - délky textů počítají s +40 % (de, fi), nadpisy smí na 2 řádky;
+  - jména v originále (参, Sah) mají `lang`;
+  - kredity fotek se nepřekládají, „Foto:“ ano;
+  - čísla a časy jdou přes `Intl`;
+  - ověřeno v náčrtu: ar (RTL) a ja. Délky karty jsou v oddílu Úpravy (11.6).
+- **Odemykání (k rozhodnutí):**
+  - **a) Vše vidět hned** *(doporučuji)*. Karta je encyklopedie a vodítko k hledání: hráč, který neví, co spojit dál, potřebuje vědět, co kde je. Přání „proč si nemůžu otevřít další znamení“ ukazuje, že zámky dnes vadí. Odměnou je osobní vrstva: tvoje kousky ve tvé barvě, datum dokončení a po Expozici tvůj snímek.
+  - **b) Postupně:** kousek 1 odemkne Příběh, kousek 2 fotky, celé souhvězdí kultury. Je to silnější motivace, ale zamčený obsah u 88 karet pocit zámků posílí a karta pak nepomůže s výběrem.
+- **Odhad:** ~15 dní podle vývojáře (STAV.md), z toho UI karty ve hře 2,5 dne a obsah, fotky a překlady ~12,5. Messier později ~+8 dní. Design karty je hotový v náčrtu.
+
+### 11.3 Jak si hráč vybere další souhvězdí
+
+**Kombinace: hlavně mapa, k tomu atlas a karta.** Hra drží jedno **vybrané souhvězdí**, do kterého jdou další kousky. Dnes vybírá hra sama a nevidí to nikdo.
+- **Mapa:** souhvězdí, která můžeš začít (otevřená skupina, dnes v noci nad obzorem), svítí oranžově (sodík, jako dnešní tier). Klepnutí na souhvězdí ukáže list se jménem, stavem a hlavním tlačítkem „**Spojit Orion**“. Když je kousek připravený, začne tah hned, jinak se tlačítko změní na „Vybráno · další kousek za 38 min“.
+- **Atlas → karta:** „Spojit …“ je hlavní akce karty.
+- **Bez volby:** když hráč nic nevybere, hra dál navrhne sama (nejvýš nad obzorem z otevřené skupiny). Na mapě a ve výsledku je to vidět řádkem „Další: Býk · změnit“. Rozpracované souhvězdí se přepnutím neztratí.
+- **První návštěva bez návodu** (`vyber.html`):
+  - první tah dokončí celého Berana (nový rytmus, 11.4);
+  - po Dobrou noc a polohe (11.6) ukáže mapa „Beran je celý · 1 z 88“ a větu „Co spojíš dál? Oranžová souhvězdí jsou dnes nad tebou, klepni na jedno na mapě nebo vyber tady.“;
+  - pod tím jsou 3 návrhy jako řádky se jménem, počtem hvězd a směrem (snadné, střední, Orion jako velké lákadlo) a věta „První kousek je připravený hned.“;
+  - volba tak hned vede ke hraní a hráč vidí, že vybírá on.
+- **Realisticky:** vybrat jde jen souhvězdí, které je dnes v noci nad obzorem. Ostatní mají v kartě „Nad obzorem od března“.
+
+### 11.4 Rytmus: čekání zůstává, jen kratší
+
+Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíců. Nově je **zásobník kousků**, který se doplňuje časem. Návštěva spotřebuje, co je připravené. Mlhovina a Expozice zásobník nečerpají. Odhad: ~930 hvězd v čarách 88 souhvězdí (z 45 souhvězdí v datech, 476 bodů), kousek 3–7 hvězd, tedy ~185 kousků. Časy atlasu ověří vývojář simulací, s cenami skupin (tierů) přepočítanými tak, aby světlo nebrzdilo víc než čekání.
+
+| | **A · Hodinová obloha** *(doporučuji)* | B · Rychlá noc | C · Klidná noc |
+|---|---|---|---|
+| Kousků v návštěvě | 2–3 (zásobník 3), 1–2 min | 4–5 (zásobník 5), 2–3 min | 1–2 (zásobník 2), do 1 min |
+| Čekání | 1 kousek za 45 min, plno za 2 h 15 (Dalekohled zkracuje až na 30 min) | 1 kousek za 20 min, plno za 1 h 40 | 1 kousek za 90 min, plno za 3 h |
+| Při čekání | karta, mapa s gesty a výběrem, atlas; **jedna mechanika (Mlhovina nebo Expozice) za čekání**, která kousky nečerpá a dá světlo (`cekani.html`) | karta, mapa, atlas (čekání je krátké, mechaniky čerpají zásobník jako dnes) | karta, mapa, atlas, mechaniky bez čerpání; navíc **Jasná noc nabije 1 kousek hned** (max 2× denně, místo ×2 světla; mění odměnu reklamy → Vojta) |
+| 1. den (3–4 návštěvy) | celý Beran v 1. návštěvě, celkem 3–4 souhvězdí | 5–6 souhvězdí | Beran a 1–2 další |
+| Celý atlas (odhad před simulací) | 5–7 týdnů | 2–3 týdny | 2–3 měsíce |
+| Riziko | | rychle dohráno, slabší důvod se vracet, upozornění skoro zbytečná | čekání pořád působí dlouze |
+
+**Proč A:**
+- čekání trvá kratší dobu než pauza mezi dvěma běžnými otevřeními telefonu;
+- návštěva má víc tahů a víc hraní, přitom zůstává pod 2 minutami;
+- při čekání je co dělat bez reklamy;
+- atlas trvá zhruba měsíc a půl, potom přijde druhý atlas Messier (oddíl 9).
+
+**Pro všechny varianty platí:**
+- první návštěva dá celé první souhvězdí (Beran, 6 hvězd, 2 kousky bez čekání);
+- konec návštěvy říká konkrétní čas („Další kousek za 38 min“, bez upozornění „ve 21:40“), ne „za 8 h“;
+- ukázka v Domově (`?ukazka=1`) přeskočí čekání.
+
+**Náčrty po volbě:** `prvni.html` a `prvni-vysledek.html` ukazují ještě dnešních 5 hvězd Berana a `mapa.html` větu „Nové hvězdy asi za 3 hodiny“. Přepíšu je, až Vojta vybere variantu.
+
+### 11.5 Upozornění
+
+- **Kdy se hra zeptá:**
+  - Navrhuji **na konci 2. návštěvy** po Dobrou noc (`notifikace.html` → `cekani.html`), ne po první. První návštěva už má žádost o polohu (11.6) a podle Vojty je bez dialogů; druhá má souhlas s reklamou po tahu. Tak je na každou návštěvu nejvýš jedna žádost. Na konci druhé návštěvy už hráč zažil čekání, takže chápe, proč upozornění dává smysl.
+  - **Odchylka od zápisu „po první dokončené návštěvě“ → rozhoduje Vojta.** Druhá možnost je ukázat obě žádosti po první návštěvě za sebou.
+- **Naše obrazovka před systémovým dialogem:**
+  - nadpis „Mám ti dát vědět, až přibudou hvězdy?“;
+  - text „Nejvýš jednou denně a nikdy mezi 22:00 a 7:00. Vypnout to jde v Nastavení.“;
+  - tlačítka „Dávej mi vědět“ (hlavní, teprve pak systémový dialog: iOS a Android 13+) a „Teď ne“ (jemné).
+  - Na Androidu 12 a starším, kde je povoleno předem, se obrazovka ukáže taky a „Teď ne“ upozornění vypne.
+- **Typy** (lokální, bez serveru; plánují se při odchodu z appky na 48 h dopředu a při otevření se přeplánují):
+  - **Obloha je připravená:** když je zásobník plný a hráč nepřišel. Pošle se v jeho obvyklou hodinu (medián posledních 7 návštěv), když padne do povoleného okna, jinak nejpozději ve 21:30.
+  - **Roj dnes v noci:** v den maxima hlavního roje (kalendář už ve hře), v 19:30, jen když je radiant po setmění nad obzorem.
+  - **Tmavá noc kolem novu:** nov ±1 den, nejvýš 1× měsíčně, ve 20:00; počítá se offline, bez počasí. *Zápis tomu říká „jasná noc“, ale tak se ve hře jmenuje reklama. Navrhuji „Tmavá noc“, ať se to nepletou → Vojta.*
+- **Nejvýš 1 denně** s pořadím roj > tmavá noc > obloha. Nic, když hráč appku ten den po 17:00 už otevřel. Po 3 ignorovaných upozorněních typu Obloha za sebou se tento typ pozastaví do další návštěvy. Ticho 22:00–7:00 v místním čase. Texty bez vykřičníků a bez „chybíš nám“.
+- **Nastavení** (`nastaveni.html`): hlavní spínač Upozornění a 3 spínače typů s větou „Nejvýš jednou denně, nikdy mezi 22:00 a 7:00.“ Když systém upozornění zakázal, je hlavní spínač vypnutý a klepnutí otevře systémové nastavení. Na webu se sekce ukáže jen tam, kde to platforma umí (iOS jen nainstalovaná PWA), jinde chybí.
+- **Když hráč nepovolí:** hra je stejná, nic se nezamyká. Na konci návštěvy je místo „Dám ti vědět“ přesný čas („Další kousek ve 21:40“). Po „Teď ne“ se naše obrazovka zeptá ještě jednou po 3 dnech, pak už nikdy; v Nastavení to jde zapnout kdykoli. Po zákazu v systémovém dialogu se hra sama neptá znovu.
+- **Texty ve 20 jazycích** (AI, neověřené rodilým mluvčím; `{roj}` a `{cas}` doplní hra, čas přes `Intl`):
+
+| Jazyk | Obloha je připravená | Roj dnes v noci | Tmavá noc |
+|---|---|---|---|
+| cs | Nové hvězdy jsou připravené. Spojíš je jedním tahem? | {roj} dnes v noci. Nejvíc meteorů po {cas}. | Dnes je nov, nejtmavší noc měsíce. Podívej se i ven. |
+| en | New stars are ready. Connect them in one stroke? | {roj} tonight. Most meteors after {cas}. | New moon tonight, the darkest night of the month. Take a look outside too. |
+| zh-Hans | 新的星星已经准备好了。一笔把它们连起来？ | 今晚{roj}。{cas}之后流星最多。 | 今晚是新月，一个月里最暗的夜晚。也去外面看看吧。 |
+| zh-Hant | 新的星星已經準備好了。一筆把它們連起來？ | 今晚{roj}。{cas}之後流星最多。 | 今晚是新月，一個月裡最暗的夜晚。也去外面看看吧。 |
+| es | Hay estrellas nuevas listas. ¿Las unes de un solo trazo? | {roj} esta noche. Más meteoros después de las {cas}. | Hoy hay luna nueva, la noche más oscura del mes. Mira también afuera. |
+| pt-BR | Novas estrelas estão prontas. Vai ligá-las com um só traço? | {roj} hoje à noite. Mais meteoros depois das {cas}. | Hoje é lua nova, a noite mais escura do mês. Dê uma olhada lá fora também. |
+| fr | De nouvelles étoiles sont prêtes. Tu les relies d’un seul trait ? | {roj} cette nuit. Le plus de météores après {cas}. | Nouvelle lune ce soir, la nuit la plus sombre du mois. Jette aussi un œil dehors. |
+| de | Neue Sterne sind bereit. Verbindest du sie in einem Zug? | {roj} heute Nacht. Die meisten Meteore nach {cas}. | Heute ist Neumond, die dunkelste Nacht des Monats. Schau auch mal nach draußen. |
+| ja | 新しい星が準備できました。ひと筆でつなぎますか？ | 今夜は{roj}。{cas}以降に流れ星が最も多くなります。 | 今夜は新月、月でいちばん暗い夜です。外の空も見てみましょう。 |
+| ko | 새 별이 준비됐어요. 한 번에 이어 볼까요? | 오늘 밤 {roj}. {cas} 이후에 유성이 가장 많아요. | 오늘은 신월, 한 달 중 가장 어두운 밤이에요. 밖의 하늘도 봐요. |
+| ru | Новые звёзды готовы. Соединишь их одним движением? | {roj} сегодня ночью. Больше всего метеоров после {cas}. | Сегодня новолуние, самая тёмная ночь месяца. Выгляни и на улицу. |
+| it | Nuove stelle sono pronte. Le unisci con un solo tratto? | {roj} stanotte. Più meteore dopo le {cas}. | Stanotte c’è luna nuova, la notte più buia del mese. Guarda anche fuori. |
+| tr | Yeni yıldızlar hazır. Onları tek çizgide birleştirir misin? | {roj} bu gece. En çok meteor {cas} sonrasında. | Bu gece yeni ay, ayın en karanlık gecesi. Dışarıya da bir bak. |
+| ar | النجوم الجديدة جاهزة. هل تصلها بخط واحد؟ | {roj} الليلة. أكثر الشهب بعد {cas}. | الليلة محاق، أظلم ليلة في الشهر. ألقِ نظرة في الخارج أيضًا. |
+| hi | नए तारे तैयार हैं। क्या उन्हें एक ही रेखा में जोड़ोगे? | आज रात {roj}। सबसे ज़्यादा उल्काएँ {cas} के बाद। | आज अमावस्या है, महीने की सबसे अँधेरी रात। बाहर भी एक नज़र डालो। |
+| id | Bintang baru sudah siap. Hubungkan dalam satu tarikan? | {roj} malam ini. Meteor terbanyak setelah {cas}. | Malam ini bulan baru, malam tergelap bulan ini. Coba lihat ke luar juga. |
+| th | ดาวดวงใหม่พร้อมแล้ว ลากเส้นเชื่อมในครั้งเดียวไหม | {roj} คืนนี้ ดาวตกมากที่สุดหลัง {cas} | คืนนี้เป็นคืนเดือนมืด มืดที่สุดของเดือน ลองออกไปดูข้างนอกด้วย |
+| vi | Sao mới đã sẵn sàng. Nối chúng bằng một nét nhé? | {roj} đêm nay. Nhiều sao băng nhất sau {cas}. | Đêm nay trăng non, đêm tối nhất trong tháng. Hãy nhìn ra ngoài nữa nhé. |
+| pl | Nowe gwiazdy są gotowe. Połączysz je jednym ruchem? | {roj} dziś w nocy. Najwięcej meteorów po {cas}. | Dziś nów, najciemniejsza noc miesiąca. Wyjrzyj też na zewnątrz. |
+| nl | Nieuwe sterren staan klaar. Verbind je ze in één streek? | {roj} vannacht. De meeste meteoren na {cas}. | Vannacht is het nieuwe maan, de donkerste nacht van de maand. Kijk ook eens naar buiten. |
+
+- **Odhad:** vývojář 2–3 dny (Capacitor Local Notifications, plánování a ticho, Nastavení, `notifications` v sit-sdk), rytmus a simulace 2 dny.
+
+### 11.6 Poloha telefonu („Tvoje obloha“)
+
+- **Kdy:** jednou, na konci 1. návštěvy po Dobrou noc, před první mapou „Tvá obloha“ (`poloha.html` → `vyber.html`). Nikdy při startu a nikdy před prvním tahem. První tah počítá oblohu z časového pásma a s povolenou polohou se mapa jen zpřesní.
+- **Naše obrazovka před systémovým dialogem:**
+  - nadpis „Ukázat oblohu přesně nad tebou?“;
+  - text „Stačí mi přibližná poloha, zaokrouhlím ji na 1°. Zůstane jen v telefonu, nikam ji neposílám.“ a slabě „Bez polohy počítám oblohu podle časového pásma, teď 50° severní šířky. Změníš to v Nastavení.“;
+  - tlačítka „Použít polohu“ (hlavní, pak systémový dialog s přibližnou polohou) a „Teď ne“ (jemné).
+- **Text pro obchody:** iOS `NSLocationWhenInUseUsageDescription`: „Mirasky ukáže oblohu přesně nad tebou. Stačí přibližná poloha a zůstane jen v telefonu.“ Google Data safety: přibližná poloha, jen v zařízení, nesdílí se. Do 20 jazyků spolu s ostatními texty.
+- **Kdo nepovolí:** obloha z časového pásma (jako dnes), hra je jinak stejná. Na mapě se nic nepřipomíná, hra se sama znovu nezeptá.
+- **Nastavení** (`nastaveni.html`, karta Tvoje obloha):
+  - spínač „Podle polohy telefonu“ s řádkem „Teď přibližně 50° severní šířky. Poloha zůstává jen v telefonu.“;
+  - pod ním „Bez polohy ručně“ Sever, Rovník, Jih („Platí, když polohu vypneš nebo nepovolíš.“);
+  - když systém polohu zakázal, otevře zapnutí spínače systémové nastavení.
+- **Aktualizace:** poloha se zjišťuje při spuštění, nejvýš 1× denně, s nízkou přesností. Obloha se překreslí, když se poloha změní o víc než 1°. Skupiny „tvoje obloha“ se přepočítají jen při změně pásma po 10°, a to s toastem „Jsi pod jinou oblohou: 35° severní šířky. Nad tebou jsou nová souhvězdí.“ Hotové kousky zůstávají.
+
+**Pořadí žádostí:** 1. návštěva: tah → výsledek → Dobrou noc → **poloha** → výběr dalšího souhvězdí. 2. návštěva: tah → **UMP → ATT** → výsledek s Jasnou nocí → Dobrou noc → **upozornění** → čekání. Na každou návštěvu tak připadá nejvýš jedna žádost, vždy až po hraní.
+
+### 11.7 Odchylky od Smaragdu (pro správce DS, Smaragd jsem neměnila)
+
+| ID | Odchylka | Proč | Kde | Návrh |
+|---|---|---|---|---|
+| O-mirasky-12 | `.pohled`: svislý sloupec kulatých tlačítek 64 px na scéně (+, −, sever) u konce řádku | ovládání pohledu nesmí ležet v pásu s herním ovládáním a na mapě je dole list; 64 px podle výjimky 1.5.1 | `mapa-pohled.html`, `tah-pohled.html` | (b) jen Mirasky, nebo rozšířit 1.5.1 („herní ovládání 64 px smí být i ve sloupci u okraje scény“) |
+| O-mirasky-13 | ikony `minus` (dvojice k `plus`) a `sever` (střelka, v aplikaci se otáčí s pohledem) | + a − jako slova nefungují ve 20 jazycích a 64 px; sever ukazuje směr, který slovo neukáže | `spolecne/ikony-navrh.svg` | `minus` do sady (c), hodí se i jinde; `sever` (b) jen Mirasky |
+| O-mirasky-14 | `figure.foto`: fotka 16 : 10 se zaoblením `-m`, pod ní tučný název, popis `.slabe` a kredit `small` | Smaragd nemá obrázek s popiskem a povinným kreditem (CC BY 4.0 chce kredit u fotky) | `karta.html` | (c) nová komponenta, využije ji i Domov (LEGO, knihy) |
+| O-mirasky-15 | vykreslení souhvězdí (canvas) v kartě šablony Detail | je to kus scény jako minimapa (O-7), ne prvek UI; barvy scény `--mir-*` jsou jen v canvasu | `karta.html` | (b) jen Mirasky |
+
+Délka karty se vejde do šablony Detail („celé nejvýš 3 obrazovky“), viz měření v 11.8. Žádnou odchylku tedy nepotřebuje.
+
+### 11.8 Náčrty a měření
+
+- **Nové náčrty:** `mapa-pohled.html`, `tah-pohled.html`, `karta.html` (cs, ar, ja), `karta-nova.html`, `atlas-skupina.html`, `vyber.html`, `poloha.html`, `cekani.html`, `notifikace.html`.
+- **Změněné náčrty:**
+  - `vysledek.html`: řádek Karta souhvězdí;
+  - `atlas.html`: skupina 1 vede na seznam souhvězdí;
+  - `prvni-vysledek.html` → poloha → výběr;
+  - `druha-vysledek.html` → upozornění → čekání;
+  - `nastaveni.html`: poloha, tlačítka pohledu, upozornění;
+  - `obloha.js`: otočení mapy a nebe, portrét souhvězdí, zástupce fotky;
+  - `ikony-navrh.svg`: `minus` a `sever`.
+- **Měření** (iframe, emulace beze změny): 16 stránek × cs, ar, ja na 720 × 840, 16 na 390 × 844 a 9 nových na 320 × 568, celkem 73 vykreslení, vše zelené (přetečení, dotyk, písmo, kontrast, názvy, nejvýš 1 hlavní tlačítko, nic přes střed 360).
+- **Na 720:**
+  - listy nad scénou (výběr, čekání, mapa) 392–688, modální (poloha, upozornění) a atlas 32–348, sloupec `.pohled` v půlce s mapou;
+  - v ar jde výběr na mapě do 32–328.
+- **Délka karty Orion:** 2,95 obrazovky na 390 × 844 (ar 2,97, ja 2,97) a 2,05–2,10 na 720. Malý lev 1,54. Šablona Detail povoluje nejvýš 3 obrazovky, takže u jazyků s delšími texty (de, fi) může karta Orion vyjít přes 3. Proto: nejvýš 2 fotky, Příběh do ~60 slov, kultury nejvýš 4 řádky. Ověří se na plných textech od vývojáře.
+- **kontrola.py:** beze změny (K1 6× O-mirasky-1, O1 1× falešný).
+
 ## Recenze (B3)
 
 18. 12. 2026 · recenzent (nový kontext) · podle Smaragdu 1.6 (včetně výjimky 64 px) a `pravidla/RECENZE.md` 1.1. Obloha posuzovaná jako záměrně realistická scéna. Obrazovky jsem posoudila dřív, než jsem četla oddíly 1–10; ty jen ke kontrole chování a stavů.

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Karta souhvězdí Malý lev (nezačaté)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+@media (min-width: 600px) and (max-width: 839px) {
+  .obrazovka > .hlavicka-pod, .obrazovka > .uvod-vlevo { max-inline-size: calc((100% - var(--mezera-mrizky)) / 2); }
+}
+.mrizka > div > .karta:last-child, .mrizka > div > .karta { margin-bottom: var(--mezera-mrizky); }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
+}
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+<main class="obrazovka karta-souhvezdi" data-sablona="detail">
+  <header class="hlavicka-pod"><a class="tlacitko ikonove" href="javascript:history.back()" aria-label="Zpět" data-t-label="zpet"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1>Malý lev</h1></header>
+  <div class="mrizka"><div>
+  <section class="karta" aria-labelledby="stav">
+    <canvas class="portret" id="portret" role="img" aria-label="Malý lev: tvar souhvězdí, zatím 0 ze 3 kousků"></canvas>
+    <h2 id="stav">0 ze 3 kousků</h2>
+    <p>Dnes nízko nad severovýchodem, nejlíp kolem 2:00. Skupina Drobná na tvé obloze se otevře za 800 světla.</p>
+    <div class="tlacitka" style="margin-top:var(--m-4)"><a class="tlacitko hlavni plne" href="mapa-pohled.html">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil">Jak ho najít</h2>
+  <section class="karta"><p>Mezi Velkou medvědicí a Lvem. Jen tři slabé hvězdy, potřebuješ tmavé nebe a chvíli na přivyknutí očí.</p></section>
+  </div><div>
+  <h2 class="oddil">Co v něm uvidíš</h2>
+  <section class="karta"><div class="radek"><span>Praecipua<br><span class="slabe">nejjasnější hvězda, oranžový obr</span></span></div></section>
+  <h2 class="oddil">Příběh</h2>
+  <section class="karta"><p>Novodobé souhvězdí, zavedl ho Johannes Hevelius roku 1687. Starší příběh nemá.</p></section>
+  <details class="karta"><summary>Zdroje a licence</summary><p class="slabe">Texty jsou vlastní, z ověřených zdrojů. Čáry: ConstellationLines, hvězdy: HYG.</p></details>
+  </div></div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>(function () { function go() {
+MO.portret(MO.platno(document.getElementById('portret')), { id: 'LMi', hotovo: 0 });
+} (document.fonts ? document.fonts.ready : Promise.resolve()).then(go); addEventListener('resize', go); })();</script>
+</body>
+</html>
