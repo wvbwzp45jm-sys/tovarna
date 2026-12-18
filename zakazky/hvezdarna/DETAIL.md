@@ -64,11 +64,11 @@ Další hry v menu nejsou, dokud je v síti jedna appka (sit-her OBSAH 7).
 
 ### 2.4 Reklama „jasná noc“ a souhlasy
 
-Souhlas se **nežádá při prvním spuštění**, ale až při **prvním klepnutí na Jasnou noc** (UMP formulář musí být před prvním požadavkem na reklamu a reklama se žádá jen tady). Pořadí UMP → ATT (jen iOS) → reklama. Odmítnutí čehokoli = obecná reklama, světlo navíc stejné.
+**Vojta 18. 12. (oddíl 9):** první návštěva je **bez reklamy i bez dialogů**, Jasná noc v jejím výsledku není (`prvni-vysledek.html`). Souhlas se ukáže **jednou při druhé návštěvě, po tahu** (`druha.html` → `souhlas-ump.html` → `souhlas-att.html` → `druha-vysledek.html`), nikdy při vstupu před tahem. Teprve potom se Jasná noc zapne (UMP musí být před prvním požadavkem na reklamu). Pořadí UMP → ATT (jen iOS) → výsledek s Jasnou nocí. Když druhá návštěva skončí dřív (appka zavřená během tahu), souhlas počká na další dokončený tah. Odmítnutí čehokoli = obecná reklama, světlo navíc stejné.
 
 | Stav (náčrt) | Co je vidět | Texty | Dál |
 |---|---|---|---|
-| **UMP** (`souhlas-ump.html`) | zástupce formuláře Google nad ztlumenou mapou | vzhled a texty dodává Google | kterákoli volba → ATT (iOS) nebo reklama |
+| **UMP** (`souhlas-ump.html`) | 2. návštěva po tahu: zástupce formuláře Google nad ztlumenou mapou | vzhled a texty dodává Google | kterákoli volba → ATT (iOS) nebo výsledek |
 | **ATT** (`souhlas-att.html`) | zástupce systémového dialogu iOS | náš je jen `NSUserTrackingUsageDescription`: „Reklamu za světlo pak můžu vybrat podle toho, co tě zajímá. Když odmítneš, světlo dostaneš stejně.“ (20 jazyků) | → reklama; ATT se ptá jen jednou za život appky |
 | **Reklama běží** (bez náčrtu, celá obrazovka reklamy) | hra je pozastavená (`pause` s důvodem `ad` ze sdk), smyčka stojí, zvuk ztlumený | – | po zavření `resume`, zvuk se vrátí plynule 0,6 s |
 | **watched** (`reklama-zhlednuto.html`) | výsledek, světlo ×2, místo tlačítka štítek | toast „Jasná noc: +140 světla navíc.“; štítek „Jasná noc · +140 světla navíc“, „dnes ještě 2×“; čísla +280 | Dobrou noc → Mapa |
@@ -94,7 +94,7 @@ Souhlas se **nežádá při prvním spuštění**, ale až při **prvním klepnu
 | **Načítání** | studený start ≤ 3 s (`nacitani.html`) | tmavé nebe hned (CSS barva `--mir-nebe`), prázdný kruh minimapy a `.kostra` místo jména; `role=status` „Načítám oblohu“; žádné točítko. Hvězdy se rozsvítí, jakmile je obloha spočítaná. Atlas a mapa načítání nemají (vše je lokální). |
 | **Chyba** | poškozený `save` (`chyba.html`, šablona Stav uprostřed, ≤ 400) | „Poslední návštěva se neuložila“ / „Uložený postup byl poškozený, tak jsem načetla zálohu z 7:12. Chybí jen 7 hvězd Orionu, přibudou znovu.“ / **Pokračovat**. Bez zálohy: „Postup nejde načíst“ / „Začneš znovu od Berana. Když máš kód z jiného telefonu, načti ho v Profilu.“ / Pokračovat. Chyba přenosu: hláška v Profilu (2.3). |
 | **Offline** | celá hra | plně hratelná; jediný rozdíl je chybějící Jasná noc (`offline.html`) a formulář souhlasu v Nastavení (toast) |
-| **Hodně dat** | 88 hotových (`mapa-88.html`) | „Tvá obloha · 88 z 88“, pruh „Celý atlas 88 z 88“, rozbaleno: „Nad obzorem je teď 45 souhvězdí, všech 88 máš v atlasu. Popisky, které by se překryly, ukáže klepnutí.“, Roje „14 z 16“; „Příště: Expozice kolem Polárky. Hvězdy dál přibývají.“ Popisky se kreslí od aktuálního a nejvyššího, překrývající vynechá. Světlo „48 210“ s úzkou mezerou. |
+| **Hodně dat** | 88 hotových (`mapa-88.html`) | „Tvá obloha · 88 z 88“, pruh „Celý atlas 88 z 88“, rozbaleno: „Nad obzorem je teď 45 souhvězdí, všech 88 máš v atlasu. Popisky, které by se překryly, ukáže klepnutí.“, Roje „14 z 16“; „Nový cíl: druhý atlas, Messierův katalog · 0 z 110. Příště M42 v Orionu.“ (podle doporučené možnosti nového cíle, oddíl 9) Popisky se kreslí od aktuálního a nejvyššího, překrývající vynechá. Světlo „48 210“ s úzkou mezerou. |
 | | dlouhá jména | nejdelší jména v datech: nl „Beeldhouwer-sterrenbeeld“ (24), de „Achterdeck des Schiffs“ (22), th a hi do 24 znaků. V listu `h2` nejvýš 2 řádky (`.na-dva-radky`), celé jméno v `aria-label` a v rozbalení; v HUD 1 řádek `.na-radek`; na mapě se jméno nad 14 znaků kreslí na 2 řádky, jinak se vynechá. |
 
 ## 4. Křivka obtížnosti a překážky
@@ -166,9 +166,17 @@ Nejsou odchylkami: Jasná noc (`.tlacitko` + slabý řádek), pás 64 px (výjim
 
 ## 9. Pro Vojtu (rozhodne on)
 
-1. **Co po 88 souhvězdích?** Náčrt `mapa-88.html` jen ukazuje „hvězdy dál přibývají“ do Expozice a rojů. Možnosti: a) hra pokračuje mechanikami a rojemi bez nového cíle *(doporučuji pro v1)*; b) druhé kolo „jiné kultury“ (v2, placený balíček podle ZADANI).
-2. **Souhlas s reklamou až při prvním klepnutí na Jasnou noc** (ne při prvním spuštění). Plní „0 popupů před prvním tahem“, ale hráč, který reklamu nikdy nechce, souhlas nikdy neuvidí. a) až při klepnutí *(doporučuji)*; b) po první dokončené návštěvě.
-3. **Santa dává 25 světla 1× za rok**, jinak jen zamává. a) ano *(doporučuji)*; b) jen přelet bez dárku.
+**Odpovědi 18. 12.** (ROZHODNUTI.md „Detail, oddíl 9: odpovědi“): 1 b) po 88 přijde nový cíl; 2 souhlas při druhé návštěvě, první bez reklamy a dialogů (zapracováno, 2.4); 3 a) Santa 25 světla 1× za rok (beze změny). Zbývá vybrat nový cíl:
+
+**Nový cíl po 88 souhvězdích** (realistická obloha, bez nákupů; odhad je práce vývojáře včetně dat a náčrtu):
+
+| | Cíl | Mechanika | Odhad |
+|---|---|---|---|
+| **a)** *(doporučuji)* | **Druhý atlas: Messierův katalog, 110 objektů** (mlhoviny, hvězdokupy, galaxie), po souhvězdích, kde leží; skutečné polohy a typy, viditelné z 50° s. i z jihu. Mapa dostane druhou vrstvu, atlas druhý seznam „0 z 110“. | **Žádná nová:** objekty se hrají Mlhovinou (hlazení), hvězdokupy tahem bez čar; mění se jen obsah a cíl. | 5–7 dní (katalog a licence dat, 4 typy kresby místo 110 obrázků, druhá vrstva mapy a atlasu, 110 jmen do 20 jazyků, většina jen „M 42“) |
+| b) | **Hlubší nebe dalekohledem:** každé souhvězdí podruhé, hvězdy do 6,5 mag přes Dalekohled (stupeň 4). | Žádná nová (Hledání + lupa). | 2–3 dny; slabší: stejných 88 tvarů podruhé, hrozí opakování |
+| c) | **Obloha z jiných míst:** 8 skutečných hvězdáren (např. La Palma, Atacama, Mauna Kea, Namibie), každá s vlastní oblohou a obzorem; cíl „8 z 8 míst“. | **Ano, nová mechanika postupu** (výběr místa a cesta mezi nimi) → **rozhoduje Vojta.** | 6–9 dní (8 siluet obzoru, výpočet oblohy pro jinou šířku a čas, nová obrazovka míst) |
+
+Roje za celý rok jako samostatný cíl nenavrhuji: roje už běží podle skutečného kalendáře (atlas „Roje 14 z 16“), takže by to nebyl nový cíl. Náčrt `mapa-88.html` ukazuje možnost a); po jiné volbě se změní jen věta „Nový cíl…“.
 
 ## 10. Co nefunguje nebo chybí
 
@@ -242,3 +250,16 @@ Nejsou odchylkami: Jasná noc (`.tlacitko` + slabý řádek), pás 64 px (výjim
 | #16 (1) | neopraveno s důvodem (překlady v kroku 3, před B5). Přijato. |
 
 **Verdikt B3: PROŠLA.** [A] zelené (K1 jen O-mirasky-1 u správce DS), žádný nález 3–4, dvojky opravené, jednička #16 se zapsaným důvodem.
+
+## Úpravy po oddílu 9 (designérka, 18. 12.)
+
+| Bod | Co se změnilo |
+|---|---|
+| 1 nový cíl | 3 možnosti v oddílu 9, doporučená a) Messierův katalog (bez nové mechaniky); c) je nová mechanika pro Vojtu. `mapa-88.html`: „Nový cíl: druhý atlas, Messierův katalog · 0 z 110. Příště M42 v Orionu.“ |
+| 2 souhlas | `prvni-vysledek.html` jen Dobrou noc (bez Jasné noci). Nové `druha.html` (tah 2. návštěvy) → `souhlas-ump.html` → `souhlas-att.html` → `druha-vysledek.html` (výsledek s Jasnou nocí). Oddíl 2.4 a rozcestník přepsané. |
+| 3 Santa | beze změny (25 světla 1× za rok). |
+| 4 D23 | `generuj.py`: přepínač `D23 = True` (jedna proměnná; `False` = vše v koncové půlce jako před 1.7, ověřeno: blok 704 px pak v HTML není). Na 704–839 px jdou modální listy (Menu, Jak hrát) a Atlas (`.pocatek`) do počáteční půlky (`padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky)/2)`), toasty taky (`left: 25 %`, RTL 75 %). Na koncové straně zůstávají jen `.list-pozadi.nad-scenou` (výsledek, mapa, reklama, Santa) a `.pas`. Pod 704 px beze změny. Platí i pro slupku. |
+| 4 Expozice | kruh oblouku alfa 0,7, tah 2 px (`obloha.js`), stejně jako vodítko. |
+
+**Přeměřeno** (iframe, emulace beze změny): 37 stránek × cs, ar, ja na 720 × 840 a cs na 390 × 844 = 148 vykreslení, vše zelené (přetečení, dotyk, písmo, kontrast, názvy, nejvýš 1 hlavní tlačítko, nic přes střed 360). Na 720: Menu, Atlas a Jak hrát list 24–352 (počáteční půlka); výsledek, mapa, reklama list 384–696 (koncová, nad scénou); toast reklamy 61–299. V RTL (ar) jde výsledek do 24–336; Menu, které ještě nemá překlad (#16), s vynuceným `dir="rtl"` na 366–692, tedy počáteční půlka v RTL. `kontrola.py` beze změny (K1 6× O-mirasky-1, O1 1× falešný).
+

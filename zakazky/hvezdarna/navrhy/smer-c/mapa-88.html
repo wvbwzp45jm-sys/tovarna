@@ -21,15 +21,24 @@
 }
 @media (min-width: 600px) and (max-width: 839px) {
   .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
   .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
   .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+}
 
 @media (min-width: 600px) and (max-width: 839px) {
   .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
   .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
 }
 
 .list.atlas { max-height: 52dvh; }
@@ -57,7 +66,7 @@
   <a class="radek" href="atlas.html#roje" aria-label="Roje, 14 z 16"><span>Roje</span><span class="vpravo">14 z 16</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   </details>
   <div class="pruh"><span>Celý atlas</span><span class="vpravo">88 z 88</span><div class="stopa"><div style="width:100%"></div></div></div>
-  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: Expozice kolem Polárky. Hvězdy dál přibývají.</p>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Nový cíl: druhý atlas, Messierův katalog · 0 z 110. Příště M42 v Orionu.</p>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>

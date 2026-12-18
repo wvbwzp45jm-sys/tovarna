@@ -21,15 +21,24 @@
 }
 @media (min-width: 600px) and (max-width: 839px) {
   .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
   .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
   .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+}
 
 @media (min-width: 600px) and (max-width: 839px) {
   .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
   .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
 }
 
 .list.atlas { max-height: 52dvh; }
@@ -50,7 +59,7 @@
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<div class="list-pozadi nad-scenou"><div class="list atlas" role="region" aria-labelledby="n">
+<div class="list-pozadi nad-scenou pocatek"><div class="list atlas" role="region" aria-labelledby="n">
   <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="mapa.html" aria-label="Zpět na mapu"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h2 id="n" style="margin:0">Atlas · 8 z 88</h2></header>
   <p class="slabe">Tvá obloha z 50° severní šířky. Klepnutím ukážeš skupinu na mapě.</p>
   <section><a class="radek" href="atlas.html?tier=1" data-tier="1"><span style="flex:1">Dnes nad tebou</span><span class="vpravo">7 z 8</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=2" data-tier="2"><span style="flex:1">Zvěrokruh</span><span class="vpravo">1 z 9</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=3" data-tier="3"><span style="flex:1">Kolem tvého pólu<br><span class="slabe">200 světla · 5 z předchozí skupiny · máš 1</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=4" data-tier="4"><span style="flex:1">Tvá obloha: další měsíce<br><span class="slabe">350 světla · 5 z předchozí skupiny</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=5" data-tier="5"><span style="flex:1">Tvá obloha: celý rok<br><span class="slabe">550 světla · 5 z předchozí skupiny</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=6" data-tier="6"><span style="flex:1">Drobná na tvé obloze<br><span class="slabe">800 světla · 5 z předchozí skupiny</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=7" data-tier="7"><span style="flex:1">Druhá polokoule: velká<br><span class="slabe">1 100 světla · 5 z předchozí skupiny</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a><a class="radek" href="atlas.html?tier=8" data-tier="8"><span style="flex:1">Druhá polokoule: drobná<br><span class="slabe">1 500 světla · 5 z předchozí skupiny</span></span><span class="vpravo">zavřené</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a></section>

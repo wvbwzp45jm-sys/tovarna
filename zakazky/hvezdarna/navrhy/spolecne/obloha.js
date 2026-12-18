@@ -186,7 +186,7 @@
     });
     hvezda(c, cx, cy, 2.0, 0.6, { r: 4, zare: 22 });
     if (o.voditko !== false && !o.vyvolano) {
-      var R = o.R || W * 0.34; c.setLineDash([3, 7]); c.strokeStyle = rgba(B.slabe, 0.5); c.lineWidth = 1.2; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke(); c.setLineDash([]);
+      var R = o.R || W * 0.34; c.setLineDash([3, 7]); c.strokeStyle = rgba(B.slabe, 0.7); c.lineWidth = 2; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke(); c.setLineDash([]);
       var start = Math.PI / 2; c.strokeStyle = B.limetka; c.lineWidth = 3; c.lineCap = "round"; c.beginPath(); c.arc(cx, cy, R, start, start - uhel, true); c.stroke();
       var fx = cx + Math.cos(start - uhel) * R, fy = cy + Math.sin(start - uhel) * R;
       c.strokeStyle = rgba(B.limetka, 0.55); c.lineWidth = 1.5; c.beginPath(); c.arc(fx, fy, 28, 0, 7); c.stroke();

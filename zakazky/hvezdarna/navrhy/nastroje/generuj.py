@@ -74,12 +74,19 @@ TEXTY_VYSLEDEK = """{
 }"""
 
 # Toast na střední šířce v polovině u konce řádku, jako list (Smaragd 1.7 D23; B3 nález 3)
+# Smaragd 1.7 D23 (čeká na Vojtovo OK): na 704–839 px modální listy a toasty v POČÁTEČNÍ půlce.
+# Kdyby Vojta D23 odmítl, stačí D23 = False a znovu spustit generátor: vše zůstane v koncové půlce jako před 1.7.
+D23 = True
 STREDNI_TOAST = """
 @media (min-width: 600px) and (max-width: 839px) {
   .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
   .toast:dir(rtl) { left: 25%; }
 }
-"""
+""" + ("""@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
+}
+""" if D23 else "")
 TEXTY_TAH = """{
  ar: { _titulek: "Mirasky · رسم", nazev: "الجبار", kus: "الجزء 1 من 3 · فوق الجنوب الشرقي", napoveda: "مرّر إصبعك بحركة واحدة من نجم إلى نجم.", menu: "القائمة", mapa: "سماؤك" },
  ja: { _titulek: "Mirasky · ひと筆", nazev: "オリオン座", kus: "3つのうち1つ目 · 南東の空", napoveda: "ひと筆で星から星へ指をすべらせて。", menu: "メニュー", mapa: "あなたの空" }
@@ -359,12 +366,17 @@ STYL_C = """
 }
 @media (min-width: 600px) and (max-width: 839px) {
   .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
   .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
   .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
-""" + STREDNI_TOAST + """
+""" + ("""/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+}
+""" if D23 else "") + STREDNI_TOAST + """
 .list.atlas { max-height: 52dvh; }
 .nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
 .pas .prepinac { padding: var(--m-1); }
@@ -511,7 +523,7 @@ def smer_c_detail():
         hud(SVETLO(100), menu) + vysledek_list("Beran", "5 ze 6 hvězd",
             '<p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p>' + cislice(5, "×2", "+100"),
             pruh("Dnes nad tebou", "0 z 8", 0),
-            JASNA.replace("ukazToast(T('toast', '" + TOAST_REKLAMA + "'))", "location.href='souhlas-ump.html'") + dobrou.replace("mapa.html", "mapa-prvni.html"))),
+            dobrou.replace("mapa.html", "mapa-prvni.html"))),
         VICE_JS + kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true });"), styl=STYL_C))
 
     zapis(d + "mapa-prvni.html", stranka("Mirasky · C · Mapa první den (prázdný stav)", scena(
@@ -520,13 +532,25 @@ def smer_c_detail():
   <h2 id="n">Tvá obloha · 0 z 88</h2>
   <p class="slabe">Oranžově je dnešních 8 souhvězdí nad tebou. Beran svítí napůl.</p>
   <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: dokončíš Berana. Nové hvězdy asi za 3 hodiny.</p>
-</div></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', tier: 1, popisky: true });", "stupen-2.html"), styl=STYL_C))
+</div></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', tier: 1, popisky: true });", "druha.html"), styl=STYL_C))
 
-    # --- Souhlasy: UMP → ATT, až při prvním klepnutí na Jasnou noc
+    # --- Druhá návštěva: po tahu jednou souhlasy (UMP → ATT), pak se Jasná noc zapne (Vojta 18. 12., oddíl 9)
+    zapis(d + "druha.html", stranka("Mirasky · C · Druhá návštěva", scena(
+        hud_c("Beran", "poslední hvězda · pak Žirafa") +
+        '\n<p class="napoveda">Veď prst jedním tahem od hvězdy ke hvězdě.</p>'),
+        kresli("MO.pozadi(p); MO.kus(p, { id: 'Ari', n: 6, spojeno: 5, prst: true, voditko: 'cele' });" + minimapa(zvyraznit="'Ari'", hotovo="'nic'"), "souhlas-ump.html"), styl=STYL_C))
+
+    zapis(d + "druha-vysledek.html", stranka("Mirasky · C · Druhý výsledek, Jasná noc zapnutá", scena(
+        hud(SVETLO(160), menu) + vysledek_list("Beran", "hotovo",
+            '<p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p>' + cislice(3, "×2", "+60"),
+            pruh("Dnes nad tebou", "1 z 8", 12.5), JASNA + dobrou)),
+        VICE_JS + kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true });"), styl=STYL_C))
+
+    # --- Souhlasy: UMP → ATT, jednou při druhé návštěvě po tahu (ne při vstupu, ne při první návštěvě)
     zapis(d + "souhlas-ump.html", stranka("Mirasky · C · Souhlas s reklamou (UMP)", scena(
         hud(SVETLO(100), '') + """
 <div class="stred ztmavit"><section class="karta system" aria-labelledby="n" role="dialog">
-  <p class="slabe">Zástupce formuláře Google UMP. Vzhled a texty dodává Google, my je neměníme.</p>
+  <p class="slabe">2. návštěva, po tahu, jen jednou. Zástupce formuláře Google UMP: vzhled a texty dodává Google.</p>
   <h2 id="n">Mirasky žádá o souhlas s použitím tvých údajů</h2>
   <p>Reklama za světlo může být osobní, nebo obecná. Odmítnout jde vždy.</p>
   <div class="tlacitka">
@@ -534,19 +558,19 @@ def smer_c_detail():
     <a class="tlacitko" href="souhlas-att.html">Nesouhlasím</a>
     <a class="tlacitko jemne" href="#" onclick="ukazToast('Možnosti: podrobné volby účelů (formulář Google).'); return false;">Možnosti</a>
   </div>
-</section></div>"""), mapa_vysl(" MO.ztlum(p, 0.3);"), styl=STYL_C))
+</section></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true }); MO.ztlum(p, 0.3);"), styl=STYL_C))
 
     zapis(d + "souhlas-att.html", stranka("Mirasky · C · Sledování na iPhonu (ATT)", scena(
         hud(SVETLO(100), '') + """
 <div class="stred ztmavit"><section class="karta system" aria-labelledby="n" role="dialog">
-  <p class="slabe">Zástupce systémového dialogu iOS. Nadpis a tlačítka dává Apple, náš je jen druhý odstavec.</p>
+  <p class="slabe">Jen iPhone, hned po UMP. Zástupce systémového dialogu: nadpis a tlačítka dává Apple, náš je jen druhý odstavec.</p>
   <h2 id="n">Povolit, aby Mirasky sledovala vaši aktivitu v aplikacích a na webech jiných společností?</h2>
   <p>Reklamu za světlo pak můžu vybrat podle toho, co tě zajímá. Když odmítneš, světlo dostaneš stejně.</p>
   <div class="tlacitka">
-    <a class="tlacitko" href="reklama-zhlednuto.html">Požádat aplikaci o nesledování</a>
-    <a class="tlacitko" href="reklama-zhlednuto.html">Povolit</a>
+    <a class="tlacitko" href="druha-vysledek.html">Požádat aplikaci o nesledování</a>
+    <a class="tlacitko" href="druha-vysledek.html">Povolit</a>
   </div>
-</section></div>"""), mapa_vysl(" MO.ztlum(p, 0.3);"), styl=STYL_C))
+</section></div>"""), kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true }); MO.ztlum(p, 0.3);"), styl=STYL_C))
 
     # --- Reklama „jasná noc“: zhlédnuto, přeskočeno, nedostupné; offline
     zapis(d + "reklama-zhlednuto.html", stranka("Mirasky · C · Jasná noc zhlédnuta", scena(
@@ -600,7 +624,7 @@ def smer_c_detail():
         radky.append(f'<a class="radek" href="atlas.html?tier={i}" data-tier="{i}"><span style="flex:1">{n}{podt}</span><span class="vpravo">{v}</span>{ik("dal")}</a>')
     zapis(d + "atlas.html", stranka("Mirasky · C · Mapa a atlas (skupiny)", scena(
         hud(SVETLO(354), menu) + f"""
-<div class="list-pozadi nad-scenou"><div class="list atlas" role="region" aria-labelledby="n">
+<div class="list-pozadi nad-scenou pocatek"><div class="list atlas" role="region" aria-labelledby="n">
   <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="mapa.html" aria-label="Zpět na mapu">{ik("zpet")}</a><h2 id="n" style="margin:0">Atlas · 8 z 88</h2></header>
   <p class="slabe">Tvá obloha z 50° severní šířky. Klepnutím ukážeš skupinu na mapě.</p>
   <section>{''.join(radky)}</section>
@@ -620,7 +644,7 @@ MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, tier: t, popisky: true });"""), styl=ST
   <a class="radek" href="atlas.html#roje" aria-label="Roje, 14 z 16"><span>Roje</span><span class="vpravo">14 z 16</span>{ik("dal")}</a>
   </details>
   {pruh("Celý atlas", "88 z 88", 100)}
-  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: Expozice kolem Polárky. Hvězdy dál přibývají.</p>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Nový cíl: druhý atlas, Messierův katalog · 0 z 110. Příště M42 v Orionu.</p>
 </div></div>"""), VICE_JS + kresli("MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: 'vse', popisky: true });"), styl=STYL_C))
 
     # --- Za světlo (dalekohled a tiery)
@@ -794,7 +818,7 @@ def index():
     R = lambda h, t, v="": radek("smer-c/" + h, t, v)
     c = "".join([
         karta("C · Návštěva", "Vybraný směr (B2, 18. 12.). Otevře se rovnou na tahu, výsledek je na mapě skutečné oblohy nad tebou.", [
-            R("prvni.html", "První spuštění, stupeň 1", "den 1"), R("prvni-vysledek.html", "První výsledek, prázdná mapa"), R("mapa-prvni.html", "Mapa první den", "prázdný"),
+            R("prvni.html", "První spuštění, stupeň 1", "den 1"), R("prvni-vysledek.html", "První výsledek, prázdná mapa"), R("mapa-prvni.html", "Mapa první den", "prázdný"), R("druha.html", "Druhá návštěva (pak souhlasy)"), R("druha-vysledek.html", "Druhý výsledek, Jasná noc zapnutá"),
             R("tah.html", "Tah s minimapou"), R("tah.html?lang=ar", "Tah · arabsky", "RTL"), R("tah.html?lang=ja", "Tah · japonsky"),
             R("vysledek.html", "Výsledek na mapě"), R("vysledek.html?lang=ar", "Výsledek · arabsky", "RTL"), R("vysledek.html?lang=ja", "Výsledek · japonsky"),
             R("mapa.html", "Mapa jako domov (Dobrou noc)"), R("mapa.html?lang=ar", "Mapa · arabsky", "RTL"), R("mapa.html?lang=ja", "Mapa · japonsky"),
@@ -809,7 +833,7 @@ def index():
         karta("C · Menu, atlas a slupka", "Menu je list zespodu. Nastavení, Jazyk a Profil jsou slupka sítě.", [
             R("menu.html", "Menu"), R("atlas.html", "Mapa a atlas · skupiny"), R("mapa-88.html", "Celý atlas 88 z 88", "hodně dat"), R("jak-hrat.html", "Jak hrát"),
             radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")]),
-        karta("C · Reklama, souhlasy a stavy", "Souhlas se ptá až při prvním klepnutí na Jasnou noc, nikdy při vstupu.", [
+        karta("C · Reklama, souhlasy a stavy", "Souhlas se ptá jednou, při druhé návštěvě po tahu. První návštěva je bez reklamy i dialogů.", [
             R("souhlas-ump.html", "Souhlas s reklamou (UMP)"), R("souhlas-att.html", "Sledování na iPhonu (ATT)"),
             R("reklama-zhlednuto.html", "Jasná noc · zhlédnuto"), R("reklama-preskoceno.html", "Jasná noc · přeskočeno"), R("reklama-nedostupna.html", "Jasná noc · nedostupná"),
             R("offline.html", "Výsledek offline"), R("pauza.html", "Návrat po skrytí appky"), R("nacitani.html", "Načítání"), R("chyba.html", "Chyba načtení postupu")]),

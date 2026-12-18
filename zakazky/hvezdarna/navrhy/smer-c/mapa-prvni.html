@@ -21,15 +21,24 @@
 }
 @media (min-width: 600px) and (max-width: 839px) {
   .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
   .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
   .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+}
 
 @media (min-width: 600px) and (max-width: 839px) {
   .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
   .toast:dir(rtl) { left: 25%; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .toast { left: 25%; }
+  .toast:dir(rtl) { left: 75%; }
 }
 
 .list.atlas { max-height: 52dvh; }
@@ -64,7 +73,7 @@
 MO.kresli(function (p) {
 MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', tier: 1, popisky: true });
 });
-document.getElementById('platno').addEventListener('click', function () { location.href = 'stupen-2.html'; });
+document.getElementById('platno').addEventListener('click', function () { location.href = 'druha.html'; });
 </script>
 </body>
 </html>
