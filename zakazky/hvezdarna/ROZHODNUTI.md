@@ -181,3 +181,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Žádost o upozornění:** b) po první dokončené návštěvě (při „Dobrou noc“).
 - **Název:** upozornění na tmavou oblohu se jmenuje „Tmavá noc“, „Jasná noc“ zůstává reklamě.
 - **Vedoucí:** aby nepřišly dvě žádosti naráz, žádost o polohu se přesouvá na první otevření mapy (ne na konec 1. návštěvy); obě žádosti mají vlastní vysvětlení před systémovým dialogem.
+
+## Světlo za přesnost, animace, Smaragd 2.1 (18. 12., uživatel v relaci Továrna)
+- **Doslova:** „Počet lightů je za přesnost nakreslení. Dodělej animaci když to nakreslíš dobře-špatně, animace škáluj. Smaragd 2.1 ok“.
+- **Světlo:** odměna za tah se odvíjí od přesnosti nakreslení (spojené hvězdy, odchylka čáry, přesné tahy), ne jen od počtu hvězd. Vzorec navrhne vývojář, ekonomiku ověří simulace rytmu A.
+- **Animace výsledku:** po tahu animace podle přesnosti, plynule škálovaná (od nepovedeného po perfektní: intenzita, délka, částice, zvuk). Respektovat Omezit pohyb, strop návštěvy 60 s.
+- **Smaragd 2.1:** schválen podle doporučení: 1a ikona `minus` do sady (D32), 2a všechny výjimky Mirasky (skleněná kapsle +, −, sever 44 px, kompas, obrázky s kreditem v kartě, souhvězdí v kartě). Ověřila vedoucí, zpráva v relaci Továrna.
