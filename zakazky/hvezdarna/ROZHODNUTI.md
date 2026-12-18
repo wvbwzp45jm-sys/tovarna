@@ -187,3 +187,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Světlo:** odměna za tah se odvíjí od přesnosti nakreslení (spojené hvězdy, odchylka čáry, přesné tahy), ne jen od počtu hvězd. Vzorec navrhne vývojář, ekonomiku ověří simulace rytmu A.
 - **Animace výsledku:** po tahu animace podle přesnosti, plynule škálovaná (od nepovedeného po perfektní: intenzita, délka, částice, zvuk). Respektovat Omezit pohyb, strop návštěvy 60 s.
 - **Smaragd 2.1:** schválen podle doporučení: 1a ikona `minus` do sady (D32), 2a všechny výjimky Mirasky (skleněná kapsle +, −, sever 44 px, kompas, obrázky s kreditem v kartě, souhvězdí v kartě). Ověřila vedoucí, zpráva v relaci Továrna.
+
+## B5 po kroku 4 prošla (18. 12. večer)
+- **Co:** hratelná ukázka po kroku 4 (rytmus A, světlo a animace podle přesnosti, výběr souhvězdí, gesta, poloha, upozornění, 5 karet, ukázka bez čekání) prošla B5. Trojky #1 a #2 opraveny a ověřeny retestem; N1 (R13) opraven v 3ee2ecd s měřením prohlizec.js 6/6 (390 a 720, cs/ar/ja), jak tester podmínil.
+- **Zbývá:** #8 nereprodukováno; minimapa bez otočeného výřezu; jména hvězd jen latinkou; #13 fotky celého souhvězdí (rozhodnutí: zatím kreslit z dat); 83 dalších karet souhvězdí (~15 dní); kontrola překladů rodilými mluvčími (data/preklady/KONTROLA.md); upozornění na webu bez serveru nedoručí (až appka).

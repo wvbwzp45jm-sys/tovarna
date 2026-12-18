@@ -117,3 +117,23 @@ Commit `~/kod/mirasky` faa2556 (před ním 4416c16 gesta na nebi, 049181c návrh
 **Ostatní:** konzole bez chyb. Na všech měřených obrazovkách nic nepřetéká a žádný dotykový cíl není pod 44 px.
 
 **Konečný verdikt B5: NEPROŠLA**, protože jediné [A] pravidlo (R13, nejvýš 1 hlavní tlačítko) je červené kvůli N1. Všechny trojky jsou opravené a dvojky #3–#10 jsou opravené nebo nereprodukované. Po opravě N1 (při viditelném „Spojit X“ skrýt nebo zjemnit „Další kousek“) bránu pustím bez dalšího kola, pokud vývojář přiloží měření `prohlizec.js` na mapě s výběrem (390 a 720).
+
+### Opravy po retestu (vývojář, 18. 12.)
+
+Commit `~/kod/mirasky` 3ee2ecd, testy 57 OK, sestaveno do náhledu.
+- **N1:** „Další kousek“ se schová, když je vidět „Spojit X“ (nebo 3 návrhy). Bez výběru zůstává jako jediné hlavní tlačítko.
+- **N2:** výsledek s 0 spojenými hvězdami má hlavní akci „Další kousek“, i v 1. návštěvě. Ověřeno nečinností 35 s na 390 i 720: tlačítko spustí nový tah.
+- **Drobnosti:** v ar je ve větě výsledku arabská čárka „، “. Jméno vybraného souhvězdí kreslí jen mapa, popisek po klepnutí se pro vybrané nekreslí. Řádky ve sbaleném listu mapy mají `aria-label`, protože jinak je `prohlizec.js` hlásí jako bez názvu.
+
+Měření `prohlizec.js` na mapě s vybraným souhvězdím (Vozka) a 2 připravenými kousky, ve vlastní záložce v iframe 390 × 844 a 720 × 840:
+
+| Jazyk | Šířka | Spojit X | Další kousek | Hlavních tlačítek | Přetečení | Malý dotyk | Kontrast | Bez názvu | Zelené |
+|---|---|---|---|---|---|---|---|---|---|
+| cs | 390 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+| cs | 720 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+| ar | 390 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+| ar | 720 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+| ja | 390 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+| ja | 720 | ano | skryté | 1 | ne | 0 | 0 | 0 | ano |
+
+Mapa bez výběru (cs 390 a 720): „Další kousek“ je vidět, 1 hlavní tlačítko, zelené.
