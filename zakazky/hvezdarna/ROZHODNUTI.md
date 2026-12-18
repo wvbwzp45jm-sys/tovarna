@@ -84,3 +84,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodnuto:** zadání Mirasky (Hvězdárna) včetně 4d schváleno; OK k instalaci JDK a Android command-line tools do uživatele hub (bez sudo, bez účtu).
 - **Zdroj:** Vojta, DM 18. 12. 7:49, doslova „1Ano2Ok“. Ověřila vedoucí.
 - **Dál:** krok 1 (data, jádro hry ve webu) souběžně s M1 krok 1 Sítě her (sit-sdk proti mocku, testovací mini hra); fáze 2 Směr Mirasky.
+
+## Ladění ekonomiky po simulaci kroku 1 (18. 12., rozhodla vedoucí)
+- **Rozhodnuto:** cíle ZADANI (tier 2 do 3. dne, Montáž 4.–5. den, atlas 9–15 měsíců, Expozice přednostně večer) zůstávají; mění se parametry, ne mechaniky. Přijímám návrhy 1 (tier 2 od ≥ 3 souhvězdí tieru 1), 2 (Montáž od 4. dne), 4 (pořadí řádků rytmu, doladit v kroku 2 tak, aby základní tahy ≥ 45 %) a 5 (Expozice před tierem 3 → aktuální cíl). Návrh 3: tempo atlasu zpomalit na 9–15 měsíců parametry (počet hvězd za návštěvu / cena dalších tierů), ověřit simulací v kroku 2.
+- **Proč:** cíle jsou Vojtovy (předávka), simulace ukázala, že je současné parametry nesplní; mechaniky B2 neotevírá.
+- **Dopad:** licence: HYG se nepoužívá, otázka na zveřejnění dat odpadá. Lidová jména ve v1 podle pokrytí Wikidata (CS 11/17; Kuřátka a Tři králové chybí, nedoplňujeme bez zdroje).
+- **Kdo:** vedoucí Továrny; Vojtovi se ukáže v předání kroku 2.
