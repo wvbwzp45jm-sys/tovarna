@@ -512,3 +512,29 @@ Commity v ~/kod/mirasky (nepushnuto): ea373ee (obsah cs/en a fotky), b278e1a (p�
 - 5 vzorových karet (Ori, UMa, Cas, Sco, Cru) zatím nemá `tvrzeni` po jednotlivých tvrzeních, citace mají jen nové indické věty.
 - Karta s magnitudou a spektrální třídou (Jonas) v této dávce není.
 - Fotky pro Ari, Cnc, And a Boo, až bude ověřený NOIRLab.
+
+## Fronta po UT2: požadavky karet, Zpět, šipka (19. 12., vývojář)
+
+Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
+- **Karty po jazycích (5):**
+  - `hra/karty_rozdel.py` dělá z `data/vystup/karty.json` soubory `karty-data/zaklad.json` (35 KB) a `karty-data/<jazyk>.json` (35–80 KB). Volá ho build i vývojový server (mezipaměť `dist/dev-karty-data`, přegeneruje se, když je karty.json novější).
+  - Hra načte základ a texty jednoho jazyka až při otevření karty, en je záloha.
+  - `karty.json` se do buildu už nekopíruje. Agent karet dál zapisuje jen `data/vystup/karty.json`.
+- **Zdroje (3):** v kartě je úvodní věta a seznam plných citací ze `zdroje`.
+- **lang (4):** jazyk jména v kultuře se určuje podle písma: arabské → `ar`, dévanágarí → `sa` (u indické kultury), čínské znaky → `zh`. Latinka podle kultury: `ar-Latn`, `zh-Latn`, `sa-Latn`, `egy-Latn`, `akk-Latn`.
+- **Kultury (6):** přibyly klíče `kultura_mezopotamie` a `kultura_japonsko` ve 20 jazycích. U neznámého klíče se ukáže jen jméno bez nadpisu.
+- **k_bez_karty (2):** text je obecný ve 20 jazycích.
+- **Orion (1):**
+  - poměr stran kresby se řídí souhvězdím (0,75–1,6), Orion je 3 : 4;
+  - kotouč a záře hvězdy mají nejvýš 2/5 vzdálenosti k sousední hvězdě, takže pás jsou tři hvězdy;
+  - asterismy v datech nemají hvězdy, takže zvýraznění pásu nejde bez dat od agenta karet.
+- **Hlavní hvězda (Jonas):** karta ukazuje „Nejjasnější hvězda Rigel: magnituda 0,1, spektrální třída B8Ia.“. Třídy jsou z Wikidat P215 jako `spektraHvezd` v datech (331 pojmenovaných hvězd). Bez jména hvězdy se řádek neukáže.
+- **Zpět na Androidu** (návrh M2):
+  - na `pause` s důvodem `back` se zavře horní list nebo obrazovka (u žádosti „Ne“) a `back` se zruší přes `gameplayStart()`, jinou cestu sdk nemá;
+  - když nic otevřené není, otevře se menu a další Zpět zavře appku;
+  - menu zavřené klepnutím `back` zruší;
+  - souhlas se Zpět nezavírá;
+  - v mocku s `?test=1` simuluje Zpět Escape, takže vlastní Escape hry tam neběží;
+  - ověřeno: karta → zavřít → menu → klepnutím zavřít → menu → konec.
+- **Šipka „N dalších“:** nahoře se za „mimo“ počítá jen to, co je pod HUD, ne celá horní třetina.
+- **Ověřeno** na 390 a 720 v cs a ar: Orion, Beran (zh, sa, ar), karta bez textů (Lep) a Zpět.
