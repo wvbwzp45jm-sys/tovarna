@@ -1,0 +1,130 @@
+[
+ {
+  "kod": "QUA",
+  "imo": {
+   "maximum": "2027-01-04",
+   "ra": 230.0,
+   "dec": 49.0
+  },
+  "hra": {
+   "maximum": "2027-01-04",
+   "ra": 230.0,
+   "dec": 49.0,
+   "zdroj": "NASA MEO 2018"
+  },
+  "rozdil_dni": 0,
+  "rozdil_radiantu_st": 0.0
+ },
+ {
+  "kod": "LYR",
+  "imo": {
+   "maximum": "2027-04-23",
+   "ra": 271.0,
+   "dec": 34.0
+  },
+  "hra": {
+   "maximum": "2027-04-23",
+   "ra": 271.0,
+   "dec": 34.0,
+   "zdroj": "Wikidata"
+  },
+  "rozdil_dni": 0,
+  "rozdil_radiantu_st": 0.0
+ },
+ {
+  "kod": "ETA",
+  "imo": {
+   "maximum": "2027-05-06",
+   "ra": 338.0,
+   "dec": -1.0
+  },
+  "hra": {
+   "maximum": "2027-05-06",
+   "ra": 335.0,
+   "dec": -1.0,
+   "zdroj": "Wikidata"
+  },
+  "rozdil_dni": 0,
+  "rozdil_radiantu_st": 3.0
+ },
+ {
+  "kod": "SDA",
+  "imo": {
+   "maximum": "2027-07-31",
+   "ra": 340.0,
+   "dec": -16.0
+  },
+  "hra": {
+   "maximum": "2027-07-28",
+   "ra": 340.0,
+   "dec": -16.0,
+   "zdroj": "NASA MEO 2018"
+  },
+  "rozdil_dni": -3,
+  "rozdil_radiantu_st": 0.0
+ },
+ {
+  "kod": "CAP",
+  "imo": {
+   "maximum": "2027-07-31",
+   "ra": 307.0,
+   "dec": -10.0
+  },
+  "hra": {
+   "maximum": "2027-07-28",
+   "ra": 310.5,
+   "dec": -10.0,
+   "zdroj": "Wikidata"
+  },
+  "rozdil_dni": -3,
+  "rozdil_radiantu_st": 3.4
+ },
+ {
+  "kod": "PER",
+  "imo": {
+   "maximum": "2027-08-13",
+   "ra": 48.0,
+   "dec": 58.0
+  },
+  "hra": {
+   "maximum": "2027-08-13",
+   "ra": 48.0,
+   "dec": 58.0,
+   "zdroj": "NASA MEO 2018"
+  },
+  "rozdil_dni": 0,
+  "rozdil_radiantu_st": 0.0
+ },
+ {
+  "kod": "GEM",
+  "imo": {
+   "maximum": "2027-12-14",
+   "ra": 112.0,
+   "dec": 33.0
+  },
+  "hra": {
+   "maximum": "2027-12-14",
+   "ra": 112.0,
+   "dec": 33.0,
+   "zdroj": "NASA MEO 2018"
+  },
+  "rozdil_dni": 0,
+  "rozdil_radiantu_st": 0.0
+ },
+ {
+  "kod": "URS",
+  "imo": {
+   "maximum": "2027-12-23",
+   "ra": 217.0,
+   "dec": 76.0
+  },
+  "hra": {
+   "maximum": "2027-12-22",
+   "ra": 220.0,
+   "dec": 75.0,
+   "zdroj": "NASA MEO 2018"
+  },
+  "rozdil_dni": -1,
+  "rozdil_radiantu_st": 1.3
+ }
+]

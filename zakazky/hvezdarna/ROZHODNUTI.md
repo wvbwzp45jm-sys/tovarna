@@ -130,3 +130,12 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **1 Po 88 souhvězdích:** b) přijde nový cíl (ne jen pokračování). Jaký, navrhne designérka v DETAIL.md (bez nákupů, v rámci realistické oblohy); když půjde o novou mechaniku, ukáže se Vojtovi.
 - **2 Souhlas s reklamou (UMP → ATT):** při druhé návštěvě v appce, ne při první. Reklama „jasná noc“ se zapne až potom, první návštěva je bez reklamy i bez dialogů.
 - **3 Santa:** a) 25 světla jednou za rok, až po tahu.
+
+## Krok 2: rozhodnutí vedoucí k návrhům vývojáře (18. 12.)
+- **Rytmus „Mlhovina nejdřív 36 h po předchozí“:** přijato. Bez něj žádné ze 120 pořadí řádků nesplní zároveň základ ≥ 45 % a večerní Expozici. Jde o parametr rytmu, ne o novou mechaniku.
+- **Tier 2 ve 3. dni 35/36 (Singapur, březen, start ve 22:00 → 4. den):** přijato jako okrajový případ. Přetékání kousku (změna mechaniky) se nedělá, kritérium se znovu ověří v kroku 0 na skutečném hraní.
+- **Slabé hvězdy do 6,0 a 6,5 mag:** platí podle vývojáře (realistická obloha). DETAIL (4,5–5,0 a 5,5) se srovná s ním.
+- **Rozptyl Mlhoviny 4,0× (mimo pásmo 1,8–2,5×):** ladit v kroku 0 podle skutečných hráčů, zatím beze změny.
+- **Jména souhvězdí HI 14 a ID 3:** zdroj CC BY-SA nepoužívat (pravidlo licencí). Doplní se AI překladem s kontrolou druhým modelem v kroku 3.
+- **Roje:** SDA a CAP mají maximum o 3 dny dřív než IMO 2027. Data maxim přepočítat pro každý rok ze sluneční délky (fakt, ne převzatý text). Orionidy a Leonidy zatím chybí, protože není zdroj radiantu s komerční licencí. Do B4 je dohledat (fakta z odborné literatury, s citací), jinak ve v1 6 rojů.
+- **Ověření oblohy:** proti Astropy nejvýš 0,008° ve výšce a 0,061° v azimutu (1 800 srovnání). Hra nepočítá refrakci (až 0,19° u obzoru): přijato, rozdíl je pod velikostí hvězdy na displeji.

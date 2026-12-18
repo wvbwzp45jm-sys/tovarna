@@ -87,3 +87,73 @@ Předpoklady, které ZADANI neurčuje: souhvězdí je hotové, když má spojen�
 - Mlhovinu ani Expozici zatím nikdo nehrál; jejich odměny v simulaci jsou jen podle vzorců ZADANI.
 - Simulace „Rozptyl dovednosti“ (dobrý a ledabylý bot, 200 oblohy) a „Návrat do 60 s“ potřebují herní jádro, jsou v kroku 2.
 - Pro ROZHODNUTI: návrhy 1–5 výše a předpoklady výpočtu tierů (pásmo po 10°, výchozí šířka 45°).
+
+## 2026-12-18 · Krok 2: herní jádro, obloha, simulace (vývojář)
+
+Repo `~/kod/mirasky`, commity `cebf474` (data), `ca8c99d` (výška a azimut, ověření), `0fa5e9e` (jádro, simulace, scéna); nepushnuto. Testy: `python3 -I -m unittest discover -s testy -t testy` → **54 testů OK, 1 očekávané selhání** (tier 2 při startu ve 22:00, viz níže). `kontrola.py hra` bez nálezů.
+
+### Co je hotové
+- **Jádro** `data/jadro.py` (reference) a `hra/jadro.js` (hra), parametry v jednom `hra/parametry.json`. Rytmus podle tabulky ZADANI, plán návštěvy, tah (tolerance 28 px, strop 30 s, přesný tah ×2), Mlhovina (mřížka prachu, skryté mladé hvězdy, jádro ×2), Expozice (oblouk kolem pólu, kvalita 0,5–1, vyvolání ráno do 8 h), světlo, nákupy (tier 2 od ≥ 3 dokončených, Montáž od 4. dne, dalekohled), „Jen hvězdy“. Expozice před tierem 3 přidává aktuálnímu cíli, potom tieru 3 (ROZHODNUTI).
+- **Křivka obtížnosti, 5 stupňů podle tierů** (DETAIL 4): 1 celé vodítko, 2 vodítko jen k další hvězdě, 3 nebe 1,75× s posunem z prázdného místa, 4 dalekohled jako přepínač a slabé hvězdy do 6,0 mag, 5 nebe 2× bez vodítka, do 6,5 mag, opar. Překážky: letadlo (od 2), vláček satelitů bez značek (od 3, jen Slunce −18° až −6°), mraky (od 4, mrak 120 px při 40 px/s zakryje hvězdu nejvýš 4,4 s), opar (5), Santa jen 20.–26. 12. 18–4 h, 1× za rok, až po tahu. Nejvýš 1 překážka na návštěvu.
+- **Meteorický roj v1:** 8 rojů, ±2 dny kolem maxima, Slunce pod −6°, radiant nad obzorem (výpočet výšky), od tieru 2; 15 s, 8 meteorů, Přeskočit; nabídne se jen, když se vejde do 60 s; záznam `KOD-rok` v atlasu.
+- **Parita JS = Python:** `test_parita` přehraje 4 oblohy × 21 dní × 3 návštěvy ze simulace (dobrý a ledabylý bot) v JS a porovná plán, vyhodnocení gest, světlo a celý stav po každé návštěvě; záznam obsahuje základ, Mlhovinu, Expozici, vyvolání, letadlo, Santu a roj. Shoda na 1e-9 (V8 a libm se liší v posledním bitu u goniometrie, rozhodnutí ne). Navíc výška a azimut 50 hvězd a rozbalení dat.
+- **Minimální hra** `hra/index.html` + `hra.js` (smyčka, vstup) + `scena.js` (kreslení). UI (HUD, pás 64 px, list „Za světlo“, Dobrou noc) jen ze Smaragdu (`data-vetev="studio"`), barvy canvasu z tokenů přes `getComputedStyle`. `?test=1&datum=2027-12-10-7` krokuje smyčku přes `window.mirasky.krok(ms)`. Ověřeno v prohlížeči: 45 návštěv od 10. 12. 2027 prošlo základem, vyvoláním, Mlhovinou, Expozicí, letadlem, vláčkem, mraky, Santou a roji GEM a URS; tier 4 a stupeň 4 s dalekohledem 12. den.
+
+### Simulace (3 lokace × 12 dat, návštěvy 7:00, 13:00, 22:00; atlas 2 roky hry na oblohu)
+| Kritérium | Průměrný | Dobrý | Ledabylý | Stav |
+|---|---|---|---|---|
+| Tier 2 do 3. dne | 1.–3. den, 36/36 | 1.–3. | 1.–3. | projde |
+| … při startu ve 22:00 | 35/36, Singapur březen 4. den | stejně | stejně | **neprojde 1/36** |
+| Montáž 4.–5. den | 4. den, 36/36 | 4. | 4.–5. | projde |
+| Mlhovina od 3. dne | 3. den | 3. | 3. | projde |
+| Tier 3 do 14. dne | 4.–6. den | do 6. | do 7. | projde |
+| Atlas 9–15 měsíců | 9,4–13,2 (medián 12,3) | stejně | stejně | projde |
+| Základ od 2. týdne ≥ 45 % | 59–68 % | 59–68 % | 59–71 % | projde |
+| Expozice přednostně večer (≥ 50 % po 20:00) | 60–100 % | 60 % a víc | 57 % a víc | projde |
+| 2× po sobě stejná nová / Mlhovina ±3 dny u úplňku | 0 / 0 | 0 / 0 | 0 / 0 | projde |
+| Návštěva ≤ 60 s | max 53,2 s | 53,2 | 53,2 | projde |
+| Rozptyl dobrý : ledabylý (200 oblohy) | základ 2,33×, Mlhovina 4,0×, Expozice 1,96× | | | projde u základu (1,8–2,5); Mlhovina nad pásmem |
+
+Postřeh: tempo je dané časem (hvězdy za hodinu), ne dovedností, takže všichni tři boti dokončí atlas stejně rychle; dovednost mění jen světlo. Světla je pořád dost, ceny nic nebrzdí.
+
+**Návrhy parametrů (ROZHODNUTI 18. 12. dovolilo zpomalit atlas „počtem hvězd za návštěvu / cenou tierů“ a doladit pořadí rytmu; potvrdí vedoucí):**
+1. Přírůstek 0,25 + 0,125 × dalekohled hvězd/h (ZADANI 0,5 + 0,25), strop 1,0 (ZADANI 2,0), v tahu 3–5 (ZADANI 3–7), první návštěva 8 (ZADANI 5, aby první tah dokončil nejmenší souhvězdí). Dalekohled úroveň 0–6 a ceny beze změny.
+2. Slabé hvězdy souhvězdí (mimo čáry, v hranicích IAU) ve stupni 4 do 6,0 mag, ve stupni 5 do 6,5 mag. **Odchylka od DETAIL** (tam 4,5–5,0 a 5,5): s DETAIL hodnotami a přírůstkem 3–5 trvá atlas jen 5,1–7,8 měsíce (změřeno); se stropem 6 hvězd a 6,0/6,5 by to bylo 8,3–11,6. Rozhodne vedoucí s designérkou (jde o to, kolik slabých hvězd hráč v dalekohledu hledá).
+3. Rytmus: pořadí řádků podle ZADANI (vyvolání, večerní Expozice, „po nové základ“, Mlhovina, Expozice) a **nové pravidlo: Mlhovina nejdřív 36 h po předchozí**. Bez něj vychází základ 33–48 % (pod 45 %) nebo večerní Expozice jen 29 %; prošla jsem všech 120 pořadí řádků, žádné nesplní obojí. Vyvolání je podle ZADANI „vyvolání + základ“, v jádře je to přídavek k základnímu tahu.
+4. Tier 2 při startu ve 22:00 (1/36): přebytek kousku nepřechází do dalšího souhvězdí (předpoklad z kroku 1). Přetékání by to vyřešilo, je to ale změna mechaniky, proto jen návrh; test je `expectedFailure`.
+
+### Ověření proti nezávislým zdrojům
+- **Výška a azimut proti Astropy 6.0.1 (BSD, jen v `~/kod/mirasky/.venv`):** 50 nejjasnějších hvězd × Praha, Sydney, Singapur × 15. den každého měsíce 2027 ve 21:00 místního času = 1 800 srovnání: největší rozdíl výšky **0,008°**, azimutu 0,061° (pod 85° výšky); tolerance 0,2°. Hraniční případy tierů (maxAlt kolem 20° a kolem hranice cirkumpolárnosti; maximum a minimum výšky přes celý hvězdný den po minutě): Praha 31 hvězd, Sydney 39, Singapur 18, největší rozdíl **0,156°** (tiery počítají s J2000, Astropy s polohou k datu). Test `testy/test_obloha_nezavisle.py`, výsledky `data/vystup/overeni-astropy.json`.
+- **Obzor zvlášť:** 24 případů s výškou do ±1°: hra a Astropy (geometricky) se liší nejvýš o 0,006° a vždy se shodnou na tom, jestli je hvězda nad obzorem. S refrakcí Astropy zvedne hvězdy až o 0,19°, 3 z 24 by pak byly nad obzorem. Hra refrakci nepočítá (obloha je geometrická).
+- **Roje proti kalendáři IMO 2027** (stažen jen pro srovnání, není v repu ani ve hře; `overeni/roje-proti-imo-2027.json`):
+
+| Roj | Maximum hra / IMO | Radiant rozdíl | Zdroj ve hře |
+|---|---|---|---|
+| QUA Kvadrantidy | 4. 1. / 4. 1. | 0° | NASA MEO 2018 |
+| LYR Lyridy | 23. 4. / 23. 4. | 0° | Wikidata |
+| ETA η Akvaridy | 6. 5. / 6. 5. | 3,0° | Wikidata |
+| SDA jižní δ Akvaridy | 28. 7. / **31. 7.** | 0° | NASA MEO 2018 |
+| CAP α Kaprikornidy | 28. 7. / **31. 7.** | 3,4° | Wikidata |
+| PER Perseidy | 13. 8. / 13. 8. | 0° | NASA MEO 2018 |
+| GEM Geminidy | 14. 12. / 14. 12. | 0° | NASA MEO 2018 |
+| URS Ursidy | 22. 12. / **23. 12.** | 1,3° | NASA MEO 2018 |
+
+  SDA a CAP mají maximum o 3 dny dřív než IMO (NASA 2018 uvádí 28. 7.), URS o 1 den; okno roje je ±2 dny, takže hra je ukáže 26.–30. 7., IMO maximum 31. 7. mine. Oprava by potřebovala zdroj s komerční licencí pro data IMO; to jsem nenašla, proto beze změny.
+- **Kontrola okem:** `overeni/obloha-Europe-Prague-2027-01-15-2100.png` (celá obloha 900 × 900, zenit uprostřed, sever nahoře, východ vlevo, hvězdy do 6,5 mag podle barvy, čáry, Mléčná dráha) a `overeni/obloha-Europe-Prague-2027-01-15-2100.md` (20 nejjasnějších nad obzorem s výškou a azimutem: např. Sírius 17,3° / 147,4°, Capella 81,8° / 115,8°, Rigel 31,1° / 168,5°). Pozice Prahy 50,1° s., 14° v.; člověk porovná se Stellariem nebo otočnou mapou.
+
+### Licence nových dat
+| Co | Zdroj | Licence |
+|---|---|---|
+| Hvězdy do 6,5 mag (8 287), B−V, souhvězdí podle hranic | Wikidata (HR), hranice VI/49 | CC0; VI/49 jako v kroku 1 |
+| Mléčná dráha | ESO/S. Brunier, eso0932a (zmenšeno na 240 × 60, jas, výřez \|b\| ≤ 45°; úpravy uvedené v Titulcích) | CC BY 4.0, komerční použití dovoleno, uvést „ESO/S. Brunier“ |
+| Maxima a radianty 5 rojů (QUA, SDA, PER, GEM, URS) | NASA Meteoroid Environment Office, Meteor Shower Forecast 2018 (NTRS 20170012378) | public domain (dílo vlády USA) |
+| Radianty LYR, ETA, CAP, jména rojů | Wikidata | CC0 |
+| Ověření (není ve hře) | Astropy (BSD), IMO kalendář 2027 | jen lokální srovnání |
+Celé texty v `data/licence/`, řádky v `data/vystup/TITULKY.md`.
+
+### Co nefunguje nebo chybí
+- **Jména souhvězdí HI 14 a ID 3:** Wikidata nemá štítky ani hi/id články (hindština má jen Pup, indonéština nemá Pup, Pyx, Ret); seznamy na hi/id Wikipedii jsou CC BY-SA, a to potřebuje rozhodnutí vedoucí. Zůstává „chybi“ (anglický zástupce).
+- **Roje:** Orionidy a Leonidy nejsou, volný zdroj s RA radiantu a komerční licencí jsem nenašla, místo nich CAP a URS. Jména rojů chybí v řadě jazyků (nejvíc th 8, tr a id 7, hi 6), zatím anglicky. SDA a CAP maxima o 3 dny dřív než IMO, radiant ETA a CAP o 3° jinak.
+- **Hra je minimální:** chybí mapa (domov), minimapa, atlas, šipka „2 další“ u okraje (ve stupni 3–5 je asi 10 % cílů mimo výřez, hráč posune nebe), dvojí klepnutí na oddálení, podrž prst, zvuk, haptika, texty v dalších jazycích, ukládání přes `sit-sdk`, reklama „jasná noc“ (v jádře je, ve scéně tlačítko není). Mléčná dráha a obloha k okamžiku jsou v datech a ověřené, ve scéně se zatím kreslí jen okolí souhvězdí.
+- Mlhovinu, Expozici a roj zatím nikdo nehrál, jen boti a skript v prohlížeči.
+- Pro ROZHODNUTI: návrhy 1–4 výše; refrakce u obzoru ano/ne.
