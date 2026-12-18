@@ -85,3 +85,35 @@ Commit `~/kod/mirasky` faa2556 (před ním 4416c16 gesta na nebi, 049181c návrh
 | 14 | opraveno překladem | 18 jazyků doplněno (03cc3fc); jména souhvězdí na mapě ar jsou z dat |
 | 15 | opraveno | po severu fokus zůstane na „+“ v kapsli |
 | 16 | ponecháno | první souhvězdí volí jádro podle tieru 1 (nejkratší tah), Beran v náčrtech byl příklad; „Dám ti vědět“ při zapnutých upozorněních doplním s doručením (sit.notifications) |
+
+### Retest po opravách (tester, 18. 12.)
+
+- **Verze:** mirasky faa2556, náhled `hra.js` md5 d9e0e38….
+- **Prostředí:** Z1, vlastní záložka, iframe 390 × 760 a 720 × 760, cs, ar a ja, jedna hra v `?ukazka=1`. Pro 1. návštěvu jsem hru 2× začala znovu (cs, ar).
+- **Jak:** klepnutí byla skutečná, tahy a pinch syntetické jako minule. Emulaci jsem neměnila a localStorage jsem vrátila.
+
+| # | Výsledek | Co jsem viděla |
+|---|---|---|
+| 1 | opraveno | 35 s bez tahu dalo 0 spojeno, +0 světla a postup 0, zásobník zůstal 1. Tah přes 3 z 5 hvězd Kasiopeji dal postup 3 a +28, zbylé 2 hvězdy přišly jako další kousek. Minimapa během tahu dala +0 a zásobník se nezměnil. |
+| 2 | opraveno | Mapa otevřená během návštěvy ukazuje „Připravené jsou 2 kousky.“ a hlavní tlačítko „Další kousek“. Nový problém je v #N1. |
+| 3 | opraveno | Řádek „Karta souhvězdí“ je jen u vybraného souhvězdí. |
+| 4 | opraveno | U hotové Kasiopeji je „Už je celé“ a tlačítko Spojit chybí. Po Spojit bez připraveného kousku se ukáže toast „Vybráno · další kousek za 44 min“ a řádek zmizí. |
+| 5 | opraveno | Výsledek ukazuje „Perseus · kousek 1 ze 2“ a pak „2 ze 2“, v ar „جزء 1 من 2“. |
+| 6 | opraveno (ja) | Věta je teď „…輝いています、南東の空。“. V ar je pořád latinská čárka („الحمرة, في جهة“) místo „،“, závažnost 1. |
+| 7 | opraveno | Na 390 se list při výběru sbalí a mapa má ~210 px. Jméno vybraného souhvězdí je tučně, ale překrývá ho stejné jméno z mapy („Kasiopeja“ 2×), závažnost 1. |
+| 8 | nereprodukováno | Hotový 1. kousek Persea vede přes hvězdy, ani v další návštěvě se neposunul. |
+| 9 | opraveno | Minimapa během tahu ukončí tah a nad mapou se ukáže žádost o polohu. |
+| 10 | opraveno | Výsledek má řádek „Karta souhvězdí“ a karta pruh kousků („0 من 3“). |
+| Gesta na nebi | prošlo | Pinch s otočením nebe přiblíží a ukáže sever. Druhý prst přidaný během tahu tah nezruší (2 ze 2 spojeno). Kapsle na nebi je skrytá a objeví se až po spínači „Tlačítka přiblížení a otočení“. V ar je kapsle vlevo a + přiblíží. |
+| 3 návrhy | prošlo | Po 1. návštěvě se objeví věta a 3 řádky (cs: Kasiopeja, Perseus, Andromeda; ar: الحمل، الثور، المرأة المسلسلة) s počtem hvězd a směrem. Klepnutí hned spustí tah. |
+
+**Nové nálezy:**
+
+| # | Záv. | ID | Kroky | Skutečné |
+|---|---|---|---|---|
+| N1 | 2 ([A] červené) | R3, R13 | Mapa s připraveným kouskem, klepnout na otevřené souhvězdí. | Jsou vidět 2 plná zelená tlačítka, „Spojit Andromeda“ a „Další kousek“. Platí na 390 i 720 v cs, ar i ja (4 z 4 měření). Odporuje i popisu opravy #2 („ne, když je vidět Spojit X“). |
+| N2 | 1 | U1 | 1. návštěva, 30 s bez tahu. | Výsledek „0 spojeno“ má tlačítko „Dobrou noc“, přestože je 1 kousek připravený. Mapa pak nabízí 3 návrhy. |
+
+**Ostatní:** konzole bez chyb. Na všech měřených obrazovkách nic nepřetéká a žádný dotykový cíl není pod 44 px.
+
+**Konečný verdikt B5: NEPROŠLA**, protože jediné [A] pravidlo (R13, nejvýš 1 hlavní tlačítko) je červené kvůli N1. Všechny trojky jsou opravené a dvojky #3–#10 jsou opravené nebo nereprodukované. Po opravě N1 (při viditelném „Spojit X“ skrýt nebo zjemnit „Další kousek“) bránu pustím bez dalšího kola, pokud vývojář přiloží měření `prohlizec.js` na mapě s výběrem (390 a 720).
