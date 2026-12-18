@@ -226,3 +226,51 @@ Vzorek je v `~/kod/mirasky/data/karty/`: `obsah-vzorek.json` (obsah jednou), `te
 | 18 jazyků: AI překlad, kontrola druhým modelem, strojové kontroly | 1 |
 | Karta ve hře (obrazovka, galerie, kredity, načítání fotek, offline) | 2,5 |
 | **Celkem** | **~15 dní** (Messier později ~+8) |
+
+## 2026-12-18 · Rytmus A/B/C (vývojář, simulace; ve hře zatím beze změny)
+
+Skript `data/rytmus.py` (výsledky v `data/vystup/rytmus-abc.json`) simuluje zásobník kousků z DETAIL 11.4 na 3 lokacích × 12 datech × 3 botech. Instalace je v 18:00 a 1. den je den instalace. První návštěva dá celé první souhvězdí. Bot si vybírá souhvězdí sám (11.3): nejbližší nedokončené z otevřených skupin, přednostně dnes nad obzorem. Dovednost tahu je převzatá z `ekonomika.py`. Délka návštěvy = otevření + tahy kousků (+1,5 s mezi nimi) + výsledek + Dobrou noc + nákupy. Mlhovina a Expozice za čekání nečerpají zásobník (u B ano). Když hráč nemá co spojit, vždy může hrát mechaniku.
+
+**Boti se liší i četností:**
+- dobrý přijde vždy, když je zásobník plný (7–23 h);
+- průměrný 4× denně (7:30, 12:30, 18:30, 22:00);
+- ledabylý 2× denně a každý 3. den vynechá.
+
+Rozpětí cílů ze zadání je počítané na průměrného hráče.
+
+**Hlavní zjištění:**
+- **Odhad ~185 kousků v DETAIL neplatí pro dnešní stupně 4–5.** Čáry mají 699 hvězd, což při kousku 3–7 dává 139 kousků a při 3–5 dává 175. Slabé hvězdy ve stupních 4 a 5 ale zvednou počet kousků na 462 (do 6,0 mag) až 549 (6,0/6,5 mag).
+- Tempo určuje kapacita zásobníku × počet otevření, ne délka čekání. Průměrný hráč najde zásobník plný skoro vždy, proto má B při 45 a 60 min stejný výsledek.
+- Světlo nebrzdí: ceny skupin ×0,5 i ×0,25 dávají stejné časy.
+
+| Varianta | Parametry | Kousků | Atlas: dobrý / **průměrný** / ledabylý (dny, medián a rozpětí) | Souhvězdí 1. / 3. / 7. den (průměrný) | Návštěva medián / max, % nad 60 s | 1. den celé 1. souhvězdí |
+|---|---|---|---|---|---|---|
+| A návrh DETAIL | zásobník 3, 45→30 min, kousek 3–7, jen čáry | 139 | 6 / **13** / 35 | 1–3 / 12–18 / 38–51 | 47 / 63 s, 1 % | 36/36 |
+| B návrh DETAIL | zásobník 5, 20→15 min, 3–7, jen čáry | 139 | 4 / **10** / 26 | 1–4 / 15–27 / 52–67 | **77 / 104 s, 71 %** | 36/36 |
+| C návrh DETAIL | zásobník 2, 90→60 min, 3–7, jen čáry | 139 | 10 / **18** / 52 | 1–3 / 8–12 / 25–32 | 35 / 47 s, 0 % | 36/36 |
+| **A navrhuji** | zásobník 3, 45→30 min, kousek 3–7, slabé hvězdy do 6,0 mag ve stupni 4 i 5, ceny ×0,5 | 462 | 16,5 (15–18) / **42,5 (38–47) = 6 týdnů** / 126 (110–139) | 1–3 / 12–18 / 22–32 | 48 / 100 s, 15 % | 36/36 |
+| **B navrhuji** | zásobník **3**, 30→20 min, kousek 3–5, jen čáry, ceny ×0,5 | 175 | 6 / **19 (19–20) = 2,7 týdne** / 55 | 1–4 / 6–12 / 21–31 | 46 / 74 s, 1 % | 36/36 |
+| **C navrhuji** | zásobník 2, 90→60 min, 3–7, slabé 6,0/6,5 mag (jako dnes), ceny ×0,5 | 549 | 44 (34–47) / **86 (67–92) ≈ 2,8 měsíce** / 254 | 1–3 / 8–12 / 20–26 | 34 / 71 s, 1 % | 36/36 |
+
+**Poznámky:**
+- **Návštěva do 60 s:** návrh B (zásobník 5) ji nesplní, proto navrhuji zásobník 3. U A nad 60 s skončí 15 % návštěv: jsou to návštěvy se 3 kousky po 7 hvězdách, s nákupem nebo s mechanikou. DETAIL u A sám počítá s „1–2 min“; když má platit 60 s, pomůže kousek 3–5 (pak je potřeba víc slabých hvězd, aby atlas trval 5–7 týdnů).
+- **Rozptyl mezi hráči je velký (1 : 2,5 : 7).** Ten, kdo chodí vždy při plném zásobníku, má A za 2,5 týdne, ledabylý za 4 měsíce. Brzdu pro časté hráče dává jen interval.
+- **1. den** má průměrný hráč při instalaci v 18:00 hotová 1–3 souhvězdí (DETAIL čeká 3–4, to platí pro instalaci dopoledne).
+
+## Krok 4 (18. 12., vývojář)
+
+Commity v ~/kod/mirasky (nic nepushnuto): 1546892 (body 1–4 a 9), 5917de9 (5), 8a68c69 + 6f05ba5 (6, 7), 7c3728d + 74b4697 (8). Testy 55 OK, sestavení esbuild do náhledu (1,85 MB kvůli fotkám), kontrola bez nových nálezů (K1 9× jsou staré mir-barvy a ✓). Ověřeno ve vlastní záložce přes velikosti.html (390 a 720 px, cs a ar) a v sestavené verzi na :8765.
+
+| Bod | Stav | Poznámka |
+|---|---|---|
+| 1 Rytmus A | hotovo | zásobník 3, 45→30 min, kousek 3–7 hvězd, první návštěva celé souhvězdí, mechanika jen za čekání, slabé hvězdy st. 4–5 do 6,0 mag, ceny ×0,5; parita Python↔JS. Hra: „Další kousek“ v téže návštěvě, mapa ukazuje čas do dalšího kousku, staré uložení dostane 1 kousek. |
+| 2 Světlo za přesnost | hotovo | přesnost = spojené/n × (0,5 blízkost + 0,25 pořadí + 0,25 plynulost); světlo = hvězdy × (3 + 17·p^1,5). Simulace 30 dní: dobrý 0,95 → 18,7/hvězdu, průměrný 0,83 → 16,0, ledabylý 0,25 → 5,2; poměr dobrý:ledabylý v testu 2–4. |
+| 3 Animace | hotovo | p plynule mění záři, délku 0,7–2,2 s, 0–56 částic, 1–4 tóny, vibrace od 0,9; hodnocení 4 stupně. Omezit pohyb: 0,5 s bez částic a pulzu. Návštěva s kouskem max 38 s. |
+| 4 Výběr 11.3 | hotovo | klepnutí na souhvězdí v mapě → řádek se stavem a „Spojit X“; „Další: X · změnit“; stav.vybrane v jádře. 3 návrhy po 1. návštěvě jsou zatím jen věta „Co spojíš dál?…“, ne 3 karty. |
+| 5 Gesta 11.1 | hotovo na mapě | posun, pinch 1–6× s otočením (start 12°, přichycení ±6°), dvojí klepnutí, klávesnice; kapsle O-12 52×96/140 px, minus ze Smaragdu, sever ve vlastní sadě. **Nedodělané:** gesta na nebi (zoom 0,5–4× a spínač kapsle na nebi), otáčení okrajem mapy. |
+| 6 Poloha 11.6 | hotovo | žádost při prvním vlastním otevření mapy, 1°, tiché obnovení 1× denně jen s udělenou polohou, spínač v Nastavení. **Nedodělané:** přepočet skupin při změně pásma o 10° (jen toast). |
+| 7 Upozornění 11.5 | hotovo bez doručení | žádost po 1. návštěvě, znovu po 3 dnech; plán 48 h v hra/upozorneni.js (roj > tmavá noc > obloha, 1 denně, ticho 22–7, medián hodiny, 3 ignorovaná pozastaví), texty 20 jazyků. Doručení jen přes navržené sit.notifications: návrh zapsán jako ROZHODNUTI Sítě her 28 (minor 1.2.0), rozhraní nezměněno. Na webu bez serveru (Web Push) se nedoručí nic. |
+| 8 Karta 11.2 | hotovo pro vzorek | Ori, UMa, Cas, Sco, Cru; 8 fotek (ESO 6, ESA/Webb 2), eso0940d nešla stáhnout, NOIRLab a třetí strany vyřazeny. Texty jen cs/en (jiné jazyky ukážou en zleva doprava). Odemykání: vše vidět hned (doporučení a). |
+| 9 Ukázka | hotovo | tlačítko „Další návštěva“ na mapě v ?ukazka=1 posune čas o plný zásobník. |
+
+Další drobnosti: Atlas na 704–839 px odsazený var(--okraj) jako Menu (32/32 px změřeno v LTR i RTL na 720). Nové texty (výběr, karta, poloha, kapsle, hodnocení) jsou jen cs a en, ostatních 18 jazyků padá na en: potřebují překlad.

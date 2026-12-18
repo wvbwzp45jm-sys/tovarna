@@ -126,3 +126,19 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Co:** mění rozhodnutí 22 (MVP bez analytiky). V dalších kolech mají všechny hry sítě od první verze: a) sběr zpětné vazby ve hře (krátký formulář nebo hodnocení v menu, bez účtu), b) analytiku událostí (návštěvy, tahy, odchody, D1/D7, reklama), aby šly měřit H4 a ekonomika.
 - **Podmínky (vedoucí):** jen se souhlasem tam, kde ho zákon chce (UMP/ATT tok, souhlas při 2. návštěvě), bez osobních údajů, bez reklamního ID, data nejlépe na vlastním úložišti rodiny. Kontrola soukromí (rozhodnutí 18 bod 5) před ostrým vydáním platí dál. Volbu nástroje a místa pro data předloží Výzkum nebo vývojář s cenou; účet ani předplatné nezakládáme bez Vojty.
 - **Dopad:** rozšíření `sit-sdk` o `feedback` a `analytics` → minor verze rozhraní podle 24 (zápis do ROZHODNUTI, kontraktní test). V Mirasky se přidá do kroku 4 spolu se slupkou sítě.
+
+## 28. NÁVRH: rozhraní `notifications` v `sit-sdk` (18. 12., navrhl vývojář Mirasky, čeká na vedoucí)
+- **Stav:** jen návrh. Rozhraní se nemění, dokud ho vedoucí nepotvrdí (24). Mirasky volá `sit.notifications?.…` volitelně, bez něj nic nedoručí.
+- **Proč:** Mirasky DETAIL 11.5 a ROZHODNUTI hvězdárny 18. 12.: lokální upozornění (Obloha je připravená, Roj dnes v noci, Tmavá noc), nejvýš 1 denně, ticho 22–7, plánují se na 48 h dopředu při odchodu z appky. Plánování dělá hra (čistá funkce `hra/upozorneni.js`), doručení platforma.
+- **Návrh (aditivní, minor → apiVersion 1.2.0, `profileSchema` beze změny):**
+  - `sit.notifications.supported: boolean` – native (Capacitor Local Notifications): true; web: true jen v nainstalované PWA s Notification API (iOS 16.4+ z plochy); portály: false.
+  - `sit.notifications.permission(): Promise<'granted'|'denied'|'prompt'>` – bez dialogu.
+  - `sit.notifications.requestPermission(): Promise<'granted'|'denied'>` – systémový dialog; hra ho volá až po vlastní obrazovce.
+  - `sit.notifications.schedule(list: {id: number, at: ISO string, title: string, body: string}[]): Promise<void>` – nahradí všechna dříve naplánovaná upozornění hry (idempotentní, volá se při pauze a otevření). Nejvýš 8 položek. SDK neposílá nic na server.
+  - `sit.notifications.cancelAll(): Promise<void>`.
+  - `sit.notifications.openSettings(): Promise<boolean>` – otevře systémové nastavení appky (native), na webu `false`.
+  - událost `notification` `{id}` při otevření appky z upozornění (hra si podle ní nuluje počítadlo ignorovaných).
+- **Web bez serveru:** PWA nemá plánované lokální notifikace (Notification Triggers API zrušeno), takže `schedule()` na webu jen uloží plán a doručí položku, jejíž čas uplynul, při příštím otevření nedoručí nic (ne zpětně). Skutečné doručení na webu by chtělo Web Push se serverem: mimo rozsah, rozhodne vedoucí.
+- **Mock:** `supported` podle `?sit-upoz=1`, `schedule()` loguje do konzole a ukládá do `sit.notifications._plan` pro testy.
+- **Dopad:** hry, které `notifications` nepoužijí, nic nepoznají. Kontraktní test: schedule nahrazuje, ne přidává; žádné volání sítě.
+- **Rozhodne:** vedoucí; zapsal vývojář.
