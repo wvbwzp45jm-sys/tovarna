@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · C · Výsledek offline</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+/* Střední (skládačka rozložená) a široká: list jako panel nejvýš 400 px, na střední celý v polovině u konce řádku,
+   aby přes ohyb nešel text ani ovládání (Smaragd 1.4); scéna smí přes ohyb, HUD je v rozích. */
+@media (min-width: 600px) {
+  .list-pozadi { padding: var(--okraj); }
+  .list-pozadi .list { max-width: 400px; border-radius: var(--zaobleni-xl); }
+}
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
+  .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
+  .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+}
+@media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+.list.atlas { max-height: 52dvh; }
+.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
+.jak-hrat figure { margin: 0; }
+.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
+.zamavat:focus-visible { outline: 2px solid var(--hlavni); }
+.system { max-width: 320px; }
+.system .slabe { font-size: var(--vel-s); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="dialog" aria-labelledby="nazev">
+  <details class="vice"><summary><h2 id="nazev">Orion · <span class="slabe">kousek 1 ze 3</span></h2></summary>
+  <div class="cislice"><div><b>7</b><span data-t="c1">spojeno</span></div><div><b>×2</b><span data-t="c2">přesný tah</span></div><div><b>+140</b><span data-t="c3">světla</span></div></div>
+  </details>
+  <div class="pruh"><span data-t="tier1">Dnes nad tebou · 7 z 8</span><span class="vpravo">87 %</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="mapa.html">Dobrou noc</a></div>
+</div></div>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>document.querySelectorAll('details.vice').forEach(function (d) { if (innerHeight >= 700) d.open = true; });</script><script>
+MO.kresli(function (p) {
+MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ori', popisky: true });
+});
+</script>
+</body>
+</html>

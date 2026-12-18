@@ -13,13 +13,35 @@
 .hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
 .list.nizky { max-height: none; }
 .list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+/* Střední (skládačka rozložená) a široká: list jako panel nejvýš 400 px, na střední celý v polovině u konce řádku,
+   aby přes ohyb nešel text ani ovládání (Smaragd 1.4); scéna smí přes ohyb, HUD je v rozích. */
+@media (min-width: 600px) {
+  .list-pozadi { padding: var(--okraj); }
+  .list-pozadi .list { max-width: 400px; border-radius: var(--zaobleni-xl); }
+}
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
+  .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
+  .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+}
+@media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+.list.atlas { max-height: 52dvh; }
+.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
+.jak-hrat figure { margin: 0; }
+.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
+.zamavat:focus-visible { outline: 2px solid var(--hlavni); }
+.system { max-width: 320px; }
+.system .slabe { font-size: var(--vel-s); }
 </style>
 </head>
 <body>
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
-<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Geminidy</h1><p class="slabe">bonus 15 s · 3 z 8</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<p class="napoveda">Klepni na meteor, než zhasne. Létají od Blíženců.</p>
+<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Kvadrantidy</h1><p class="slabe">3. 1. · bonus 15 s · 2 z 8</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda">Klepni na meteor, než zhasne. Létají od Pastýře, nízko na severu.</p>
 <nav class="pas" aria-label="Bonus"><a class="tlacitko jemne" href="mapa.html">Přeskočit</a></nav>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>

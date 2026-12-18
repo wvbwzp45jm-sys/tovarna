@@ -13,6 +13,28 @@
 .hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
 .list.nizky { max-height: none; }
 .list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+/* Střední (skládačka rozložená) a široká: list jako panel nejvýš 400 px, na střední celý v polovině u konce řádku,
+   aby přes ohyb nešel text ani ovládání (Smaragd 1.4); scéna smí přes ohyb, HUD je v rozích. */
+@media (min-width: 600px) {
+  .list-pozadi { padding: var(--okraj); }
+  .list-pozadi .list { max-width: 400px; border-radius: var(--zaobleni-xl); }
+}
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+  .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
+  .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
+  .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+}
+@media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+.list.atlas { max-height: 52dvh; }
+.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
+.jak-hrat figure { margin: 0; }
+.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
+.zamavat:focus-visible { outline: 2px solid var(--hlavni); }
+.system { max-width: 320px; }
+.system .slabe { font-size: var(--vel-s); }
 </style>
 </head>
 <body>
@@ -20,24 +42,32 @@
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <details class="vice"><summary><h2 id="n">Tvá obloha · 8 z 88</h2></summary>
-  <p class="slabe">Nad obzorem je teď 45 souhvězdí.</p>
-  <div class="pruh"><span>Zvěrokruh</span><span class="vpravo">1 z 9</span><div class="stopa"><div style="width:11%"></div></div></div>
-  <a class="radek" href="#" onclick="ukazToast('Dalekohled: list zespodu jako ve variantě A.'); return false;"><span>Dalekohled · úroveň 3</span><span class="vpravo">194</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <details class="vice"><summary><h2 id="n" data-t="obloha">Tvá obloha · 8 z 88</h2></summary>
+  <p class="slabe" data-t="nadobzorem">Nad obzorem je teď 45 souhvězdí.</p>
+  <a class="radek" href="atlas.html" aria-label="Atlas po skupinách" data-t-label="atlas"><span data-t="atlas">Atlas po skupinách</span><span class="vpravo">8</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="vylepseni.html" aria-label="Dalekohled, úroveň 3 za 194 světla" data-t-label="dal"><span data-t="dal">Dalekohled · úroveň 3</span><span class="vpravo">194</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   </details>
-  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
-  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
+  <div class="pruh"><span data-t="tier">Dnes nad tebou</span><span class="vpravo" data-t="tier1">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)" data-t="pristi">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
+<script>window.TEXTY = {
+ ar: { _titulek: "Mirasky · خريطة", obloha: "سماؤك · 8 من 88", nadobzorem: "فوق الأفق الآن 45 كوكبة.", atlas: "الأطلس حسب المجموعات",
+   dal: "التلسكوب · المستوى 3", tier: "فوقك الليلة", tier1: "7 من 8", pristi: "في المرة القادمة: سديم في الثور، بقعة زرقاء. نجوم جديدة بعد نحو 3 ساعات.",
+   svetla: "ضوء", menu: "القائمة", sv: "ش,ج,ق,غ" },
+ ja: { _titulek: "Mirasky · 地図", obloha: "あなたの空 · 88のうち8", nadobzorem: "いま地平線の上に45の星座。", atlas: "グループ別の星図",
+   dal: "望遠鏡 · レベル3", tier: "今夜の空", tier1: "8のうち7", pristi: "次回：おうし座の星雲、青いしみ。新しい星はおよそ3時間後。",
+   svetla: "光", menu: "メニュー", sv: "北,南,東,西" }
+};</script>
 <script src="../spolecne/jazyk.js"></script>
 <script src="../spolecne/data.js"></script>
 <script src="../spolecne/obloha.js"></script>
 <script>
 MO.kresli(function (p) {
 MO.pozadi(p, { ridke: true });
-var top = document.querySelector('.list').getBoundingClientRect().top, R = Math.min(p.W * 0.40, (top - 64 - 44) / 2);
-MO.mapa(p, { cx: p.W / 2, cy: 64 + 22 + R, R: R, popisky: true, mlhovina: true });
+var m = MO.oblast(p, { max: p.W * 0.40 });
+MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, popisky: true, mlhovina: true, jazyk: window.JAZYK, svetove: T('sv', 'S,J,V,Z').split(',') });
 });
 document.getElementById('platno').addEventListener('click', function () { location.href = 'mlhovina.html'; });
 </script><script>document.querySelectorAll('details.vice').forEach(function (d) { if (innerHeight >= 700) d.open = true; });</script>

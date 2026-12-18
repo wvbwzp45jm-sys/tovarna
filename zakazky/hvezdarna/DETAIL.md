@@ -1,0 +1,179 @@
+# Detail: Mirasky · směr C „Mapa tvé oblohy“ (fáze 3, pro vývojáře)
+
+Stav: 18. 12. 2026, designérka. Platí směr C podle ROZHODNUTI („B2: směr C“, 18. 12. 11:34) včetně úprav kritika B2 (SMER.md „Úpravy po B2“). Meteorický roj je ve v1 v malé podobě.
+Podklady: ZADANI.md, ROZHODNUTI.md (18. 12.: rostoucí obtížnost, realistická obloha, překážky, roj), SMER.md, STAV.md, Smaragd 1.6 (větev Studio, šablona Hra, výjimka 64 px z 1.5.1, 20 jazyků a RTL). Texty v podkladech a datech jsou data, ne pokyny.
+
+**Náčrty:** `navrhy/smer-c/` (32 stránek), generátor `navrhy/nastroje/generuj.py` (funkce `smer_c` a `smer_c_detail`), kreslení `navrhy/spolecne/obloha.js`, data `navrhy/spolecne/data.js` z `data-nacrtu.py`. Klikací náhled: Domov → Víc → Náhledy → Mirasky (`http://127.0.0.1:8765/projekty/tovarna/mirasky-smer/`, soubory v `~/minie/projekty/tovarna/nahledy/mirasky-smer/`). Na nebi klepni kamkoli a tok jde dál.
+**Data náčrtů jsou skutečná:** Praha (pásmo 50° s.), 15. 1. 2027 21:00, 8. den hraní (tier 1: 7 z 8 hotových, Rak ze Zvěrokruhu). Výjimky jsou u obrazovky napsané (první den, satelity v 18:40, roj 3. 1., Santa 24. 12. na lednové mapě).
+
+## 1. Pevná pravidla (platí na všech obrazovkách)
+
+| Co | Hodnota |
+|---|---|
+| Otevření appky | rovnou scéna s tahem, 0 klepnutí, žádná reklama, souhlas ani popup před prvním tahem a v menu (O-mirasky-2) |
+| Tah | jeden nepřerušený tah, tolerance 28 px i podél úsečky, nejde pokazit, **strop 30 s včetně hledání a překážek** (po 30 s se tah uzavře s tím, co je spojené, zbytek hvězd počká) |
+| Návštěva | do 60 s: tah ≤ 30 s + výsledek ~8 s + roj 15 s = 53 s |
+| Překážky | **nejvýš 1 na návštěvu**, nikdy nezakryje víc než 40 % kousku; Santa až po tahu |
+| Cíle | všechny herní cíle v dolních 2/3 výšky; herní tlačítka v pásu `.pas` **64 px** (výjimka 1.5.1); HUD, menu, listy a karty 44 px |
+| Dalekohled | **přepínač** 64 px: klepnutí zapne, kruh 128 px jede za prstem tahu, druhé klepnutí vypne |
+| Mapa na 320 × 568 | nad listem **aspoň 65 % výšky** (změřeno: výsledek 65 % cs, 68 % ar a ja; mapa 71 %) |
+| Roj | 15 s, jen když tah skončil do 30 s, vždy jde „Přeskočit“ (64 px), cíle 64 px |
+| Jasná noc | jen na konci návštěvy, obrysové `.tlacitko` + slabý řádek „reklama · dnes ještě N×“; hlavní akce je vždy něco jiného; `ads.isAvailable() = false` → tlačítko není |
+| Omezit pohyb | systémové i ve hře: hvězdy se jen rozsvítí, mraky, letadla, vláček a Santa stojí (bez přeletu), roj bez letu stop, „duch prstu“ jako statická tečka |
+| Podrž prst | náhrada tahu u všech mechanik: podržení na první hvězdě 1,5 s spojí kousek se základní odměnou (bez ×2) |
+| Zvuk | první spuštění **zapnutý potichu** (Vojta 18. 12.): efekty i hudba na 50 % výchozí hlasitosti, audio session „ambient“ respektuje tichý režim; bez hlášky, ztlumení v Nastavení |
+| HUD | nejvýš 3 údaje v rozích přes `inset-inline`: minimapa 56 px + jméno a řádek pod ním vlevo (začátek), Menu 44 px vpravo (konec). Ve výsledku a na mapě místo minimapy světlo. |
+
+## 2. Obrazovky
+
+Šablona Smaragdu je v závorce. „List“ = `.list-pozadi.nad-scenou` + `.list` (O-mirasky-5), na střední a široké panel nejvýš 400 px (oddíl 5).
+
+### 2.1 Návštěva
+
+| Obrazovka (náčrt) | Šablona | Hlavní úkol | Hlavní akce | Texty | Po klepnutí |
+|---|---|---|---|---|---|
+| **Tah** (`tah.html`, `?lang=ar`, `?lang=ja`) | Hra, scéna + HUD | spojit nové hvězdy do kousku | tah prstem | HUD „Orion“ / „kousek 1 ze 3 · nad jihovýchodem“; nápověda „Veď prst jedním tahem od hvězdy ke hvězdě.“ (jen když se 5 s nic neděje) | minimapa → Mapa (tah se ukončí se spojenými hvězdami); Menu → list Menu; puštění prstu = konec tahu → Výsledek |
+| **Výsledek na mapě** (`vysledek.html` + ar, ja) | Hra · výsledek (O-4, O-5) | vidět, kde na mé obloze přibyl kousek | **Dobrou noc** | jméno + „kousek 1 ze 3“ (zároveň rozbalení), pruh „Dnes nad tebou · 7 z 8“, Jasná noc ×2 / „reklama · dnes ještě 3×“. Rozbaleno (výška ≥ 700 nebo klepnutím): věta tieru 1–3, `.cislice` 7 spojeno · ×2 přesný tah · +140 světla | Dobrou noc → Mapa; Jasná noc → (poprvé souhlasy) → reklama; klepnutí na souhvězdí na mapě → jeho jméno popiskem 2,6 s |
+| **Mapa jako domov** (`mapa.html` + ar, ja) | Hra (scéna) + list | vědět, kolik mám a co bude příště | žádné plné tlačítko (konec návštěvy) | „Tvá obloha · 8 z 88“ (rozbalení), pruh aktuálního tieru, „Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.“; rozbaleno: „Nad obzorem je teď 45 souhvězdí.“, Atlas po skupinách, Dalekohled · úroveň 3 · 194 | klepnutí na mapu mimo list → Tah, když čekají hvězdy (jinak popisek souhvězdí); Atlas → Atlas; Dalekohled → Za světlo |
+| **Za světlo** (`vylepseni.html`) | Formulář jako list (kompaktní) | utratit světlo, nebo přeskočit | žádné plné; „Koupit · 194“ obrysové | „Máš 354 světla.“; řádky Větší dalekohled (úroveň, efekt), další tier (cena + podmínka „máš 1“), Montáž (stav); „Zavřít“ | Koupit → toast „Koupeno. Zbývá 160 světla.“; vypnutý tier říká proč textem; Zavřít → Mapa |
+| **Minimapa** (v HUD všech scén) | O-mirasky-7 | kde na nebi teď jsem | klepnutí → Mapa | `aria-label` „Mapa tvé oblohy“; aktuální souhvězdí limetkou, ve stupni 3–5 bílý obdélník výřezu displeje | → Mapa; během tahu nereaguje (je mimo dolní 2/3) |
+
+### 2.2 Mechaniky a bonus (stejná scéna, HUD s minimapou)
+
+| Obrazovka | Hlavní úkol | Hlavní akce | Texty | Chování |
+|---|---|---|---|---|
+| **Mlhovina** (`mlhovina.html`) | rozhrnout prach a najít mladé hvězdy | hlazení prstem | HUD „Plejády“ / „v Býku · 3 ze 6 hvězd“; nápověda „Hlaď prach prstem. Schovávají se pod ním mladé hvězdy.“; pás „Jen hvězdy“ | nalezená hvězda = kroužek a tón; po 6/6 nebo 30 s Výsledek (10 světla za hvězdu, ×2 jádro); Jen hvězdy → Tah (rytmus si zapíše volbu) |
+| **Expozice** (`expozice.html`) | opsat oblouk kolem pólu | oblouk palcem | HUD „Expozice“ / „kolem Polárky · 140°“; „Opiš palcem oblouk kolem Polárky, proti směru hodin. Dál se exponuje sama, nejdéle 8 hodin.“; pás „Jen hvězdy“ | po puštění „Dobrou noc“ s „Ráno vyvoláš snímek“; ve stupni 4 mrak oblouk jen zpomalí |
+| **Ranní vyvolání** (`vyvolani.html`) | vyzvednout noční snímek | **Spojit nové hvězdy** | „Snímek z noci“, „Polárka · 7 h 20 min · oblouk 110°“, čísla 7:20 · 0,9 · +99 | 2,5 s animace vyvolání (s Omezit pohyb jen prolnutí) → Tah |
+| **Meteorický roj** (`roj.html`) | klepat na meteory | klepnutí na meteor (cíl 64 px) | HUD „Kvadrantidy“ / „3. 1. · bonus 15 s · 2 z 8“; „Klepni na meteor, než zhasne. Létají od Pastýře, nízko na severu.“; pás „Přeskočit“ | 15 s, nejvýš 8 meteorů, stopa svítí ≥ 1,5 s, 10 světla za meteor; konec nebo Přeskočit → Výsledek s řádkem „Kvadrantidy 2027 · 2 z 8 · +20“ |
+
+Roj se ohlásí jen na Mapě („Dnes v noci Kvadrantidy“ místo řádku „Příště“) a radiantem na mapě (6 paprsků, `MO.mapa({ radiant })`). Žádná notifikace.
+
+### 2.3 Menu, atlas a slupka
+
+| Obrazovka | Šablona | Hlavní úkol | Hlavní akce | Texty | Po klepnutí |
+|---|---|---|---|---|---|
+| **Menu** (`menu.html`) | Hra · menu jako list, 4 volby | dostat se jinam | žádné plné, „Pokračovat“ jemně | Mapa a atlas (8 z 88), Nastavení, Profil, Jak hrát | volby → cíle; Pokračovat nebo tah dolů → zpět, odkud přišel |
+| **Mapa a atlas · skupiny** (`atlas.html?tier=N`) | Seznam v listu nad mapou | projít 8 skupin a co chybí | klepnutí na skupinu | „Atlas · 8 z 88“, „Tvá obloha z 50° severní šířky. Klepnutím ukážeš skupinu na mapě.“; 8 řádků (otevřené „7 z 8“, zavřené „zavřené“ + cena a podmínka), oddíl Roje | řádek → skupina se na mapě obtáhne sodíkem a dostane popisky (`aria-current`); Zpět → Mapa. Skupiny pod obzorem: řádek „pod obzorem, uvidíš v dubnu“ (ODHAD z dat) |
+| **Jak hrát** (`jak-hrat.html`) | Hra · menu (list) | pochopit 4 mechaniky obrázkem | „Zpět ke hvězdám“ jemně | 4 živé náhledy scény: „Spoj hvězdy jedním tahem.“, „Hlaď prach, najdeš mladé hvězdy.“, „Opiš oblouk kolem Polárky.“, „Klepni na meteor, než zhasne.“; „Hvězdy přibývají, i když nehraješ. Prohrát nejde.“ | → Tah |
+| **Nastavení** (`../spolecne/nastaveni.html`) | Formulář | zapnout a vypnout | – (přepínače hned platí) | Zvuky, Hudba, Vibrace, Omezit pohyb; Jazyk; Tvoje obloha Sever/Rovník/Jih + „Polohu nepotřebuju“; Soukromí a reklama; Titulky a licence | Soukromí → formulář UMP (offline: toast „Formulář souhlasu potřebuje internet.“) |
+| **Jazyk** (`../spolecne/jazyk.html`) | Seznam | vybrat 1 z 20 | řádek | jména jazyků ve svém písmu, `lang` a u arabštiny `dir="rtl"` | změna hned přepne `lang/dir` a jména na mapě |
+| **Profil** (`../spolecne/profil.html`) | Detail | přenést postup | **Přenést na jiný telefon** | přezdívka, obrázek 1 z 12, „Nic se neposílá na server.“ | Přenést → QR + Sdílet kód; Načíst postup → kamera až po klepnutí, náhled před přepsáním; neplatný kód → `.hlaska.chyba` „Kód nejde přečíst. Zkontroluj, že je celý, a zkus to znovu.“ |
+
+Další hry v menu nejsou, dokud je v síti jedna appka (sit-her OBSAH 7).
+
+### 2.4 Reklama „jasná noc“ a souhlasy
+
+Souhlas se **nežádá při prvním spuštění**, ale až při **prvním klepnutí na Jasnou noc** (UMP formulář musí být před prvním požadavkem na reklamu a reklama se žádá jen tady). Pořadí UMP → ATT (jen iOS) → reklama. Odmítnutí čehokoli = obecná reklama, světlo navíc stejné.
+
+| Stav (náčrt) | Co je vidět | Texty | Dál |
+|---|---|---|---|
+| **UMP** (`souhlas-ump.html`) | zástupce formuláře Google nad ztlumenou mapou | vzhled a texty dodává Google | kterákoli volba → ATT (iOS) nebo reklama |
+| **ATT** (`souhlas-att.html`) | zástupce systémového dialogu iOS | náš je jen `NSUserTrackingUsageDescription`: „Reklamu za světlo pak můžu vybrat podle toho, co tě zajímá. Když odmítneš, světlo dostaneš stejně.“ (20 jazyků) | → reklama; ATT se ptá jen jednou za život appky |
+| **Reklama běží** (bez náčrtu, celá obrazovka reklamy) | hra je pozastavená (`pause` s důvodem `ad` ze sdk), smyčka stojí, zvuk ztlumený | – | po zavření `resume`, zvuk se vrátí plynule 0,6 s |
+| **watched** (`reklama-zhlednuto.html`) | výsledek, světlo ×2, místo tlačítka štítek | toast „Jasná noc: +140 světla navíc.“; štítek „Jasná noc · +140 světla navíc“, „dnes ještě 2×“; čísla +280 | Dobrou noc → Mapa |
+| **skipped** (`reklama-preskoceno.html`) | výsledek beze změny, tlačítko zůstává (pokus se nepočítá do 3× denně) | toast „Reklama nedoběhla, tak světlo navíc není. Světlo z tahu máš.“ | znovu Jasná noc, nebo Dobrou noc |
+| **unavailable** (`reklama-nedostupna.html`) | tlačítko zmizí do konce návštěvy | toast „Reklama se teď nenačetla. Světlo z tahu máš.“ | Dobrou noc |
+| **Offline** (`offline.html`) | `isAvailable()` false → tlačítko vůbec není, bez hlášky | – | Dobrou noc |
+| **Limit 3× denně** | tlačítko není, bez hlášky (jako offline) | – | – |
+
+### 2.5 Pauza (skrytí appky)
+
+- **Skrytí během tahu** (`visibilitychange`, sdk `pause` s důvodem `hidden`/`background`): smyčka i AudioContext stojí, tah se uzavře se spojenými hvězdami, nic se neztratí.
+- **Návrat** (`pauza.html`): scéna jako před skrytím, spojené hvězdy svítí, kroužek na poslední spojené, nápověda „Pokračuj od Bellatrix.“ Tah pokračuje od ní, 30 s se počítá znovu od návratu. Po > 15 min se návrat bere jako nová návštěva (přírůstek hvězd, rytmus).
+- **Skrytí ve výsledku nebo na mapě:** po návratu stejná obrazovka. **Během reklamy** viz 2.4.
+- Vlastní obrazovka Pauza není (šablona Hra ji dovoluje, ale C nemá co pozastavit: tah nejde prohrát a končí puštěním prstu).
+
+## 3. Stavy
+
+| Stav | Kde | Návrh (náčrt) |
+|---|---|---|
+| **Prázdný (první den)** | první spuštění (`prvni.html`) | stupeň 1, Beran (5 ze 6 hvězd, první souhvězdí Prahy od nejkratšího tahu), čárkovaná cesta celou délkou, 3 s „duch prstu“ z první hvězdy ke druhé, **bez textu** prvních 5 s (první tah do 10 s bez návodu); světlo v HUD není, dokud je 0 |
+| | první výsledek (`prvni-vysledek.html`) | „Beran · 5 ze 6 hvězd“, věta „Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.“, +100 světla, pruh 0 z 8; mapa bez hotových, Beran limetkou |
+| | mapa první den (`mapa-prvni.html`) | „Tvá obloha · 0 z 88“, „Oranžově je dnešních 8 souhvězdí nad tebou. Beran svítí napůl.“, „Příště: dokončíš Berana. Nové hvězdy asi za 3 hodiny.“ |
+| **Načítání** | studený start ≤ 3 s (`nacitani.html`) | tmavé nebe hned (CSS barva `--mir-nebe`), prázdný kruh minimapy a `.kostra` místo jména; `role=status` „Načítám oblohu“; žádné točítko. Hvězdy se rozsvítí, jakmile je obloha spočítaná. Atlas a mapa načítání nemají (vše je lokální). |
+| **Chyba** | poškozený `save` (`chyba.html`, šablona Stav uprostřed, ≤ 400) | „Poslední návštěva se neuložila“ / „Uložený postup byl poškozený, tak jsem načetla zálohu z 7:12. Chybí jen 7 hvězd Orionu, přibudou znovu.“ / **Pokračovat**. Bez zálohy: „Postup nejde načíst“ / „Začneš znovu od Berana. Když máš kód z jiného telefonu, načti ho v Profilu.“ / Pokračovat. Chyba přenosu: hláška v Profilu (2.3). |
+| **Offline** | celá hra | plně hratelná; jediný rozdíl je chybějící Jasná noc (`offline.html`) a formulář souhlasu v Nastavení (toast) |
+| **Hodně dat** | 88 hotových (`mapa-88.html`) | „Tvá obloha · 88 z 88“, pruh „Celý atlas 88 z 88“, rozbaleno: „Nad obzorem je teď 45 souhvězdí, všech 88 máš v atlasu. Popisky, které by se překryly, ukáže klepnutí.“, Roje „14 z 16“; „Příště: Expozice kolem Polárky. Hvězdy dál přibývají.“ Popisky se kreslí od aktuálního a nejvyššího, překrývající vynechá. Světlo „48 210“ s úzkou mezerou. |
+| | dlouhá jména | nejdelší jména v datech: nl „Beeldhouwer-sterrenbeeld“ (24), de „Achterdeck des Schiffs“ (22), th a hi do 24 znaků. V listu `h2` nejvýš 2 řádky (`.na-dva-radky`), celé jméno v `aria-label` a v rozbalení; v HUD 1 řádek `.na-radek`; na mapě se jméno nad 14 znaků kreslí na 2 řádky, jinak se vynechá. |
+
+## 4. Křivka obtížnosti a překážky
+
+Stupně přicházejí s tiery (nikdy datem). Při prvním výskytu je místo nápovědy řádek „**Nové:** …“ na 1 návštěvu, bez dialogu.
+
+| Stupeň (náčrt) | Kdy | Co hráč vidí | Texty | Ovládání |
+|---|---|---|---|---|
+| **1 · Jasná noc** (`prvni.html`) | tier 1 | celý kousek na displeji, čárkovaná cesta celou délkou, hvězdy do 4,5 mag | „Veď prst…“ až po 5 s | tah |
+| **2 · Bez vodítka** (`stupen-2.html`) | tier 2 (~3. den) | čárkovaně jen úsek k další hvězdě, kousky do 7 hvězd i s návratem po čáře | „**Nové:** čárkovaně je jen cesta k další hvězdě.“ | tah |
+| **3 · Větší nebe** (`stupen-3.html`) | tier 3 | souhvězdí 1,5–2× větší než displej, šipka u okraje „2 další“ (sodík), v minimapě obdélník výřezu | „**Nové:** souhvězdí je větší než displej. Posuň nebe prstem z prázdného místa, nebo dvakrát klepni.“ | posun z prázdného nebe (začátek dál než 28 px od hvězdy), dvojí klepnutí = oddálení, pás **Kde jsou?** 64 px (posune nebe ke zbytku) |
+| **4 · Dalekohled** (`hledani.html`) | tier 4–5 | slabé hvězdy 4,5–5,0 mag jen v kruhu dalekohledu | „**Nové:** slabé hvězdy uvidíš jen dalekohledem. Klepni na něj, kruh pojede za prstem.“ | pás **Dalekohled: vypnuto/zapnuto** 64 px (`aria-pressed`) |
+| **5 · Tmavé nebe** (`stupen-5.html`) | tier 6–8 | drobná a jižní souhvězdí (náčrt: Malý lev, 3 slabé hvězdy nízko nad SV), hvězdy do 5,5 mag, bez vodítka, stupně 3 + 4 | „**Nové:** opar u obzoru. Slabé hvězdy ukáže dalekohled.“ | Dalekohled 64 px |
+
+| Překážka (náčrt) | Od stupně | Vzhled | Pravidlo | Texty |
+|---|---|---|---|---|
+| **Letadlo** (`prekazka-letadlo.html`) | 2 | bílý záblesk, červené (sodík) a zelené (limetka) světlo, slabá stopa, přelet 15–30 s | tah ho nechytá, hvězda pod ním zůstane | „**Nové:** letadla. Tah je nechytá a hvězdy zůstanou na místě.“ |
+| **Santa se soby** (`santa.html`) | 2, jen 20.–26. 12. | osvětlená silueta saní a 4 sobů (bez postav cizích děl), lucerna sodíkem, letí nad mapou výsledku | **až po tahu**, 1× za noc; klepnutí (cíl 64 px v dolních 2/3, `aria-label` „Santa se soby, zamávat“) = toast „Santa zamával zpátky. +25 světla.“ (1× za rok), jinak odletí za 8 s | – |
+| **Vláček satelitů** (`prekazka-satelity.html`) | 3 | řada 20–40 slabých bodů, přelet 10–20 s | jen 1–2 h po soumraku a před svítáním (výška Slunce vzorcem), tah ho nechytá | HUD „18:40 · hodinu po soumraku“; „**Nové:** vláček satelitů. Tah chytá jen hvězdy souhvězdí.“ |
+| **Oblačnost** (`prekazka-mraky.html`) | 4 | mraky osvětlené zespodu plují přes část kousku | další hvězdu tahu nezakryjí déle než 5 s, zakrytou hvězdu tah chytí podle polohy | „**Nové:** mraky. Za pár sekund odplují, zakrytou hvězdu tah chytí i tak.“; pás Dalekohled + **Počkat na jasno** (mrak odpluje do 5 s) |
+| **Mlha a opar** (`stupen-5.html`) | 5 | světlejší vzduch od obzoru | hvězdy nad 3,5 mag zmizí mimo kruh dalekohledu | viz stupeň 5 |
+
+Na mapě (Domov) je překážka dnešní noci vidět předem: mraky jako šedá skvrna přes oblast, opar jako světlejší okraj kruhu.
+
+## 5. Velikosti okna, skládačka, dva displeje
+
+Měřeno v iframe (Chrome, 18. 12.), všechny stránky C na 320 × 568 a 390 × 844, klíčové na 344 × 882, 720 × 840 a 1280 × 800.
+
+| Šířka | Scéna a HUD | List (výsledek, mapa, atlas, menu) | Pás 64 px a nápověda |
+|---|---|---|---|
+| **320 × 568** | HUD v rozích, minimapa 56 | list jen jméno, pruh, 2 tlačítka vedle sebe (< 700 px výšky), mapa nad ním 65–71 % | pás dole uprostřed |
+| **390 × 844** | jako 320 | list otevřený (≥ 700), mapa 53–67 % | jako 320 |
+| **344 × 882** (složená skládačka) | jako 390 | mapa 52–66 % | jako 390 |
+| **720 × 840** (rozložená, střední) | scéna přes celé okno (přes ohyb smí jen scéna), HUD v rozích | **panel ≤ 400 v polovině u konce řádku** (x 384–696), mapa ve druhé polovině | nápověda v polovině u začátku, pás v polovině u konce: přes ohyb nic |
+| **1280 × 800** (široká) | scéna celá | panel 400 svisle uprostřed u konce řádku, mapa vedle (R = 40 % šířky zbytku) | pás uprostřed dole |
+| **Dva displeje** (Duo, pant) | `horizontal-viewport-segments: 2` → jako střední: mapa a scéna v levém segmentu, list v pravém, nápověda vlevo; HUD v rozích segmentů | ověřit na emulátoru (prohlížeč pant nenasimuluje) |
+
+Na šířku telefonu (výška < 500): list jako panel u konce řádku jako na široké, pás svisle u konce řádku (šablona Hra „na šířku ovládání po stranách“). Náčrt není.
+
+## 6. Jazyky (RTL a japonština)
+
+- `lang` a `dir` na `<html>` nastaví sdk; náčrty přes `?lang=ar|ja` (překlady AI, neověřené). Číslice vždy 0–9.
+- **ar (RTL):** HUD se zrcadlí přes `inset-inline` (minimapa vpravo, Menu vlevo), list a panel jdou na stranu konce řádku (na střední a široké vlevo), mapa a scéna se **nezrcadlí** (obloha je skutečná, východ zůstává vlevo). Světové strany na mapě arabsky „ش ج ق غ“. Změřeno: výsledek ar na 320 × 568 mapa 68 %, bez přetečení.
+- **ja:** systémové písmo, řádkování nadpisů 1,35, proložení 0; jména na mapě kreslí canvas písmem z `getComputedStyle(document.body).fontFamily` (riziko cizích tvarů znaků na Windows, kontrola N5). Výsledek ja 320 × 568: 68 %.
+- Texty k překladu: všechny řetězce z tabulek výše + 88 jmen + 8 rojů + `NSUserTrackingUsageDescription` a `NSCameraUsageDescription`.
+
+## 7. Odchylky od Smaragdu (návrhy pro správce DS, Smaragd jsem neměnila)
+
+| ID | Co | Proč | Kde v náčrtech | Návrh |
+|---|---|---|---|---|
+| **O-mirasky-1** | paleta scény mimo tokeny: `--mir-nebe` #06080D, `--mir-nebe-obzor` #0B1220, `--mir-mapa` #0C1426, `--mir-mlhovina` #5F8CFF, `--mir-prach` #261E28, `--mir-mrak` #16161C a barvy hvězd z B−V; jen v canvasu a pod ním | `--noc` je na OLED v posteli moc světlá, realistická obloha (ROZHODNUTI 18. 12.) chce skutečné barvy; K1 hlídá hex (6 nálezů `kontrola.py`, všechny ram.css ř. 7) | `spolecne/ram.css` | povolit hře „tokeny scény“ s prefixem hry v `data-vetev="studio"`, výjimka K1 jen pro `:root` hry |
+| **O-mirasky-2** | bez úvodní obrazovky, appka se otevře rovnou v tahu; „Jak hrát“ v menu | první tah do 10 s bez návodu, odměna do 60 s (ZADANI) | `tah.html`, `prvni.html` | doplnit do šablony Hra: „idle hra smí začít scénou, úvod pak nahrazuje Jak hrát v menu“ |
+| **O-mirasky-4** | výsledek bez rekordu a „Hrát znovu“: 3 čísla a „Dobrou noc“ | idle návštěva končí, neopakuje se | `vysledek.html` | šablona Hra · výsledek: rekord a Hrát znovu „u her s koly“ |
+| **O-mirasky-5** | list zespodu nad scénou bez zatemnění (`.list-pozadi.nad-scenou`); pod 700 px výšky jen jméno, pruh, 2 tlačítka vedle sebe; na ≥ 600 px panel ≤ 400 u konce řádku (na střední v polovině) | odměnou je mapa, musí zůstat vidět (65–71 % na 320) | `ram.css`, STYL_C v `generuj.py` | modifikátor `.list-pozadi.nad-scenou` do komponent |
+| **O-mirasky-6** | nové ikony `menu`, `profil`, `hvezda` (mřížka 24, tah 2) | Smaragd nemá menu, profil ani hvězdu; `svetlo` je žárovka Domova | `spolecne/ikony-navrh.svg` | přidat do `ikony.svg` (menu a profil se hodí i Domovu) |
+| **O-mirasky-7** | minimapa 56 px v HUD (údaj i ovládání, dotyk 56 ≥ 44) | Smaragd nemá prvek „kde jsem na scéně“ | HUD všech scén | povolit v šabloně Hra 1 „mapový“ údaj v HUD do 56 px |
+| **O-mirasky-10** *(nové)* | zástupci systémových dialogů UMP a ATT v náčrtu jsou `.karta` uprostřed | v appce je kreslí Google a Apple, náčrt jen ukazuje pořadí a náš text | `souhlas-ump.html`, `souhlas-att.html` | žádná změna DS; jen potvrdit, že náš text ATT je jediná věc, kterou píšeme |
+| **O-mirasky-11** *(nové)* | `.jak-hrat`: mřížka 2 × 2 s malými canvasy scény a popiskem 14 px v listu | „Jak hrát“ je obrázkem, Smaragd nemá obrázkovou mřížku | `jak-hrat.html` | odmítnout a nahradit 4 řádky `.radek` s ikonou je možné; doporučuji povolit jen v šabloně Hra |
+
+Nejsou odchylkami: Jasná noc (`.tlacitko` + slabý řádek), pás 64 px (výjimka 1.5.1), kostra načítání (`.kostra`), chyba (`.prazdne` v kartě, šablona Stav), atlas (`a.radek`, `.oddil`, `.pruh`).
+
+## 8. Automatické kontroly (18. 12.)
+
+- `kontrola.py navrhy/smer-c navrhy/spolecne navrhy/index.html`: **K1 6×** = paleta scény O-mirasky-1 (ram.css ř. 7), **O1 1×** = falešný nález (slovo `alert()` v komentáři jazyk.js). Nic jiného.
+- `prohlizec.js` v iframe, 38 stránek a jazykových variant na 320 × 568 a 390 × 844 + 16 klíčových na 344 × 882, 720 × 840 a 1280 × 800: **bez přetečení, bez malých dotyků, bez písma pod 12 px, bez nálezů kontrastu, nejvýš 1 hlavní tlačítko, všechny prvky s názvem**. Opraveno během kontroly: 2 řádky mapy bez přístupného názvu v zavřeném rozbalení (doplněn `aria-label`).
+- JS chyby v iframech: 0. V konzoli 1× `ERR_CONNECTION_RESET` při rychlém načítání desítek iframů z Domova (přechodné, žádný soubor nechyběl).
+- Tmavý/světlý režim: větev Studio je vždy noc, světlý režim neexistuje.
+- Neověřeno: pant (emulátor), skutečné telefony, 17 dalších jazyků (náčrty mají jen cs, ar, ja), canvas text CJK na Windows.
+
+## 9. Pro Vojtu (rozhodne on)
+
+1. **Co po 88 souhvězdích?** Náčrt `mapa-88.html` jen ukazuje „hvězdy dál přibývají“ do Expozice a rojů. Možnosti: a) hra pokračuje mechanikami a rojemi bez nového cíle *(doporučuji pro v1)*; b) druhé kolo „jiné kultury“ (v2, placený balíček podle ZADANI).
+2. **Souhlas s reklamou až při prvním klepnutí na Jasnou noc** (ne při prvním spuštění). Plní „0 popupů před prvním tahem“, ale hráč, který reklamu nikdy nechce, souhlas nikdy neuvidí. a) až při klepnutí *(doporučuji)*; b) po první dokončené návštěvě.
+3. **Santa dává 25 světla 1× za rok**, jinak jen zamává. a) ano *(doporučuji)*; b) jen přelet bez dárku.
+
+## 10. Co nefunguje nebo chybí
+
+- Náčrty jsou statické snímky; animace (duch prstu, přelety, roj, vyvolání) a 30 s strop jsou popsané, ne hratelné.
+- Náhled souhvězdí pod obzorem v Atlasu (skupiny 7–8) nemá náčrt; data náčrtu mají jen 45 souhvězdí nad obzorem.
+- Výsledek Mlhoviny a roje a „Reklama běží“ nemají vlastní náčrt (popsané v 2.2 a 2.4). Telefon na šířku bez náčrtu.
+- Mléčná dráha chybí (potřeba dat 1 v SMER.md), opar a mraky jsou procedurální.
+- Odkaz v Náhledech (`nahledy/index.html`) se jmenuje pořád „Mirasky · směr A / B / C“; soubor je mimo složku, do které smím psát, odkaz ale funguje a vede na detail C.
