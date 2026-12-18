@@ -78,3 +78,9 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - Další hry: jen native, katalog v binárce, štítek „Propagace“, nejvýš 1 karta denně ve výsledku, skryté, dokud katalog nemá jinou appku.
 - Analytika v MVP: nic neodchází ze zařízení (P10); portálům jen jejich hooky. Víc = změna podmínky, otázka pro Vojtu.
 - Písma pro CJK/AR/HI/TH: systémová, předat správci DS jako možnou odchylku (OBSAH 5).
+
+## 22. Analytika v MVP (18. 12., rozhodla vedoucí)
+- **Rozhodnuto:** MVP bez analytiky; měří se jen konzole obchodů (Play Console, App Store Connect, portály) a testy. K analytice se vrátíme po právní kontrole před ostrým vydáním.
+- **Proč:** podmínka P10 (bez cookies a osobních údajů) vylučuje Firebase Analytics; Vojta rozhodl kontrolu soukromí před ostrým vydáním (18).
+- **Dopad:** metriky mechanik Hvězdárny se v MVP měří jen testy a konzolemi.
+- **Kdo:** vedoucí Továrny; Vojtovi se předloží spolu s právní kontrolou.
