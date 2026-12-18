@@ -1,7 +1,7 @@
 # D29 · Velké karty projektů (návrh pro Smaragd 1.10)
 
 Vojta 18. 12.: „dlaždice Knihy apod. držet jako velké karty přes celou obrazovku a jít víc po scrollu“.
-Stav: náhled na živém Domově (vrstva `velke-karty.css` nad Smaragdem 1.9), Smaragd beze změny. Čeká na OK.
+Stav: SCHVÁLENO 18. 12. večer („Ano“), zavedeno jako Smaragd 1.10 (Domov cache v34).
 
 ## Co se mění
 - Rozcestník `.dlazdice.male` na Přehledu: místo 3 malých dlaždic v řadě jedna karta na řádek přes celou šířku sloupce.
