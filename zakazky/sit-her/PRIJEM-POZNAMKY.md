@@ -28,10 +28,11 @@
 15. Data safety / App Privacy štítky: „jednou pro všechny“ [P4], v rozboru „znalost, neověřeno“ (ROZBOR 8.2). Ověří se při stavbě.
 
 ## b) Kde se ZADANI odchyluje od PREDAVKA
-Od Vojtových odpovědí nikde. Od textu oddílů 4 a 7 předávky na třech místech, protože tam zůstal stav před odpověďmi 12 a 13 (kritik 18. 12. je četl ještě bez nich):
+Od Vojtových odpovědí nikde. Od textu oddílů 4 a 7 předávky na čtyřech místech, protože tam zůstal stav před odpověďmi 12 a 13 (kritik 18. 12. je četl ještě bez nich):
 1. **Záložní hub:** oddíl 4 má „Záložní hub Sada her (ROZBOR 8)“, brána „< 60 → záložní hub“, H9 „záložní hub nejvýš jako pokus“. Odpověď 12: hub ani jako záloha. ZADANI hub vyřadilo; co při < 60 místo něj, je otázka 2.
 2. **Začátek mobilu:** oddíl 4 „mobilní síť začne, až jsou 2 hotové hry různých žánrů“ a kritik „mobil po 10–13 a výběru 2 her“. Odpověď 13: mobil hned, zároveň s portály. ZADANI: jádro mobilu se staví hned, 2 appky potřebují 2 hry, druhá není určena (otázka 1). Pořadí z odpovědi 7 (portály → Android) je odpovědí 13 nahrazeno souběhem.
-3. **Sdílený profil:** oddíl 4 dává „sdílený profil a cloud-save“ mimo rozsah (MVP-2, až po H1), oddíly 3 a 4 (MVP-2m) přitom profil přenášejí kódem/QR a providerem. ZADANI to čte jako: mimo rozsah je profil přes server/účet a cloud-save mimo portály, místní přenos mezi appkami je v rozsahu. Jen výklad, ne nový obsah; kritik B0 ať potvrdí.
+3. **Sdílený profil:** oddíl 4 dává „sdílený profil a cloud-save“ mimo rozsah (MVP-2, až po H1), oddíly 3 a 4 (MVP-2m) přitom profil přenášejí kódem/QR a providerem. ZADANI to čte jako: mimo rozsah je profil přes server/účet a cloud-save mimo portály, místní přenos mezi appkami je v rozsahu. Kritik B0: není to výklad ani odchylka, „MVP-2“ v P4 je podle ROZBOR ř. 90 profil přes server a cloud-save; přenos kódem/QR je v P1, P3.2 a MVP-2m. Vojta to potvrzovat nemusí.
+4. **Větev brány 60–120 „další hry do appek jako sady“** (P4, ROZBOR ř. 703): je to hub v malém, odpověď 12 ji ruší. ZADANI: při 60–120 nejvýš třetí appka, bez sad; Vojta potvrdí v otázce 2.
 
 Jinak 1:1: problém, uživatelé, úkoly, MVP-1 a MVP-2m, cíle a kill kritéria, rizika, účty a peníze.
 
@@ -47,11 +48,21 @@ Mimo obě M: iOS (MVP-3m, po H9 a H6), vlastní web (MVP-0, s doménou), appky 3
 1. M1 krok 1 (1–2 dny): Bridge vs. vlastní adaptéry a **jedno rozhraní `sit-sdk`** včetně módu `native`. Bez něj by M2 stavěla vlastní API.
 2. Pak souběžně: M1 adaptéry portálů s Hvězdárnou a M2 jádro (Capacitor, AdMob testovací reklamy, UMP) s Hvězdárnou jako první appkou. Současně Vojta zakládá účty (Play, AdMob, Firebase) a sbírá testery, ať 14 dní testu začne, jakmile je první podepsaný build.
 3. Druhá appka, až bude druhá hra; podání s odstupem 2–4 týdny.
+**Pojistka (kritik B0):** rozhraní sdk z kroku 1 zmrazit před souběhem a jádro M2 ověřit na testovací mini hře, ne až na Hvězdárně (Hvězdárna je pilot obou M i samostatná zakázka; když se zpozdí, stály by obě).
+
 Každá M má vlastní B4 (kritik u L k architektuře rozhraní sdk na začátku).
 
 ## d) Otázky pro Vojtu
 1. **Druhá hra pro mobilní start** (2 appky různých žánrů, zatím jen Hvězdárna): a) druhou vybere Výzkum z trychtýře podle auditu klíčových slov v Play, mezitím Továrna staví jádro a Hvězdárnu jako appku 1 *(doporučuji: odpověď 11 a PREDAVKA chtějí 2 odlišné žánry)* b) určíš ji ty teď.
-2. **Co při slabé bráně, když hub není** (< 60 instalací na appku, nebo varování Googlu): a) žádné další appky, stávající zůstanou jako vizitka, iOS se nestaví *(doporučuji: zbytek pravidla H9 z předávky bez hubu)* b) jiný plán.
+2. **Slabá brána a iOS:** a) když první appky nedosáhnou 60 instalací měsíčně, zůstanou jako vizitka a další nepřibudou; při 60–120 jen třetí appka, žádné sady her v jedné appce; iOS až po ověření Androidu (H9 a H6), „mobily hned“ teď znamená jen Android *(doporučuji: pravidla předávky bez hubu, odpovědi 7 a 12)* b) jinak (iOS hned, nebo jiný plán).
 3. **Účty a klíče navíc:** a) AdMob a Firebase (zásady soukromí, app-ads.txt) založíš ty spolu s Play Console; upload klíč pro podpis vytvoří Továrna na Macu mimo git a zálohu si uložíš do správce hesel, podpis appek drží Google (Play App Signing) *(doporučuji: Pravidlo 1, a bez klíče na Macu nejde build)* b) klíč vytvoříš a budeš držet jen ty.
 4. **Osobní účet a zveřejnění tvých údajů:** appka s reklamou je v EU nejspíš „obchodník“ a Google u ní může ukázat tvé jméno, adresu a kontakt (neověřeno). a) Před zaplacením 25 $ to v Play Console zkontroluješ a když to tak bude, rozhodneš znovu (osobní, nebo jiná cesta) *(doporučuji)* b) přijímáš to předem.
 5. **Právní kontrola a test:** a) uzavřený test běží jen s testovacími reklamami AdMob, kontrolu GDPR/COPPA s Minie uděláte před produkcí první appky *(doporučuji: test se nezdrží a skutečné reklamy v EHP nezapneme bez kontroly, odpověď 3)* b) kontrola ještě před uzavřeným testem.
+
+## Zpráva pro Vojtu (návrh, odešle vedoucí)
+Síť her přijata: jeden základ pro herní portály a samostatné hry na Android, obojí najednou, první hra Hvězdárna. Kritik zadání pustil s úpravami. Potřebuju 5 odpovědí, stačí třeba „aaaaa“:
+1. Druhou hru do obchodu vybere Výzkum podle toho, co lidi hledají, do té doby stavíme základ a Hvězdárnu (a), nebo ji určíš ty (b)?
+2. Když první hry v obchodě neprorazí, zůstanou jako vizitka a další nepřidáme; iPhone až po ověření Androidu (a), nebo jinak (b)?
+3. Účet na reklamu a web se zásadami soukromí založíš ty spolu s Google Play; podpisový klíč vytvoříme na Macu a zálohu si dáš do správce hesel (a), nebo klíč jen u tebe (b)?
+4. Google možná u her s reklamou zveřejní tvé jméno a adresu: před zaplacením 25 $ to zkontroluješ a pak rozhodneš (a), nebo to bereš předem (b)?
+5. Test s 12 lidmi poběží jen se zkušební reklamou a kontrolu soukromí uděláme spolu před ostrým vydáním (a), nebo kontrola už před testem (b)?
