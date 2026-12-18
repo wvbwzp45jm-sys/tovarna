@@ -38,3 +38,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Námitka kritika:** <doplní vedoucí po B0>
 - **Jak ověřeno:** B0 kritik; Vojta
 - **Rozhodl:** vedoucí, Vojta schválí (H14)
+
+## Odpovědi Vojty na otázky Výzkumu (18. 12., předal Výzkum)
+- **Kontrola jmen v jazycích:** a) AI překlad s kontrolou druhým modelem, rodilí mluvčí až po vydání.
+- **Nákupy ve v1:** a) ve v1 jen dobrovolná reklama „jasná noc“, nákupy později.
+- **Název:** otevřený (Vojta se ptá, jestli je Mirasky univerzální). Bundle ID na názvu nezávisí, stavbu neblokuje.
+- **Zdroj:** zpráva relace Výzkum 18. 12.; Vojtova slova jsou v její relaci.
