@@ -95,3 +95,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozhodnuto:** tempo atlasu (9–15 měsíců) se nemá řešit jen čísly. Mechaniky se smí postupně ztěžovat a přidávat prvky: hledání na větší ploše oblohy, pozorování dalekohledem (přiblížení slabších hvězd) apod. Začít lehce, obtížnost přidávat postupně (po tierech / dnech).
 - **Zdroj:** zpráva uživatele v relaci Továrna 18. 12.: „Můžeme klidně ztížit postupně mechaniky, přidat nějaké prvky apod. Nutnost hledat na větší ploše, koukat dalekohledem apod. Začneme lehce a postupně přidáváme obtížnost“.
 - **Dopad:** ruší omezení „B2 neotevírá mechaniky“ pro křivku obtížnosti; designér ji zahrne do variant směru, krok 2 ji ověří simulací (tier 2 do 3. dne a lehký začátek musí zůstat).
+
+## Realistická obloha (18. 12., uživatel v relaci Továrna)
+- **Rozhodnuto:** obloha co nejrealističtější (skutečné polohy, jasnosti a barvy hvězd, Mléčná dráha, přirozený soumrak a atmosféra). Ve v1 jedno pozadí a jedna reálná obloha; kupovaná pozadí až do budoucna. Ovládání a UI prvky zůstávají ve Smaragdu, jen obloha je realistická scéna (canvas), ne stylizace Smaragdu.
+- **Zdroj:** zpráva uživatele 18. 12.: „obloha ať je co nejvíc realistická… teď jedno pozadí a jedna reálná obloha. Prvky zůstávají ve smaragdu, ale obloha je reál“.
+- **Dopad:** varianty směru se liší UI a křivkou obtížnosti, ne stylem oblohy. Mléčná dráha a barvy hvězd potřebují zdroj s licencí (ověří vývojář dat).
