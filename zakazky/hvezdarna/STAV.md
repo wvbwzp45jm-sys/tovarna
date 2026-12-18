@@ -291,6 +291,6 @@ Commit 1e04d1a v ~/kod/mirasky (nepushnuto). Testy 57 OK, sestaveno do náhledu,
 Měření (velikosti.html, cs a ar, 390 a 720 px, prohlizec.js): výsledek po 1. návštěvě, mapa, výsledek neúplného tahu, volby souhlasu, karta s rekordem. Všechno zelené: 1 hlavní tlačítko (na mapě s návrhy 0), bez přetečení, malých dotyků, kontrastu a emoji. Po „Dobrou noc“ žádný toast.
 
 Otevřené:
-- Nové texty v 17 jazycích (mimo cs, en, ar) jsem přeložila sama a druhý model je zatím nezkontroloval.
+- Nové texty v 18 jazycích zkontroloval Sonnet (zvlášť ar, ja, zh, hi, th): 6 oprav v de, nl, pl, es, it, pt-BR, commit ef86d60.
 - U hvězd, kde Wikidata nemají arabský štítek (142 ze 333), zůstává v ar latinka.
 - Syntetické tahy je potřeba ověřit na telefonu.
