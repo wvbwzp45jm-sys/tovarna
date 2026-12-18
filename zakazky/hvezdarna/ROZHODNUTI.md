@@ -174,3 +174,10 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Co:** mění ZADANI (GPS mimo rozsah, poloha z časového pásma). Obloha a „dnes nad tebou“ se počítají z polohy telefonu.
 - **Podmínky (vedoucí):** jen hrubá poloha (Android `ACCESS_COARSE_LOCATION`, iOS „přibližná poloha“, web Geolocation s nízkou přesností), zaokrouhlit na 1° a uložit jen v zařízení, nikam neposílat. Žádost o povolení s vysvětlením až v kontextu (při první mapě nebo v Nastavení), ne při startu. Bez povolení nebo při chybě platí dnešní výpočet z časového pásma a ruční volba. Do obchodů: popis použití polohy (iOS `NSLocationWhenInUseUsageDescription`, Google Data safety: přibližná poloha, jen v zařízení). Kontrola soukromí před vydáním to zahrne.
 - **Dopad:** sit-sdk nebo hra potřebuje `location` (na webu Geolocation API, v appce Capacitor Geolocation); tiery „tvoje obloha“ se přepočítají z polohy (pásmo po 10° zůstává pro tiery, přesná poloha jen pro vykreslení oblohy).
+
+## Rytmus, upozornění a název (18. 12., uživatel v relaci Továrna)
+- **Doslova:** „A, B,A“ (otázky: rytmus a/b/c, kdy žádat o upozornění a/b, název „Tmavá noc“ a/b).
+- **Rytmus:** A: 2–3 kousky za návštěvu, 1 kousek za 45 min, atlas asi 5–7 týdnů (čísla potvrdí simulace vývojáře).
+- **Žádost o upozornění:** b) po první dokončené návštěvě (při „Dobrou noc“).
+- **Název:** upozornění na tmavou oblohu se jmenuje „Tmavá noc“, „Jasná noc“ zůstává reklamě.
+- **Vedoucí:** aby nepřišly dvě žádosti naráz, žádost o polohu se přesouvá na první otevření mapy (ne na konec 1. návštěvy); obě žádosti mají vlastní vysvětlení před systémovým dialogem.
