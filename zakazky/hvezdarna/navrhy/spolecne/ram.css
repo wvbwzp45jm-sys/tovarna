@@ -41,9 +41,20 @@ body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none
 .list-pozadi.nad-scenou { background: transparent; pointer-events: none; }
 .list-pozadi.nad-scenou .list { pointer-events: auto; }
 
-/* O-mirasky-3: tlačítko „Jasná noc“ nese druhý řádek s označením reklamy */
-.tlacitko.dvourade { flex-direction: column; gap: 0; padding-block: var(--m-2); line-height: 1.2; }
-.tlacitko.dvourade small { font-size: var(--vel-xs); font-weight: var(--vaha-text); color: var(--slabe); }
+/* Jasná noc: tlačítko a pod ním slabý řádek s označením reklamy (existující prvky) */
+.jasna .tlacitko { width: 100%; }
+.jasna .slabe { margin: 2px 0 0; text-align: center; font-size: var(--vel-xs); }
+/* Výsledek: věta a čísla rozbalením; pod 700 px výšky jen jméno, pruh a 2 tlačítka vedle sebe (kritik B2, bod 2) */
+.list details.vice { margin: var(--m-1) 0; }
+.list details.vice > summary { min-height: var(--dotyk); display: flex; align-items: center; cursor: pointer; }
+.list details.vice > summary h2 { margin: 0; }
+@media (max-height: 699px) {
+  .list .tlacitka { flex-direction: row; align-items: flex-start; margin-top: var(--m-2); }
+  .list .tlacitka > * { flex: 1 1 0; min-width: 0; }
+  .list { padding-top: var(--m-1); }
+  .list::before { margin-bottom: var(--m-1); }
+  .list .pruh { padding: 0; }
+}
 
 /* Dobrou noc: jen text na ztlumeném nebi */
 .dobrou-noc { position: absolute; z-index: 2; inset-inline: var(--okraj); top: 38%; text-align: center; }

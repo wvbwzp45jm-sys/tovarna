@@ -62,23 +62,25 @@ TEXTY_VYSLEDEK = """{
  ar: { _titulek: "Mirasky · نتيجة", nazev: "الجبار", tier: "فوقك الليلة", kus: "الجزء 1 من 3",
    veta: "صيّاد بحزام من ثلاثة نجوم. رِجل الجبار عند قدمه يلمع أبيض مزرقًا، ومنكب الجوزاء في كتفه برتقالي.",
    c1: "نجوم موصولة", c2: "خط دقيق", c3: "ضوء", dal: "تلسكوب أكبر", dal2: "المستوى 3 · نجوم أكثر كل ساعة",
-   jasna: "ليلة صافية: ‎+140 ضوء", jasna2: "إعلان اختياري · 3 مرات أخرى اليوم", noc: "تصبح على خير", dale: "متابعة",
+   jasna: "ليلة صافية ×2", jasna2: "إعلان · 3 مرات أخرى اليوم", vice: "المزيد عن الكوكبة", noc: "تصبح على خير", dale: "متابعة",
    toast: "هنا سيُعرض إعلان لمدة 30 ثانية تقريبًا. بعد المشاهدة ‎+140 ضوء.", tier1: "فوقك الليلة · 7 من 8",
    menu: "القائمة", svetla: "ضوء", sv: "ش,ج,ق,غ", mapa: "خريطة سمائك" },
  ja: { _titulek: "Mirasky · 結果", nazev: "オリオン座", tier: "今夜の空", kus: "3つのうち1つ目",
    veta: "三つ星のベルトを締めた狩人。足もとのリゲルは青白く、肩のベテルギウスはオレンジ色に輝きます。",
    c1: "つないだ星", c2: "正確な線", c3: "光", dal: "大きな望遠鏡", dal2: "レベル3 · 1時間あたりの星が増える",
-   jasna: "晴れた夜：光 +140", jasna2: "任意の広告 · 今日はあと3回", noc: "おやすみなさい", dale: "続ける",
+   jasna: "晴れた夜 ×2", jasna2: "広告 · 今日はあと3回", vice: "星座についてもっと", noc: "おやすみなさい", dale: "続ける",
    toast: "ここで約30秒の広告が流れます。見終わると光 +140。", tier1: "今夜の空 · 8つ中7つ",
    menu: "メニュー", svetla: "光", sv: "北,南,東,西", mapa: "あなたの空の地図" }
 }"""
 
-JASNA = ('<button class="tlacitko dvourade" type="button" onclick="ukazToast(T(\'toast\', \'' + TOAST_REKLAMA + '\'))">'
-         '<span data-t="jasna">Jasná noc: +140 světla</span><small data-t="jasna2">dobrovolná reklama · dnes ještě 3×</small></button>')
+JASNA = ('<div class="jasna"><button class="tlacitko" type="button" onclick="ukazToast(T(\'toast\', \'' + TOAST_REKLAMA + '\'))">'
+         '<span data-t="jasna">Jasná noc ×2</span></button><p class="slabe" data-t="jasna2">reklama · dnes ještě 3×</p></div>')
+VICE_JS = "<script>document.querySelectorAll('details.vice').forEach(function (d) { if (innerHeight >= 700) d.open = true; });</script>"
 
 CISLICE = ('<div class="cislice"><div><b>7</b><span data-t="c1">spojeno</span></div>'
            '<div><b>×2</b><span data-t="c2">přesný tah</span></div><div><b>+140</b><span data-t="c3">světla</span></div></div>')
 
+PRUH_TIER = '<div class="pruh"><span data-t="tier1">Dnes nad tebou · 7 z 8</span><span class="vpravo">87 %</span><div class="stopa"><div style="width:87.5%"></div></div></div>'
 STITEK_TIER = '<span class="stitek aktivni"><span class="tecka"></span><span data-t="tier">Dnes nad tebou</span></span>'
 
 
@@ -96,7 +98,7 @@ def scena(obsah, popis="Mirasky, noční obloha"):
 
 HLEDANI_JS = "var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: [b[5][0] + 18, b[5][1] + 14], sipka: true });"
 PAS_64 = lambda prvni, druhy: f'<nav class="pas" aria-label="Herní ovládání">{prvni}{druhy}</nav>'
-DALEKOHLED_64 = '<button class="tlacitko" type="button" aria-pressed="true">' + "{ik_d}" + 'Dalekohled</button>'
+DALEKOHLED_64 = '<button class="tlacitko" type="button" aria-pressed="true" onclick="var z = this.getAttribute(\'aria-pressed\') === \'true\'; this.setAttribute(\'aria-pressed\', !z); this.textContent = z ? \'Dalekohled: vypnuto\' : \'Dalekohled: zapnuto\';">Dalekohled: zapnuto</button>'
 
 # ---------------------------------------------------------------- A · Okno do noci
 def smer_a():
@@ -109,13 +111,14 @@ def smer_a():
     zapis(d + "vysledek.html", stranka("Mirasky · A · Výsledek", scena(
         hud(SVETLO(354), MENU_A) + f"""
 <div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="nazev">
-  <h2 id="nazev" data-t="nazev">Orion</h2>
-  <p class="slabe">{STITEK_TIER} · <span data-t="kus">kousek 1 ze 3</span></p>
+  <details class="vice"><summary><h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2></summary>
   <p data-t="veta">{VETA}</p>
   {CISLICE}
   <a class="radek" href="vylepseni.html"><span><span data-t="dal">Větší dalekohled</span><br><span class="slabe" data-t="dal2">úroveň 3 · víc hvězd za hodinu</span></span><span class="vpravo">194</span>{ik("dal")}</a>
+  </details>
+  {PRUH_TIER}
   <div class="tlacitka">{JASNA}<a class="tlacitko hlavni" href="noc.html" data-t="noc">Dobrou noc</a></div>
-</div></div>"""), kresli("MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true, popisky: true, box: { x: 70, y: 64, w: p.W - 140, h: p.H * 0.30 } });"),
+</div></div>"""), VICE_JS + kresli("var top = document.querySelector('.list').getBoundingClientRect().top; MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true, popisky: true, box: { x: 60, y: 70, w: p.W - 120, h: top - 100 } });"),
         texty=TEXTY_VYSLEDEK))
 
     zapis(d + "vylepseni.html", stranka("Mirasky · A · Vylepšení", scena(
@@ -147,15 +150,15 @@ def smer_a():
 
     zapis(d + "prekazky.html", stranka("Mirasky · A · Překážky: mraky a vláček satelitů", scena(
         hud(SVETLO('2 870'), MENU_A) + """
-<p class="napoveda"><b>Nové:</b> mraky. Zakryté hvězdy počkají, nebo je najdi dalekohledem v mezeře.</p>""" +
-        PAS_64(DALEKOHLED_64.replace("{ik_d}", ik("dalekohled", True)).replace('aria-pressed="true"', 'aria-pressed="false"'), '<a class="tlacitko" href="noc.html">Počkat na jasno</a>')),
+<p class="napoveda"><b>Nové:</b> mraky. Za pár sekund odplují, zakrytou hvězdu tah chytí i tak.</p>""" +
+        PAS_64(DALEKOHLED_64.replace("{ik_d}", ik("dalekohled", True)).replace('aria-pressed="true"', 'aria-pressed="false"').replace('>Dalekohled: zapnuto<', '>Dalekohled: vypnuto<'), '<a class="tlacitko" href="noc.html">Počkat na jasno</a>')),
         kresli("MO.pozadi(p); MO.tah(p, { spojeno: 3 }); MO.prekazky(p, { vlacek: [p.W * 0.05, p.H * 0.18, p.W * 0.95, p.H * 0.30], mraky: [0.35, 0.28] });", "vysledek.html")))
 
     zapis(d + "menu.html", stranka("Mirasky · A · Menu", scena(
         hud(SVETLO(354), MENU_A) + f"""
 <div class="list-pozadi"><div class="list" role="dialog" aria-labelledby="n">
   <h2 id="n">Menu</h2>
-  <a class="radek" href="atlas.html">{ik("mapa", True)}<span style="flex:1">Atlas</span><span class="vpravo">8 z 88</span>{ik("dal")}</a>
+  <a class="radek" href="atlas.html"><span style="flex:1">Atlas</span><span class="vpravo">8 z 88</span>{ik("dal")}</a>
   <a class="radek" href="../spolecne/nastaveni.html">{ik("nastaveni")}<span style="flex:1">Nastavení</span>{ik("dal")}</a>
   <a class="radek" href="../spolecne/profil.html">{ik("profil", True)}<span style="flex:1">Profil</span>{ik("dal")}</a>
   <a class="radek" href="#" onclick="ukazToast('Jak hrát: 4 obrázky bez textu, náčrt v detailu.'); return false;">{ik("info")}<span style="flex:1">Jak hrát</span>{ik("dal")}</a>
@@ -166,7 +169,7 @@ def smer_a():
 
     zapis(d + "obtiznost.html", stranka("Mirasky · A · Stupeň 4: dalekohled", scena(
         hud(SVETLO('1 240'), MENU_A) + """
-<p class="napoveda"><b>Nové:</b> slabé hvězdy uvidíš jen dalekohledem. Podrž ho a veď prst dál.</p>""" +
+<p class="napoveda"><b>Nové:</b> slabé hvězdy uvidíš jen dalekohledem. Klepni na něj, kruh pojede za prstem.</p>""" +
         PAS_64(DALEKOHLED_64.replace("{ik_d}", ik("dalekohled", True)), '<button class="tlacitko" type="button" onclick="ukazToast(\'Šipka u okraje ukáže, kde je zbytek.\')">' + ik("hledat") + 'Kde jsou?</button>')),
         kresli(HLEDANI_JS, "vysledek.html")))
 
@@ -223,7 +226,7 @@ def smer_b():
   <p class="slabe">{DNESNI_NOC}</p>
   <p><b>7 nových hvězd</b> · Orion, kousek 1 ze 3</p>
   <a class="tlacitko hlavni" href="tah.html">Spojit hvězdy</a>
-  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 8 z 88">{ik("mapa", True)}Atlas<span>8 z 88</span></a><a href="dalekohled.html">{ik("dalekohled", True)}Dalekohled</a></div>
+  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 8 z 88">Atlas<span>8 z 88</span></a><a href="dalekohled.html">Dalekohled</a></div>
   <div class="jak"><a class="tlacitko jemne" href="#" onclick="ukazToast('Jak hrát: 4 obrázky bez textu, náčrt v detailu.'); return false;">Jak hrát</a></div>"""),
         kresli("MO.pozadi(p); MO.tah(p, { spojeno: 0, box: { x: 70, y: 90, w: p.W - 140, h: p.H * 0.34 } });"), styl=STYL_B))
 
@@ -233,16 +236,16 @@ def smer_b():
   <p><b>Dnes Mlhovina</b> · Plejády v Býku, 6 skrytých hvězd</p>
   <a class="tlacitko hlavni" href="mlhovina.html">Rozhrnout prach</a>
   <div class="jak"><a class="tlacitko jemne" href="tah.html">Jen hvězdy</a></div>
-  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 8 z 88">{ik("mapa", True)}Atlas<span>8 z 88</span></a><a href="dalekohled.html">{ik("dalekohled", True)}Dalekohled</a></div>"""),
+  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 8 z 88">Atlas<span>8 z 88</span></a><a href="dalekohled.html">Dalekohled</a></div>"""),
         kresli("MO.pozadi(p); MO.mlhovina(p, { nalezene: [], stopa: [] });"), styl=STYL_B))
 
     zapis(d + "uvod-novinka.html", stranka("Mirasky · B · Úvod s novinkou", uvod(f"""
   <h1>Mirasky</h1>
   <p class="slabe">Měsíc couvá · Orion nad jihem</p>
-  <div class="hlaska">{ik("dalekohled", True)}<span><b>Nové od dnešní noci:</b> pozorovací dalekohled. Slabé hvězdy uvidíš jen v jeho kruhu.</span></div>
+  <div class="hlaska">{ik("info")}<span><b>Nové od dnešní noci:</b> pozorovací dalekohled. Slabé hvězdy uvidíš jen v jeho kruhu.</span></div>
   <p><b>6 nových hvězd</b> · Orion, kousek 2 ze 3</p>
   <a class="tlacitko hlavni" href="tah-dalekohled.html">Spojit hvězdy</a>
-  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 23 z 88">{ik("mapa", True)}Atlas<span>23 z 88</span></a><a href="dalekohled.html">{ik("dalekohled", True)}Dalekohled</a></div>"""),
+  <div class="dlazdice"><a href="atlas.html" aria-label="Atlas, 23 z 88">Atlas<span>23 z 88</span></a><a href="dalekohled.html">Dalekohled</a></div>"""),
         kresli("MO.pozadi(p); MO.tah(p, { spojeno: 0, box: { x: 70, y: 90, w: p.W - 140, h: p.H * 0.26 } });"), styl=STYL_B))
 
     pauza = '<a class="tlacitko" href="pauza.html">Pauza</a>'
@@ -268,7 +271,7 @@ def smer_b():
 
     zapis(d + "tah-dalekohled.html", stranka("Mirasky · B · Stupeň 4: dalekohled", scena(
         hud('<h1>Orion</h1><p class="slabe">kousek 2 ze 3 · 1 slabá hvězda</p>', pauza) +
-        '\n<p class="napoveda">Podrž Dalekohled a veď prst. V kruhu uvidíš slabé hvězdy.</p>' +
+        '\n<p class="napoveda">Dalekohled je zapnutý: kruh jede za prstem a ukáže slabé hvězdy.</p>' +
         PAS_64(DALEKOHLED_64.replace("{ik_d}", ik("dalekohled", True)), "")),
         kresli(HLEDANI_JS, "vysledek.html")))
 
@@ -346,27 +349,31 @@ def smer_c():
     zapis(d + "vysledek.html", stranka("Mirasky · C · Výsledek na mapě", scena(
         hud(SVETLO(354), menu) + f"""
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="dialog" aria-labelledby="nazev">
-  <h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2>
+  <details class="vice"><summary><h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2></summary>
   <p data-t="veta">{VETA}</p>
   {CISLICE}
-  <div class="pruh"><span data-t="tier1">Dnes nad tebou · 7 z 8</span><span class="vpravo">87 %</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  </details>
+  {PRUH_TIER}
   <div class="tlacitka">{JASNA}<a class="tlacitko hlavni" href="mapa.html" data-t="noc">Dobrou noc</a></div>
-</div></div>"""), kresli("""MO.pozadi(p, { ridke: true });
-var sv = T('sv', 'S,J,V,Z').split(',');
-MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, zvyraznit: 'Ori', popisky: true, jazyk: window.JAZYK, svetove: sv });"""),
+</div></div>"""), VICE_JS + kresli("""MO.pozadi(p, { ridke: true });
+var sv = T('sv', 'S,J,V,Z').split(','), top = document.querySelector('.list').getBoundingClientRect().top;
+var R = Math.min(p.W * 0.40, (top - 64 - 44) / 2);
+MO.mapa(p, { cx: p.W / 2, cy: 64 + 22 + R, R: R, zvyraznit: 'Ori', popisky: true, jazyk: window.JAZYK, svetove: sv });"""),
         texty=TEXTY_VYSLEDEK, styl=STYL_C))
 
     zapis(d + "mapa.html", stranka("Mirasky · C · Mapa", scena(
         hud(SVETLO(354), menu) + f"""
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <h2 id="n">Tvá obloha</h2>
-  <p class="slabe">8 z 88 · nad obzorem teď 45 souhvězdí</p>
-  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <details class="vice"><summary><h2 id="n">Tvá obloha · 8 z 88</h2></summary>
+  <p class="slabe">Nad obzorem je teď 45 souhvězdí.</p>
   <div class="pruh"><span>Zvěrokruh</span><span class="vpravo">1 z 9</span><div class="stopa"><div style="width:11%"></div></div></div>
   <a class="radek" href="#" onclick="ukazToast('Dalekohled: list zespodu jako ve variantě A.'); return false;"><span>Dalekohled · úroveň 3</span><span class="vpravo">194</span>{ik("dal")}</a>
-  <p class="slabe" style="text-align:center;margin-top:var(--m-3)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
+  </details>
+  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
 </div></div>"""), kresli("""MO.pozadi(p, { ridke: true });
-MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, popisky: true, mlhovina: true });""", "mlhovina.html"),
+var top = document.querySelector('.list').getBoundingClientRect().top, R = Math.min(p.W * 0.40, (top - 64 - 44) / 2);
+MO.mapa(p, { cx: p.W / 2, cy: 64 + 22 + R, R: R, popisky: true, mlhovina: true });""", "mlhovina.html") + VICE_JS,
         styl=STYL_C))
 
     zapis(d + "mlhovina.html", stranka("Mirasky · C · Mlhovina", scena(
@@ -388,9 +395,10 @@ MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, popisky: true, m
         kresli(HLEDANI_JS + MINIMAPA_JS, "vysledek.html"), styl=STYL_C))
 
     zapis(d + "roj.html", stranka("Mirasky · C · Meteorický roj (bonus)", scena(
-        hud_c("Geminidy", "bonus · 3 z 8 meteorů") + """
-<p class="napoveda">Klepni na meteor, než zhasne. Radiant je v Blížencích.</p>"""),
-        kresli("MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true }); MO.meteory(p, { radiant: [-60, 40], pocet: 6, zachycene: 3 });" + MINIMAPA_JS, "mapa.html"), styl=STYL_C))
+        hud_c("Geminidy", "bonus 15 s · 3 z 8") + """
+<p class="napoveda">Klepni na meteor, než zhasne. Létají od Blíženců.</p>
+<nav class="pas" aria-label="Bonus"><a class="tlacitko jemne" href="mapa.html">Přeskočit</a></nav>"""),
+        kresli("MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true }); MO.meteory(p, { radiant: [-60, 40], pocet: 5, zachycene: 2 });" + MINIMAPA_JS, "mapa.html"), styl=STYL_C))
 
     zapis(d + "vyvolani.html", stranka("Mirasky · C · Ranní vyvolání", scena(
         hud(SVETLO(469), menu) + """
@@ -405,7 +413,7 @@ MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, popisky: true, m
         hud(SVETLO(354), menu) + f"""
 <div class="list-pozadi"><div class="list" role="dialog" aria-labelledby="n">
   <h2 id="n">Menu</h2>
-  <a class="radek" href="mapa.html">{ik("mapa", True)}<span style="flex:1">Mapa a atlas</span><span class="vpravo">8 z 88</span>{ik("dal")}</a>
+  <a class="radek" href="mapa.html"><span style="flex:1">Mapa a atlas</span><span class="vpravo">8 z 88</span>{ik("dal")}</a>
   <a class="radek" href="../spolecne/nastaveni.html">{ik("nastaveni")}<span style="flex:1">Nastavení</span>{ik("dal")}</a>
   <a class="radek" href="../spolecne/profil.html">{ik("profil", True)}<span style="flex:1">Profil</span>{ik("dal")}</a>
   <a class="radek" href="#" onclick="ukazToast('Jak hrát: 4 obrázky bez textu, náčrt v detailu.'); return false;">{ik("info")}<span style="flex:1">Jak hrát</span>{ik("dal")}</a>

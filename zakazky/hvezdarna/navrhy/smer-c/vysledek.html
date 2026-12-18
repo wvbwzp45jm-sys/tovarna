@@ -20,11 +20,12 @@
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="dialog" aria-labelledby="nazev">
-  <h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2>
+  <details class="vice"><summary><h2 id="nazev"><span data-t="nazev">Orion</span> · <span data-t="kus" class="slabe">kousek 1 ze 3</span></h2></summary>
   <p data-t="veta">Lovec s opaskem ze tří hvězd. Rigel u jeho nohy svítí modrobíle, Betelgeuse v rameni oranžově.</p>
   <div class="cislice"><div><b>7</b><span data-t="c1">spojeno</span></div><div><b>×2</b><span data-t="c2">přesný tah</span></div><div><b>+140</b><span data-t="c3">světla</span></div></div>
+  </details>
   <div class="pruh"><span data-t="tier1">Dnes nad tebou · 7 z 8</span><span class="vpravo">87 %</span><div class="stopa"><div style="width:87.5%"></div></div></div>
-  <div class="tlacitka"><button class="tlacitko dvourade" type="button" onclick="ukazToast(T('toast', 'Tady poběží reklama, asi 30 s. Po zhlédnutí +140 světla.'))"><span data-t="jasna">Jasná noc: +140 světla</span><small data-t="jasna2">dobrovolná reklama · dnes ještě 3×</small></button><a class="tlacitko hlavni" href="mapa.html" data-t="noc">Dobrou noc</a></div>
+  <div class="tlacitka"><div class="jasna"><button class="tlacitko" type="button" onclick="ukazToast(T('toast', 'Tady poběží reklama, asi 30 s. Po zhlédnutí +140 světla.'))"><span data-t="jasna">Jasná noc ×2</span></button><p class="slabe" data-t="jasna2">reklama · dnes ještě 3×</p></div><a class="tlacitko hlavni" href="mapa.html" data-t="noc">Dobrou noc</a></div>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
@@ -32,24 +33,25 @@
  ar: { _titulek: "Mirasky · نتيجة", nazev: "الجبار", tier: "فوقك الليلة", kus: "الجزء 1 من 3",
    veta: "صيّاد بحزام من ثلاثة نجوم. رِجل الجبار عند قدمه يلمع أبيض مزرقًا، ومنكب الجوزاء في كتفه برتقالي.",
    c1: "نجوم موصولة", c2: "خط دقيق", c3: "ضوء", dal: "تلسكوب أكبر", dal2: "المستوى 3 · نجوم أكثر كل ساعة",
-   jasna: "ليلة صافية: ‎+140 ضوء", jasna2: "إعلان اختياري · 3 مرات أخرى اليوم", noc: "تصبح على خير", dale: "متابعة",
+   jasna: "ليلة صافية ×2", jasna2: "إعلان · 3 مرات أخرى اليوم", vice: "المزيد عن الكوكبة", noc: "تصبح على خير", dale: "متابعة",
    toast: "هنا سيُعرض إعلان لمدة 30 ثانية تقريبًا. بعد المشاهدة ‎+140 ضوء.", tier1: "فوقك الليلة · 7 من 8",
    menu: "القائمة", svetla: "ضوء", sv: "ش,ج,ق,غ", mapa: "خريطة سمائك" },
  ja: { _titulek: "Mirasky · 結果", nazev: "オリオン座", tier: "今夜の空", kus: "3つのうち1つ目",
    veta: "三つ星のベルトを締めた狩人。足もとのリゲルは青白く、肩のベテルギウスはオレンジ色に輝きます。",
    c1: "つないだ星", c2: "正確な線", c3: "光", dal: "大きな望遠鏡", dal2: "レベル3 · 1時間あたりの星が増える",
-   jasna: "晴れた夜：光 +140", jasna2: "任意の広告 · 今日はあと3回", noc: "おやすみなさい", dale: "続ける",
+   jasna: "晴れた夜 ×2", jasna2: "広告 · 今日はあと3回", vice: "星座についてもっと", noc: "おやすみなさい", dale: "続ける",
    toast: "ここで約30秒の広告が流れます。見終わると光 +140。", tier1: "今夜の空 · 8つ中7つ",
    menu: "メニュー", svetla: "光", sv: "北,南,東,西", mapa: "あなたの空の地図" }
 };</script>
 <script src="../spolecne/jazyk.js"></script>
 <script src="../spolecne/data.js"></script>
 <script src="../spolecne/obloha.js"></script>
-<script>
+<script>document.querySelectorAll('details.vice').forEach(function (d) { if (innerHeight >= 700) d.open = true; });</script><script>
 MO.kresli(function (p) {
 MO.pozadi(p, { ridke: true });
-var sv = T('sv', 'S,J,V,Z').split(',');
-MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, zvyraznit: 'Ori', popisky: true, jazyk: window.JAZYK, svetove: sv });
+var sv = T('sv', 'S,J,V,Z').split(','), top = document.querySelector('.list').getBoundingClientRect().top;
+var R = Math.min(p.W * 0.40, (top - 64 - 44) / 2);
+MO.mapa(p, { cx: p.W / 2, cy: 64 + 22 + R, R: R, zvyraznit: 'Ori', popisky: true, jazyk: window.JAZYK, svetove: sv });
 });
 </script>
 </body>

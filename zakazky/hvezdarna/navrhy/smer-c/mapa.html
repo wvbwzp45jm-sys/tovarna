@@ -20,12 +20,13 @@
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <h2 id="n">Tvá obloha</h2>
-  <p class="slabe">8 z 88 · nad obzorem teď 45 souhvězdí</p>
-  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <details class="vice"><summary><h2 id="n">Tvá obloha · 8 z 88</h2></summary>
+  <p class="slabe">Nad obzorem je teď 45 souhvězdí.</p>
   <div class="pruh"><span>Zvěrokruh</span><span class="vpravo">1 z 9</span><div class="stopa"><div style="width:11%"></div></div></div>
   <a class="radek" href="#" onclick="ukazToast('Dalekohled: list zespodu jako ve variantě A.'); return false;"><span>Dalekohled · úroveň 3</span><span class="vpravo">194</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
-  <p class="slabe" style="text-align:center;margin-top:var(--m-3)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
+  </details>
+  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
+  <p class="slabe" style="text-align:center;margin-top:var(--m-2)">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
@@ -35,9 +36,10 @@
 <script>
 MO.kresli(function (p) {
 MO.pozadi(p, { ridke: true });
-MO.mapa(p, { cx: p.W / 2, cy: 64 + (p.W * 0.36), R: p.W * 0.36, popisky: true, mlhovina: true });
+var top = document.querySelector('.list').getBoundingClientRect().top, R = Math.min(p.W * 0.40, (top - 64 - 44) / 2);
+MO.mapa(p, { cx: p.W / 2, cy: 64 + 22 + R, R: R, popisky: true, mlhovina: true });
 });
 document.getElementById('platno').addEventListener('click', function () { location.href = 'mlhovina.html'; });
-</script>
+</script><script>document.querySelectorAll('details.vice').forEach(function (d) { if (innerHeight >= 700) d.open = true; });</script>
 </body>
 </html>

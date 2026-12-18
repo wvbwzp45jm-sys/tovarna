@@ -18,8 +18,9 @@
 <body>
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
-<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Geminidy</h1><p class="slabe">bonus · 3 z 8 meteorů</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<p class="napoveda">Klepni na meteor, než zhasne. Radiant je v Blížencích.</p>
+<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Geminidy</h1><p class="slabe">bonus 15 s · 3 z 8</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda">Klepni na meteor, než zhasne. Létají od Blíženců.</p>
+<nav class="pas" aria-label="Bonus"><a class="tlacitko jemne" href="mapa.html">Přeskočit</a></nav>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script src="../spolecne/jazyk.js"></script>
@@ -27,7 +28,7 @@
 <script src="../spolecne/obloha.js"></script>
 <script>
 MO.kresli(function (p) {
-MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true }); MO.meteory(p, { radiant: [-60, 40], pocet: 6, zachycene: 3 });
+MO.pozadi(p); MO.tah(p, { hotovo: true, cele: true }); MO.meteory(p, { radiant: [-60, 40], pocet: 5, zachycene: 2 });
 var mm = document.getElementById('minimapa'); if (mm) { var q = MO.platno(mm); MO.mapa(q, { cx: q.W / 2, cy: q.H / 2, R: q.W / 2 - 1, zvyraznit: 'Ori', svetove: ['', '', '', ''] }); }
 });
 document.getElementById('platno').addEventListener('click', function () { location.href = 'mapa.html'; });

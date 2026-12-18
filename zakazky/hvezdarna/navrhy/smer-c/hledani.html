@@ -19,7 +19,7 @@
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Orion</h1><p class="slabe">kousek 2 ze 3 · 2 hvězdy mimo</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<p class="napoveda"><b>Nové:</b> souhvězdí je větší než displej. Posuň nebe prstem z prázdného místa.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</button></nav>
+<p class="napoveda"><b>Nové:</b> souhvězdí je větší než displej. Posuň nebe prstem z prázdného místa.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true" onclick="var z = this.getAttribute('aria-pressed') === 'true'; this.setAttribute('aria-pressed', !z); this.textContent = z ? 'Dalekohled: vypnuto' : 'Dalekohled: zapnuto';">Dalekohled: zapnuto</button></nav>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script src="../spolecne/jazyk.js"></script>

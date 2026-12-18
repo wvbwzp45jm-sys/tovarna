@@ -13,7 +13,7 @@
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">2 870 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<p class="napoveda"><b>Nové:</b> mraky. Zakryté hvězdy počkají, nebo je najdi dalekohledem v mezeře.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="false"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#dalekohled"/></svg>Dalekohled</button><a class="tlacitko" href="noc.html">Počkat na jasno</a></nav>
+<p class="napoveda"><b>Nové:</b> mraky. Za pár sekund odplují, zakrytou hvězdu tah chytí i tak.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="false" onclick="var z = this.getAttribute('aria-pressed') === 'true'; this.setAttribute('aria-pressed', !z); this.textContent = z ? 'Dalekohled: vypnuto' : 'Dalekohled: zapnuto';">Dalekohled: vypnuto</button><a class="tlacitko" href="noc.html">Počkat na jasno</a></nav>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script src="../spolecne/jazyk.js"></script>

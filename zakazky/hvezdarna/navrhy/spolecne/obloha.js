@@ -128,11 +128,14 @@
     var sv = o.svetove || ["S", "J", "V", "Z"];
     c.fillText(sv[0], cx, cy - R - 10); c.fillText(sv[1], cx, cy + R + 10); c.fillText(sv[2], cx - R - 10, cy); c.fillText(sv[3], cx + R + 10, cy);
     if (o.popisky) {
-      c.font = "12px " + pismo();
-      M.souhvezdi.forEach(function (s) {
-        if (!(s.hotovo || s.id === o.zvyraznit) || s.alt < 8) return;
-        c.fillStyle = s.id === o.zvyraznit ? B.text : rgba(B.text, 0.7);
-        c.fillText(s.jm[o.jazyk || "cs"], cx + s.stred[0] * R, cy + s.stred[1] * R + (s.id === "Ori" ? 0 : 0));
+      c.font = "12px " + pismo(); var obsazeno = [];
+      var kand = M.souhvezdi.filter(function (s) { return (s.hotovo || s.id === o.zvyraznit) && s.alt >= 8; })
+        .sort(function (a, b) { return (b.id === o.zvyraznit) - (a.id === o.zvyraznit) || b.alt - a.alt; });
+      kand.forEach(function (s) {
+        var t = s.jm[o.jazyk || "cs"], x = cx + s.stred[0] * R, y = cy + s.stred[1] * R, w = c.measureText(t).width + 6, h = 16;
+        var bx = { x0: x - w / 2, x1: x + w / 2, y0: y - h / 2, y1: y + h / 2 };
+        if (obsazeno.some(function (q) { return bx.x0 < q.x1 && bx.x1 > q.x0 && bx.y0 < q.y1 && bx.y1 > q.y0; })) return;
+        obsazeno.push(bx); c.fillStyle = s.id === o.zvyraznit ? B.text : rgba(B.text, 0.7); c.fillText(t, x, y);
       });
     }
   }
@@ -199,6 +202,7 @@
       if (i === slaba && !vLupe(body[i])) return;
       hvezda(c, body[i][0], body[i][1], s[2], s[3], { r: (i === 3 || i === 4) ? 5.5 : 4.5, zare: 20, jas: (i === 3 || i === 4) ? 1 : 0.75 });
     });
+    if (L) { cara(c, [body[4], L], B.limetka, 2.5, true); }
     if (L) { c.strokeStyle = rgba(B.text, 0.55); c.lineWidth = 2; c.beginPath(); c.arc(L[0], L[1], RL, 0, 7); c.stroke(); }
     if (o.sipka) { // část souhvězdí je vlevo za okrajem
       var y = body[1][1]; c.fillStyle = B.sodik; c.beginPath(); c.moveTo(10, y); c.lineTo(24, y - 10); c.lineTo(24, y + 10); c.closePath(); c.fill();
@@ -230,14 +234,14 @@
 
   /* Meteorický roj: stopy vycházejí paprskovitě z radiantu (o.radiant v px, může být mimo obrazovku). */
   function meteory(p, o) {
-    var c = p.c, r = rng(o.seed || 11), R = o.radiant;
+    var c = p.c, W = p.W, H = p.H, r = rng(o.seed || 11), R = o.radiant;
     for (var i = 0; i < (o.pocet || 5); i++) {
-      var a = 0.35 + r() * 1.0, d0 = 140 + r() * 380, d1 = d0 + 50 + r() * 90;
-      var x0 = R[0] + Math.cos(a) * d0, y0 = R[1] + Math.sin(a) * d0, x1 = R[0] + Math.cos(a) * d1, y1 = R[1] + Math.sin(a) * d1;
+      var x1 = 48 + r() * (W - 96), y1 = H / 3 + 32 + r() * (H * 0.82 - H / 3 - 64);
+      var dx = x1 - R[0], dy = y1 - R[1], d = Math.hypot(dx, dy), L = 60 + r() * 60, x0 = x1 - dx / d * L, y0 = y1 - dy / d * L;
       var g = c.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, rgba(B.text, 0)); g.addColorStop(1, rgba(B.text, 0.9));
       c.strokeStyle = g; c.lineWidth = 1.8; c.lineCap = "round"; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke();
       hvezda(c, x1, y1, 1.5, 0.3, { r: 1.8, zare: 9 });
-      if (o.zachycene && i < o.zachycene) { c.strokeStyle = rgba(B.limetka, 0.6); c.lineWidth = 1.5; c.beginPath(); c.arc(x1, y1, 22, 0, 7); c.stroke(); }
+      if (o.zachycene && i < o.zachycene) { c.strokeStyle = rgba(B.limetka, 0.6); c.lineWidth = 1.5; c.beginPath(); c.arc(x1, y1, 32, 0, 7); c.stroke(); }
     }
   }
 
