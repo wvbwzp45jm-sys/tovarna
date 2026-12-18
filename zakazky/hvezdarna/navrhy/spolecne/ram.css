@@ -4,7 +4,8 @@ html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: non
 body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 
 /* O-mirasky-1: pozadí scény tmavší než --noc (OLED, postel). Jediné barvy mimo tokeny; jen v canvasu a pod ním. */
-:root { --mir-nebe: #06080D; --mir-nebe-obzor: #0B1220; --mir-mapa: #0C1426; --mir-mlhovina: #5F8CFF; --mir-prach: #261E28; --mir-mrak: #16161C; }
+/* Smaragd 1.7, podmínka O-1: proměnné jen na .scena, nikdy pro text, tlačítka, karty ani listy */
+.scena { --mir-nebe: #06080D; --mir-nebe-obzor: #0B1220; --mir-mapa: #0C1426; --mir-mlhovina: #5F8CFF; --mir-prach: #261E28; --mir-mrak: #16161C; }
 .scena { touch-action: none; padding: 0; display: block; background: var(--mir-nebe); }
 .scena > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 

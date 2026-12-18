@@ -26,11 +26,20 @@
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+
 .list.atlas { max-height: 52dvh; }
-.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
-.jak-hrat figure { margin: 0; }
-.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
-.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
 .zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
 .zamavat:focus-visible { outline: 2px solid var(--hlavni); }
 .system { max-width: 320px; }
@@ -44,8 +53,8 @@
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <details class="vice"><summary><h2 id="n" data-t="obloha">Tvá obloha · 8 z 88</h2></summary>
   <p class="slabe" data-t="nadobzorem">Nad obzorem je teď 45 souhvězdí.</p>
-  <a class="radek" href="atlas.html" aria-label="Atlas po skupinách" data-t-label="atlas"><span data-t="atlas">Atlas po skupinách</span><span class="vpravo">8</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
-  <a class="radek" href="vylepseni.html" aria-label="Dalekohled, úroveň 3 za 194 světla" data-t-label="dal"><span data-t="dal">Dalekohled · úroveň 3</span><span class="vpravo">194</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="atlas.html" aria-label="Atlas po skupinách, otevřené 2 z 8" data-t-label="atlas"><span data-t="atlas">Atlas po skupinách</span><span class="vpravo" data-t="otevrene">otevřené 2 z 8</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="vylepseni.html" aria-label="Dalekohled, úroveň 3 za 194 světla" data-t-label="dal"><span data-t="dal">Dalekohled · úroveň 3</span><span class="vpravo" data-t="cena">194 světla</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   </details>
   <div class="pruh"><span data-t="tier">Dnes nad tebou</span><span class="vpravo" data-t="tier1">7 z 8</span><div class="stopa"><div style="width:87.5%"></div></div></div>
   <p class="slabe" style="text-align:center;margin-top:var(--m-2)" data-t="pristi">Příště: Mlhovina v Býku, modrá skvrnka. Nové hvězdy asi za 3 hodiny.</p>
@@ -53,10 +62,10 @@
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script>window.TEXTY = {
- ar: { _titulek: "Mirasky · خريطة", obloha: "سماؤك · 8 من 88", nadobzorem: "فوق الأفق الآن 45 كوكبة.", atlas: "الأطلس حسب المجموعات",
+ ar: { _titulek: "Mirasky · خريطة", obloha: "سماؤك · 8 من 88", nadobzorem: "فوق الأفق الآن 45 كوكبة.", atlas: "الأطلس حسب المجموعات", otevrene: "مفتوحة 2 من 8", cena: "194 ضوء",
    dal: "التلسكوب · المستوى 3", tier: "فوقك الليلة", tier1: "7 من 8", pristi: "في المرة القادمة: سديم في الثور، بقعة زرقاء. نجوم جديدة بعد نحو 3 ساعات.",
    svetla: "ضوء", menu: "القائمة", sv: "ش,ج,ق,غ" },
- ja: { _titulek: "Mirasky · 地図", obloha: "あなたの空 · 88のうち8", nadobzorem: "いま地平線の上に45の星座。", atlas: "グループ別の星図",
+ ja: { _titulek: "Mirasky · 地図", obloha: "あなたの空 · 88のうち8", nadobzorem: "いま地平線の上に45の星座。", atlas: "グループ別の星図", otevrene: "8のうち2が開放", cena: "光 194",
    dal: "望遠鏡 · レベル3", tier: "今夜の空", tier1: "8のうち7", pristi: "次回：おうし座の星雲、青いしみ。新しい星はおよそ3時間後。",
    svetla: "光", menu: "メニュー", sv: "北,南,東,西" }
 };</script>

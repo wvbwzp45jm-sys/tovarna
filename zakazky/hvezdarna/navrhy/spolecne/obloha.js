@@ -2,7 +2,8 @@
    Data: spolecne/data.js (skutečná Praha 15. 1. 2027 21:00). Barvy UI z tokenů; barvy scény jsou O-mirasky-1. */
 (function () {
   "use strict";
-  var css = getComputedStyle(document.documentElement);
+  // Barvy scény --mir-* jsou jen na .scena (Smaragd 1.7, podmínka O-1), tokeny UI dědí i tam
+  var css = getComputedStyle(document.querySelector(".scena") || document.documentElement);
   function tok(n, z) { var v = css.getPropertyValue(n).trim(); return v || z; }
   var B = {
     nebe: tok("--mir-nebe", "#06080D"), obzor: tok("--mir-nebe-obzor", "#0B1220"),
@@ -80,7 +81,7 @@
     }
     var n = o.hotovo ? body.length : (o.spojeno || 0);
     // cesta, která zbývá: čárkovaně
-    c.setLineDash([3, 7]); cara(c, o.voditko === "usek" ? body.slice(Math.max(0, n - 1), n + 1) : body.slice(Math.max(0, n - 1)), rgba(B.slabe, o.hotovo ? 0 : 0.45), 1.2); c.setLineDash([]);
+    c.setLineDash([3, 7]); cara(c, o.voditko === "usek" ? body.slice(Math.max(0, n - 1), n + 1) : body.slice(Math.max(0, n - 1)), rgba(B.slabe, o.hotovo ? 0 : 0.7), 2); c.setLineDash([]);
     if (n > 1) cara(c, body.slice(0, n), o.hotovo ? B.limetka : rgba(B.limetka, 0.95), 2.5, true);
     if (o.prst && n > 0 && n < body.length) {
       var a = body[n - 1], b = body[n], t = 0.55, fx = a[0] + (b[0] - a[0]) * t, fy = a[1] + (b[1] - a[1]) * t;
@@ -126,16 +127,17 @@
       c.strokeStyle = B.text; c.lineWidth = 1.5; c.strokeRect(cx + vz.stred[0] * R - vw / 2 + (o.vyrez[3] || 0) * R, cy + vz.stred[1] * R - vh / 2, vw, vh); }
     if (o.radiant) { var ra = o.radiant; c.strokeStyle = rgba(B.text, 0.7); c.lineWidth = 1.2;
       for (var k2 = 0; k2 < 6; k2++) { var an = k2 * Math.PI / 3 + 0.3; c.beginPath(); c.moveTo(cx + ra[0] * R + Math.cos(an) * 5, cy + ra[1] * R + Math.sin(an) * 5); c.lineTo(cx + ra[0] * R + Math.cos(an) * 12, cy + ra[1] * R + Math.sin(an) * 12); c.stroke(); } }
-    if (o.mlhovina) { // Plejády v Býku: malá skvrna
+    var obsazeno = [];
+    if (o.mlhovina) { // Plejády v Býku: malá skvrna; text přes ni nesmí (Smaragd 1.7, O-1)
       var t = M.souhvezdi.filter(function (s) { return s.id === "Tau"; })[0], b = t.cary[0][7];
-      var x = cx + b[0] * R, y = cy + b[1] * R, gg = c.createRadialGradient(x, y, 0, x, y, 14);
+      var x = cx + b[0] * R, y = cy + b[1] * R; obsazeno.push({ x0: x - 16, x1: x + 16, y0: y - 16, y1: y + 16 }); var gg = c.createRadialGradient(x, y, 0, x, y, 14);
       gg.addColorStop(0, rgba(B.mlhovina, 0.7)); gg.addColorStop(1, rgba(B.mlhovina, 0)); c.fillStyle = gg; c.beginPath(); c.arc(x, y, 14, 0, 7); c.fill();
     }
     c.font = "600 12px " + pismo(); c.fillStyle = B.slabe; c.textAlign = "center"; c.textBaseline = "middle";
     var sv = o.svetove || ["S", "J", "V", "Z"];
     c.fillText(sv[0], cx, cy - R - 10); c.fillText(sv[1], cx, cy + R + 10); c.fillText(sv[2], cx - R - 10, cy); c.fillText(sv[3], cx + R + 10, cy);
     if (o.popisky) {
-      c.font = "12px " + pismo(); var obsazeno = [];
+      c.font = "12px " + pismo();
       var kand = M.souhvezdi.filter(function (s) { return (hot(s) || s.id === o.zvyraznit || (o.tier && s.tier === o.tier)) && s.alt >= 8; })
         .sort(function (a, b) { return (b.id === o.zvyraznit) - (a.id === o.zvyraznit) || b.alt - a.alt; });
       kand.forEach(function (s) {
@@ -271,7 +273,7 @@
       if (h[2] > mez && !vLupe(q)) return; hvezda(c, q[0], q[1], h[2], h[3]); });
     var n = o.spojeno || 0;
     var zbyva = o.voditko === "usek" ? body.slice(Math.max(0, n - 1), n + 1) : body.slice(Math.max(0, n - 1));
-    c.setLineDash([3, 7]); cara(c, zbyva, rgba(B.slabe, 0.5), 1.2); c.setLineDash([]);
+    c.setLineDash([3, 7]); cara(c, zbyva, rgba(B.slabe, 0.7), 2); c.setLineDash([]);
     if (n > 1) cara(c, body.slice(0, n), B.limetka, 2.5, true);
     K.forEach(function (s, i) { var spoj = i < n; if (s[2] > mez && !vLupe(body[i]) && !spoj) return;
       hvezda(c, body[i][0], body[i][1], s[2], s[3], { r: spoj ? 5.5 : 4.5, zare: spoj ? 26 : 18, jas: spoj ? 1 : 0.75 }); });
@@ -320,9 +322,18 @@
     return { cx: (x0 + x1) / 2, cy: top + (dole - top) / 2, R: R };
   }
 
+  // Pod text na nebi (nápověda, HUD) ztmaví scénu, aby text neležel přes mlhovinu (≥ 4,5 : 1)
+  function podText(p) {
+    var c = p.c, cv = c.canvas.getBoundingClientRect();
+    document.querySelectorAll(".napoveda, .hud .zacatek").forEach(function (e) {
+      var r = e.getBoundingClientRect(); if (!r.width) return;
+      var x = r.left - cv.left - 16, y = r.top - cv.top - 12, w = r.width + 32, h = r.height + 24;
+      c.fillStyle = rgba(B.nebe, 0.92); c.beginPath(); if (c.roundRect) c.roundRect(x, y, w, h, 16); else c.rect(x, y, w, h); c.fill();
+    });
+  }
   function ztlum(p, a) { p.c.fillStyle = "rgba(0,0,0," + a + ")"; p.c.fillRect(0, 0, p.W, p.H); }
 
-  window.MO = { kus: kus, kusZDat: kusZDat, letadlo: letadlo, mlha: mlha, santa: santa, oblast: oblast, platno: platno, pozadi: pozadi, hvezda: hvezda, tah: tah, mapa: mapa, mlhovina: mlhovina, expozice: expozice, hledani: hledani, prekazky: prekazky, meteory: meteory, ztlum: ztlum, B: B };
+  window.MO = { podText: podText, kus: kus, kusZDat: kusZDat, letadlo: letadlo, mlha: mlha, santa: santa, oblast: oblast, platno: platno, pozadi: pozadi, hvezda: hvezda, tah: tah, mapa: mapa, mlhovina: mlhovina, expozice: expozice, hledani: hledani, prekazky: prekazky, meteory: meteory, ztlum: ztlum, B: B };
 
   // Spustí kreslení po načtení písma a při změně velikosti
   window.MO.kresli = function (fn) {

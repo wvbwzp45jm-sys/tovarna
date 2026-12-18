@@ -26,11 +26,20 @@
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+
 .list.atlas { max-height: 52dvh; }
-.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
-.jak-hrat figure { margin: 0; }
-.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
-.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
 .zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
 .zamavat:focus-visible { outline: 2px solid var(--hlavni); }
 .system { max-width: 320px; }
@@ -43,12 +52,10 @@
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi"><div class="list" role="dialog" aria-labelledby="n">
   <h2 id="n">Jak hrát</h2>
-  <div class="jak-hrat">
-    <figure><canvas id="j1" aria-hidden="true"></canvas><figcaption>Spoj hvězdy jedním tahem.</figcaption></figure>
-    <figure><canvas id="j2" aria-hidden="true"></canvas><figcaption>Hlaď prach, najdeš mladé hvězdy.</figcaption></figure>
-    <figure><canvas id="j3" aria-hidden="true"></canvas><figcaption>Opiš oblouk kolem Polárky.</figcaption></figure>
-    <figure><canvas id="j4" aria-hidden="true"></canvas><figcaption>Klepni na meteor, než zhasne.</figcaption></figure>
-  </div>
+  <div class="radek"><canvas class="nahled-sceny" id="j1" aria-hidden="true"></canvas><span>Spoj hvězdy jedním tahem.</span></div>
+  <div class="radek"><canvas class="nahled-sceny" id="j2" aria-hidden="true"></canvas><span>Hlaď prach, najdeš mladé hvězdy.</span></div>
+  <div class="radek"><canvas class="nahled-sceny" id="j3" aria-hidden="true"></canvas><span>Opiš oblouk kolem Polárky.</span></div>
+  <div class="radek"><canvas class="nahled-sceny" id="j4" aria-hidden="true"></canvas><span>Klepni na meteor, než zhasne.</span></div>
   <p class="slabe">Hvězdy přibývají, i když nehraješ. Prohrát nejde.</p>
   <div class="tlacitka"><a class="tlacitko jemne" href="tah.html">Zpět ke hvězdám</a></div>
 </div></div>
@@ -61,7 +68,7 @@
 MO.kresli(function (p) {
 MO.pozadi(p, { ridke: true });
 function mini(id, f) { var q = MO.platno(document.getElementById(id)); MO.pozadi(q); f(q); }
-mini('j1', function (q) { MO.tah(q, { spojeno: 4, prst: true, box: { x: 16, y: 10, w: q.W - 32, h: q.H - 20 } }); });
+mini('j1', function (q) { MO.tah(q, { spojeno: 4, prst: true, box: { x: 8, y: 6, w: q.W - 16, h: q.H - 12 } }); });
 mini('j2', function (q) { MO.mlhovina(q, { nalezene: [0, 1], stopa: [[.3,.4],[.4,.5],[.5,.5]] }); });
 mini('j3', function (q) { MO.expozice(q, { uhel: 120, cy: q.H * 0.5, R: q.H * 0.36 }); });
 mini('j4', function (q) { MO.meteory(q, { radiant: [-30, -20], pocet: 3, zachycene: 1 }); });

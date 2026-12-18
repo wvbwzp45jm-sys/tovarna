@@ -26,11 +26,20 @@
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+
 .list.atlas { max-height: 52dvh; }
-.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
-.jak-hrat figure { margin: 0; }
-.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
-.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
 .zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
 .zamavat:focus-visible { outline: 2px solid var(--hlavni); }
 .system { max-width: 320px; }
@@ -40,8 +49,8 @@
 <body>
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
-<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Mapa tvé oblohy" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1>Orion</h1><p class="slabe">kousek 2 ze 3 · 2 hvězdy mimo</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
-<p class="napoveda"><b>Nové:</b> souhvězdí je větší než displej. Posuň nebe prstem z prázdného místa.</p><nav class="pas" aria-label="Herní ovládání"><button class="tlacitko" type="button" aria-pressed="true" onclick="var z = this.getAttribute('aria-pressed') === 'true'; this.setAttribute('aria-pressed', !z); this.textContent = z ? 'Dalekohled: vypnuto' : 'Dalekohled: zapnuto';">Dalekohled: zapnuto</button></nav>
+<header class="hud"><div class="zacatek s-mapou"><a href="mapa.html" aria-label="Tvá obloha" data-t-label="mapa"><canvas class="minimapa" id="minimapa"></canvas></a><div><h1 class="na-radek">Orion</h1><p class="slabe na-radek">kousek 2 ze 3 · 2 hvězdy mimo</p></div></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<p class="napoveda"><b>Nové:</b> slabé hvězdy uvidíš jen dalekohledem. Klepni na něj, kruh pojede za prstem.</p><nav class="pas" aria-label="Herní ovládání"><div class="prepinac" role="group" aria-label="Dalekohled"><button type="button" aria-pressed="false" onclick="var z = this.getAttribute('aria-pressed') === 'true'; this.setAttribute('aria-pressed', !z); window.DAL = !z; dispatchEvent(new Event('resize'));">Dalekohled</button></div></nav>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script src="../spolecne/jazyk.js"></script>
@@ -49,10 +58,9 @@
 <script src="../spolecne/obloha.js"></script>
 <script>
 MO.kresli(function (p) {
-var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: [b[5][0] + 18, b[5][1] + 14], sipka: true });
+var b = MO.hledani(p, {}); MO.pozadi(p); MO.hledani(p, { lupa: window.DAL ? [b[5][0] + 18, b[5][1] + 14] : null, sipka: true });
 var mm = document.getElementById('minimapa'); if (mm) { var q = MO.platno(mm); MO.mapa(q, { cx: q.W / 2, cy: q.H / 2, R: q.W / 2 - 1, zvyraznit: 'Ori', svetove: ['', '', '', ''] }); }
 });
-document.getElementById('platno').addEventListener('click', function () { location.href = 'vysledek.html'; });
 </script>
 </body>
 </html>

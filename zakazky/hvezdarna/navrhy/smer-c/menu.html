@@ -26,11 +26,20 @@
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
 @media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
+
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
+  .toast:dir(rtl) { left: 25%; }
+}
+
 .list.atlas { max-height: 52dvh; }
-.jak-hrat { display: grid; grid-template-columns: 1fr 1fr; gap: var(--m-3); margin: var(--m-2) 0; }
-.jak-hrat figure { margin: 0; }
-.jak-hrat canvas { width: 100%; height: 112px; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
-.jak-hrat figcaption { font-size: var(--vel-s); color: var(--slabe); margin-top: var(--m-1); }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
 .zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
 .zamavat:focus-visible { outline: 2px solid var(--hlavni); }
 .system { max-width: 320px; }
@@ -43,7 +52,7 @@
 <header class="hud"><div class="zacatek"><span class="svetlo">354 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi"><div class="list" role="dialog" aria-labelledby="n">
   <h2 id="n">Menu</h2>
-  <a class="radek" href="mapa.html"><span style="flex:1">Mapa a atlas</span><span class="vpravo">8 z 88</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  <a class="radek" href="mapa.html"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><span style="flex:1">Tvá obloha</span><span class="vpravo">8 z 88</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   <a class="radek" href="../spolecne/nastaveni.html"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#nastaveni"/></svg><span style="flex:1">Nastavení</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   <a class="radek" href="../spolecne/profil.html"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#profil"/></svg><span style="flex:1">Profil</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   <a class="radek" href="jak-hrat.html"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><span style="flex:1">Jak hrát</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
