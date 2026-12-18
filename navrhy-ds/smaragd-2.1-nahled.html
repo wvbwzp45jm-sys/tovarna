@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 2.1 · obrázek s kreditem a ikona minus · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: páry před a po, přepínače šířky, režimu a směru */
+.ovladani { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--m-2); margin: var(--m-3) 0; }
+.pary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--m-3); }
+.pary figure { margin: 0; }
+.pary figcaption { margin-bottom: var(--m-1); }
+.ram { overflow: hidden; border-radius: var(--zaobleni-m); background: var(--pozadi); box-shadow: inset 0 0 0 1px var(--linka); }
+.ram iframe { display: block; border: 0; transform-origin: 0 0; }
+.popis { margin: 0 var(--m-1) var(--m-2); }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 2.1</h1><p class="slabe">odchylky Mirasky O-13 a O-14 · návrh k OK · 18. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 2.0, vpravo s návrhem 2.1. Šířku, režim a směr přepneš nahoře. Čísla pod náhledy a v tabulce na konci měří stránka sama.</div></div>
+<div class="ovladani">
+  <div class="prepinac" role="group" aria-label="Šířka náhledu"><button type="button" data-sirka="320" aria-pressed="false">320</button><button type="button" data-sirka="390" aria-pressed="true">390</button><button type="button" data-sirka="720" aria-pressed="false">720</button></div>
+  <div class="prepinac" role="group" aria-label="Režim"><button type="button" data-rezim="svetly" aria-pressed="true">Světlý</button><button type="button" data-rezim="tmavy" aria-pressed="false">Tmavý</button><button type="button" data-rezim="studio" aria-pressed="false">Studio</button></div>
+  <div class="prepinac" role="group" aria-label="Směr"><button type="button" data-smer="ltr" aria-pressed="true">cs</button><button type="button" data-smer="rtl" aria-pressed="false">ar (RTL)</button></div>
+</div>
+<div id="pripady"></div>
+<h2 class="oddil">Naměřeno</h2>
+<section class="karta" id="tabulka"><p class="slabe">Měřím…</p></section>
+</main>
+<script>
+// ===== Návrh Smaragd 2.1 (jen test, do souborů Smaragdu se zatím nezapisuje) =====
+const NAVRH = `
+/* 2.1 (D31): obrázek s popiskem a kreditem (fotka, sken dokumentu, vykreslení scény) */
+figure.foto { margin: 0; }
+figure.foto + figure.foto { margin-top: var(--m-4); }
+figure.foto > img, figure.foto > canvas, figure.foto > svg { display: block; width: 100%; height: auto; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+figure.foto > figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+figure.foto > figcaption > b { font-weight: var(--vaha-silna); }
+figure.foto > figcaption > small { font-size: var(--vel-xs); color: var(--slabe); }
+`;
+// D32: ikona minus (návrh do ikony.svg), stejná čára jako vodorovné rameno plus
+const IKONY_NOVE = `<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol></svg>`;
+const ik = (n) => `<svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#${n}"/></svg>`;
+const ikN = (n) => `<svg class="ikona" aria-hidden="true"><use href="#${n}"/></svg>`;
+// zástupné obrázky bez cizích dat: mlhovina 16 : 10 a dokument na výšku (SVG v data URI)
+const MLHOVINA = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500"><defs><radialGradient id="a" cx=".45" cy=".5" r=".5"><stop offset="0" stop-color="#e0a060"/><stop offset=".35" stop-color="#c8507e"/><stop offset=".7" stop-color="#3fa7a0" stop-opacity=".5"/><stop offset="1" stop-color="#06080D" stop-opacity="0"/></radialGradient></defs><rect width="800" height="500" fill="#06080D"/><ellipse cx="380" cy="250" rx="330" ry="210" fill="url(#a)"/></svg>`);
+const DOKUMENT = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800"><rect width="600" height="800" fill="#EEE9E0"/>${Array.from({length: 14}, (_, i) => `<rect x="60" y="${90 + i * 46}" width="${420 - (i % 3) * 70}" height="10" rx="5" fill="#9A8C78"/>`).join("")}</svg>`);
+const OBSAH = (po) => `<main class="obrazovka" data-sablona="detail"><section class="karta"><h2>Co v něm uvidíš</h2>
+<figure class="foto" id="f1"><img src="${MLHOVINA}" alt="Mlhovina v Orionu, růžové a tyrkysové oblaky plynu kolem jasného jádra"><figcaption><b>Velká mlhovina v Orionu</b><span class="slabe">Porodnice hvězd pod pásem, vidět i triedrem.</span><small dir="auto" id="kr">Foto: ESO / J. Emerson, CC BY 4.0</small></figcaption></figure>
+<figure class="foto" id="f2"><img src="${DOKUMENT}" alt="Rodný list, strana 1" style="max-width:240px"><figcaption><b>Rodný list Jiřího Bruka, 1883</b><small dir="auto">Zdroj: SOA Opava, matrika Oldřichovice</small></figcaption></figure>
+</section>
+<section class="karta"><h2>Pohled</h2><div style="display:flex;gap:var(--m-2)" id="ovl"><button class="tlacitko ikonove" type="button" aria-label="Přiblížit">${ik("plus")}</button>`
+  + (po ? `<button class="tlacitko ikonove" type="button" aria-label="Oddálit" id="mn">${ikN("minus")}</button>` : `<button class="tlacitko ikonove" type="button" aria-label="Oddálit" id="mn">−</button>`)
+  + `</div></section><p class="slabe" id="mer"></p></main>`;
+const POMOC = `
+const R=(e)=>e.getBoundingClientRect();
+const rgb=(s)=>(s.match(/[\\d.]+/g)||[]).map(Number);
+const lum=(c)=>{const v=c.slice(0,3).map(x=>{x/=255;return x<=0.03928?x/12.92:Math.pow((x+0.055)/1.055,2.4)});return 0.2126*v[0]+0.7152*v[1]+0.0722*v[2]};
+const kontrast=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05)};
+const pozadi=(e)=>{while(e){const c=rgb(getComputedStyle(e).backgroundColor);if(c.length&&(c.length<4||c[3]>0.5))return c;e=e.parentElement}return [255,255,255]};
+const hotovo=(t)=>{const m=document.getElementById("mer");m.textContent=t;document.body.dataset.mer=t;};
+`;
+const MER = `const k=document.querySelector(".karta"),f=document.getElementById("f1"),im=f.querySelector("img"),kr=document.getElementById("kr"),kc=getComputedStyle(kr),kk=R(k),cs=getComputedStyle(k);
+const obsahL=kk.left+parseFloat(cs.paddingLeft),obsahP=kk.right-parseFloat(cs.paddingRight);
+const ri=R(im),cap=R(f.querySelector("figcaption")),mn=document.getElementById("mn"),pl=document.querySelector("#ovl button");
+const mez=Math.round(R(document.getElementById("f2")).top-R(f).bottom);
+hotovo("obrázek "+Math.round(ri.width)+" × "+Math.round(ri.height)+" px, od kraje obsahu karty "+Math.round(ri.left-obsahL)+" / "+Math.round(obsahP-ri.right)+" px · popisek "+Math.round(cap.top-ri.bottom)+" px pod obrázkem · mezi obrázky "+mez+" px · kredit "+kc.fontSize+", kontrast "+kontrast(rgb(kc.color),pozadi(kr)).toFixed(2)+" : 1, zaoblení "+getComputedStyle(im).borderRadius+" · přetéká "+(document.documentElement.scrollWidth>innerWidth+1?"ANO":"ne")+" · minus "+Math.round(R(mn).width)+" × "+Math.round(R(mn).height)+(mn.querySelector("svg")?" ikona, střed čáry proti plus "+(R(mn.querySelector("svg")).top-R(pl.querySelector("svg")).top).toFixed(1)+" px":" znak písma"));`;
+const PRIPADY = [
+  { id: "D31", nazev: "D31 · obrázek s popiskem a kreditem, D32 · ikona minus", vyska: 1060,
+    popis: "Karta šablony Detail s fotkou (16 : 10) a skenem dokumentu na výšku. Před: holý figure ze Smaragdu 2.0 má okraje prohlížeče 40 px a popisek bez úpravy, minus je znak písma. Po: figure.foto na šířku obsahu karty, název, popis, kredit 12 px slabě; minus ikonou se stejnou čárou jako plus.",
+    html: (po) => OBSAH(po), mer: MER },
+];
+let sirka = 390, rezim = "svetly", smer = "ltr";
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+function dokument(p, po) {
+  const vetev = rezim === "studio" ? ' data-vetev="studio"' : ` data-rezim="${rezim}"`;
+  return `<!DOCTYPE html><html lang="${smer === "rtl" ? "ar" : "cs"}" dir="${smer}"${vetev}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">`
+    + `<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">`
+    + (po ? `<style>${NAVRH}</style>` : "") + `<style>body{margin:0}</style></head><body>${po ? IKONY_NOVE : ""}${p.html(po)}<script>${POMOC}document.fonts.ready.then(()=>setTimeout(()=>{${p.mer}},250));<\/script></body></html>`;
+}
+function vykresli() {
+  document.getElementById("pripady").innerHTML = PRIPADY.map((p) => `<h2 class="oddil">${p.nazev}</h2><p class="slabe popis">${p.popis}</p><div class="pary">`
+    + [0, 1].map((po) => `<figure><figcaption><span class="stitek${po ? " aktivni" : ""}">${po ? "po · 2.1" : "před · 2.0"}</span></figcaption>`
+      + `<div class="ram" data-w="${sirka}" data-h="${p.vyska}"><iframe title="${po ? "po" : "před"}: ${p.nazev}" data-pripad="${p.id}" data-po="${po}" width="${sirka}" height="${p.vyska}" srcdoc="${esc(dokument(p, po))}"></iframe></div></figure>`).join("")
+    + "</div>").join("");
+  prizpusob();
+  document.getElementById("tabulka").innerHTML = '<p class="slabe">Měřím…</p>';
+  setTimeout(tabulka, 1500);
+}
+function tabulka() {
+  const mer = (id, po) => { const f = document.querySelector(`iframe[data-pripad="${id}"][data-po="${po}"]`); return (f && f.contentDocument && f.contentDocument.body && f.contentDocument.body.dataset.mer) || "…"; };
+  document.getElementById("tabulka").innerHTML = `<p class="slabe">${sirka} px · ${rezim} · ${smer}</p>`
+    + PRIPADY.map((p) => `<h3>${p.id}</h3><div class="radek"><span>před</span><span class="vpravo" style="white-space:normal;text-align:end">${mer(p.id, 0)}</span></div><div class="radek"><span>po</span><span class="vpravo" style="white-space:normal;text-align:end">${mer(p.id, 1)}</span></div>`).join("");
+}
+function prizpusob() { document.querySelectorAll(".ram").forEach((r) => { const w = +r.dataset.w, h = +r.dataset.h, s = Math.min(1, r.parentElement.clientWidth / w);
+  const f = r.querySelector("iframe"); f.style.transform = "scale(" + s + ")"; r.style.height = Math.ceil(h * s) + "px"; r.style.width = Math.ceil(w * s) + "px"; }); }
+document.querySelectorAll("[data-sirka], [data-rezim], [data-smer]").forEach((b) => b.addEventListener("click", () => {
+  if (b.dataset.sirka) sirka = +b.dataset.sirka; else if (b.dataset.rezim) rezim = b.dataset.rezim; else smer = b.dataset.smer;
+  b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  vykresli();
+}));
+addEventListener("resize", prizpusob);
+vykresli();
+</script>
+</body></html>
