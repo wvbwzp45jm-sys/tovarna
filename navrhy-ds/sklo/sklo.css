@@ -1,0 +1,99 @@
+/* Smaragd · návrh 2.0 „Sklo“ (D30), inspirace Apple Liquid Glass (iOS 26). Vojta 18. 12.: „Domov nadesignuj v novém Apple liquid glass“.
+   Vrstva nad Smaragdem 1.10 (načíst jako poslední). Stav: náhled, Smaragd beze změny.
+   Princip: dvě vrstvy. Obsah (karty, řádky, text) zůstává pevný a čitelný. Sklo mají jen ovládací prvky,
+   které plují NAD obsahem: lišta, titulek po odrolování, tlačítka v záhlaví, list, toast. Sklo na skle nikdy. */
+
+:root {
+  --sklo: color-mix(in srgb, var(--plocha) 64%, transparent);          /* běžné sklo (lišta, tlačítka) */
+  --sklo-huste: color-mix(in srgb, var(--plocha) 86%, transparent);    /* sklo pod textem (list, toast) */
+  --sklo-filtr: blur(22px) saturate(180%);
+  --sklo-hrana: inset 0 1px 0 rgba(255, 255, 255, .75), inset 0 0 0 1px rgba(255, 255, 255, .4), inset 0 -1px 1px rgba(20, 32, 39, .06);
+  --sklo-stin: 0 10px 30px rgba(20, 32, 39, .12), 0 1px 3px rgba(20, 32, 39, .08);
+  --sklo-zelene: color-mix(in srgb, var(--hlavni) 16%, transparent);  /* tónované sklo: jen aktivní položka a hlavní akce */
+  --vyska-listy: 88px;                                                  /* plovoucí lišta 64 + odstup 12 + rezerva */
+}
+@media (prefers-color-scheme: dark) { :root:not([data-rezim="svetly"]) {
+  --sklo: color-mix(in srgb, var(--plocha) 58%, transparent);
+  --sklo-huste: color-mix(in srgb, var(--plocha) 84%, transparent);
+  --sklo-hrana: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 0 0 1px rgba(255, 255, 255, .08);
+  --sklo-stin: 0 10px 30px rgba(0, 0, 0, .45);
+  --sklo-zelene: color-mix(in srgb, var(--hlavni) 20%, transparent);
+} }
+:root[data-rezim="tmavy"] {
+  --sklo: color-mix(in srgb, var(--plocha) 58%, transparent);
+  --sklo-huste: color-mix(in srgb, var(--plocha) 84%, transparent);
+  --sklo-hrana: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 0 0 1px rgba(255, 255, 255, .08);
+  --sklo-stin: 0 10px 30px rgba(0, 0, 0, .45);
+  --sklo-zelene: color-mix(in srgb, var(--hlavni) 20%, transparent);
+}
+
+/* Materiál: jedna třída pro všechno skleněné */
+.lista, .sklo-titulek, .hlavicka .tlacitko.ikonove, .hlavicka-pod .tlacitko.ikonove, .toast {
+  background: var(--sklo); -webkit-backdrop-filter: var(--sklo-filtr); backdrop-filter: var(--sklo-filtr);
+  box-shadow: var(--sklo-hrana), var(--sklo-stin); border: 0;
+}
+
+/* Okraj rolování místo čáry: obsah se pod lištou a pod horním okrajem rozplyne do pozadí */
+body::before, body::after { content: ""; position: fixed; left: 0; right: 0; pointer-events: none; z-index: calc(var(--vrstva-lista) - 1); }
+body::before { top: 0; height: calc(env(safe-area-inset-top) + 28px); background: linear-gradient(var(--pozadi), transparent); }
+@media (min-width: 840px) { body::after { display: none; } }  /* na široké dole lišta není */
+body::after { bottom: 0; height: calc(env(safe-area-inset-bottom) + 96px); background: linear-gradient(transparent, color-mix(in srgb, var(--pozadi) 85%, transparent)); }
+
+/* Plovoucí lišta (telefon a tablet): kapsle odsazená od okrajů, aktivní položka v tónovaném skle */
+@media (max-width: 839px) {
+  .lista { left: 50%; right: auto; bottom: calc(12px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+    width: min(calc(100% - 32px), 420px); padding: 6px; gap: 2px; border-radius: var(--zaobleni-plne);
+    transition: width var(--plynule) var(--krivka), padding var(--plynule) var(--krivka); }
+  .lista a { min-height: 52px; border-radius: var(--zaobleni-plne); transition: background var(--rychle); }
+  .lista a[aria-current="page"] { background: var(--sklo-zelene); }
+  /* Při rolování dolů se lišta zmenší na ikony (třídu dává skript), nahoru se vrátí */
+  .sklo-sbalena .lista { width: min(calc(100% - 96px), 280px); }
+  .sklo-sbalena .lista a { min-height: 40px; font-size: 0; gap: 0; }
+  .obrazovka { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+}
+
+/* Široká: postranní panel jako plovoucí skleněná deska */
+@media (min-width: 840px) {
+  .aplikace > .lista { top: 12px; height: calc(100dvh - 24px); margin: 12px 0 12px 12px; border-radius: 28px;
+    border-inline-end: 0; padding: calc(var(--m-4) + env(safe-area-inset-top)) var(--m-2) var(--m-2); }
+  .aplikace > .lista a { border-radius: var(--zaobleni-plne); }  /* soustředné: 28 − 8 odsazení ≈ kapsle */
+  .aplikace > .lista a[aria-current="page"] { background: var(--sklo-zelene); }
+}
+
+/* Tlačítka v záhlaví (Obnovit, Zpět): skleněné kruhy */
+.hlavicka .tlacitko.ikonove, .hlavicka-pod .tlacitko.ikonove { border-radius: 50%; }
+
+/* Titulek po odrolování: skleněná kapsle nahoře uprostřed, objeví se, když velký nadpis zmizí */
+.sklo-titulek { position: fixed; top: calc(8px + env(safe-area-inset-top)); left: 50%; z-index: var(--vrstva-lista);
+  transform: translate(-50%, -8px); opacity: 0; pointer-events: none; padding: 8px 18px; border-radius: var(--zaobleni-plne);
+  font: var(--vaha-nadpis) var(--vel-ms)/1.2 var(--pismo); color: var(--text); white-space: nowrap; max-width: calc(100% - 120px); overflow: hidden; text-overflow: ellipsis;
+  transition: opacity var(--plynule) var(--krivka), transform var(--plynule) var(--krivka); }
+.sklo-titulek.videt { opacity: 1; transform: translate(-50%, 0); }
+
+/* List: plovoucí skleněná deska s hustým sklem, odsazená od okrajů, soustředná s rohy telefonu */
+.list { background: var(--sklo-huste); -webkit-backdrop-filter: var(--sklo-filtr); backdrop-filter: var(--sklo-filtr);
+  box-shadow: var(--sklo-hrana), var(--stin-vysoky); }
+@media (max-width: 703px) {
+  .list-pozadi { padding: 0 8px calc(8px + env(safe-area-inset-bottom)); }
+  .list { border-radius: 32px; padding-bottom: var(--m-4); }
+}
+@media (min-width: 840px) {
+  .list-pozadi { padding: 12px; }
+  .aplikace ~ .list-pozadi { padding-inline-start: calc(256px + 24px); }
+  .list, .list:dir(rtl) { border-radius: 28px; }
+}
+.list .akce-dole { background: transparent; }
+
+/* Toast: skleněná kapsle nad lištou */
+.toast { border-radius: var(--zaobleni-plne); color: var(--text); bottom: calc(var(--vyska-listy) + env(safe-area-inset-bottom)); }
+
+/* Přístupnost: bez průhlednosti a s vyšším kontrastem je sklo pevné */
+@media (prefers-reduced-transparency: reduce) {
+  :root { --sklo: var(--plocha); --sklo-huste: var(--plocha); --sklo-filtr: none; }
+}
+@media (prefers-contrast: more) {
+  :root { --sklo: var(--plocha); --sklo-huste: var(--plocha); --sklo-filtr: none; --sklo-hrana: inset 0 0 0 2px var(--text); }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --sklo: var(--plocha); --sklo-huste: var(--plocha); }
+}
