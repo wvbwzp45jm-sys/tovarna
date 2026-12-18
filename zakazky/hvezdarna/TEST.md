@@ -200,3 +200,31 @@ Mapa bez výběru (cs 390 a 720): „Další kousek“ je vidět, 1 hlavní tla�
 **Nezkoušela jsem:** světlý režim, 320 a 360 px, Android a iOS (Z2), skutečný dotyk, žádost o upozornění po Dobrou noc, Profil a avatary (jen [A]), hudbu poslechem, okno 3 dny před úplňkem u jiných startovních dat.
 
 **Verdikt B5: NEPROŠLA.** Všechny 3–4 z prvního kola jsou pryč (neúplný tah, NaN, souhlas, Dobrou noc, jeden čas, sdílení a poloha fungují), ale #1 (Mlhovina ve 20. návštěvě místo do 16, na dnešní datum) má závažnost 3 a [A] R13 je červené v modálu souhlasu (#3). Po opravě #1 (ukázka musí Mlhovinu spustit i kolem úplňku, nebo `?ukazka=1` úplněk ignoruje) a #3 stačí retest ukázky do Mlhoviny a jednoho měření `prohlizec.js` na souhlasu; dvojky #2, #4, #5 potřebují opravu nebo zapsaný důvod.
+
+### Opravy (19. 12., vývojář, mirasky c69c72e)
+
+| # | Oprava | Ověření |
+|---|---|---|
+| 1 | Ukázka nastaví `stav.ukazka`, rytmus pak Mlhovinu úplňkem nedrží (jadro.py i jadro.js, test `test_ukazka_uplnek` s parity v node). Mimo ukázku se nic nemění. | Simulace ukázky (dohrát, Další kousek, nákupy, další návštěva), první návštěva mechaniky: start 19. 12. 19:00 roj 4, Mlhovina 5, Expozice 8, vyvolání 11. Start 24. 12. 19:00 roj 3, Mlhovina 5, Expozice 8, vyvolání 11. Navíc 21. 12. 8:00 Mlhovina 6, Expozice 9. 10. 3. a 15. 6. 2027 Mlhovina 5, Expozice 8 (roj tehdy není). Vše do 16 návštěv. |
+| 2 | Při stisku se nejdřív hledá hvězda (přichycení), posun od okraje jen když žádná není blízko. | Hvězda na x = 4,6 px (po posunu nebe od okraje): tah od ní začal (10 bodů), nebe se nepohnulo. |
+| 3 (R13) | Pod souhlasem je `#vysledek` inert a „Další kousek / Dobrou noc“ ztratí třídu `hlavni`. Po odpovědi se obojí vrátí. „Odmítnout“ zůstává na 1. úrovni jako `tlacitko` (bez zelené), stejná velikost jako „Souhlasím“: 246 × 44 px, 15 px. | prohlizec.js na modálu souhlasu (2. návštěva po celém kousku), viz tabulka níže. Po Odmítnout: souhlas skrytý, inert false, tl-noc zase `tlacitko hlavni`. |
+| 4 | Ruční šířka se ukládá (`meta.sirkaRucne`). Nastavení píše „Ručně zvolená šířka: 35° jižní šířky.“ (nový klíč `obloha_rucne`), toast „Jsi pod jinou oblohou: 35° jižní…“. Volba polokoule nebo polohy telefonu ruční šířku zruší. | −35° v Nastavení: věta, toast i výběr ukazují 35° J, po znovuotevření (s ukládáním) taky, `stav.misto.sirka` = −35. |
+| 5 | V atlasu je „Otevřít za N světla“ neaktivní (disabled, průhlednost 0,45), když nákup nejde, a pod ním je důvod: „Ještě to nejde: dokonči ještě 2 souhvězdí z předchozí skupiny.“ (`nelze_koupit_podminka` s {n}, ICU plurál, 19 jazyků). Stejný důvod má toast ve vylepšeních. Všechny zavřené skupiny mají stejnou větu „Otevřeš za … světla, až dokončíš … souhvězdí z předchozí skupiny.“ | Nová hra, 1 hotové, 500 světla: tlačítko disabled, pod ním „dokonči ještě 2“. |
+| 6 | Fotka z noci: pól uprostřed obrázku, oblouky jsou vidět celé. | Snímek po Expozici v ukázce (390). |
+| 7 | Rozehraný kousek (Stačí) se počítá jako další kousek. | Beran 2 z 6 + Stačí, pak Další kousek: záhlaví „kousek 2 ze 2“. |
+| 8 | Neopraveno, důvod: text exportu je technická příloha pro vývojáře z jádra sit-sdk (stejná pro všechny hry), hráč ho čte jen jako přílohu. Lokalizace by znamenala texty v jádru SDK. Necháno na rozhodnutí vedoucí. | — |
+| 9 | Řádky Jak hrát s náhledem: text hned za náhledem a svisle uprostřed (`.radek:has(> .nahled-sceny)` v hra.css, design systém beze změny). | cs 390: všechny 4 texty začínají na x = 124 px a jejich střed je na středu náhledu. |
+| 10 | Dlaždice ukazuje oblouk ve stupních stejně jako věta pod snímkem („198° / oblouk“), už ne kvalitu 0,7. | Snímek v ukázce: věta „oblouk 198°“, dlaždice „198° oblouk“. |
+
+Měření prohlizec.js, modál souhlasu (2. návštěva, celý kousek, pod ním výsledek):
+
+| Jazyk | Šířka | Hlavních | Přetečení | Malý dotyk | Malé písmo | Kontrast | Bez názvu | Zelené |
+|---|---|---|---|---|---|---|---|---|
+| cs | 390 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+| cs | 720 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+| ar | 390 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+| ar | 720 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+| hi | 390 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+| hi | 720 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
+
+Testy 65 OK, kontrola hra K1 9× (beze změny), build prošel.

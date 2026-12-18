@@ -197,3 +197,11 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Co:** hra se na polohu sama neptá. Polohu bere bez dialogu z časového pásma a regionu zařízení (pásmo po 10°, jak bylo v zadání), což na oblohu stačí. Pokud už systém polohu povolil (Permissions API `granted`, v appce povolené dříve), hra si ji vezme tiše. Přesná poloha se dá zapnout v Nastavení. Systémový dialog jde vyvolat jen odtud.
 - **Proč ne GPS rovnou:** prohlížeč i Android/iOS vždy ukážou vlastní systémový dialog, nejde ho přeskočit. Poloha podle IP by poslala data ven, což porušuje „nic neodchází“.
 - **Jak ověřeno:** uživatelský test kolo 1, kde všechny 3 persony dialog po souhlasu s reklamou rušil.
+
+## B5 noc 19. 12. prošla po opravách (rozhodla vedoucí)
+- **Co:** brána B5 nočních změn (UT1, UT2, zvuk, minimapa, šipka, feedback/analytika, karty dávka 2) prošla po opravách v mirasky c69c72e.
+  - [A] R13 u souhlasu: prohlizec.js 6/6 (cs, ar, hi × 390, 720), jediné hlavní tlačítko.
+  - Ukázka dá Mlhovinu, Expozici i roj do 16 návštěv pro 5 startovních dat.
+  - Dvojky jsou opravené, jedničky opravené až na #8.
+- **#8:** technická příloha exportu zpětné vazby zůstává anglicky. Je pro vývojáře a pochází ze sdíleného sit-sdk, takže překlad nemá přínos.
+- **Neověřeno:** světlý režim, 320 a 360 px u B5, Z2 simulátory (čeká na skripty, které spustí Vojta), Z3 skutečný dotyk.
