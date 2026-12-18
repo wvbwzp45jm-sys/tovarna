@@ -162,3 +162,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Notifikace:** zpět do rozsahu v1 (ZADANI je měl mimo rozsah). Lokální notifikace bez serveru v appce (Capacitor Local Notifications), na webu jen tam, kde to platforma umí (iOS jen nainstalovaná PWA). Žádost o povolení až po první dokončené návštěvě, ne při startu. Typy: obloha je připravená, roj dnes v noci, jasná noc. Nejvýš 1 denně, ticho 22:00–7:00 podle místního času hráče, vypnutí v Nastavení.
 - **Dopad:** sit-sdk potřebuje `notifications` (minor verze rozhraní, ROZHODNUTI Sítě her 24), ekonomika a simulace kroku 2 se přepočítají.
 - **Upřesnění (18. 12.):** „Čekačka může být, ale ne tak dlouhá“. Čekání mezi návštěvami zůstává jako mechanika, jen kratší; varianty ho nemají rušit.
+
+## Ukázka bez čekání a výběr souhvězdí (18. 12., uživatel v relaci Továrna)
+- **Doslova:** „v ukázce dělejme že tam nic není, chci to testovat víc. Zároveň mi není na první dobrou jasné, jak si vyberu další znamení“.
+- **Ukázka:** náhled v Domově běží s `?ukazka=1`: „Dobrou noc“ posune herní čas o 8 h a hned začne další návštěva (mirasky, ověřeno na Macu). Ve hře pro obchody se to nezapíná.
+- **Výběr souhvězdí:** dnes hra vybírá sama a hráč to nepozná. Designérka navrhne, jak si hráč vybere další souhvězdí (z mapy nebo atlasu) a jak je to poznat napoprvé.
+- **Karta souhvězdí, zdroje (rozhodla vedoucí):** kultury psát vlastními slovy z literatury s citacemi, CC BY-SA a NC/ND nepoužívat; fotky jen ESO a ESA/Webb (CC BY 4.0), NOIRLab a ESA/Hubble až po ověření licence; celé souhvězdí kreslit z dat hry, fotky jen k objektům. Odhad 88 karet asi 15 dní (vývojář, 3326bf7).

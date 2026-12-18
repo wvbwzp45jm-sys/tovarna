@@ -179,3 +179,50 @@ Repo `~/kod/mirasky`, commity `20b60b5` (data: roje, překlady jmen) a `8ce2503`
 5. Pauza přes skutečné přepnutí aplikace ověřená jen v kódu a v mocku (`pause`/`resume`), ne na telefonu.
 6. Rodilí mluvčí: hindská jména souhvězdí a rojů, indonéské Pup, Pyx, Ret, přepisy rojů v th, tr, id, ar (KONTROLA.md).
 7. README v repu zatím popisuje stav kroku 2.
+
+## 2026-12-18 · Karta souhvězdí: zdroje (vývojář, jen návrh a vzorek, nic ve hře)
+
+Vzorek je v `~/kod/mirasky/data/karty/`: `obsah-vzorek.json` (obsah jednou), `texty/cs.json` a `texty/en.json`, `fotky-vzorek.json` (rešerše fotek), `kultury-zdroje.json` (rešerše kultur).
+
+### Datový model (sdílený mezi jazyky, obecný katalog)
+- **Obsah jednou** (`obsah.json`): `polozky["katalog/id"]` = `{katalog, id, fakta{plocha_deg2, poradi_velikosti, ptolemaios, viditelnost}, objekty[], kultury[{kultura, jmeno v originále, zdroj[]}], fotky[id], zdroje[id]}`, k tomu společné tabulky `fotky{id: zdroj, kredit, licence, rozmery}` a `zdroje{id: citace}`. Katalog `souhvezdi` (88) a `messier` (110) mají stejný tvar položky, Messier jen jiná fakta (typ, vzdálenost, souhvězdí).
+- **Texty po jazycích** (`texty/<jazyk>.json`): pod stejným klíčem `katalog/id` jen `najdi`, `historie`, `mytus`, `kultury{kultura: věta}`, `fotky{id: popisek}`. Kredit a licence se nepřekládají (jsou v obsahu), čísla doplňuje hra z faktů.
+- **Hra** napojí kartu na stávající `atlas.js` (katalog → položka → karta), titulky a kredity fotek se generují ze stejných dat jako dnešní TITULKY.md.
+
+### Fotky (pravidlo: CC BY nebo PD, bez SA, NC a ND)
+- **Použitelné:** ESO (CC BY 4.0, komerčně ano, kredit celý, ověřeno na eso.org/public/copyright), ESA/Webb (CC BY 4.0, ověřeno), NOIRLab (CC BY 4.0, stránka botům vrací 403, ověřit v prohlížeči), ESA/Hubble (CC BY 4.0, také 403, ověřit), NASA (PD jen vlastní snímky, nenaznačovat podporu, bez log).
+- **Nepoužitelné:** širokoúhlé snímky souhvězdí od Akiry Fujiiho na ESA („Copyright ESA, all rights reserved“, ne CC BY).
+- **Vzorek (14 fotek, všechny CC BY 4.0):**
+  - **Ori:** ESO/Y. Beletsky paranal_orion_cc_8bit, ESO/G. Beccari eso1723a (M 42) a ESO/DSS2 eso1304c.
+  - **UMa:** NOIRLab/Adam Block M 81 + M 82, NOIRLab M 101 a Webb weic2410c (M 82). NOIRLab je zatím neověřený.
+  - **Cas:** ann15018a (S. Skibicki, přes ESO, ověřit licenci třetí strany) a Webb weic2330a (Cas A).
+  - **Sco:** ESO/Y. Beletsky ats, ESO eso1003a (NGC 6334) a eso1604d (Rho Oph, spíš Hadonoš).
+  - **Cru:** ESO/Y. Beletsky yb_southern_cross_cc, ESO/S. Brunier crux_pano_1_2 a eso0940d (Klenotnice).
+  - Přesné URL, kredity a velikosti souborů jsou ve `fotky-vzorek.json`.
+- **Mezery:** u slabých jižních souhvězdí volných širokých snímků skoro není. **Návrh:** celé souhvězdí ukázat vlastním vykreslením z dat hry (bez licence a stejně jako nebe ve hře) a fotky dávat jen k objektům (mlhoviny, galaxie, hvězdokupy). U souhvězdí bez objektu bude karta bez fotky.
+
+### Texty a kultury
+- **Popis, historie a mýtus** jsou vlastní slova z faktů. Citace: IAU (plochy, hranice 1930), Ptolemaios, Eratosthenes, Hyginus, Ovidius a Allen 1899 (vše volná díla), Kunitzsch & Smart 2006, Ridpath 2018, Sun & Kistemaker 1997, Menten 2007. Žádný text CC BY-SA. Vzorek pro Ori, UMa, Cas, Sco a Cru je v cs a en (zatím ověřený jen proti mé znalosti; před vydáním projít citace, hlavně Sah–Usir, Crux „kolem 1600“ a Hyginus u Kasiopeji).
+- **Kultury:**
+  - Stellarium sky cultures (ověřeno 40 ze 64): čisté CC BY je jen `indian_nakshatras`.
+  - CC BY-SA: čínská, japonská, maorská, havajská a další (k rozhodnutí vedoucí).
+  - NC/ND: arabské, mayská, řecká, babylonská. GPL: aztécká, inuitská, korejská.
+  - Wikidata (CC0) má 28 čínských domů a nakšatry, ale bez vazby na souhvězdí, takže mapování na 88 je ruční.
+  - **Návrh:** kultury psát vlastními slovy z literatury s citací (fakta nejsou chráněná), jména v originále z Wikidata, CC BY-SA nepoužívat.
+- **Postup pro 20 jazyků:** stejný jako u textů hry. cs + en píše a ověřuje vývojář proti citacím, AI (Sonnet) přeloží 18 jazyků, druhý model (Opus) zkontroluje věcnost a gramatiku, strojová kontrola klíčů a čísel a jména v originále se nepřekládají. U hi, th, ar a id doporučuji vzorek pro rodilého mluvčího.
+
+### Velikost dat a doručení
+- **Texty:** vzorek 1,4 KB na kartu a jazyk (cs, en). Plná karta ~1,5–2 KB, ve hi a th ~2,5× víc kvůli UTF-8. 88 karet ≈ 130–330 KB na jazyk, gzip 40–100 KB. Všech 20 jazyků ≈ 3,5 MB, gzip ~1 MB. **Offline, načíst jazyk až při prvním otevření karty.**
+- **Fotky:** 88 × ~2,5 = ~220 fotek. Plná 1080 px WebP ~120–200 KB, celkem ~35 MB. Náhled 400 px ~20 KB, celkem ~4,4 MB. **Načítat až na vyžádání** z vlastního hostingu s cache. Offline karta ukáže náhled, pokud už je v cache, jinak vlastní vykreslení souhvězdí.
+- **Do buildu jen texty** (~1 MB gzip). Messier přidá ~110 fotek (~18 MB na vyžádání) a ~60 KB textu na jazyk.
+
+### Odhad pro všech 88 (vývojář; UI navrhuje designérka)
+| Práce | Dny |
+|---|---|
+| Datový model, sestavení z faktů (data hry, IAU plochy), kontroly a titulky | 1,5 |
+| Výběr fotek a ověření licencí (~220, hlavně ESO, NOIRLab, Webb), zmenšení a náhledy | 4 |
+| Texty cs + en pro 88 (najdi, historie, mýtus) s ověřením citací | 4 |
+| Kultury (2–3 na souhvězdí, vlastní slova, jména z Wikidata) | 2 |
+| 18 jazyků: AI překlad, kontrola druhým modelem, strojové kontroly | 1 |
+| Karta ve hře (obrazovka, galerie, kredity, načítání fotek, offline) | 2,5 |
+| **Celkem** | **~15 dní** (Messier později ~+8) |
