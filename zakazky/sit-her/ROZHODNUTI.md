@@ -54,3 +54,27 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Zdroj:** Vojta, DM 18. 12. 7:13, doslova „A o“ jako odpověď na „Zadání se změnami a s touhle pojistkou schvaluješ? ano / ne“. Čteno jako „Ano“ (otázka byla jen ano/ne, nic jiného nebylo otevřené).
 - **Kdo ověřil:** vedoucí v DM, upozornila Minie.
 - **Dál:** fáze 1 Obsah, první krok Bridge vs. vlastní adaptéry a rozhraní sdk.
+
+## 2026-12-18 · 20 · Bridge vs. vlastní adaptéry (první krok M1)
+- **Co:** `sit-sdk` s vlastními adaptéry CrazyGames, GameDistribution, GameMonetize a native (Capacitor 9 + `@capacitor-community/admob` 9.1, UMP a ATT); Playgama Bridge jen jako možný další adaptér a cesta při kill kritériu „třetí hra > 2 dny“.
+- **Varianty:** A) Bridge pod sdk, B) vlastní adaptéry *(zvoleno)*, C) mix Bridge + vlastní GameMonetize a native.
+- **Podle čeho:** ZADANI M1 (3 portály, jeden build), M2 (stejné API pro native), P4 (nestavět API navíc); Bridge 2.5.3 nemá GameMonetize ani native a CDN adaptér za běhu nejde do appky (Apple 2.5.2). Podrobně ROZHRANI.md oddíl 1.
+- **Námitka kritika:** <doplní vedoucí po kritikovi architektury (L)>
+- **Jak ověřeno:** npm balíček `@playgama/bridge` 2.5.3 rozbalený a prohlédnutý (seznam adaptérů), README Bridge, dokumentace CrazyGames v3, GD-HTML5 wiki, README GameMonetize, npm Capacitor a AdMob plugin (18. 12.). Prototyp nebyl potřeba.
+- **Rozhodl:** produkťák, potvrdí vedoucí.
+
+## 2026-12-18 · 21 · Rozhraní `sit-sdk` (návrh k zmrazení)
+- **Co:** API podle ROZHRANI.md oddíl 3 (platform, game/events, ads se 3 výsledky, save, user + přenos, consent, i18n, promo); zmrazit před souběhem M1 a M2 (pojistka B0).
+- **Varianty:** jedno API pro všechny módy s příznaky `isSupported` *(zvoleno)*, nebo zvláštní API pro portál a native.
+- **Podle čeho:** ZADANI úkol 1 a 2, kritéria přijetí M1/M2, PREDAVKA-HVEZDARNA 4b (co pilot použije).
+- **Námitka kritika:** <doplní vedoucí>
+- **Jak ověřeno:** mapování výsledků reklamy na každé SDK (ROZHRANI 3.3) z dokumentace; ověří se v prvním týdnu stavby v mock a QA portálů.
+- **Rozhodl:** produkťák, zmrazí vedoucí.
+
+## Drobnosti (produkťák, 18. 12., fáze 1)
+- Jazyky sítě = seznam Hvězdárny (EN, ZH-Hans, ZH-Hant, ES, PT-BR, FR, DE, JA, KO, RU, IT, TR, AR, HI, ID, TH, VI, PL, NL, CS), záložní EN.
+- Mezi hrami se sdílí jen identita (přezdívka, avatar) a nastavení; žádné odměny ani odznaky napříč hrami (Apple 3.2.2).
+- Souhlas UMP se mezi appkami nesdílí; pořadí UMP → ATT → AdMob; bez vlastního pre-promptu ATT.
+- Další hry: jen native, katalog v binárce, štítek „Propagace“, nejvýš 1 karta denně ve výsledku, skryté, dokud katalog nemá jinou appku.
+- Analytika v MVP: nic neodchází ze zařízení (P10); portálům jen jejich hooky. Víc = změna podmínky, otázka pro Vojtu.
+- Písma pro CJK/AR/HI/TH: systémová, předat správci DS jako možnou odchylku (OBSAH 5).
