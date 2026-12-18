@@ -249,12 +249,14 @@ Podklad: ROZHODNUTI.md, oddíly „První hraní v telefonu: přání“, „Tem
 - **Bez volby:** když hráč nic nevybere, hra dál navrhne sama (nejvýš nad obzorem z otevřené skupiny). Na mapě a ve výsledku je to vidět řádkem „Další: Býk · změnit“. Rozpracované souhvězdí se přepnutím neztratí.
 - **První návštěva bez návodu** (`vyber.html`):
   - první tah dokončí celého Berana (nový rytmus, 11.4);
-  - po Dobrou noc a polohe (11.6) ukáže mapa „Beran je celý · 1 z 88“ a větu „Co spojíš dál? Oranžová souhvězdí jsou dnes nad tebou, klepni na jedno na mapě nebo vyber tady.“;
+  - po Dobrou noc a žádosti o upozornění (11.5) ukáže mapa „Beran je celý · 1 z 88“ a větu „Co spojíš dál? Oranžová souhvězdí jsou dnes nad tebou, klepni na jedno na mapě nebo vyber tady.“;
   - pod tím jsou 3 návrhy jako řádky se jménem, počtem hvězd a směrem (snadné, střední, Orion jako velké lákadlo) a věta „První kousek je připravený hned.“;
   - volba tak hned vede ke hraní a hráč vidí, že vybírá on.
 - **Realisticky:** vybrat jde jen souhvězdí, které je dnes v noci nad obzorem. Ostatní mají v kartě „Nad obzorem od března“.
 
 ### 11.4 Rytmus: čekání zůstává, jen kratší
+
+**Rozhodnuto 18. 12. (ROZHODNUTI.md „Rytmus, upozornění a název“): varianta A.** Časy ověří simulace vývojáře.
 
 Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíců. Nově je **zásobník kousků**, který se doplňuje časem. Návštěva spotřebuje, co je připravené. Mlhovina a Expozice zásobník nečerpají. Odhad: ~930 hvězd v čarách 88 souhvězdí (z 45 souhvězdí v datech, 476 bodů), kousek 3–7 hvězd, tedy ~185 kousků. Časy atlasu ověří vývojář simulací, s cenami skupin (tierů) přepočítanými tak, aby světlo nebrzdilo víc než čekání.
 
@@ -278,13 +280,16 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 - konec návštěvy říká konkrétní čas („Další kousek za 38 min“, bez upozornění „ve 21:40“), ne „za 8 h“;
 - ukázka v Domově (`?ukazka=1`) přeskočí čekání.
 
-**Náčrty po volbě:** `prvni.html` a `prvni-vysledek.html` ukazují ještě dnešních 5 hvězd Berana a `mapa.html` větu „Nové hvězdy asi za 3 hodiny“. Přepíšu je, až Vojta vybere variantu.
+**Náčrty podle A:**
+- `prvni.html`: celý Beran, 6 hvězd;
+- `prvni-vysledek.html`: „Beran · celý“, Dobrou noc → upozornění;
+- `mapa-prvni.html`: „Tvá obloha · 1 z 88“, „Další: Býk. Kousek ve 21:45.“;
+- `druha.html` a `druha-vysledek.html`: kousek Býka;
+- `mapa.html`: „Další kousek ve 21:45“ místo „asi za 3 hodiny“, i v ar a ja.
 
 ### 11.5 Upozornění
 
-- **Kdy se hra zeptá:**
-  - Navrhuji **na konci 2. návštěvy** po Dobrou noc (`notifikace.html` → `cekani.html`), ne po první. První návštěva už má žádost o polohu (11.6) a podle Vojty je bez dialogů; druhá má souhlas s reklamou po tahu. Tak je na každou návštěvu nejvýš jedna žádost. Na konci druhé návštěvy už hráč zažil čekání, takže chápe, proč upozornění dává smysl.
-  - **Odchylka od zápisu „po první dokončené návštěvě“ → rozhoduje Vojta.** Druhá možnost je ukázat obě žádosti po první návštěvě za sebou.
+- **Kdy se hra zeptá (rozhodnuto 18. 12.):** po první dokončené návštěvě, při Dobrou noc (`prvni-vysledek.html` → `notifikace.html` → `vyber.html`). Žádost o polohu se proto přesunula na první vlastní otevření mapy (11.6), takže žádné dvě žádosti nepřijdou naráz.
 - **Naše obrazovka před systémovým dialogem:**
   - nadpis „Mám ti dát vědět, až přibudou hvězdy?“;
   - text „Nejvýš jednou denně a nikdy mezi 22:00 a 7:00. Vypnout to jde v Nastavení.“;
@@ -293,7 +298,7 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 - **Typy** (lokální, bez serveru; plánují se při odchodu z appky na 48 h dopředu a při otevření se přeplánují):
   - **Obloha je připravená:** když je zásobník plný a hráč nepřišel. Pošle se v jeho obvyklou hodinu (medián posledních 7 návštěv), když padne do povoleného okna, jinak nejpozději ve 21:30.
   - **Roj dnes v noci:** v den maxima hlavního roje (kalendář už ve hře), v 19:30, jen když je radiant po setmění nad obzorem.
-  - **Tmavá noc kolem novu:** nov ±1 den, nejvýš 1× měsíčně, ve 20:00; počítá se offline, bez počasí. *Zápis tomu říká „jasná noc“, ale tak se ve hře jmenuje reklama. Navrhuji „Tmavá noc“, ať se to nepletou → Vojta.*
+  - **Tmavá noc** (název rozhodnut 18. 12.): nov ±1 den, nejvýš 1× měsíčně, ve 20:00; počítá se offline, bez počasí.
 - **Nejvýš 1 denně** s pořadím roj > tmavá noc > obloha. Nic, když hráč appku ten den po 17:00 už otevřel. Po 3 ignorovaných upozorněních typu Obloha za sebou se tento typ pozastaví do další návštěvy. Ticho 22:00–7:00 v místním čase. Texty bez vykřičníků a bez „chybíš nám“.
 - **Nastavení** (`nastaveni.html`): hlavní spínač Upozornění a 3 spínače typů s větou „Nejvýš jednou denně, nikdy mezi 22:00 a 7:00.“ Když systém upozornění zakázal, je hlavní spínač vypnutý a klepnutí otevře systémové nastavení. Na webu se sekce ukáže jen tam, kde to platforma umí (iOS jen nainstalovaná PWA), jinde chybí.
 - **Když hráč nepovolí:** hra je stejná, nic se nezamyká. Na konci návštěvy je místo „Dám ti vědět“ přesný čas („Další kousek ve 21:40“). Po „Teď ne“ se naše obrazovka zeptá ještě jednou po 3 dnech, pak už nikdy; v Nastavení to jde zapnout kdykoli. Po zákazu v systémovém dialogu se hra sama neptá znovu.
@@ -326,7 +331,7 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
 
 ### 11.6 Poloha telefonu („Tvoje obloha“)
 
-- **Kdy:** jednou, na konci 1. návštěvy po Dobrou noc, před první mapou „Tvá obloha“ (`poloha.html` → `vyber.html`). Nikdy při startu a nikdy před prvním tahem. První tah počítá oblohu z časového pásma a s povolenou polohou se mapa jen zpřesní.
+- **Kdy (upraveno 18. 12.):** jednou, při prvním **vlastním** otevření mapy (klepnutí na minimapu v HUD nebo „Tvá obloha“ v menu), ne na mapě, kterou hra ukáže sama po Dobrou noc. Náčrt `poloha.html` → `mapa.html`. Nikdy při startu a nikdy před tahem. Dokud hráč mapu sám neotevře, platí obloha z časového pásma.
 - **Naše obrazovka před systémovým dialogem:**
   - nadpis „Ukázat oblohu přesně nad tebou?“;
   - text „Stačí mi přibližná poloha, zaokrouhlím ji na 1°. Zůstane jen v telefonu, nikam ji neposílám.“ a slabě „Bez polohy počítám oblohu podle časového pásma, teď 50° severní šířky. Změníš to v Nastavení.“;
@@ -339,7 +344,12 @@ Dnes: 1 kousek za návštěvu, další návštěva za ~8 h, atlas 9–15 měsíc
   - když systém polohu zakázal, otevře zapnutí spínače systémové nastavení.
 - **Aktualizace:** poloha se zjišťuje při spuštění, nejvýš 1× denně, s nízkou přesností. Obloha se překreslí, když se poloha změní o víc než 1°. Skupiny „tvoje obloha“ se přepočítají jen při změně pásma po 10°, a to s toastem „Jsi pod jinou oblohou: 35° severní šířky. Nad tebou jsou nová souhvězdí.“ Hotové kousky zůstávají.
 
-**Pořadí žádostí:** 1. návštěva: tah → výsledek → Dobrou noc → **poloha** → výběr dalšího souhvězdí. 2. návštěva: tah → **UMP → ATT** → výsledek s Jasnou nocí → Dobrou noc → **upozornění** → čekání. Na každou návštěvu tak připadá nejvýš jedna žádost, vždy až po hraní.
+**Pořadí žádostí:**
+- 1. návštěva: tah → výsledek → Dobrou noc → **upozornění** → výběr dalšího souhvězdí;
+- 2. návštěva: tah → **UMP → ATT** → výsledek s Jasnou nocí → Dobrou noc → čekání;
+- **poloha** přijde, až hráč poprvé sám otevře mapu.
+
+Žádost tak nikdy nepřijde dvakrát po sobě a vždy až po hraní.
 
 ### 11.7 Odchylky od Smaragdu (pro správce DS, Smaragd jsem neměnila)
 
@@ -446,4 +456,28 @@ Délka karty se vejde do šablony Detail („celé nejvýš 3 obrazovky“), viz
 | 4 Expozice | kruh oblouku alfa 0,7, tah 2 px (`obloha.js`), stejně jako vodítko. |
 
 **Přeměřeno** (iframe, emulace beze změny): 37 stránek × cs, ar, ja na 720 × 840 a cs na 390 × 844 = 148 vykreslení, vše zelené (přetečení, dotyk, písmo, kontrast, názvy, nejvýš 1 hlavní tlačítko, nic přes střed 360). Na 720: Menu, Atlas a Jak hrát list 24–352 (počáteční půlka); výsledek, mapa, reklama list 384–696 (koncová, nad scénou); toast reklamy 61–299. V RTL (ar) jde výsledek do 24–336; Menu, které ještě nemá překlad (#16), s vynuceným `dir="rtl"` na 366–692, tedy počáteční půlka v RTL. `kontrola.py` beze změny (K1 6× O-mirasky-1, O1 1× falešný).
+
+## Kontrola Smaragdu 2.0 Sklo (designérka, 18. 12.)
+
+Hra bere živý `/design-system/` (2.0). V `~/kod/mirasky/hra/hra.css` zůstala pravidla z 1.7, opravila jsem je. Logiku hry jsem neměnila a náčrty (`generuj.py`, STYL_C a STREDNI_TOAST) mají stejná pravidla jako hra.
+
+| Pravidlo | Před | Po |
+|---|---|---|
+| S5 rohy, S8 odsazení | `.list-pozadi .list` od 600 px s `--zaobleni-xl` a odsazením `--okraj`, přebíjelo sklo DS | modální listy přesně podle DS. List nad scénou (O-5) má na 600–839 rohy 32 a odsazení 8, od 840 boční list DS (28, 12). |
+| list nejvýš 400 | ručně od 600 px | jen tam, kde to říká DS (boční list od 840) |
+| toast `left: 75 %` a `:dir(rtl)` | fyzické posuny, na 600–703 toast ležel na listu | logicky `inset-inline-start`. 600–839: toast v počáteční půlce, při modálním listu nebo atlasu v počáteční půlce (704–839) v koncové. Od 840 vedle otevřeného bočního listu. |
+| S2 sklo na skle | na telefonu toast u spodku přes sklo listu | při otevřeném listu je toast pod HUD (`top` 76 px) |
+| atlas od 840 | `max-height: 52dvh` (pořadí pravidel) | boční list na plnou výšku |
+| S1, S10 | | HUD, pás, karty a nebe nejsou sklo; naráz nejvýš list a toast |
+
+- **Přeměřeno ve hře** (iframe, emulace beze změny; vrstvy výsledek, mapa, atlas, menu, Za světlo a Jak hrát s viditelným toastem) na 390, 650, 720 a 1024 px, také v RTL (ar). Nic přes střed na 600–839, nic nepřetéká, dotyk ≥ 44, toast nikde na listu.
+- **Polohy na 720:** výsledek a mapa 372–712 (v RTL 8–348); atlas 8–348, Menu, Za světlo a Jak hrát 32–348 (v RTL zrcadlově); toast 32–348, při modálním listu nebo atlasu 372–688. Na 1024 jsou listy 12–412 nebo 612–1012 (28 px), toast vedle.
+- **Náčrty:** 13 stránek × cs a ar × 390, 720 a 1024 = 78 vykreslení, vše zelené.
+- **S9 kontrast skla (`--sklo-huste` 84 %, rozostření 22 px), změřeno z pixelů nebe pod listem:**
+  - nad nejjasnějším místem tahu (hvězdy a Mléčná dráha po rozostření 131/130/128) má text 10,2 : 1 a slabý text 5,2 : 1;
+  - nad mapou 12,9 a 6,6.
+  - Jen teoreticky, nad plně bílou plochou větší než rozostření, by slabý text měl 3,8 : 1. Taková plocha na nebi není (Měsíc se nekreslí). Pokud přibude, navrhuji pro list nad scénou `--sklo-huste` 92 % (≈ 4,9 : 1), to je otázka pro správce DS.
+  - Omezit průhlednost, vyšší kontrast a záloha bez `backdrop-filter` řeší DS.
+- **Nález pro správce DS (Smaragd jsem neměnila):** na 704–839 px má modální list v `komponenty.css` jen horní rohy `--zaobleni-xl` (24) a leží na spodní hraně bez odsazení. S5 a S8 („list 32 na telefonu“, „list 8 px od okrajů“) tam blok skla nepokrývá. Hra tu jde podle DS.
+- **Sestavení:** `python3 -I hra/sestav_web.py` (dist a náhled v Domově). Testy: 55, OK (1 očekávané selhání).
 

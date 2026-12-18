@@ -13,13 +13,22 @@
 }
 .mrizka > div > .karta:last-child, .mrizka > div > .karta { margin-bottom: var(--mezera-mrizky); }
 
+/* Toast: na 600–839 px v počáteční půlce u okraje, při modálním listu v počáteční půlce (704–839) v koncové;
+   od 840 px vedle otevřeného bočního listu, jinak uprostřed jako v DS. */
+@media (max-width: 599px) {
+  body:has(.list-pozadi:not([hidden])) .toast { bottom: auto; top: calc(env(safe-area-inset-top) + 76px); }
+}
 @media (min-width: 600px) and (max-width: 839px) {
-  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
-  .toast:dir(rtl) { left: 25%; }
+  .toast { left: auto; inset-inline-start: var(--okraj); max-width: calc(50% - var(--okraj) - var(--mezera-mrizky) / 2); transform: translateY(12px); }
+  .toast.videt { transform: none; }
 }
 @media (min-width: 704px) and (max-width: 839px) {
-  .toast { left: 25%; }
-  .toast:dir(rtl) { left: 75%; }
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden]), .list-pozadi.pocatek:not([hidden])) .toast { inset-inline-start: calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 840px) {
+  body:has(.list-pozadi:not([hidden])) .toast { left: auto; inset-inline-start: var(--okraj); transform: translateY(12px); max-width: min(36rem, calc(100% - 424px - 2 * var(--okraj))); }
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden])) .toast { inset-inline-start: calc(424px + var(--okraj)); }
+  body:has(.list-pozadi:not([hidden])) .toast.videt { transform: none; }
 }
 
 .obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }

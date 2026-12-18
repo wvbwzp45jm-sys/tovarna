@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mirasky · C · První výsledek (prázdná mapa)</title>
+<title>Mirasky · C · První výsledek (celý Beran)</title>
 <link rel="stylesheet" href="/design-system/tokeny.css">
 <link rel="stylesheet" href="/design-system/komponenty.css">
 <link rel="stylesheet" href="../spolecne/ram.css">
@@ -13,35 +13,49 @@
 .hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
 .list.nizky { max-height: none; }
 .list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
-/* Střední (skládačka rozložená) a široká: list jako panel nejvýš 400 px, na střední celý v polovině u konce řádku,
-   aby přes ohyb nešel text ani ovládání (Smaragd 1.4); scéna smí přes ohyb, HUD je v rozích. */
-@media (min-width: 600px) {
-  .list-pozadi { padding: var(--okraj); }
-  .list-pozadi .list { max-width: 400px; border-radius: var(--zaobleni-xl); }
-}
+/* Smaragd 2.0 Sklo, stejně jako hra.css: modální listy podle DS (sklo, rohy 32/28, odsazení 8/12, D23 od 704,
+   od 840 boční list); jen na 600–703 drží hra modální list v půlce. O-mirasky-5: list nad scénou v koncové půlce,
+   atlas (.pocatek) od 704 v počáteční, od 840 boční list u konce řádku. */
 @media (min-width: 600px) and (max-width: 839px) {
-  .list-pozadi { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
-  /* .pas a .list-pozadi.nad-scenou (výsledek, mapa) zůstávají u konce řádku i po D23 (kritik 1.7) */
+  .list-pozadi.nad-scenou { justify-content: flex-end; padding: 0 8px calc(8px + env(safe-area-inset-bottom)) calc(50% + var(--mezera-mrizky) / 2); }
+  .list-pozadi.nad-scenou:dir(rtl) { padding: 0 calc(50% + var(--mezera-mrizky) / 2) calc(8px + env(safe-area-inset-bottom)) 8px; }
+  .list-pozadi.nad-scenou .list { border-radius: 32px; }
   .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
   .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
   .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
 }
-@media (min-width: 840px) { .list-pozadi.nad-scenou { justify-content: flex-end; align-items: center; } }
-/* D23 (Smaragd 1.7): modální listy (Menu, Jak hrát) a Atlas od 704 px v počáteční půlce, pod 704 jako dřív */
+@media (min-width: 600px) and (max-width: 703px) {
+  .list-pozadi:not(.nad-scenou) { justify-content: flex-end; padding-inline-start: calc(50% + var(--mezera-mrizky) / 2); }
+}
 @media (min-width: 704px) and (max-width: 839px) {
-  .list-pozadi:not(.nad-scenou), .list-pozadi.pocatek { justify-content: flex-start; padding-inline: var(--okraj) calc(50% + var(--mezera-mrizky) / 2); }
+  .list-pozadi.nad-scenou.pocatek { justify-content: flex-start; padding-inline: 8px calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 840px) {
+  .list-pozadi.nad-scenou { justify-content: flex-end; }
+  .list-pozadi.nad-scenou .list { animation-name: list-z-boku-rtl; }
+  .list-pozadi.nad-scenou .list:dir(rtl) { animation-name: list-z-boku; }
 }
 
+/* Toast: na 600–839 px v počáteční půlce u okraje, při modálním listu v počáteční půlce (704–839) v koncové;
+   od 840 px vedle otevřeného bočního listu, jinak uprostřed jako v DS. */
+@media (max-width: 599px) {
+  body:has(.list-pozadi:not([hidden])) .toast { bottom: auto; top: calc(env(safe-area-inset-top) + 76px); }
+}
 @media (min-width: 600px) and (max-width: 839px) {
-  .toast { left: 75%; max-width: calc(50% - 2 * var(--okraj)); }
-  .toast:dir(rtl) { left: 25%; }
+  .toast { left: auto; inset-inline-start: var(--okraj); max-width: calc(50% - var(--okraj) - var(--mezera-mrizky) / 2); transform: translateY(12px); }
+  .toast.videt { transform: none; }
 }
 @media (min-width: 704px) and (max-width: 839px) {
-  .toast { left: 25%; }
-  .toast:dir(rtl) { left: 75%; }
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden]), .list-pozadi.pocatek:not([hidden])) .toast { inset-inline-start: calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 840px) {
+  body:has(.list-pozadi:not([hidden])) .toast { left: auto; inset-inline-start: var(--okraj); transform: translateY(12px); max-width: min(36rem, calc(100% - 424px - 2 * var(--okraj))); }
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden])) .toast { inset-inline-start: calc(424px + var(--okraj)); }
+  body:has(.list-pozadi:not([hidden])) .toast.videt { transform: none; }
 }
 
 .list.atlas { max-height: 52dvh; }
+@media (min-width: 840px) { .list.atlas { max-height: none; } }
 .nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
 .pas .prepinac { padding: var(--m-1); }
 .pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
@@ -60,11 +74,11 @@
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><span class="svetlo">100 <small data-t="svetla">světla</small></span></div><div class="konec"><a class="tlacitko ikonove" href="menu.html" aria-label="Menu" data-t-label="menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="nazev">
-  <details class="vice"><summary><h2 id="nazev">Beran · <span class="slabe">5 ze 6 hvězd</span></h2></summary>
-  <p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p><div class="cislice"><div><b>5</b><span>spojeno</span></div><div><b>×2</b><span>přesný tah</span></div><div><b>+100</b><span>světla</span></div></div>
+  <details class="vice"><summary><h2 id="nazev">Beran · <span class="slabe">celý</span></h2></summary>
+  <p>Beran má jen pár jasných hvězd. Hamal je oranžový obr, svítí ti nad jihozápadem.</p><div class="cislice"><div><b>6</b><span>spojeno</span></div><div><b>×2</b><span>přesný tah</span></div><div><b>+120</b><span>světla</span></div></div>
   </details>
-  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">0 z 8</span><div class="stopa"><div style="width:0%"></div></div></div>
-  <div class="tlacitka"><a class="tlacitko hlavni" href="poloha.html">Dobrou noc</a></div>
+  <div class="pruh"><span>Dnes nad tebou</span><span class="vpravo">1 z 8</span><div class="stopa"><div style="width:12.5%"></div></div></div>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="notifikace.html">Dobrou noc</a></div>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
