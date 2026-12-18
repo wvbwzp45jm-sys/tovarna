@@ -53,3 +53,14 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Měření:** podle SH-22 bez analytiky; cíle mechanik jen z kroku 0 a testů. Otázka d2 z příjmu vyřazena. (kritik B0 bod 5)
 - **Pilot M1** na vertikálním řezu po kroku 1, nečeká na krok 0. (kritik B0 bod 6)
 - **Překlad a nákupy** podle odpovědí Vojty (výše) promítnuty do ZADANI.
+
+## 2026-12-18 · Oddíl 4d (zvuk, animace, obchody) a schválení
+- **Co:** Výzkum na Vojtovo přání doplnil PREDAVKA oddíl 4d (podklady ZVUK-ANIMACE- a OBCHODY-2026-12-18.md); promítnuto do ZADANI se zdrojem [P4d].
+- **Zpráva Vojtovi ke schválení zadání odešla v 7:32 ještě bez 4d.** 4d je Vojtovo vlastní doplnění, proto se **schválí spolu se zadáním, pokud v odpovědi nenapíše jinak**.
+- **Pro Vojtu:** založit YouTube kanál pro video do Google Play.
+- **Čekající otázky Výzkumu 4–7 (neptat se znovu, čeká na Vojtu):**
+  - 4 hudba: a) procedurální v kódu, 0 $ *(doporučeno)* · b) rovnou balík 5–30 $;
+  - 5 zvuk při prvním spuštění: a) zapnutý potichu *(doporučeno)* · b) vypnutý;
+  - 6 název v obchodech: a) „{NAME}: Constellation Idle“ + „Connect the Stars Before Sleep“ *(doporučeno)* · b) jen „{NAME}“ + „Calm Constellation Idle“;
+  - 7 věk v App Store: a) ručně 13+ *(doporučeno)* · b) podle dotazníku (nejspíš 4+).
+- **Zdroj:** PREDAVKA-HVEZDARNA.md oddíl 4d a 11; pokyn vedoucí 18. 12.

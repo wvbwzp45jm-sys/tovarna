@@ -3,7 +3,7 @@
 Velikost: L, stavba po krocích (viz PRIJEM-POZNAMKY.md, c; předávka navrhuje M) · Stav: návrh produkťáka 18. 12. 2026, B0 kritik: pustit s úpravou, úpravy 1–7 zapracované, čeká na Vojtu · Repo: `~/kod/hvezdarna` (nové), `sit-sdk` se vkládá z `~/kod/sit` [P4]
 Podklady: `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/` (PREDAVKA-HVEZDARNA.md, KRITIK-PREDAVKA-HVEZDARNA-2026-12-18.md, SOUHVEZDI-, MECHANIKY-, NAZEV-2026-12-18.md, KONCEPTY.md oddíl 2, prototyp `prototyp/hvezdarna/index.html`, který Vojta hrál). Platforma: `zakazky/sit-her/` (B0 schválena 18. 12., ROZHODNUTI 1–24; rozhraní `sit-sdk` zmrazené v1.0, SH-24).
 
-**Značky zdroje:** [P1]–[P11] = oddíl PREDAVKA-HVEZDARNA.md (4a, 4b, 4c zvlášť), [V0] = zadání Vojty 18. 12. v PREDAVKA oddíl 1 a 11, [K1]–[K9] = úprava kritika předávky (oddíl 10), [S] = SOUHVEZDI, [M] = MECHANIKY, [SH-xx] = rozhodnutí Síť her (ROZHODNUTI.md 1–24: V1–V13, D14–D19, SH-20 až SH-24), [SH-R] = sit-her ROZHRANI.md v1.0, [HV] = Vojtovy odpovědi Výzkumu v ROZHODNUTI.md této zakázky, [B0-n] = bod kritika B0 níže, [SH-Z] = sit-her ZADANI, [SH-O] = sit-her OBSAH.md (rozpracovaný, ne schválený). Text se zdrojem je převzatý 1:1, zkrácený bez změny obsahu. **[T]** = úprava produkťáka Továrny proti předávce, každá je v PRIJEM-POZNAMKY.md (b). **(N)** = návrh Výzkumu bez opory v datech, Továrna ho smí ladit v mezích kritérií přijetí [P1 hlavička].
+**Značky zdroje:** [P1]–[P11] = oddíl PREDAVKA-HVEZDARNA.md (4a, 4b, 4c zvlášť), [V0] = zadání Vojty 18. 12. v PREDAVKA oddíl 1 a 11, [K1]–[K9] = úprava kritika předávky (oddíl 10), [S] = SOUHVEZDI, [M] = MECHANIKY, [SH-xx] = rozhodnutí Síť her (ROZHODNUTI.md 1–24: V1–V13, D14–D19, SH-20 až SH-24), [SH-R] = sit-her ROZHRANI.md v1.0, [HV] = Vojtovy odpovědi Výzkumu v ROZHODNUTI.md této zakázky, [B0-n] = bod kritika B0 níže, [P4d] = PREDAVKA oddíl 4d (doplněn na Vojtovo přání 18. 12., podrobně ZVUK-ANIMACE- a OBCHODY-2026-12-18.md, jen podklad), [SH-Z] = sit-her ZADANI, [SH-O] = sit-her OBSAH.md (rozpracovaný, ne schválený). Text se zdrojem je převzatý 1:1, zkrácený bez změny obsahu. **[T]** = úprava produkťáka Továrny proti předávce, každá je v PRIJEM-POZNAMKY.md (b). **(N)** = návrh Výzkumu bez opory v datech, Továrna ho smí ladit v mezích kritérií přijetí [P1 hlavička].
 
 ## Problém
 Hráči mobilních idle her chtějí klidnou hru na chvilku, ale lídři ničí krátké návštěvy vynucenými reklamami a popupy při otevření a v menu (63 % z 1 028 nízkých recenzí rušivé nebo vynucené reklamy, 14 % „nejde zavřít“). Hvězdárna je klidná hra „před spaním“ s pravidlem „chvilka“: odměna do 60 s, žádná reklama ani popup při vstupu a v menu, offline, jedna ruka. Jádro: za tvé nepřítomnosti se rozsvítí hvězdy a ty je jedním tahem spojíš do kousku skutečného souhvězdí tvé oblohy. [P1]
@@ -80,6 +80,19 @@ Hvězdárna je **pilotní hra M1 Sítě her** (portály) a **první appka M2** (
 - `sit-sdk` v1.0 [SH-R, SH-24]: `ads.show('rewarded')` jen po tahu, nikdy při vstupu a v menu, žádný interstitial; `consent` (UMP, na iOS ATT); `save/load` lokálně; `promo` pro označenou kartu „Další hry“; události jen z pevného seznamu sdk (hooky portálů), bez vlastní analytiky [SH-22; T: předávka `analytics.event()` a „návrat do 24 h“]; i18n přes sdk. Nestavět API, které Hvězdárna nepoužije.
 - **[T] Slupka sítě** ze sdk (Nastavení, Jazyk, Profil a přenos, Další hry) podle SH-O; profil a přenos jen native; postup se vejde do kódu přenosu (QR do ~2 kB). [SH-O 4.1–4.2, 7]
 - **Tři módy, jeden build, mód při běhu:** **native** (AdMob rewarded, UMP/ATT, Další hry, Titulky s klikatelným odkazem na data CC BY-SA); **portal** (vypnuto AdMob, Další hry, odkazy ven, vlastní analytika, vlastní UMP/ATT; „jasná noc“ přes SDK portálu; ukládání modulem portálu nebo lokálně; Titulky jen textem; myš i dotyk); **síť** jen rozhraní (web odložen, SH-V1). [P4, K5]
+**Zvuk, haptika a animace** [P4d]
+- **Hudba:** procedurální ambient ve Web Audio (pady, dron, řídké zvonky v pentatonice), 3 nálady podle mechaniky, denní a noční mix, hudba 40 % / efekty 60 %, audio session „ambient“ (respektuje tichý režim, nepřeruší hráčův zvuk). Žádná AI hudba. Záloha a sezónní hudba viz ROZHODNUTI (čekající otázka 4).
+- **Zvuky:** 12 SFX syntézou v kódu, spojované hvězdy stoupají po pentatonice, žádný chybový zvuk.
+- **Haptika:** `@capacitor/haptics` (Light, Soft) na Androidu i iOS; `navigator.vibrate` z prototypu ne (na iOS nefunguje).
+- **Animace:** 12 animací s délkou a easingem (např. záblesk hvězdy 350 ms, vlna souhvězdí 1,6 s, ranní vyvolání 2,5 s, „Dobrou noc“ 1,2 s), každá s variantou „Omezit pohyb“. Canvas 2D ve dvou vrstvách, bez WebGL a Lottie; v klidu 20–30 fps; smyčka se zastaví po „Dobrou noc“, ve skryté appce a s omezeným pohybem. Pozadí skoro černé, obloha se celá neotáčí.
+
+**Podklady do obchodů** [P4d]
+- Texty EN hotové od Výzkumu (název „{NAME}: Constellation Idle“, podtitul, krátký a dlouhý popis, klíčová slova), ostatní jazyky AI překlad + kontrola druhým modelem [HV], klíčová slova pro každý trh zvlášť. Tvar názvu je čekající otázka 6 (ROZHODNUTI).
+- **8 snímků** (první 6: tah přes Orion → souhvězdí tvé oblohy → návrat a „Dobrou noc“ → Mlhovina → Expozice → atlas x/88), titulky do 30 znaků, tmavé pozadí Smaragdu; iPhone 1320×2868 a 1284×2778, Google 1080×1920; 20 jazyků × 8 × 3 z demo stavů buildu (Playwright).
+- **Video 24 s**, 886×1920, 30 fps, bez hudby, titulky dole, značka dotyku; demo režim přehraje uložené dotyky, titulky ffmpeg. Google chce video na YouTube (neveřejné), **kanál založí Vojta**.
+- **v1 jen iPhone, bez iPadu.** Kategorie: Apple Games › Casual + Puzzle, Google Casual.
+- Továrna vyrobí snímky, video a překlady; Vojta schválí texty, první 3 snímky a video a vyplní dotazníky v konzolích; listingy po vydání Vydavatelství.
+
 - **Vzhled:** Smaragd, větev Studio, tmavý režim; jasně jiný než Void Bloom; slupka nesmí působit jako šablona (Apple 4.3). [P4, P8]
 - **Platforma:** HTML5/Canvas, Capacitor pro Android i iOS zároveň, webový build pro portály. 13+, mimo Families. [P4, SH-D15]
 
@@ -107,6 +120,9 @@ Hvězdárna je **pilotní hra M1 Sítě her** (portály) a **první appka M2** (
 - **Portal mód:** týž build bez AdMob, Dalších her, odkazů ven a vlastní analytiky (kontrola DOM a síťových požadavků v mocku portálu); testovací nástroje portálů, které jdou spustit bez účtu.
 - **Nic neodchází [P4a, B0-2]:** native: síťové požadavky jen AdMob a UMP; portal: jen SDK portálu (včetně jeho ukládání). Kontrola síťových požadavků v obou módech.
 - **Výkon (N):** v emulátoru s profilem low-end tah ≥ 50 fps, studený start do 3 s, maska Mlhoviny v nízkém rozlišení.
+- **Zvuk a smyčka [P4d]:** ve skryté appce stojí smyčka i zvuk (na `pause` s důvodem `hidden`/`background` ze `sit-sdk`, AudioContext přes `sit.game.registerAudio`) — kontrola: po `visibilitychange` 0 snímků a uspaný AudioContext; tichý režim telefonu se respektuje (audio session „ambient“; ověří se v C na zařízení); haptika `@capacitor/haptics` na Androidu i iOS (emulátor, zařízení v C).
+- **Omezit pohyb [P4d]:** přepínač ve hře i systémové „Omezit pohyb“ (`prefers-reduced-motion`) přepnou všech 12 animací na klidné varianty a smyčku zastaví.
+- **Snímky a video z demo stavů [P4d]:** jeden příkaz vygeneruje 8 snímků × 20 jazyků × 3 rozměry a video 24 s z demo stavů buildu, bez ruční práce.
 - Podepsaný AAB sestavený lokálně (klíč sítě podle 4b).
 
 *C. Po krocích Vojty* (Továrna připraví, ověří se po jeho kroku):
@@ -143,6 +159,8 @@ Hvězdárna je **pilotní hra M1 Sítě her** (portály) a **první appka M2** (
 | Data mlhovin (polohy, tvary, případně obrázky): zdroj a licence **nezkoumané**, jen výslovně komerční, NC/ND ne | Továrna vybere, Výzkum zkontroluje licenci (N) | repo | před krokem 2 |
 | Písma Smaragdu (OFL, latinka + čeština); systémová písma pro CJK, AR, HI, TH | Továrna; odchylku písma posoudí správce DS [SH-O 5] | appka | v1 |
 | Název a ochranné známky (USPTO, EUIPO, WIPO třídy 9 a 41, Google Play) | **Vojta** | – | před založením appky v obchodech |
+| YouTube kanál pro video do Google Play (neveřejné video) [P4d] | **Vojta** založí | – | před listingem Google Play |
+| Záložní ambient balík 5–30 $ (jen když procedurální hudba zazní lacině) [P4d] | platí Vojta, podle čekající otázky 4 | repo, licence v Titulcích | krok 2–3 |
 | Play Console (osobní), Apple Developer, AdMob, Firebase, testeři, zveřejnění jména a adresy (DSA) | **Vojta** zakládá a platí | podle sit-her | před uzavřeným testem a TestFlightem |
 | Podpisový klíč Android: stejný klíč u všech appek sítě (podpisový provider), sladit s Play App Signing, jedno rozhodnutí pro síť | Továrna vytvoří na Macu mimo git | záloha ve Vojtově správci hesel | před prvním AAB |
 | iOS certifikáty, profily, App ID, App Group a Keychain skupina sítě | Vojta vydá ve svém Apple účtu, soukromý klíč Továrna na Macu mimo git | záloha ve správci hesel | před TestFlightem |
@@ -163,6 +181,7 @@ Továrna ani Výzkum účty nezakládají a nic neplatí. [P4b]
 - **Strop spotřeby Claude (informace, N):** stavba bez sdk nejvýš ~25 % týdenního limitu účtu Naoko v týdnu a celkem nejvýš ~1,5 týdenního limitu; placené kredity nikdy. Kontrolní bod po kroku 1 nebo při 50 % stropu: vedoucí přepočte zbytek, při přetažení návrh škrtu Vojtovi (kandidáti: texty tierů 1–3 jen EN a CS, náhradní bod Expozice na rovníku). [P4c]
 
 ## Mimo rozsah
+- iPad (snímky i rozložení pro obchod), sezónní hudba (v1.1), AI hudba. [P4d]
 - **Do v1.1:** Meteorický roj (třetí mechanika, kalendář rojů, ověřit licenci), věty tierů 4–8, lidová jména mimo CS, volba města, album Expozice. [P4, K9]
 - **v2+:** čínská obloha a indické nakšatry (placený balíček); domorodé oblohy jen se svolením komunity a partnerem; al-Sufi (BY-ND) a kultury Stellaria NC/ND nikdy. [P4, S3]
 - Bludná hvězda, Terminátor, Ostrost; celý Messier 110; hranice souhvězdí v appce a plná obloha do 6,0 mag (volitelné). [P4]
@@ -193,6 +212,7 @@ Továrna ani Výzkum účty nezakládají a nic neplatí. [P4b]
 
 ## Otázky pro Vojtu
 - **Výzkum:** kontrola jmen = a), nákupy = a) (zodpovězeno, ROZHODNUTI); název zůstává otevřený u Výzkumu. [HV]
+- **4d čekající (Výzkum, neptáme se):** 4 hudba, 5 zvuk při spuštění, 6 tvar názvu v obchodech, 7 věk 13+ (ROZHODNUTI).
 - **Z příjmu:** PRIJEM-POZNAMKY.md, oddíl d), otázky 1 (krok 0) a 4 (kontext podle jazyka a státu). Zveřejnění dat hvězd až podle dotazu na Wikidata v kroku 1.
 
 ## Brána B0 (kritik)
