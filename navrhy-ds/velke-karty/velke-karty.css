@@ -1,0 +1,22 @@
+/* Smaragd · zkouška D29 „Velké karty“ (Vojta 18. 12.: dlaždice Knihy apod. jako velké karty přes celou obrazovku, víc po scrollu).
+   Vrstva nad Smaragdem 1.9, mění jen rozcestník .dlazdice.male. Stav: náhled, Smaragd beze změny. */
+
+/* Jedna karta na řádek přes celou šířku sloupce; na střední a široké dva rozcestníky vedle sebe = 2 sloupce */
+.dlazdice.male { grid-template-columns: minmax(0, 1fr); gap: var(--mezera-mrizky); margin: var(--m-4) 0; align-content: start; }
+.dlazdice.male a {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; column-gap: var(--m-4); row-gap: 2px;
+  align-items: center; align-content: center; min-height: 96px; padding: var(--m-5); border-radius: var(--zaobleni-l); box-shadow: var(--stin);
+  font: var(--vaha-nadpis) var(--vel-karta)/1.2 var(--pismo); letter-spacing: -0.02em; padding-inline: var(--m-5);
+}
+.dlazdice.male a .ikona {
+  grid-row: 1 / span 2; width: 28px; height: 28px; padding: 14px; box-sizing: content-box;
+  background: var(--hlavni-mekka); border-radius: var(--zaobleni-m);
+}
+/* bez čísla: jeden řádek, název na střed ikony */
+.dlazdice.male a:not(:has(span)) .ikona { grid-row: auto; }
+.dlazdice.male a span { grid-column: 2; align-self: start; font: var(--vaha-text) var(--vel-s)/1.3 var(--pismo); letter-spacing: 0; color: var(--slabe); }
+/* „Všechny“: jen odkaz, bez velké karty */
+.dlazdice.male a[href="#projekty"] { min-height: var(--dotyk); padding-block: var(--m-3); box-shadow: none; background: transparent; border-color: transparent; color: var(--hlavni); font-size: var(--vel-ms); }
+.dlazdice.male a[href="#projekty"] .ikona { padding: 0; background: none; width: 20px; height: 20px; grid-row: auto; }
+@media (max-width: 599px) { .mrizka > .dlazdice.male + .dlazdice.male { margin-top: calc(-1 * var(--m-4)); } }
+@media (min-width: 600px) and (max-width: 839px) { .dlazdice.male a { padding-inline: var(--m-5); font-size: var(--vel-karta); } }
