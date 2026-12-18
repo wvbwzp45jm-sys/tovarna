@@ -4,19 +4,14 @@ Správce DS, 18. 12. 2026. Stav: **návrh k OK, nic se nemění** (CLAUDE.md Min
 Podklad: Síť her `zakazky/sit-her/OBSAH.md` oddíl 5 a úkoly P4, N5, V4; ROZHODNUTI „Drobnosti“ (seznam 20 jazyků, písma CJK/AR/HI/TH předat správci DS); `tokeny.css` a `komponenty.css` 1.5.1. Hvězdárna zatím nemá složku zakázky, platí seznam jazyků z ROZHODNUTI.
 Náhled: `smaragd-1.6-nahled.html` (servírovat tak, aby `/design-system/` vedlo na Smaragd, např. Domov nebo `python3 -m http.server` s odkazem). Je tam 20 obrazovek Nastavení slupky, každá s `<html lang dir>` jako v sit-sdk, a přepínače 390 / 1024 px, světlý / tmavý / Studio a před / po. Tabulku na konci měří stránka sama.
 
-## Pro Vojtu (8 bodů)
+## Pro Vojtu (6 řádků)
 
-> Smaragd 1.6: aby hry vypadaly dobře ve všech 20 jazycích, včetně čínštiny, japonštiny, arabštiny, hindštiny a thajštiny.
-> 1. **D14 Písmo · doporučuji.** Bricolage zůstává pro 11 jazyků, které celé umí. Zbylých 9 (čínština 2×, japonština, korejština, ruština, arabština, hindština, thajština, vietnamština) dostane celé systémové písmo telefonu nebo počítače, takže se nic nestahuje a slova se nekreslí dvěma písmy.
-> 2. **D15 Jazyk stránky · doporučuji (povinné).** Každá obrazovka musí říct, v jakém je jazyce, jinak se japonské a korejské znaky nakreslí v čínské podobě.
-> 3. **D16 Mezery mezi písmeny · doporučuji.** U čínštiny, japonštiny, korejštiny, arabštiny, hindštiny a thajštiny se zruší zúžení a roztažení písmen, které dnes v hindštině trhá spojovací čáru nad písmeny.
-> 4. **D17 Výška řádku · doporučuji.** Nadpisy v neevropských jazycích a ve vietnamštině dostanou vyšší řádek a thajský text ještě vyšší, aby se nepřekrývala znaménka nad a pod písmeny. Velikost písma se nemění.
-> 5. **D18 Arabština zprava doleva · doporučuji.** Komponenty budou počítat se „začátkem a koncem“ místo „vlevo a vpravo“, takže se v arabštině celé zrcadlí včetně šipek Zpět a Dál, vypínače a rozbalovacího seznamu. Dnes se v arabštině rozjede čas v řádku a tlačítko v záhlaví karty.
-> 6. **D19 Čísla · doporučuji.** Všude západní číslice 0–9, i v arabštině, a skóre, kódy a rozsahy se v arabštině nepřehazují.
-> 7. **D20 Stahovaná písma Noto · nedoporučuji.** Čínské a japonské písmo má několik MB na jednu tloušťku a systém ta písma má; vrátíme se k tomu, jen když kontrola najde chybějící znak.
-> 8. **D21 Platí pro celý Smaragd, ne jen pro hry · doporučuji.** V češtině a angličtině se tím nezmění ani pixel (změřeno), Domov a artefakty zůstanou stejné.
->
-> Zapsat? a) ano, všech 8 b) chci změny
+> Smaragd 1.6: aby hry vypadaly dobře ve 20 jazycích (čínština, japonština, korejština, arabština, hindština, thajština…).
+> 1. **Písmo:** 11 evropských jazyků zůstává v Bricolage, 9 ostatních dostane systémové písmo telefonu, nic se nestahuje; ověřeno jen na Macu, telefony ověří kontrola snímků 20 jazyků.
+> 2. **Čitelnost:** v těchto 9 jazycích bez úzkých a roztažených mezer mezi písmeny a s vyšším řádkem, velikost písma stejná.
+> 3. **Arabština:** celé rozhraní se zrcadlí zprava doleva včetně šipek, vypínače a seznamu; číslice všude 0–9.
+> 4. **Česky se nic nemění:** v Domově změřeno 0 rozdílů na 3 obrazovkách a v ukázce Smaragdu taky 0.
+> Zapsat? a) ano *(doporučuji)* b) chci změny
 
 ---
 
@@ -28,7 +23,7 @@ Náhled: `smaragd-1.6-nahled.html` (servírovat tak, aby `/design-system/` vedlo
 | D15 | Han: stejné kódy, jiné tvary v zh-Hans, zh-Hant, ja, ko | v náhledu „直骨角説“ ve 4 jazycích, ja a ko mají jiné písmo než zh jen díky `lang` | **pravidlo** (README), žádné CSS | README |
 | D16 | proložení: nadpisy −0,035 em, `.oddil` +0,1 em | Chrome šířka „खेल में“ 12 px: 28,1 → 32,9 px, „ในเกม“ 32,6 → 38,6, „ゲーム内“ 46,9 → 51,7; arabštinu Chrome mezi písmeny neroztahuje (46,2 → 47,4, jen mezera mezi slovy) | **přijímám** | 1 pravidlo |
 | D17 | řádek nadpisu 1,1 je nižší než kresba thajštiny | thajský h1 inkoust 1,14 em > řádek 1,10 (přetéká); thajský text 1,42 em v řádku 1,5; ar 1,07, hi 0,99, vi 1,00 těsně pod 1,1 | **přijímám**: nadpisy 1,35, thajský text 1,7, velikost beze změny | token `--radkovani-nadpis`, 3 pravidla |
-| D18 | v `komponenty.css` je 13 míst s left/right, která se v RTL nezrcadlí | arabsky před: čas 41 px od šipky (má být 12), akce v záhlaví karty 243 px od kraje (má být u kraje, 17), šipka selectu vpravo přes text, Zpět ukazuje doleva, vypínač „zapnuto“ vpravo; po: 12 px, 17 px, šipka vlevo, Zpět zrcadlená | **přijímám** jako logické vlastnosti + 4 pravidla pro `[dir="rtl"]` | náhrady v `komponenty.css` |
+| D18 | v `komponenty.css` je 13 míst s left/right, která se v RTL nezrcadlí | arabsky před: čas 41 px od šipky (má být 12), akce v záhlaví karty 243 px od kraje (má být u kraje, 17), šipka selectu vpravo přes text, Zpět ukazuje doleva, vypínač „zapnuto“ vpravo; po: 12 px, 17 px, šipka vlevo, Zpět zrcadlená | **přijímám** jako logické vlastnosti + 4 pravidla s `:dir(rtl)` | náhrady v `komponenty.css` |
 | D19 | číslice a obrácené rozsahy v RTL | Intl `ar` v Chromu dává 12,840 (latn), ale CLDR a jiné prohlížeče mohou dát ١٢٬٨٤٠; Geist Mono arabsko-indické číslice nemá (pixelový test: kreslí je záložní písmo) | **přijímám**: v UI vždy `latn`, `.mono` a `.cislice b` izolované LTR | 1 pravidlo + README |
 | D20 | webová písma Noto | velikost a licence níž | **odmítám teď** | nic |
 | D21 | jen Studio, nebo celý Smaragd? | cs a en před a po: 45 prvků, 0 rozdílných obdélníků (390 světlý, 1024 tmavý, 390 Studio) | **celý Smaragd** | – |
@@ -50,7 +45,7 @@ Proč 1.6, a ne jen pravidlo pro Studio: změna se týká tokenů a komponent, k
 }
 ```
 
-Co z toho na platformách vyjde (systém vybere podle `lang`):
+Co z toho na platformách vyjde, **odhad, neměřeno na iOS, Androidu a Windows** (měřeno jen Chrome na Macu; systém vybírá podle `lang`):
 
 | Jazyk | iOS a Mac (WKWebView, Safari) | Android (WebView, Chrome) | Windows (portály v prohlížeči) |
 |---|---|---|---|
@@ -63,6 +58,7 @@ Co z toho na platformách vyjde (systém vybere podle `lang`):
 | th | Thonburi / Sukhumvit | Noto Sans Thai | Leelawadee UI |
 
 Ověřeno jen na Macu (Chrome v panelu). Android a Windows jsou ze známého chování systémů, ověří je snímky 20 jazyků v `kontroly/` (N5).
+**Windows a `system-ui`:** `system-ui` je na Windows Segoe UI, které CJK nemá, takže znaky CJK jdou do záložního písma systému. Když se ten výběr řídí jazykem Windows a ne `lang` stránky, dostane japonština na čínských Windows (nebo obráceně) cizí tvary znaků, tedy přesně to, čemu má zabránit D15. Neověřeno. Když to N5 nebo snímky z Windows potvrdí, oprava je malá a v rámci 1.6: pro `zh-Hans`, `zh-Hant`, `ja` a `ko` doplnit do `--pismo` před `system-ui` jedno jméno písma Windows (Microsoft YaHei, Microsoft JhengHei, Yu Gothic UI, Malgun Gothic), každé jen pod svým `:lang()`, nikdy do společného řetězce.
 
 **Zůstává ze Smaragdu:** barvy, tvary, ikony, znak a Geist Mono v `.cislice` (číslice jsou díky D19 vždy 0–9, takže je Geist Mono pokryje). Značka se tak drží i v jazycích bez Bricolage.
 **Varianta pro vietnamštinu (nedoporučuji teď):** přidat do `brico.woff2` vietnamskou podmnožinu z původního písma (OFL, odhadem desítky KB, neměřeno). Vietnamština by pak zůstala v Bricolage. Má smysl, až bude vietnamština mezi hlavními trhy.
@@ -112,6 +108,7 @@ Thajský nadpis dnes přetéká řádek; v `.na-radek` a `.prepinac` (overflow h
 /* komponenty.css, Základ: místo line-height: 1.1 */
 h1, h2, h3 { line-height: var(--radkovani-nadpis); }
 ```
+- **Hodnoty jsou výchozí, ne konečné.** Řádek nadpisu 1,35 a thajský text 1,7 jsou změřené jen na PingFang, Hiragino, Geeza/SF Arabic, Kohinoor a Thonburi v Chromu na Macu; Noto na Androidu a písma Windows mají jiné metriky. **Kontrola N5 (snímky 20 jazyků na skutečných telefonech) je smí změnit bez nového kola DS**: stačí zápis do změnovníku s odkazem na snímky. Nové kolo DS je potřeba jen pro nový token nebo změnu mimo `:lang()`.
 - **Velikost písma se nemění** a nejmenší zůstává 12 px. Systémová písma CJK, thajštiny a dévanágarí jsou při stejné velikosti čitelná; Apple i Material u „vysokých“ písem přidávají řádek, ne velikost.
 - Cena: obrazovka Nastavení v náhledu je o 6 px vyšší (CJK, ar, hi) a o 26 px vyšší (th) na 390 px. Šablona Hra nesmí rolovat, kontrola 320 × 568 (P4) to pohlídá.
 - `.cislice b` (1,1) nechávám: kreslí jen číslice 0–9 (D19).
@@ -125,8 +122,8 @@ h1, h2, h3 { line-height: var(--radkovani-nadpis); }
 | `.radek > .vpravo` | `margin-left: auto` | `margin-inline-start: auto` | stejné |
 | `.karta > h2 > .tlacitko` | `margin: −12px 0 −12px auto` | `margin-block: calc(-1 * var(--m-3)); margin-inline: auto 0` | stejné |
 | `.odznak` | `left: calc(50% + 6px)` | `inset-inline-start: calc(50% + 6px)` | stejné |
-| `.pole select` | `padding-right: 36px`, šipka `background-position: calc(100% − 18px) …` | `padding-inline-end: 36px` + `[dir="rtl"] .pole select { background-position: 13px 55%, 18px 55%; }` | stejné |
-| `.spinac input::after` | `left: 3px`, zapnuto `translateX(20px)` | `inset-inline-start: 3px` + `[dir="rtl"] .spinac input:checked::after { transform: translateX(-20px); }` | stejné |
+| `.pole select` | `padding-right: 36px`, šipka `background-position: calc(100% − 18px) …` | `padding-inline-end: 36px` + `.pole select:dir(rtl) { background-position: 13px 55%, 18px 55%; }` | stejné |
+| `.spinac input::after` | `left: 3px`, zapnuto `translateX(20px)` | `inset-inline-start: 3px` + `.spinac input:checked:dir(rtl)::after { transform: translateX(-20px); }` | stejné |
 | `.toast > button` | `margin: −10px −8px −10px 4px` | `margin-block: -10px; margin-inline: var(--m-1) calc(-1 * var(--m-2))` | stejné |
 | `.bublina` | `border-radius: 18px 18px 18px 6px` | `border-radius: 18px; border-end-start-radius: 6px` | stejné |
 | `.md ul, .md ol` | `padding-left: 20px` | `padding-inline-start: 20px` | stejné |
@@ -134,13 +131,18 @@ h1, h2, h3 { line-height: var(--radkovani-nadpis); }
 | `.md th` | `text-align: left` | `text-align: start` | stejné |
 | `.md th, .md td` | `padding: 6px 8px 6px 0` | `padding-block: 6px; padding-inline: 0 var(--m-2)` | stejné |
 | `.aplikace > .lista` (≥ 840) | `border-right` | `border-inline-end` | stejné |
-| `details > summary::before` | „›“ + `rotate(90deg)` | + `[dir="rtl"] details[open] > summary::before { transform: rotate(-90deg); }` (znak › se v RTL sám zrcadlí na ‹, otočení o +90° by ukázalo nahoru) | stejné |
+| `details > summary::before` | „›“ + `rotate(90deg)` | + `details[open] > summary:dir(rtl)::before { transform: rotate(-90deg); }` (znak › se v RTL sám zrcadlí na ‹, otočení o +90° by ukázalo nahoru) | stejné |
 
-Ikony: v RTL se zrcadlí **jen šipky `zpet` a `dal`**. Ostatní (obnovit, hotovo, hledat, upravit…) ne, protože neznačí směr čtení.
+Ikony: v RTL se zrcadlí **jen šipky `zpet` a `dal`**. Výslovně **ne**:
+- `nakupy`: v sadě je to taška s uchem, ne vozík (ikony.svg: lichoběžník a oblouk, osově souměrná); zrcadlená by vypadala stejně. Kdyby se kreslil vozík, zrcadlí se (jede ve směru čtení).
+- `dokument`: list s ohnutým rohem a dvěma stejně dlouhými řádky (x 9–15), takže neukazuje směr textu; ohnutý roh vpravo nahoře je zvyklost, ne směr čtení.
+- obnovit, hotovo, hledat, upravit a ostatní: neznačí směr čtení.
 ```css
 /* komponenty.css, blok Ikona (D18): bez nové třídy, podle odkazu do sprite */
-[dir="rtl"] use:is([href$="#zpet"], [href$="#dal"]) { transform: scaleX(-1); transform-origin: center; }
+use:is([href$="#zpet"], [href$="#dal"]):dir(rtl) { transform: scaleX(-1); transform-origin: center; }
 ```
+**`:dir(rtl)`, ne `[dir="rtl"]` (kritik):** pravidla s `:dir()` se řídí směrem samotného prvku, takže blok s vnořeným `dir="ltr"` v arabské stránce zůstane správně. Ověřeno v náhledu: v arabské obrazovce vložený `<div dir="ltr">` má knoflík `translateX(20px)`, šipku selectu `calc(100% − 18px)`, padding 36 px vpravo, `use` bez zrcadlení a summary `rotate(90deg)`, okolní RTL komponenty `translateX(-20px)`, `13px 55%`, `matrix(-1, 0, 0, 1, 0, 0)` a `rotate(-90deg)`. Podpora: Chrome a Android WebView 120+, Safari a WKWebView **iOS 16.4+**, Firefox odedávna (`CSS.supports("selector(:dir(rtl))")` v panelu true). Na iOS 15–16.3 se 4 pravidla s `:dir()` neuplatní: logické vlastnosti fungují, ale šipka selectu, knoflík vypínače, Zpět/Dál a rozbalení zůstanou jako v LTR (nic nepřeteče, jen nejsou zrcadlené). Proto i pravidlo do README: **uvnitř RTL stránky nevnořovat `dir="ltr"` kolem komponent** (kód, číslo nebo URL do `.mono` nebo `<bdi>`, ne do obalu s `dir`). Pro appky sítě doporučuji minimum iOS 16.4 (rozhoduje Továrna v M2, ne DS).
+
 Změřeno arabsky (390 i 1024): čas 12 px od šipky (= mezera řádku), akce 17 px od kraje karty, select `13px 55%, 18px 55%`, `use` `matrix(-1, 0, 0, 1, 0, 0)`; vypínač a rozbalení okem (zapnuto vlevo, šipka dolů).
 Neřeším: `.kostra` (animace jde v RTL „zpátky“, jen dekor) a segmentový blok pro dva displeje v RTL (neověřeno, žádný produkt ho v RTL nepotřebuje). `.scena` má `env(safe-area-inset-left/right)` správně fyzicky.
 **Hra ve scéně** se nezrcadlí (OBSAH 5: „tah zrcadlit ne, texty ano“), HUD v rozích ano: rohy přes `inset-inline-start/end`.
@@ -165,7 +167,10 @@ Neřeším: `.kostra` (animace jde v RTL „zpátky“, jen dekor) a segmentový
 
 ## D21 · Rozsah a dopad
 
-- **Platí pro celý Smaragd.** Všechna nová pravidla jsou vázaná na `:lang()` nebo `[dir="rtl"]` a logické vlastnosti dávají v LTR stejný výsledek. Náhled to porovnává sám: cs i en, 45 prvků, **0 rozdílných obdélníků** před a po na 390 světlý, 1024 tmavý a 390 Studio.
+- **Platí pro celý Smaragd.** Všechna nová pravidla jsou vázaná na `:lang()` nebo `:dir(rtl)` a logické vlastnosti dávají v LTR stejný výsledek. Změřeno (ne „ani pixel“, jen to, co jde změřit):
+  - **v Domově změřeno 0 rozdílů na 3 obrazovkách (1 248 prvků)**: Přehled, Nákupy, Soutěže (kritik, ostrý Domov 390 px, obdélník, písmo, řádek, proložení, transform, direction);
+  - **ukázka Smaragdu** (`ukazka.html`, 564 prvků, 390 i 1024 px, animace vypnuté): **0 rozdílů** včetně pseudoprvků (`::before`, `::after` left/right/transform), `background-position`, padding, margin a zaoblení. Je v ní vypínač (2), select (1), odznak, `.pole-akce` a `.pruh`, které na obrazovkách Domova chybí. LTR knoflík po: `left 3px`, zapnuto `translateX(20px)` jako dnes. Tatáž ukázka s `dir="rtl"`: zapnutý knoflík vlevo, vypnutý vpravo (`right 3px`), šipka selectu vlevo (`13px 55%, 18px 55%`), plus u pole vlevo, odznak u ikony vlevo, pruhy se plní zprava (okem i výpočtem);
+  - náhled 1.6: cs i en, 45 prvků, 0 rozdílných obdélníků na 390 světlý, 1024 tmavý a 390 Studio.
 - **Domov, artefakty, dokumenty:** beze změny (česky). Nic nepřegenerovávat kromě `ukazka-samostatna.html` (verze v hlavičce).
 - **Studio / Síť her:** sit-sdk nastaví `lang` a `dir` (D15) a čísla `latn` (D19); hra nic dalšího nedělá. Hvězdárna kreslí text v canvasu písmem z D14.
 - **Tokeny pro platformy:** zatím se negenerují (Swift/Kotlin). Nativní SwiftUI a Compose dělají D14 a D18 samy (systémové písmo podle jazyka, `layoutDirection`); do generátoru až vznikne jen `--radkovani-nadpis`.
@@ -199,9 +204,9 @@ h1, h2, h3 { font-weight: var(--vaha-nadpis); letter-spacing: var(--prolozeni-na
 .radek > .vpravo { margin-inline-start: auto; }
 .odznak { … inset-inline-start: calc(50% + 6px); … }                       /* místo left */
 .pole select { … padding-inline-end: 36px; }                               /* místo padding-right */
-[dir="rtl"] .pole select { background-position: 13px 55%, 18px 55%; }
+.pole select:dir(rtl) { background-position: 13px 55%, 18px 55%; }
 .spinac input::after { … inset-inline-start: 3px; … }                      /* místo left */
-[dir="rtl"] .spinac input:checked::after { transform: translateX(-20px); }
+.spinac input:checked:dir(rtl)::after { transform: translateX(-20px); }
 .toast > button { … margin-block: -10px; margin-inline: var(--m-1) calc(-1 * var(--m-2)); … }
 .bublina { … border-radius: 18px; border-end-start-radius: 6px; … }
 .md ul, .md ol { margin: var(--m-1) 0; padding-inline-start: 20px; }
@@ -210,8 +215,8 @@ h1, h2, h3 { font-weight: var(--vaha-nadpis); letter-spacing: var(--prolozeni-na
 .md th, .md td { padding-block: 6px; padding-inline: 0 var(--m-2); … }
 .aplikace > .lista { … border-inline-end: var(--linka-sila) solid var(--linka); }   /* ≥ 840, místo border-right */
 .karta > h2 > .tlacitko { position: relative; margin-block: calc(-1 * var(--m-3)); margin-inline: auto 0; padding: 0 var(--m-3); font-size: var(--vel-s); letter-spacing: 0; }
-[dir="rtl"] details[open] > summary::before { transform: rotate(-90deg); }
-[dir="rtl"] use:is([href$="#zpet"], [href$="#dal"]) { transform: scaleX(-1); transform-origin: center; }
+details[open] > summary:dir(rtl)::before { transform: rotate(-90deg); }
+use:is([href$="#zpet"], [href$="#dal"]):dir(rtl) { transform: scaleX(-1); transform-origin: center; }
 
 /* 1.6 (D19): kódy a velká čísla vždy zleva doprava, izolovaně */
 .mono, .cislice b { direction: ltr; unicode-bidi: isolate; }
@@ -221,7 +226,8 @@ h1, h2, h3 { font-weight: var(--vaha-nadpis); letter-spacing: var(--prolozeni-na
 ## README po OK (návrh textu)
 
 - Písmo: odrážka „**Jiné jazyky** (od 1.6): Bricolage pro latinkové jazyky, které celé pokryje (en, es, pt-BR, fr, de, it, tr, id, pl, nl, cs). zh, ja, ko, ru, ar, hi, th, vi mají celé rozhraní v systémovém písmu, nic se nestahuje. `<html lang dir>` je povinné (kódy sítě), text v jiném jazyce má vlastní `lang`. Číslice vždy 0–9.“
-- Přístupnost a technika: „Směr: komponenty používají logické vlastnosti (`inline-start/end`), nikdy `left/right` pro obsah. V RTL se zrcadlí jen šipky `zpet` a `dal`.“
+- Přístupnost a technika: „Směr: komponenty používají logické vlastnosti (`inline-start/end`), nikdy `left/right` pro obsah; co logickou vlastnost nemá, řeší `:dir(rtl)` (iOS 16.4+). Uvnitř RTL stránky nevnořovat `dir="ltr"` kolem komponent, kód nebo číslo dát do `.mono` nebo `<bdi>`. V RTL se zrcadlí jen šipky `zpet` a `dal` (`nakupy` a `dokument` ne).“
+- Písmo: „Řádkování jazyků (`--radkovani-nadpis`, thajský text) jsou výchozí hodnoty; kontrola N5 je smí upravit bez nového kola DS, se zápisem do změnovníku.“
 - Změnovník: `1.6 · datum · schválil Vojta · D14–D21 …`
 
 ## Jak jsem ověřovala
@@ -229,6 +235,7 @@ h1, h2, h3 { font-weight: var(--vaha-nadpis); letter-spacing: var(--prolozeni-na
 - Náhled `smaragd-1.6-nahled.html` v panelu prohlížeče (Chromium na macOS, vlastní záložka, emulace beze změny, na konci zavřená), stránka servírovaná dočasným lokálním serverem s odkazem na Smaragd.
 - 390 světlý před i po a 1024 tmavý po: 20 obrazovek, vodorovné přetečení 0 ve všech jazycích; 390 Studio po prohlédnuto okem a porovnáno cs/en (0 rozdílů).
 - Pokrytí Bricolage: šířka znaku s Bricolage proti 8 záložním písmům (latinka, CJK, arabské, dévanágarí, thajské); znak „chybí“, když se šířka shoduje aspoň u 4 z 8. Geist Mono a arabsko-indické číslice: pixelové porovnání (kresba = Courier New, tedy záložní).
+- 18. 12. po kritikovi: `:dir(rtl)` v náhledu přepnuté a přeměřené (vnořené `dir="ltr"`), ukázka Smaragdu před a po v LTR (390, 1024) a v RTL (390).
 - Neověřeno: Safari/iOS, Android WebView a Windows (písma a chování `letter-spacing` v arabštině), dlouhé texty na 320 × 568 (úkol `kontroly/`).
 
 ## Kritik
@@ -239,3 +246,5 @@ Kritik, 18. 12. 2026. **Rozhodnutí jednou větou:** Smaragd dostane pravidla v�
 3. **D14/D17: riziko je popsané jen v „Neověřeno“, tabulka platforem vypadá jako fakt.** Když se na Windows `system-ui` řídí jazykem systému, ne `lang`, pak japonština na čínských Windows (nebo obráceně) dostane cizí tvary znaků, tedy přesně to, co má D15 zabránit. Řádek th 1,7 a nadpisy 1,35 jsou změřené jen na Thonburi/PingFang v Chromu na Macu; Noto Sans Thai na Androidu má jiné metriky. Úprava: nad tabulku D14 „odhad, neměřeno“, do bodu 1 a 4 pro Vojtu „ověřeno jen na Macu, telefony ověří kontrola N5“; D17 brát jako výchozí hodnotu, kterou N5 smí změnit bez nového kola DS.
 4. **Shrnutí pro Vojtu** je srozumitelné bez CSS, ale 8 bodů po jednom pro rozhodnutí, která má jednu odpověď, je zbytečně dlouhé. Kratší verze (6 řádků) je ve zprávě vedoucímu.
 **Verdikt: pustit s úpravou** (formulace D21, `:dir(rtl)` nebo pravidlo do README, výslovně ikony vozík a dokument, „neměřeno na iOS/Androidu/Windows“ v D14 a ve shrnutí).
+
+**Zapracováno (správce DS, 18. 12.):** 1 D21 přeformulováno + ukázka Smaragdu 0 rozdílů (564 prvků, vč. pseudoprvků) a RTL vypínač/select ověřené · 2 `:dir(rtl)` místo `[dir="rtl"]`, přeměřeno s vnořeným `dir="ltr"`, iOS 16.4+ a pravidlo do README; `nakupy` (taška, souměrná) a `dokument` se nezrcadlí · 3 „odhad, neměřeno“ nad tabulkou D14, poznámka k Windows `system-ui`, D17 výchozí hodnoty měnitelné kontrolou N5 · 4 shrnutí zkrácené na 6 řádků (verzi kritika ze zprávy vedoucímu jsem neviděla, napsala jsem ji podle jeho bodů).

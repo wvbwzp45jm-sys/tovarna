@@ -56,9 +56,9 @@ h1, h2, h3 { line-height: var(--radkovani-nadpis); }
 .karta > h2 > .tlacitko { margin: calc(-1 * var(--m-3)) 0; margin-inline-start: auto; }
 .odznak { left: auto; inset-inline-start: calc(50% + 6px); }
 .pole select { padding-right: var(--m-3); padding-inline-end: 36px; }
-[dir="rtl"] .pole select { background-position: 13px 55%, 18px 55%; }
+.pole select:dir(rtl) { background-position: 13px 55%, 18px 55%; }
 .spinac input::after { left: auto; inset-inline-start: 3px; }
-[dir="rtl"] .spinac input:checked::after { transform: translateX(-20px); }
+.spinac input:checked:dir(rtl)::after { transform: translateX(-20px); }
 .toast > button { margin: -10px 0; margin-inline: var(--m-1) calc(-1 * var(--m-2)); }
 .bublina { border-radius: 18px; border-end-start-radius: 6px; }
 .md ul, .md ol { padding-left: 0; padding-inline-start: 20px; }
@@ -66,8 +66,8 @@ h1, h2, h3 { line-height: var(--radkovani-nadpis); }
 .md th { text-align: start; }
 .md th, .md td { padding: 6px 0; padding-inline-end: var(--m-2); }
 @media (min-width: 840px) { .aplikace > .lista { border-right: 0; border-inline-end: var(--linka-sila) solid var(--linka); } }
-[dir="rtl"] details[open] > summary::before { transform: rotate(-90deg); }
-[dir="rtl"] use:is([href$="#zpet"], [href$="#dal"]) { transform: scaleX(-1); transform-origin: center; }
+details[open] > summary:dir(rtl)::before { transform: rotate(-90deg); }
+use:is([href$="#zpet"], [href$="#dal"]):dir(rtl) { transform: scaleX(-1); transform-origin: center; }
 /* D19: čísla a kódy se v RTL nepřehazují */
 .mono, .cislice b { direction: ltr; unicode-bidi: isolate; }
 `;
