@@ -92,3 +92,42 @@ Metoda: hra v iframe o šířce zařízení, rovné tahy přes left_click_drag, 
 - **Potěšilo:** hindská jména a राशि चक्र, plně spojené souhvězdí s jiskrami (+120).
 - **Přání:** sdílet obrázek svého nebe, rashi podle data narození, žebříček s kamarádkami.
 - **Artefakt testu:** 50° š. podle časového pásma Macu.
+
+### Jonas (nový, „po týdnu“, amatérský astronom) · Fold 720 · de · SUS 50 · NPS 4
+- **Chyby:**
+  1. **Světlo = NaN** po kousku z několika tahů (Rak). Zůstane tak a „Koupit“ pak nic neudělá.
+  2. Po „Další kousek“ při 8/8 je prázdná obrazovka bez nadpisu a tlačítka.
+- **Obsah:**
+  3. Za „týden“ se neobjevila ani jedna mechanika (Mlhovina, Expozice, roj). „Další návštěva“ v ukázce posune čas jen o ~2 h, takže 13 návštěv = 2. večer.
+  4. Nákup skupin je jen pod Dalekohledem, v atlasu u zavřené skupiny tlačítko chybí.
+- **Astronomie:**
+  5. Barvy hvězd nesedí: Capella „oranžová“ je žlutá, Sadalsuud, Deneb Algedi.
+  6. Text „vysoko nad tebou“ se ukazuje i u kousků pod obzorem, „dnes večer“ ve dne.
+  7. Hra počítá 50° místo 53,5°, kulminace je o ~30 min dřív.
+  8. U Panny stojí „Jungfrau“ jako jméno hvězdy.
+  9. Na obrázku Orionu chybí pás tří hvězd, i když ho text popisuje.
+- **Zpětná vazba:** „Poslat vývojářům“ stáhne soubor bez adresy.
+- **Potěšilo:**
+  - mapa a časy viditelnosti sedí se skutečností (Lev 22:30–6:00, kulminace 4:50);
+  - karta Orionu.
+- **Přání:**
+  - ruční zadání šířky nebo města;
+  - magnituda a spektrální třída v kartě;
+  - tip na objekt do malého dalekohledu.
+
+### Souhrn vedoucí, kolo 2
+- **Kalibrace:** Tereza má SUS ≈50 → 60 a NPS 3 → 6, takže opravy kola 1 fungují. Neúplný tah, +1 a výběr už nikdo nehlásil jako problém.
+- **Silné signály (≥ 2 persony):**
+  1. **Souhlas s reklamou uprostřed akce** (všichni 3). Řeší ROZHODNUTI Síť her 30: ukázat až na výsledku po kousku.
+  2. **Zvednutí prstu proti textu „dokonči zbytek“** (Priya, Jonas, částečně Tereza). Po zvednutí nejde navázat, konec čáry není chytitelný a další dotek otevře výsledek.
+  3. **Tah mimo hvězdu posune oblohu** (všichni 3).
+  4. **Světlo a ★ bez vysvětlení** (Priya, Tereza).
+  5. **Konec večera:** „Dobrou noc“ chybí, dokud zbývají kousky, a dva různé časy „od 2:30“ / „za 43 min“ (Tereza, Priya).
+  6. **Chybí, čím se pochlubit, a sdílení** (Priya, Daniel v kole 1).
+- **Blokující chyby z jedné persony, ale jasné chyby:** NaN světla, mrtvá obrazovka po 8/8, ukázka nedosáhne dne 4, astronomické texty.
+- **Hypotézy:**
+  - ťuk na hvězdu otevře kartu (Tereza);
+  - indický obsah tenký a Saptarishi zamčený (Priya);
+  - ruční šířka (Jonas);
+  - feedback bez adresy (Jonas).
+- **Rozhodnutí vedoucí k bodu 2:** kousek zůstane po zvednutí prstu otevřený. Pokračuje se od poslední spojené hvězdy, ta je zvýrazněná a chytitelná. Výsledek přijde po spojení všech hvězd nebo po klepnutí na „Stačí“. Logika B5 #1 (počítá se jen spojené) platí dál.
