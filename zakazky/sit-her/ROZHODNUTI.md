@@ -142,3 +142,25 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Mock:** `supported` podle `?sit-upoz=1`, `schedule()` loguje do konzole a ukládá do `sit.notifications._plan` pro testy.
 - **Dopad:** hry, které `notifications` nepoužijí, nic nepoznají. Kontraktní test: schedule nahrazuje, ne přidává; žádné volání sítě.
 - **Rozhodne:** vedoucí; zapsal vývojář.
+
+## 29. NÁVRH: rozhraní `analytics` a `feedback` v `sit-sdk` (18. 12. noc, navrhl vývojář Mirasky podle 27, čeká na vedoucí)
+- **Stav:** návrh. Je v kódu jako apiVersion 1.3.0 (aditivní, minor podle 24), `profileSchema` beze změny. Hry, které nová rozhraní nepoužijí, nic nepoznají.
+- **Proč:** rozhodnutí 27 (zpětná vazba a analytika od začátku) a PLAYBOOK. Rozhodnutí 22 tím v části „bez analytiky“ končí, kontrola soukromí (18) ale platí dál: **ven nic neodchází**.
+- **`sit.analytics`:**
+  - `enabled: boolean`: false v portálu (`mode: 'portal'`) a když hráč analytiku vypne;
+  - `consent`: `granted`, `denied` nebo `unknown`: souhlas pro budoucí odeslání. Native podle UMP (stav `personalized` i `non-personalized` = tok proběhl, `granted`), portál `denied`, mock `granted`;
+  - `transport: {enabled: false, endpoint}`: odesílání je vypnuté. `endpoint` je jen místo z `config.analytics.endpoint` a nic se nevolá. Zapne se až po volbě služby Vojtou a kontrole soukromí, a to novým rozhodnutím;
+  - `event(název, data): boolean`: jen pevný seznam `visit`, `play`, `complete`, `leave`, `retention`, `mechanic`, `ad_offer`, `ad_watch`, `purchase`, `feedback`. Data smí obsahovat jen konečná čísla, true/false a krátké kódy `[a-z0-9_]{1,24}`, nejvýš 8 polí. Volný text, osobní údaje, ID zařízení ani reklamní ID tam nejsou. Čas je zaokrouhlený na minuty;
+  - lokální fronta nejvýš 500 událostí (nejstarší odpadají) v úložišti hry;
+  - `setEnabled(zap)`: vypnutí zároveň smaže frontu i ID instalace;
+  - `clear()`: smaže frontu i náhodné ID instalace (16 hex, vzniká s první událostí);
+  - `summary()`: `{count, byName, since, limit}`;
+  - `export()`: `{game, apiVersion, installId, events}`.
+- **`sit.feedback`** (funguje všude, i v portálu, protože je jen lokální):
+  - `submit({rating, category, text})` (rating 1–5; category `like`, `annoy`, `idea` nebo null; text nejvýš 500 znaků): vrátí záznam, nebo `null` při neplatném hodnocení. Záznamů je nejvýš 50 a každý zapíše i událost `feedback` s hodnocením (bez textu);
+  - `list()`, `clear()`;
+  - `exportText({hlavicka})`: text pro rodinné testery, tedy zpětná vazba a souhrn analytiky, bez ID instalace;
+  - `share({text, nazev, titulek})` → `shared`, `downloaded`, `cancelled` nebo `unavailable`: Web Share (soubor, nebo text), jinak stažení souboru. Žádný server.
+- **Kontraktní test:** povrch a výčty v `test/pomocne/kontrakt.js`, `test/analytika.test.js` (čistá data, limit, smazání, vypnutí přežije restart, portál vypnutý, sdílení, žádné volání sítě) a test, že každý název je v tomto oddílu.
+- **Dopad na hry a sourozence:** aditivní. Mirasky je první hra, která to používá (STAV hvězdárny „Zpětná vazba a analytika“). Ostatní hry mohou začít rovnou.
+- **Rozhodne:** vedoucí, před ostrým vydáním Vojta (služba a endpoint, 27). Zapsal vývojář.

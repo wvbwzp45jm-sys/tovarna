@@ -353,3 +353,39 @@ Commit 812781b (nepushnuto). Testy 60 OK, kontrola K1 9×.
   - zvuk a haptika: hotovo v noci 1, haptika čeká na sit.haptics od native agenta;
   - šipka: hotovo teď. Ze seznamu nic dalšího nechybí.
 - Požadavek agenta karet do kódu hry jsem ve STAV.md nenašla.
+
+## Zpětná vazba a analytika (18. 12. noc, vývojář)
+
+Commity: ~/kod/sit 2dee0bf (sit-sdk 1.3.0, testy 58/58) a ~/kod/mirasky 317706a (testy 60 OK, kontrola K1 9×). Nic není pushnuté. Návrh rozhraní je zapsaný jako ROZHODNUTI sítě 29 (necommitnuto) a čeká na vedoucí.
+- **sit-sdk 1.3.0** (jen jádro sdk/src/analytika.js a sit.js, native adaptér beze změny):
+  - `sit.analytics`: pevný seznam 10 událostí, data jen čísla, true/false a krátké kódy, bez textu, ID zařízení a reklamního ID. Náhodné ID instalace se dá smazat.
+  - Lokální fronta má nejvýš 500 položek. `transport.enabled = false` a endpoint je jen místo v configu, ven nic neodchází. V portálu je analytika vypnutá. `consent` se v native řídí podle UMP.
+  - `sit.feedback`: hodnocení 1–5, kategorie like/annoy/idea, text do 500 znaků, jen lokálně. `exportText` a `share` použijí Web Share, jinak stažení souboru. Žádný server.
+- **Mirasky, události:**
+
+  | Událost | Data |
+  |---|---|
+  | `visit` | číslo návštěvy, den hry |
+  | `retention` | D1 a D7, počítané lokálně od instalace |
+  | `mechanic` | druh, stupeň |
+  | `play` | přesnost, hvězdičky 0–3, spojeno/z, neúplný, sekundy, světlo; u Mlhoviny a Expozice jejich čísla |
+  | `complete` | skupina, počet hotových |
+  | `leave` | obrazovka, sekundy návštěvy, číslo návštěvy (při pauze) |
+  | `ad_offer` / `ad_watch` | Jasná noc a výsledek |
+  | `purchase` | položka, cena ve světle |
+  | `feedback` | hodnocení |
+
+- **UI:**
+  - Menu → „Jak se ti hraje?“ otevře list s 5 hvězdičkami (44 px, vlastní symbol), přepínačem Líbí se mi / Štve mě / Nápad, nepovinnou větou a tlačítkem Uložit. „Uložit“ je obyčejné tlačítko, ne hlavní, protože list leží nad obrazovkou, která svoje hlavní tlačítko už má.
+  - Od 3. dne hry je na mapě v rozbalovacím listu nenápadný řádek. Po odeslání zmizí na 14 dní. Nikdy to není vyskakovací okno.
+  - Nastavení → karta „Statistiky hraní“: co se sbírá, spínač (vypnutí zároveň smaže statistiky), souhrn „N záznamů · M hodnocení“, „Poslat zpětnou vazbu vývojářům“ (text s hlavičkou platforma · jazyk · návštěvy · den hry, Web Share nebo stažení) a „Smazat statistiky“. V portálu se místo spínače ukáže věta, že se tam statistiky nesbírají.
+- **Texty:** 21 klíčů v 20 jazycích. Sonnet přeložil, Opus zkontroloval: chybnou proměnnou v pluralu „hodnocení“ v 17 jazycích jsem opravila a ve slově „tahy“ v ja/zh dala „线/線“ místo „kroků“.
+- **Ověřeno (localhost:18791, cs a ar, 390 a 720, prohlizec.js):**
+  - Všechno zelené: list zpětné vazby, mapa s řádkem, Nastavení. Každá obrazovka má 1 hlavní tlačítko, bez malých dotyků a kontrastu.
+  - Řádek na mapě v den 0 chybí a v den 3 je vidět.
+  - Uložení dalo toast a záznam. Sdílení (navigator.share v testu podvržený) poslalo text s hlavičkou, hodnocením a souhrnem událostí.
+  - Vypnutí spínače dalo „0 záznamů“.
+- **Otevřené:**
+  - Text exportu je v SDK česky, protože je pro vývojáře.
+  - Odesílání čeká na Vojtovu volbu služby a na kontrolu soukromí (27, 18).
+  - Návrh 29 potvrzuje vedoucí.
