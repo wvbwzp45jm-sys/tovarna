@@ -119,3 +119,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Jak ověřeno:** kritik B2 „pustit s úpravou“, všech 9 úprav zapracováno (578e97d). Volba doslova: „Jdeme variantou C“ (uživatel v relaci Továrna, 18. 12. 11:34).
 - **Meteorický roj (rozhodla vedoucí podle SMER):** ve v1 v malé podobě (8 rojů, jen klepání, světlo a záznam v atlasu, 15 s, přeskočitelný). První kandidát k odsunutí do v1.1, když kontrolní bod spotřeby ukáže přetažení.
 - **Dál:** fáze 3 Detail (designér, DETAIL.md), krok 2 herní jádro a simulace křivky (vývojář), data pro realistickou oblohu (Mléčná dráha, hvězdy do 6,5 mag, kalendář rojů), odchylky O-1, O-2, O-4, O-5, O-6, O-7 ke správci DS (změna Smaragdu jen po Vojtově OK).
+
+## B3 prošla (18. 12.)
+- **Co:** detail směru C (DETAIL.md, 35 stránek) prošel B3 na druhé přeměření (recenzent, cee84cf); nález 3 (R12, slupka přes ohyb) a 6 dvojek opraveny (ee448e2, minie 7ce75f2).
+- **Zbývá:** #16 překlady ar/ja listů a slupky v kroku 3 před B5; kruh Expozice srovnat s vodítkem (alfa 0,7, tah 2 px); po Vojtově rozhodnutí o Smaragdu 1.7 přesunout toasty a listy na 704–839 px do počáteční půlky (D23 se změnila na levou).
+- **Čeká na Vojtu:** DETAIL oddíl 9 (po 88 souhvězdích, kdy souhlas s reklamou, Santa) a Smaragd 1.7.
