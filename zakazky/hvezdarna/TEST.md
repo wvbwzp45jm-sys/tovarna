@@ -62,3 +62,26 @@
 - všechna [A] jsou zelená ve třech jazycích a na třech šířkách.
 
 **Verdikt B5: NEPROŠLA.** [A] jsou zelená, ale nálezy #1 a #2 mají závažnost 3. #1 obchází jádro hry (souhvězdí se dá dokončit bez kreslení) a odporuje DETAIL 1. Dvojky #3–#10 potřebují opravu nebo zapsaný důvod. Po opravě #1 a #2 stačí krátký retest tahu, mapy a výběru.
+
+### Opravy (vývojář, 18. 12.)
+
+Commit `~/kod/mirasky` faa2556 (před ním 4416c16 gesta na nebi, 049181c návrhy, a1568ce pásmo, 03cc3fc překlady). Testy 57 OK, sestaveno do náhledu. Přeměřeno ve vlastní záložce přes velikosti.html na 390 a 720 px v cs, ar a ja: bez přetečení, kapsle nepřekrývá list.
+
+| # | Stav | Co a jak ověřeno |
+|---|---|---|
+| 1 | opraveno | `dokonci` (Python i JS) přičte jen spojené hvězdy, světlo jen za ně, zásobník se bez spojené hvězdy nespotřebuje. Test `testy/test_tah_neuplny.py` (0, 3 z n, vše; Python i JS). Ve hře: 3 ze 4 → +3, nečinnost 35 s → +0 a 0 světla, minimapa během tahu → +0. Atlas trvá déle (test 5–10 týdnů), protože nespojené hvězdy počkají. |
+| 2 | opraveno | na mapě s připraveným kouskem hlavní tlačítko „Další kousek“ (ne při 3 návrzích po 1. návštěvě, ne když je vidět „Spojit X“) |
+| 3 | opraveno | řádek „Karta souhvězdí“ jen s vybraným souhvězdím |
+| 4 | opraveno | hotové souhvězdí: řádek ukáže „Už je celé“, Spojit chybí; vybrané bez kousku má vypnuté tlačítko „Vybráno · další kousek za N min“ |
+| 5 | opraveno | výsledek ukazuje právě hraný kousek, atlas počítá kousky jako jinde |
+| 6 | částečně | ja „、“, zh „，“ a konec věty podle jazyka. Jména hvězd latinkou zůstávají: data mají jména jen z IAU WGSN (latinka), lokalizovaná jména hvězd jsou samostatná práce na datech. |
+| 7 | opraveno | na mapě je zvýrazněné vybrané souhvězdí, na šířce < 600 px se list při výběru sbalí |
+| 8 | nereprodukováno | hotové kousky kreslí `kresliKousek` z poloh hvězd, stopa prstu se po výsledku maže. Po reloadu v jiné šířce (cs 390 → ja 720) jsem posunutou čáru neviděla. Pokud se objeví znovu, prosím o snímek. |
+| 9 | opraveno | žádost o polohu přijde i po minimapě nebo Menu → Tvá obloha během tahu (po ukončení tahu, nad mapou) |
+| 10 | opraveno | výsledek má v rozbalení řádek „Karta souhvězdí“, karta má pruh kousků |
+| 11 | opraveno (jazyk) | přepnutí jazyka hned přeloží Nastavení, kartu a smaže starou nápovědu; umístění věty pod spínačem polohy nechávám (ruční volba je hned pod ním) |
+| 12 | ponecháno | mezery `.mrizka` jsou ze Smaragdu, změna patří do relace Design systém |
+| 13 | k rozhodnutí vedoucí | fotky celého souhvězdí (ats, Jižní kříž, paranal_orion) |
+| 14 | opraveno překladem | 18 jazyků doplněno (03cc3fc); jména souhvězdí na mapě ar jsou z dat |
+| 15 | opraveno | po severu fokus zůstane na „+“ v kapsli |
+| 16 | ponecháno | první souhvězdí volí jádro podle tieru 1 (nejkratší tah), Beran v náčrtech byl příklad; „Dám ti vědět“ při zapnutých upozorněních doplním s doručením (sit.notifications) |
