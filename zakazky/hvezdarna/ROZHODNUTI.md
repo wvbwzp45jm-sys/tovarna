@@ -139,3 +139,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Jména souhvězdí HI 14 a ID 3:** zdroj CC BY-SA nepoužívat (pravidlo licencí). Doplní se AI překladem s kontrolou druhým modelem v kroku 3.
 - **Roje:** SDA a CAP mají maximum o 3 dny dřív než IMO 2027. Data maxim přepočítat pro každý rok ze sluneční délky (fakt, ne převzatý text). Orionidy a Leonidy zatím chybí, protože není zdroj radiantu s komerční licencí. Do B4 je dohledat (fakta z odborné literatury, s citací), jinak ve v1 6 rojů.
 - **Ověření oblohy:** proti Astropy nejvýš 0,008° ve výšce a 0,061° v azimutu (1 800 srovnání). Hra nepočítá refrakci (až 0,19° u obzoru): přijato, rozdíl je pod velikostí hvězdy na displeji.
+
+## Nový cíl po 88 souhvězdích a Smaragd 1.7 (18. 12.)
+- **Doslova:** „1.A pak C. B jako možnost kdyby si to chtěl někdo projít. 2a všude“ (uživatel v relaci Továrna).
+- **Cíl po 88:** nejdřív a) druhý atlas Messier (110 objektů, bez nové mechaniky), potom c) obloha z 8 skutečných hvězdáren (nová mechanika postupu, schválena). b) „88 podruhé dalekohledem do 6,5 mag“ jako volitelný režim pro toho, kdo chce.
+- **Verze (rozhodla vedoucí):** atlas trvá 9–15 měsíců, ve v1 tedy stačí náčrt mapa-88 s ohlášením dalšího cíle. a) přijde v aktualizaci nejpozději 8 měsíců po vydání, c) a b) po ní. Vývojář drží datový model atlasu obecný (katalog objektů, ne jen 88 souhvězdí).
+- **Smaragd 1.7:** schválen celý: ikony menu a profil, list na střední šířce od 704 px v počáteční půlce, všechny výjimky Mirasky (O-1, O-2, O-4, O-5, O-7, Jak hrát jako 4 řádky). V Mirasky zůstává `D23 = True`.
