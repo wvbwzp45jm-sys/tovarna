@@ -41,3 +41,12 @@ Jméno a věk, země a jazyk, zařízení a velikost, kde a kdy (situace, světl
 - Je to **hypotéza, ne důkaz** (NN/g: syntetičtí uživatelé jsou příliš racionální, chválí a zplošťují rozdíly). Silný signál jde jako nález do DETAIL nebo do fronty vývojáře. Slabý signál jde do testovací karty pro Vojtu (Z3) jako otázka.
 - **Kalibrace:** když Vojta nebo Anička projdou stejný úkol, zapiš do UZIVATELE.md, která místa syntetičtí našli a která ne. Podle toho upravuj persony a tento skill (retrospektiva).
 - Brána B5 se uživatelským testem neblokuje. Vedoucí ale musí každý silný signál vyřešit, nebo zapsat důvod, proč ho nechává.
+
+## Technika (poučení z kola 1, Mirasky 18. 12.)
+- **Každá persona má vlastní původ:**
+  - Zakázané: `127.0.0.1:8765`, sdílí localStorage s Domovem.
+  - Použij: `localhost:8765`, `minie.localhost:8765`, `<cokoli>.localhost:8765`.
+  - Mazat a obnovovat smí jen klíče produktu, nikdy celý localStorage.
+- **Výška okna je jen 768 px.** Iframe vyšší než 768 se musí posouvat. Rozměry a innerWidth ověřit uvnitř.
+- **Jazyk přepni před začátkem.** Iframe má `navigator.language` en-US, takže start v angličtině je artefakt testu. Vedoucí dá personě jazyk předem, např. parametrem nebo přepnutím, a nehodnotí to jako nález.
+- **Tahy jsou syntetické.** Lomené tahy vznikají z JS událostí. Nálezy k přesnosti a ovládání tahu proto jdou jako otázka do testovací karty pro Vojtu.
