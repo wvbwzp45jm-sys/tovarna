@@ -99,3 +99,17 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Pravidlo:** **každá další změna rozhraní** (nová metoda, událost, pole, změna chování, zvýšení `profileSchema`) jde jen přes zápis do ROZHODNUTI.md s poli co, proč, dopad na hry a sourozence; přidání = minor verze, změna nebo odebrání = major a kritik. Tichá změna v kódu bez zápisu je nález závažnosti 3 v B4.
 - **Proč:** pojistka B0 (souběh M1 a M2 nad jedním API), kritik F1.
 - **Rozhodl:** vedoucí (pokyn 18. 12.), zapsal produkťák.
+
+## 25. Doplnění chování `sit-sdk`, kde ROZHRANI v1.0 mlčí (18. 12., rozhodla vedoucí)
+- **Co:** při stavbě M1 kroku 1 (`~/kod/sit`, commit 651db71) vývojář doplnil chování, které ROZHRANI nechávalo otevřené:
+  1. `promo.open()` vrací `'offline'` (ROZHRANI) a ve všech ostatních případech, kdy listing neotevře, `'unavailable'`;
+  2. `events.on()` vrací funkci pro odhlášení posluchače;
+  3. `?sit-mod=` (jen lokálně a s `?test=1`) zná hodnoty `mock` a `portal` (= nejpřísnější `portal` + `unknown`);
+  4. strop interstitial (60 s po startu, 1× za 120 s) platí i v `mock`, aby se hry testovaly proti pravidlům native;
+  5. `user.exportCode()` vrací `qr: null`, QR kreslí slupka v M2;
+  6. Zpět se v `mock` s `?test=1` simuluje klávesou Escape;
+  7. `config.katalog` je interní místo pro katalog Dalších her v M2 (ROZHRANI: katalog v binárce).
+- **Proč:** ROZHRANI tyto hodnoty a návratové typy neurčuje; bez nich nejde napsat kontraktní test ani testovací hru.
+- **Dopad na hry a sourozence:** aditivní, žádná existující hodnota se nemění; hry, které je nepoužijí, nic nepoznají. Podle 24 minor; `sit-sdk` zatím hlásí `apiVersion 1.0.0`, zvednutí na 1.1.0 při vydání určí vedoucí.
+- **Odloženo do M2:** komprese kódu přenosu (OBSAH 4.2, QR do ~2 kB) – zatím nekomprimovaný base64url s kontrolním součtem.
+- **Rozhodl:** vedoucí (18. 12.), zapsal vývojář.
