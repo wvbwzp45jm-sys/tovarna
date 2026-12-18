@@ -1,6 +1,6 @@
 # Obsah: Síť her (platforma)
 
-Fáze 1 · produkťák · 18. 12. 2026 · podle ZADANI.md (B0 schválena 18. 12. 7:13) a ROZHODNUTI.md 1–19. Rozhraní sdk je v ROZHRANI.md, rozhodnutí Bridge vs. vlastní adaptéry v ROZHODNUTI.md (20).
+Fáze 1 · produkťák · 18. 12. 2026 · podle ZADANI.md (B0 schválena 18. 12. 7:13) a ROZHODNUTI.md 1–19. Rozhraní sdk je v ROZHRANI.md, rozhodnutí v ROZHODNUTI.md (20 Bridge vs. vlastní adaptéry, 22 analytika, 23 kill kritérium sdk, 24 zmrazení). Upraveno po kritikovi F1.
 
 **Co je produkt:** `sit-sdk` (knihovna, kterou hra vloží) a k ní **sdílená slupka** sítě: několik obrazovek okolo hry (souhlas, nastavení, jazyk, Další hry, profil a přenos). Scénu, úvod, menu a HUD má každá hra svoje (šablona Hra). Slupka je v sdk, aby ji každá hra nestavěla znovu; vzhled bere z tokenů hry (větev `studio`), aby appky nevypadaly jako jedna šablona (Apple 4.3, ZADANI Rizika).
 
@@ -29,12 +29,12 @@ V portal módu **nic navíc**: žádné odkazy ven, Další hry, vlastní profil
 | N3 | **změnit souhlas nebo si přečíst zásady** | Nastavení → Soukromí a reklama (2 klepnutí) otevře `showPrivacyOptionsForm`, když to UMP vyžaduje; odkaz na zásady na Firebase `*.web.app` |
 | N4 | **dostat odměnu za dobrovolnou reklamu** | jako P2, s testovacími reklamami AdMob; interstitial nikdy při startu ani před první scénou (Google Ads policy), hra rozhoduje, kde (Hvězdárna interstitial nemá) |
 | N5 | **hrát ve svém jazyce** | jazyk z `Device.getLanguageCode()`, jinak angličtina; ruční změna 2 klepnutí; arabština zprava doleva; žádné chybějící glyfy v CJK, AR, HI, TH (snímky 20 jazyků) |
-| N6 | **najít další hru sítě** | Další hry nejvýš 2 klepnutí; seznam označený jako propagace; vlastní appka v něm není; klepnutí otevře listing v obchodě s parametry kampaně; offline seznam vidět, otevření hlásí „Potřebuješ internet“ |
+| N6 | **najít další hru sítě** | Další hry nejvýš 2 klepnutí; seznam označený jako propagace; vlastní appka v něm není; klepnutí otevře listing v obchodě a **odkaz nese parametry kampaně** (Android `referrer`, iOS `ct`; test čte odeslanou URL); offline seznam vidět, otevření hlásí „Potřebuješ internet“. Podíl promo vs. organických instalací ukáže až konzole po vydání, do přijetí stavby se nepočítá |
 
 ### Hráč, který přechází mezi hrami sítě a přenáší profil
 | # | Úkol | Kritérium ověření |
 |---|---|---|
-| X1 | **otevřít druhou hru sítě a být „ten samý hráč“** (stejné zařízení) | druhá appka při prvním startu převezme přezdívku, avatar a nastavení (jazyk, zvuk, haptika) bez klepnutí: Android přes podpisový provider, iOS přes App Group; test se 2 appkami na skutečném Androidu i iPhonu (kritérium M2 v ZADANI) |
+| X1 | **otevřít druhou hru sítě a být „ten samý hráč“** (stejné zařízení) | druhá appka při prvním startu převezme přezdívku, avatar a nastavení (jazyk, zvuk, haptika) bez klepnutí: Android přes podpisový provider, iOS přes App Group; test se 2 appkami na skutečném Androidu i iPhonu (kritérium M2 v ZADANI). Android jde hned (testovací mini hra + Hvězdárna), **iPhone až s placeným Apple účtem** (App Group, POTREBY-VOJTA #3) |
 | X2 | **přenést postup hry na jiný telefon** (i Android ↔ iOS) | Profil → Přenést: QR a „Sdílet kód“; v nové instalaci Profil → Načíst: sken QR nebo vložit kód; výsledek `ok / neplatný / starší / jiná hra`; postup po přenosu shodný (porovnání `save` před a po) |
 | X3 | **vědět, že je přenos bezpečný** | před přepsáním existujícího postupu potvrzení s náhledem (co se přepíše) a „Vrátit“ v toastu 5 s |
 
@@ -43,7 +43,8 @@ Mezi hrami se nepřenáší postup jiné hry ani odměny: **žádné odměny za 
 ### Vývojář hry (Továrna) na `sit-sdk`
 | # | Úkol | Kritérium ověření |
 |---|---|---|
-| V1 | **napojit novou hru** | ≤ 1 den od prázdné hry po běh v `mock` i `portal` (cíl ZADANI); třetí hra > 2 dny = kill kritérium → Playgama Bridge (ROZHODNUTI 20) |
+| V0 | **ověřit jádro M2 bez Hvězdárny** (pojistka B0) | testovací mini hra (`~/kod/sit/testovaci-hra`, 1 obrazovka, 1 tlačítko odměny, uložení čísla) běží jako 2 appky na Androidu: UMP s debug geografií EEA, testovací reklama AdMob se 3 výsledky, uložení přežije restart, X1 mezi oběma appkami; na iOS totéž po #3 v POTREBY. Hotovo dřív, než se jádro napojí na Hvězdárnu |
+| V1 | **napojit novou hru** | ≤ 1 den od prázdné hry po běh v `mock` i `portal` (cíl ZADANI). **Měří se až u 2. hry sítě** (u pilotu se sdk teprve staví); třetí hra > 2 dny = kill kritérium → zjednodušit sdk nebo ubrat portál (ROZHODNUTI 23) |
 | V2 | **vyzkoušet bez portálů a účtů** | `?test=1&sit-mod=mock&sit-reklama=watched|skipped|unavailable` nasimuluje portál, reklamu, offline a jazyk; `kontroly/` projde bez sítě |
 | V3 | **jedním buildem na všechny portály** | stejný zip pro CrazyGames, GameDistribution a GameMonetize, mód podle domény při běhu (ZADANI M1); ověřeno nahráním do QA nástrojů |
 | V4 | **přidat nebo opravit text ve 20 jazycích** | texty jen v `texty/<jazyk>.json`; kontrola hlásí chybějící klíč, delší než rozpočet `_max`, chybějící glyf; 0 textů v kódu (grep v kontrole) |
@@ -72,8 +73,8 @@ Důležitost: A = bez toho nejde vydat, B = hlavní úkol, C = doplněk. Četnos
 | automatické převzetí profilu | sourozenec na zařízení | hráč native | 1× na appku | B | `user` (bez obrazovky, jen toast „Vítej zpět, …“) |
 | přenos kódem / QR | hráč | hráč native | vzácně | B | Profil → Přenést / Načíst |
 | Další hry | `sit-katalog.json` v binárce | hráč native | občas | B | Další hry (Seznam) · `promo` |
-| karta Další hry ve výsledku | katalog | hráč native | nejvýš 1× denně | C | výsledek hry · `promo.card()` |
-| události (start, scéna, konec kola) | hra | Výzkum, Továrna | každé sezení | B | `events.emit` (oddíl 4.4) |
+| karta Další hry ve výsledku | katalog | hráč native | nejvýš 1× denně | C | výsledek hry · `promo.shouldShowCard()` + `promo.list()` |
+| události (start, scéna, konec kola) | hra | portál (jeho hooky), testy Továrny; **Výzkum je v MVP nedostane** (22) | každé sezení | B | `events.emit` (oddíl 4.4) |
 | instalace organické / promo, D1, D7 | Play Console, App Store Connect, Install Referrer | Výzkum | měsíčně | B | mimo appku |
 | texty 20 jazyků | `texty/*.json` | vývojář | při změně | A | `kontroly/` |
 | konfigurace appky | `sit.appka.json` | vývojář | 1× na appku | A | build |
@@ -138,7 +139,7 @@ Na portálech profil nemáme: CrazyGames dává jméno přihlášeného hráče 
 - `events.emit()` má pevný seznam: `loading_start`, `loading_done`, `gameplay_start`, `gameplay_stop`, `round_end`, `happy`, `promo_open`, `transfer_export`, `transfer_import`.
 - **Portal:** jen převod na hooky portálu (CrazyGames `loadingStart/Stop`, `gameplayStart/Stop`, `happytime`); GameDistribution a GameMonetize nic. Nic vlastního se neodesílá (portal mód).
 - **Native:** v MVP nic neodchází ze zařízení. Instalace, D1 a D7 z Play Console a App Store Connect, promo vs. organické z parametrů kampaně v odkazech Dalších her (Install Referrer, App Store kampaňový token). Lokálně se počítají souhrny pro test (`?test=1`).
-- **Otevřené (P10):** podmínka „bez cookies a osobních údajů“ vylučuje Firebase Analytics (ID instance appky je v EU osobní údaj, ROZBOR 6.8). Hvězdárna chce měřit sezení a mechaniky (PREDAVKA-HVEZDARNA 4b, 7); to v MVP dají jen konzole obchodů a testy. Kdo chce víc, mění podmínku P10, to je otázka pro Vojtu (doporučení: zatím ne, vrátit se po právní kontrole před ostrým vydáním).
+- **Rozhodnuto 22:** MVP bez analytiky, měří se jen konzole obchodů a portálů a testy; k analytice se vrátíme po právní kontrole před ostrým vydáním. Dopad: úkol 4 ZADANI (Výzkum čte analytiku) a H4 (podíl hráčů, kteří spustí druhou hru) v MVP změřit nejdou; mechaniky Hvězdárny jen testy (ROZHODNUTI 22, dopad).
 
 ## 5. Jazyky (top 20, i18n)
 
@@ -159,12 +160,13 @@ Seznam převzat z Hvězdárny (PREDAVKA-HVEZDARNA 4b, SOUHVEZDI 3), aby pilot a 
 **AdMob v appkách (Google jako třetí strana):** reklamní ID (AAID, IDFA jen po ATT), IP adresa, informace o zařízení, interakce s reklamou, diagnostika. Z toho:
 | Formulář | Co vyplnit (návrh, ověří se při stavbě a v právní kontrole) |
 |---|---|
-| Google Data safety | sbírá: ID zařízení nebo jiná ID, interakce v appce, diagnostika, přibližná poloha z IP (AdMob); účel reklama a analytika poskytovatele; šifrováno při přenosu; mazání: data zůstávají v zařízení, smazáním appky |
-| Apple App Privacy | Identifiers (Device ID), Usage Data (Advertising Data, Product Interaction), Diagnostics; „Used to track you“ jen Device ID a Advertising Data, a to jen po ATT |
-| Privacy manifest (`PrivacyInfo.xcprivacy`) | naše appka: `NSPrivacyTracking` true (kvůli AdMob s IDFA), důvod pro UserDefaults (`CA92.1`, u App Group `1C8F.1`); AdMob SDK nese svůj manifest |
+| Google Data safety | podle návodu Google k Data safety pro Google Mobile Ads SDK: sbírá a sdílí ID zařízení nebo jiná ID, interakce v appce, diagnostika, přibližná poloha (z IP); účel reklama a analytika poskytovatele; šifrováno při přenosu. Mazání: **naše** data (profil, postup) jsou jen v zařízení a zmizí se smazáním appky; data, která dostal AdMob, spravuje Google podle svých zásad (odkaz v našich zásadách), smazáním appky nemizí |
+| Apple App Privacy | stejné kategorie jako Data safety (podle návodu Google pro App Store): Identifiers (Device ID), Usage Data (Advertising Data, Product Interaction), Diagnostics, **Location: Coarse Location** (z IP, AdMob); „Used to track you“ Device ID a Advertising Data |
+| Privacy manifest (`PrivacyInfo.xcprivacy`) | naše appka: `NSPrivacyTracking` true (kvůli AdMob s IDFA) **a k tomu `NSPrivacyTrackingDomains`** (domény sledování podle manifestu Google Mobile Ads SDK; bez ATT je iOS blokuje), `NSPrivacyCollectedDataTypes` shodné s App Privacy, důvod pro UserDefaults (`CA92.1`, u App Group `1C8F.1`); AdMob SDK a plugin pro sken QR nesou svůj manifest, ověřit při nahrání |
+| Plugin pro sken QR | další nativní závislost (kamera, např. ML Kit barcode scanning, vybere vývojář): zapsat do tabulky štítků (obraz z kamery se nikam neposílá; ověřit, zda ML Kit sám nesbírá diagnostiku → pak do Data safety a App Privacy), `NSCameraUsageDescription` ve 20 jazycích, Android oprávnění `CAMERA` za běhu |
 | Info.plist | `GADApplicationIdentifier`, `SKAdNetworkItems`, `NSUserTrackingUsageDescription` (20 jazyků, `InfoPlist.strings`), `NSCameraUsageDescription` (jen sken QR) |
 
-**Pořadí při startu (native):** `consent.requestInfo` (UMP, každý start) → když je potřeba, `showConsentForm` → na iOS při stavu `notDetermined` `requestTrackingAuthorization` → inicializace AdMob → přednačtení odměnové reklamy. Bez souhlasu reklamy nepersonalizované, hra jede dál. Kamera jen na klepnutí „Skenovat“.
+**Pořadí při startu (native):** `consent.requestInfo` (UMP, každý start) → když je potřeba, `showConsentForm` → na iOS při stavu `notDetermined` `requestTrackingAuthorization` → přednačtení odměnové reklamy a událost `ads-ready`. Hra se spustí bez čekání na hráčovo rozhodnutí o souhlasu (limit 5 s jen na síť a SDK, ROZHRANI 3.1). Bez souhlasu reklamy nepersonalizované, hra jede dál. Kamera jen na klepnutí „Skenovat“.
 
 **Portály:** souhlas a sběr řeší SDK portálu; my v portal módu nic nesbíráme. GameDistribution posílá `SDK_GDPR_*` události, sdk je jen předá do `consent.status`.
 
@@ -179,11 +181,12 @@ Vojta 18. 12.: síť roste dál i při slabých číslech a **hry se navzájem p
 - **Označení:** nadpis „Naše další hry“ a štítek „Propagace“ (Google: menu do obchodu musí být označené, ROZBOR 9.1).
 - **Akce:** otevře listing v obchodě (Android `market://details?id=…&referrer=utm_source%3Dsit%26utm_campaign%3D<appka>`, iOS `https://apps.apple.com/app/id…?ct=<appka>`). Žádná tichá instalace, přesměrování ani odměna.
 - **Hraješ:** u appek, které profil zná (4.1 `hry`), štítek „Hraješ“, řazené na konec.
-- **Na začátku sítě** (1 appka) je katalog prázdný: obrazovka a tlačítko se skryjí (`promo.isSupported && promo.count > 0`), žádná prázdná karta.
+- **Na začátku sítě** (1 appka) je katalog prázdný: obrazovka a tlačítko se skryjí (`promo.isSupported` je false, dokud katalog nemá jinou appku), žádná prázdná karta.
 - Měření: `promo_open` lokálně, instalace přes parametry kampaně v konzolích (4.4). Očekávání ~2,5 % instalací (ROZBOR 9.3), není to motor růstu.
 
 ## 8. Otevřené pro další fáze
 1. Písma pro CJK/AR/HI/TH a azbuku: správce DS (oddíl 5).
-2. Analytika nad rámec konzolí: podmínka P10, případně otázka pro Vojtu (oddíl 4.4).
+2. Analytika: rozhodnuto 22 (MVP bez ní), návrat po právní kontrole.
 3. Vzhled slupky v různých hrách (aby appky nevypadaly jako šablona, 4.3): designér ve fázi 2, varianty se liší strukturou (PB8).
 4. Limit velikosti CrazyGames data modulu a detekce domén portálů: ověřit v prvním týdnu stavby (ROZHRANI, rizika).
+5. Předpona balíčků sítě pro akci `SIT_APP` (ROZHRANI 3.5) podle jména vývojáře v Play.

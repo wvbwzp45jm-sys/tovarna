@@ -56,10 +56,10 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Dál:** fáze 1 Obsah, první krok Bridge vs. vlastní adaptéry a rozhraní sdk.
 
 ## 2026-12-18 · 20 · Bridge vs. vlastní adaptéry (první krok M1)
-- **Co:** `sit-sdk` s vlastními adaptéry CrazyGames, GameDistribution, GameMonetize a native (Capacitor 9 + `@capacitor-community/admob` 9.1, UMP a ATT); Playgama Bridge jen jako možný další adaptér a cesta při kill kritériu „třetí hra > 2 dny“.
+- **Co:** `sit-sdk` s vlastními adaptéry CrazyGames, GameDistribution, GameMonetize a native (Capacitor 9 + `@capacitor-community/admob` 9.1, UMP a ATT); Playgama Bridge jen jako možný další adaptér pro další portály (kill kritérium upravuje 23).
 - **Varianty:** A) Bridge pod sdk, B) vlastní adaptéry *(zvoleno)*, C) mix Bridge + vlastní GameMonetize a native.
 - **Podle čeho:** ZADANI M1 (3 portály, jeden build), M2 (stejné API pro native), P4 (nestavět API navíc); Bridge 2.5.3 nemá GameMonetize ani native a CDN adaptér za běhu nejde do appky (Apple 2.5.2). Podrobně ROZHRANI.md oddíl 1.
-- **Námitka kritika:** <doplní vedoucí po kritikovi architektury (L)>
+- **Námitka kritika:** F1 (ROZHRANI, konec): zdůvodnění pevné, ale kill kritérium „třetí hra > 2 dny → Bridge“ se vyprázdnilo → rozhodnutí 23.
 - **Jak ověřeno:** npm balíček `@playgama/bridge` 2.5.3 rozbalený a prohlédnutý (seznam adaptérů), README Bridge, dokumentace CrazyGames v3, GD-HTML5 wiki, README GameMonetize, npm Capacitor a AdMob plugin (18. 12.). Prototyp nebyl potřeba.
 - **Rozhodl:** produkťák, potvrdí vedoucí.
 
@@ -67,7 +67,7 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - **Co:** API podle ROZHRANI.md oddíl 3 (platform, game/events, ads se 3 výsledky, save, user + přenos, consent, i18n, promo); zmrazit před souběhem M1 a M2 (pojistka B0).
 - **Varianty:** jedno API pro všechny módy s příznaky `isSupported` *(zvoleno)*, nebo zvláštní API pro portál a native.
 - **Podle čeho:** ZADANI úkol 1 a 2, kritéria přijetí M1/M2, PREDAVKA-HVEZDARNA 4b (co pilot použije).
-- **Námitka kritika:** <doplní vedoucí>
+- **Námitka kritika:** F1: pustit s úpravou; zmrazit po doplnění 1a–e (verze API a schématu profilu, limit `init` jen na síť a SDK + `ads-ready`, obnova zvuku po reklamě, neznámá doména → přísný portal, `visibilitychange` a Zpět do `pause`) a 2 (`<queries><intent>` s akcí sítě). Vše zapracováno v ROZHRANI 3.0, 3.1, 3.2, 3.5, sjednoceno promo API.
 - **Jak ověřeno:** mapování výsledků reklamy na každé SDK (ROZHRANI 3.3) z dokumentace; ověří se v prvním týdnu stavby v mock a QA portálů.
 - **Rozhodl:** produkťák, zmrazí vedoucí.
 
@@ -76,11 +76,26 @@ Pozdější mění dřívější: 15 mění 7 (iOS už ne až po Androidu) a br�
 - Mezi hrami se sdílí jen identita (přezdívka, avatar) a nastavení; žádné odměny ani odznaky napříč hrami (Apple 3.2.2).
 - Souhlas UMP se mezi appkami nesdílí; pořadí UMP → ATT → AdMob; bez vlastního pre-promptu ATT.
 - Další hry: jen native, katalog v binárce, štítek „Propagace“, nejvýš 1 karta denně ve výsledku, skryté, dokud katalog nemá jinou appku.
-- Analytika v MVP: nic neodchází ze zařízení (P10); portálům jen jejich hooky. Víc = změna podmínky, otázka pro Vojtu.
+- Analytika v MVP: nic neodchází ze zařízení, portálům jen jejich hooky; rozhodnuto 22.
 - Písma pro CJK/AR/HI/TH: systémová, předat správci DS jako možnou odchylku (OBSAH 5).
 
 ## 22. Analytika v MVP (18. 12., rozhodla vedoucí)
 - **Rozhodnuto:** MVP bez analytiky; měří se jen konzole obchodů (Play Console, App Store Connect, portály) a testy. K analytice se vrátíme po právní kontrole před ostrým vydáním.
 - **Proč:** podmínka P10 (bez cookies a osobních údajů) vylučuje Firebase Analytics; Vojta rozhodl kontrolu soukromí před ostrým vydáním (18).
 - **Dopad:** metriky mechanik Hvězdárny se v MVP měří jen testy a konzolemi.
+- **Dopad na zadání (produkťák, po kritikovi F1):** úkol 4 ZADANI („Výzkum a Vydavatelství čtou anonymní analytiku“) v MVP odpadá, Výzkum dostane jen čísla z konzolí obchodů a portálů. H4 (podíl hráčů, kteří spustí druhou hru) v MVP změřit nejde; nejbližší náhrada je počet promo instalací z parametrů kampaně v konzolích. Obojí se vrátí s analytikou po právní kontrole.
 - **Kdo:** vedoucí Továrny; Vojtovi se předloží spolu s právní kontrolou.
+
+## 23. Kill kritérium sdk: zjednodušit nebo ubrat portál (18. 12., rozhodla vedoucí)
+- **Co:** kill kritérium ZADANI „napojení třetí hry na `sit-sdk` trvá > 2 dny → zastavit rozvoj sdk a vydávat přes Playgama Bridge“ se mění na **„… > 2 dny → zjednodušit sdk (ubrat API, které hry nepoužívají) nebo ubrat nejdražší portál“**. ZADANI se tím nepřepisuje, platí tohle rozhodnutí.
+- **Varianty:** a) ponechat Bridge jako únikovou cestu; b) zjednodušit sdk nebo ubrat portál *(zvoleno)*.
+- **Podle čeho:** rozhodnutí 20 (Bridge nepokrývá GameMonetize ani native, ulehčil by jen CrazyGames a GameDistribution, tedy menší část práce na hru); cíl ZADANI „další hra na sdk ≤ 1 den“.
+- **Námitka kritika:** F1 bod 3 (kritérium se vyprázdnilo, přepsat přes ROZHODNUTI, ne tiše v ZADANI).
+- **Jak ověřeno:** měří se od 2. hry sítě (OBSAH V1); u 3. hry čas napojení v commitech.
+- **Rozhodl:** vedoucí.
+
+## 24. Rozhraní `sit-sdk` zmrazeno v1.0 (18. 12.)
+- **Co:** ROZHRANI.md po úpravách kritika F1 je zmrazená verze `apiVersion 1.0.0`, `profileSchema 1`. Datum a commit jsou v hlavičce ROZHRANI.md.
+- **Pravidlo:** **každá další změna rozhraní** (nová metoda, událost, pole, změna chování, zvýšení `profileSchema`) jde jen přes zápis do ROZHODNUTI.md s poli co, proč, dopad na hry a sourozence; přidání = minor verze, změna nebo odebrání = major a kritik. Tichá změna v kódu bez zápisu je nález závažnosti 3 v B4.
+- **Proč:** pojistka B0 (souběh M1 a M2 nad jedním API), kritik F1.
+- **Rozhodl:** vedoucí (pokyn 18. 12.), zapsal produkťák.

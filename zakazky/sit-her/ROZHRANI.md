@@ -1,10 +1,10 @@
 # Rozhraní `sit-sdk` (návrh)
 
-Fáze 1, krok 1 M1 · produkťák a vývojář · 18. 12. 2026 · stav: **návrh, čeká na kritika (L: architektura) a zmrazení před souběhem M1 a M2** (pojistka B0 v ZADANI). Úkoly a obrazovky v OBSAH.md. Rozhodnutí v ROZHODNUTI.md (20, 21).
+Fáze 1, krok 1 M1 · produkťák a vývojář · 18. 12. 2026 · stav: **ZMRAZENO_PLACEHOLDER** · úpravy po kritikovi F1 (body 1–7, oddíl na konci) zapracované. Úkoly a obrazovky v OBSAH.md. Rozhodnutí v ROZHODNUTI.md (20–24).
 
 ## 1. Rozhodnutí: vlastní tenké adaptéry, Bridge jako záloha
 
-**Doporučení: B) vlastní `sit-sdk` s vlastními adaptéry** pro CrazyGames, GameDistribution, GameMonetize a native (Capacitor + AdMob). Playgama Bridge nepoužít jako základ; nechat ho jako možný další adaptér (`portal: bridge`) pro další portály a jako cestu, kdyby spustilo kill kritérium „třetí hra > 2 dny“.
+**Doporučení: B) vlastní `sit-sdk` s vlastními adaptéry** pro CrazyGames, GameDistribution, GameMonetize a native (Capacitor + AdMob). Playgama Bridge nepoužít jako základ; nechat ho jen jako možný další adaptér (`portal: bridge`) pro další portály. Kill kritérium „třetí hra > 2 dny“ už nevede na Bridge (ten by ulehčil jen CrazyGames a GameDistribution), ale na **zjednodušení sdk nebo ubrání portálu** (ROZHODNUTI 23).
 
 ### Co jsem ověřila (18. 12. 2026)
 | Zdroj | Zjištění |
@@ -30,21 +30,25 @@ Prototyp nebyl potřeba: rozhodlo to, co Bridge **nepokrývá**, ne jak se chov�
 | native | CDN stahování kódu za běhu by v appce porušilo Apple 2.5.2 → musel by být vypnutý | čisté | čisté |
 | údržba | změny Bridge + změny portálů | změny 3 portálů (malé SDK) | nejvíc míst, kde se může něco rozbít |
 
-**Podle čeho:** ZADANI M1 (3 portály z jednoho buildu), M2 (native se stejným API), P4 „nestavět API, které pilot nepoužije“, kill kritérium „třetí hra > 2 dny → Bridge“.
-**Proč B:** Bridge ušetří nejvýš ~2 dny na dvou adaptérech, ale GameMonetize a celý native stejně píšeme sami, takže by `sit-sdk` musel stejně překládat stavy dvou světů. Vlastní adaptéry jsou malé (každé SDK má 3–6 volání), jedno API pro portal i native, nic se nestahuje za běhu. Rozhraní si z Bridge bere to dobré (stavy reklamy, `isSupported` příznaky, `mock`), takže přechod na Bridge při kill kritériu je jeden adaptér navíc, ne přepis her.
-**Riziko B:** a) detekce portálu podle domény a dynamické načtení jejich SDK nemusí projít QA GameDistribution / GameMonetize (možná chtějí statický `<script>`); ověřit hned po založení účtů (POTREBY-VOJTA, krok 3); záloha: build s oběma statickými značkami a nečinným SDK, které se nehodí; b) GameMonetize bez rewarded → v hrách odměna jen kde `isAvailable('rewarded')`; c) údržba změn SDK portálů na nás (~0,5 dne ročně na portál, O).
+**Podle čeho:** ZADANI M1 (3 portály z jednoho buildu), M2 (native se stejným API), P4 „nestavět API, které pilot nepoužije“; kill kritérium „třetí hra > 2 dny“ upravené rozhodnutím 23.
+**Proč B:** Bridge ušetří nejvýš ~2 dny na dvou adaptérech, ale GameMonetize a celý native stejně píšeme sami, takže by `sit-sdk` musel stejně překládat stavy dvou světů. Vlastní adaptéry jsou malé (každé SDK má 3–6 volání), jedno API pro portal i native, nic se nestahuje za běhu. Rozhraní si z Bridge bere to dobré (stavy reklamy, `isSupported` příznaky, `mock`), takže případný adaptér Bridge pro další portály je jeden soubor navíc, ne přepis her.
+**Riziko B:** a) detekce portálu podle domény a dynamické načtení jejich SDK nemusí projít QA GameDistribution / GameMonetize (možná chtějí statický `<script>`); ověřit hned po založení účtů (POTREBY-VOJTA #4 a #5); záloha: build s oběma statickými značkami a nečinným SDK, které se nehodí; b) GameMonetize bez rewarded → v hrách odměna jen kde `isAvailable('rewarded')`; c) údržba změn SDK portálů na nás (~0,5 dne ročně na portál, O).
 **Odhad (O, práce Továrny):** M1 jádro (init, detekce, události, pauza a zvuk, save, i18n, mock a `?test=1`) 4–5 dní, adaptér CrazyGames 1,5, GameDistribution 1, GameMonetize 1, rozšíření `kontroly/` o jazyky a glyfy 1,5, napojení pilotu 1 → **10–12 dní**. M2 část sdk: AdMob + UMP + ATT 3 dny, Preferences, životní cyklus a jazyk zařízení 1, Další hry 1,5, plugin `sit-profil` (Android provider, iOS App Group) + QR přenos 4–5, privacy manifest a tabulka štítků 1 → **10–12 dní**. Obojí sedí do odhadů ZADANI.
 
 ## 2. Tvar knihovny
 
 - Jeden ES modul `sit-sdk` (bez závislostí v portal módu), adaptéry jako dynamické importy **přibalené v buildu** (nic z cizí domény kromě SDK portálu na portálu). V native buildu jen adaptér `native` a `mock`.
-- Repo `~/kod/sit`: `sdk/` (jádro, adaptéry, slupka UI, `sit-texty/`), `capacitor-sit-profil/` (nativní plugin), `sablona-appky/` (Capacitor šablona), `katalog/sit-katalog.json`, `kontroly/`.
+- Repo `~/kod/sit`: `sdk/` (jádro, adaptéry, slupka UI, `sit-texty/`), `capacitor-sit-profil/` (nativní plugin), `sablona-appky/` (Capacitor šablona), `testovaci-hra/` (mini hra pro ověření jádra M2 bez Hvězdárny, OBSAH V0), `katalog/sit-katalog.json`, `kontroly/`.
 - Jazyk kódu: identifikátory anglicky (jak je má ZADANI: `ads.show`, `save`, `promo.list`…), dokumentace česky.
 - Slupka UI (Nastavení, Jazyk, Další hry, Profil, Přenos) je volitelný modul `sit-sdk/ui`, kreslí do DOM nad canvasem, jen Smaragd (větev `studio`) a tokeny hry.
 
 ## 3. API
 
 Všechno asynchronní vrací Promise a **nikdy nevyhazuje kvůli platformě**: co mód neumí, hlásí příznakem `isSupported` / `isAvailable` a vrací bezpečnou hodnotu.
+
+### 3.0 Verze
+- `sit.apiVersion` (řetězec semver, první zmrazená `1.0.0`). Přidání metody, události nebo pole = minor; změna nebo odebrání = major a vždy zápis do ROZHODNUTI.md (24).
+- **Verze schématu profilu** `profileSchema` (celé číslo, start 1) je součástí každého zápisu do App Group / provideru a každého kódu přenosu. Sourozenci poběží s různými verzemi sdk, proto: appka čte jen schéma ≤ svému a neznámá pole zachová; zapisuje vždy aspoň schéma, které čte nejstarší známý sourozenec (`minReaderSchema` v zápisu); novější schéma než umí = profil jen čte přes známá pole a nepřepisuje ho. Zvýšení schématu = zápis do ROZHODNUTI.
 
 ### 3.1 Start a platforma
 ```js
@@ -62,8 +66,8 @@ sit.platform.mode        // 'portal' | 'native' | 'mock'   ('web' jen rezervová
 sit.platform.id          // 'crazygames' | 'gamedistribution' | 'gamemonetize' | 'android' | 'ios' | 'mock'
 sit.platform.capabilities // { rewarded, interstitial, externalLinks, promo, profileTransfer, cloudSave, privacyOptions }
 ```
-**Detekce (`auto`):** `Capacitor.isNativePlatform()` → native; jinak doména a `document.referrer` (CrazyGames, GameDistribution, GameMonetize; přesné domény ověřit v QA nástrojích) → portal; jinak `mock`. Parametr `?sit-mod=` platí jen v `mock` a s `?test=1`, na portálu se ignoruje.
-`init` v native udělá souhlasy (3.6) před inicializací reklamy; na portálu inicializuje SDK portálu. `init` trvá nejvýš 5 s, pak pokračuje bez reklam (`capabilities.rewarded = false`).
+**Detekce (`auto`):** `Capacitor.isNativePlatform()` → native; jinak doména a `document.referrer` (CrazyGames, GameDistribution, GameMonetize; přesné domény ověřit v QA nástrojích) → portal s adaptérem; `localhost`, `127.0.0.1` a `file:` → `mock`; **jakákoli jiná doména (rehost, cizí iframe) → `portal` s `id: 'unknown'` bez adaptéru**, tedy nejpřísnější režim: bez odkazů ven, bez profilu a Dalších her, reklama vždy `unavailable`, uložení lokálně. Parametr `?sit-mod=` platí jen v `mock` a s `?test=1`, jinde se ignoruje.
+**Start a souhlas jsou dvě věci:** `init` čeká nejvýš 5 s **jen na síť a SDK** (načtení skriptu portálu, `AdMob.initialize` bez čekání na hráče); hra se pak spustí, i když reklama ještě není. Souhlas (3.6) běží mimo tento limit a čeká na hráče, jak dlouho chce. Reklama se dobije později a sdk vyšle `ads-ready` (`capabilities.rewarded` / `interstitial` se přepnou na true). Do té doby `isAvailable` vrací false.
 
 ### 3.2 Hra a události
 ```js
@@ -76,8 +80,16 @@ sit.events.on('pause',  ({ reason }) => …);   // 'ad' | 'background' | 'portal
 sit.events.on('resume', () => …);
 sit.events.on('mute',   ({ muted }) => …);    // reklama, CrazyGames settings.muteAudio, nastavení
 sit.events.on('language', ({ lang, dir }) => …);
+sit.events.on('ads-ready', ({ rewarded, interstitial }) => …);
+sit.game.registerAudio(audioContext);  // sdk ho po reklamě a návratu obnoví
 ```
-Hra pauzu a zvuk řídí **jen** přes `pause/resume/mute`. sdk volá `pause` před každou reklamou a při odchodu appky do pozadí (`@capacitor/app`).
+Hra pauzu a zvuk řídí **jen** přes `pause/resume/mute`. sdk vyšle `pause` s důvodem:
+- `ad`: před každou reklamou;
+- `background`: native odchod appky do pozadí (`@capacitor/app` `pause`);
+- `hidden`: na portálu i v native `visibilitychange` na `hidden`;
+- `back`: tlačítko nebo gesto Zpět na Androidu (`@capacitor/app` `backButton`); hra dostane `pause`, sdk otevře menu pauzy hry, druhé Zpět v menu pauzy appku zavře (`App.exitApp`);
+- `portal`: pauza vyžádaná portálem (`SDK_GAME_PAUSE`).
+**Zvuk po reklamě:** po celoobrazovkové reklamě ve WKWebView zůstává `AudioContext` ve stavu `interrupted`/`suspended`. sdk při každém `resume` zavolá `resume()` na registrovaném kontextu (`registerAudio`, lze víc kontextů) a znovu při prvním dotyku, když to systém nepustí hned. Hra, která používá `<audio>`, si přehrávání obnovuje sama v `resume` (kontrakt hry).
 
 ### 3.3 Reklama
 ```js
@@ -116,7 +128,8 @@ const res  = await sit.user.importCode(text, { preview: true });
 // { status: 'ok'|'invalid'|'older'|'other-game', preview: {…} }  potvrzení: importCode(text, { apply: true })
 sit.user.knownGames()                  // id appek sítě, které profil zná (pro „Hraješ“)
 ```
-Automatické převzetí při prvním startu appky dělá `init`: plugin `sit-profil` přečte profil sourozence (Android: `ContentProvider` s oprávněním `signature` a `<queries>` na balíčky sítě; iOS: `UserDefaults(suiteName: "group.<tým>.sit")`). Když sourozenec není, vznikne nový profil. Na portálu `source: 'crazygames'` (jméno z `getUser()`, jen když `isUserAccountAvailable`) nebo `'guest'`.
+Automatické převzetí při prvním startu appky dělá `init`: plugin `sit-profil` přečte profil sourozence (iOS: `UserDefaults(suiteName: "group.<tým>.sit")`; Android viz níže).
+**Android, jak se sourozenci najdou:** ne seznamem balíčků (appky vydané později by starší appka neviděla), ale vlastní akcí sítě. Každá appka má nečinnou exportovanou službu chráněnou oprávněním `signature` s `<intent-filter><action android:name="<prefix>.sit.action.SIT_APP"/></intent-filter>` a v manifestu `<queries><intent><action android:name="<prefix>.sit.action.SIT_APP"/></intent></queries>`. `queryIntentServices` vrátí balíčky všech sourozenců včetně budoucích; jejich `ContentProvider` (autorita `<balíček>.sitprofil`, oprávnění `signature`) je pak viditelný. `<prefix>` = předpona balíčků sítě, určí se se jménem vývojáře v Play. Když sourozenec není, vznikne nový profil. Na portálu `source: 'crazygames'` (jméno z `getUser()`, jen když `isUserAccountAvailable`) nebo `'guest'`.
 
 ### 3.6 Souhlasy
 ```js
@@ -125,7 +138,7 @@ sit.consent.canShowPrivacyOptions      // native: UMP privacyOptionsRequirementS
 await sit.consent.showPrivacyOptions()  // Nastavení → Soukromí a reklama
 sit.consent.privacyPolicyUrl           // native, z sit.appka.json; portal null
 ```
-Pořadí v native `init`: UMP `requestConsentInfo` (každý start, debug geografie v `?test=1`) → `showConsentForm`, když je potřeba → iOS `requestTrackingAuthorization` při `not-determined` → `AdMob.initialize` (`tagForUnderAgeOfConsent: false`, `tagForChildDirectedTreatment: false`, obojí v konfiguraci) → přednačtení. Portál: souhlas řeší portál, `SDK_GDPR_*` z GameDistribution se promítnou do `status`.
+Pořadí v native `init`: UMP `requestConsentInfo` (každý start, debug geografie v `?test=1`) → `showConsentForm`, když je potřeba → iOS `requestTrackingAuthorization` při `not-determined` → první načtení reklamy → `ads-ready`. `AdMob.initialize` (`tagForUnderAgeOfConsent: false`, `tagForChildDirectedTreatment: false`, obojí v konfiguraci) běží hned při `init` a jen na něj se vztahuje limit 5 s; reklama se nežádá dřív, než UMP dovolí (`canRequestAds`). Souhlas na hráče čeká bez limitu a hru neblokuje. Portál: souhlas řeší portál, `SDK_GDPR_*` z GameDistribution se promítnou do `status`.
 
 ### 3.7 Jazyk
 ```js
@@ -140,9 +153,9 @@ Pořadí zdrojů: ruční volba > uložená > portál (`systemInfo.locale` na Cr
 
 ### 3.8 Další hry
 ```js
-sit.promo.isSupported                   // jen native a jen když katalog má ≥ 1 jinou appku
+sit.promo.isSupported                   // jen native a jen když katalog má ≥ 1 jinou appku (jediný příznak, žádné promo.count)
 const hry = await sit.promo.list();     // [{ id, name, tagline, icon, genre, playing }]  bez sebe sama, jen platforma zařízení
-sit.promo.shouldShowCard()              // nejvýš 1× denně, nikdy v prvním sezení
+sit.promo.shouldShowCard()              // karta ve výsledku: nejvýš 1× denně, nikdy v prvním sezení; kartu kreslí slupka z promo.list()
 await sit.promo.open(id, { from: 'menu'|'result' })   // listing obchodu s parametry kampaně; offline → 'offline'
 ```
 Zdroj `sit-katalog.json` v binárce (verze, appky, jména ve 20 jazycích, ikony, `android.package`, `ios.appId`).
@@ -156,7 +169,7 @@ Nákupy, bannery, žebříčky, přihlášení, vlastní server, odesílání ud
 ## 6. Rizika rozhraní (ověřit v prvním týdnu stavby)
 1. Detekce domén portálů a dynamické načtení SDK projde QA GameDistribution a GameMonetize (účty, POTREBY-VOJTA krok 3).
 2. GameMonetize bez rewarded a bez rozlišení „nedostupné“ (časový limit 3 s je odhad).
-3. iOS App Group vyžaduje placený Apple účet (capability na App ID); do té doby X1 na iOS jen v simulátoru s vývojovým profilem (neověřeno, zda jde bez placeného účtu).
+3. iOS App Group vyžaduje placený Apple účet (capability na App ID); bez něj nejspíš nejde ani v simulátoru s podpisem, proto Apple Developer na T2 (POTREBY-VOJTA #3).
 4. Limit dat CrazyGames data modulu (cíl ≤ 50 kB).
 5. Capacitor 9 je čerstvý (9.2.0 z 11. 12.), AdMob plugin 9.1.0 z 16. 12.; když narazíme, verze 8 je podporovaná (AdMob v8).
 6. Stejná slupka v appkách vs. Apple 4.3: slupka je vedlejší a bere vzhled hry (OBSAH 8.3).
