@@ -227,3 +227,6 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 
 ## Jméno balíčku (19. 12.)
 - Vojta: „Balíček OK“, appId cz.sitter.mirasky platí pro iOS i Android.
+
+## Karta jako odměna (Vojta, 19. 12.)
+- Detaily v kartě souhvězdí jsou vidět až po správném nakreslení, karta je odměna. Před nakreslením jen název, náhled a kdy/kde je vidět.
