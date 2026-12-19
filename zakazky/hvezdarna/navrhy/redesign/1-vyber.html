@@ -114,29 +114,29 @@
 <body>
 <main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
 <canvas id="platno" aria-hidden="true"></canvas>
-<header class="hud"><div class="zacatek"><div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88</p></div></div><div class="konec"><span class="svetlo">212 <small data-t="svetla">světla</small></span><a class="tlacitko ikonove" href="#" aria-label="Menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
+<header class="hud"><div class="zacatek"><div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88 · 3 kousky připravené</p></div></div><div class="konec"><span class="svetlo">212 <small data-t="svetla">světla</small></span><a class="tlacitko ikonove" href="#" aria-label="Menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="n">
   <div class="hlava-listu"><h2 id="n" data-t="vyberH">Co spojíš teď?</h2></div>
-  <p class="slabe podnadpis" data-t="vyberP">3 kousky jsou připravené. Vyber jedno, zbytek počká.</p>
+  <p class="slabe podnadpis" data-t="vyberP">Vyber souhvězdí. Kousky na něj čekají v zásobníku.</p>
   <div role="radiogroup" aria-labelledby="n">
-  <button class="volba" role="radio" aria-checked="true" type="button"><canvas id="o-Per" aria-hidden="true"></canvas><span class="co"><b data-t="per">Perseus</b><span class="slabe" data-t="perS">8 hvězd · nad severovýchodem</span></span><span class="stitek" data-t="nove">nové</span></button>
-  <button class="volba" role="radio" aria-checked="false" type="button"><canvas id="o-Ari" aria-hidden="true"></canvas><span class="co"><b data-t="ber">Beran</b><span class="slabe" data-t="berS">kousek 1 ze 2</span></span><span class="stitek aktivni" data-t="rozk">1 ze 2</span></button>
-  <button class="volba" role="radio" aria-checked="false" type="button"><canvas id="o-And" aria-hidden="true"></canvas><span class="co"><b data-t="and">Andromeda</b><span class="slabe" data-t="andS">14 hvězd · nad severovýchodem</span></span><span class="stitek" data-t="nove">nové</span></button>
+  <button class="volba" role="radio" aria-checked="true" type="button"><canvas id="o-Ari" aria-hidden="true"></canvas><span class="co"><b data-t="ber">Beran</b><span class="slabe" data-t="berS">rozkreslené · zbývá 1 kousek</span></span><span class="stitek aktivni" data-t="rozk">1 ze 2</span></button>
+  <button class="volba" role="radio" aria-checked="false" type="button"><canvas id="o-Per" aria-hidden="true"></canvas><span class="co"><b data-t="per">Perseus</b><span class="slabe" data-t="perS">8 hvězd · nad severovýchodem</span></span></button>
+  <button class="volba" role="radio" aria-checked="false" type="button"><canvas id="o-And" aria-hidden="true"></canvas><span class="co"><b data-t="and">Andromeda</b><span class="slabe" data-t="andS">14 hvězd · nad severovýchodem</span></span></button>
   </div>
   <a class="radek" href="3-atlas.html"><span style="flex:1" data-t="vse">Všechna souhvězdí</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
-  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="2-vysledek.html" data-t="spojit">Spojit Perseus</a></div>
+  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="2-vysledek.html" data-t="spojit">Spojit: Beran</a></div>
 </div></div>
 </main>
 <div class="toast" id="toast" role="status"><span></span></div>
 <script>window.TEXTY = {
- ar: { _titulek: "Mirasky · اختيار الكوكبة", vyberH: "ماذا ستوصل الآن؟", vyberP: "3 قطع جاهزة. اختر واحدة، والباقي ينتظر.", per: "برشاوس", perS: "8 نجوم · فوق الشمال الشرقي", ber: "الحمل", berS: "القطعة 1 من 2", and: "المرأة المسلسلة", andS: "14 نجمًا · جديدة", nove: "جديدة", rozk: "1 من 2", spojit: "صِل برشاوس", vse: "كل الكوكبات", zavrit: "إغلاق" }
+ ar: { _titulek: "Mirasky · اختيار الكوكبة", vyberH: "ماذا ستوصل الآن؟", vyberP: "اختر كوكبة. القطع تنتظرها.", per: "برشاوس", perS: "8 نجوم · فوق الشمال الشرقي", ber: "الحمل", berS: "القطعة 1 من 2", and: "المرأة المسلسلة", andS: "14 نجمًا · جديدة", nove: "جديدة", rozk: "1 من 2", spojit: "صِل: الحمل", vse: "كل الكوكبات", zavrit: "إغلاق" }
 };</script>
 <script src="../spolecne/jazyk.js"></script>
 <script src="../spolecne/data.js"></script>
 <script src="../spolecne/obloha.js"></script>
 <script>
 MO.kresli(function (p) {
-MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); m.cy = Math.min(m.cy, p.H * 0.30); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R * 0.86, zvyraznit: 'Per', hotovo: ['Cas', 'Ari'], tier: 1, popisky: true }); var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; P('Per', 0); P('Ari', 1); P('And', 0);
+MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); m.cy = Math.min(m.cy, p.H * 0.30); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R * 0.86, zvyraznit: 'Ari', hotovo: ['Cas'], tier: 1, popisky: true }); var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; P('Per', 0); P('Ari', 1); P('And', 0);
 });
 </script>
 </body>

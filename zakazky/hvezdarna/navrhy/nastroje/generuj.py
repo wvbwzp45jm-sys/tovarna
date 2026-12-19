@@ -1213,7 +1213,7 @@ STYL_RD = """
 """
 
 TEXTY_RD = """{
- ar: { _titulek: "Mirasky · اختيار الكوكبة", vyberH: "ماذا ستوصل الآن؟", vyberP: "3 قطع جاهزة. اختر واحدة، والباقي ينتظر.", per: "برشاوس", perS: "8 نجوم · فوق الشمال الشرقي", ber: "الحمل", berS: "القطعة 1 من 2", and: "المرأة المسلسلة", andS: "14 نجمًا · جديدة", nove: "جديدة", rozk: "1 من 2", spojit: "صِل برشاوس", vse: "كل الكوكبات", zavrit: "إغلاق" }
+ ar: { _titulek: "Mirasky · اختيار الكوكبة", vyberH: "ماذا ستوصل الآن؟", vyberP: "اختر كوكبة. القطع تنتظرها.", per: "برشاوس", perS: "8 نجوم · فوق الشمال الشرقي", ber: "الحمل", berS: "القطعة 1 من 2", and: "المرأة المسلسلة", andS: "14 نجمًا · جديدة", nove: "جديدة", rozk: "1 من 2", spojit: "صِل: الحمل", vse: "كل الكوكبات", zavrit: "إغلاق" }
 }"""
 
 
@@ -1228,19 +1228,19 @@ def redesign():
         return (f'<button class="volba" role="radio" aria-checked="{"true" if zvol else "false"}" type="button">'
                 f'<canvas id="o-{idc}" aria-hidden="true"></canvas><span class="co"><b data-t="{t[0]}">{nazev}</b><span class="slabe" data-t="{t[1]}">{pod}</span></span>{stitek}</button>')
     # 1 · Výběr: jediné místo, kde se vybírá
-    vyber_telo = hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88</p></div>', SVETLO(212) + menu) + f"""
+    vyber_telo = hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88 · 3 kousky připravené</p></div>', SVETLO(212) + menu) + f"""
 <div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="n">
   <div class="hlava-listu"><h2 id="n" data-t="vyberH">Co spojíš teď?</h2></div>
-  <p class="slabe podnadpis" data-t="vyberP">3 kousky jsou připravené. Vyber jedno, zbytek počká.</p>
+  <p class="slabe podnadpis" data-t="vyberP">Vyber souhvězdí. Kousky na něj čekají v zásobníku.</p>
   <div role="radiogroup" aria-labelledby="n">
-  {volba("Per", "Perseus", "8 hvězd · nad severovýchodem", '<span class="stitek" data-t="nove">nové</span>', True, ("per", "perS", ""))}
-  {volba("Ari", "Beran", "kousek 1 ze 2", '<span class="stitek aktivni" data-t="rozk">1 ze 2</span>', False, ("ber", "berS", ""))}
-  {volba("And", "Andromeda", "14 hvězd · nad severovýchodem", '<span class="stitek" data-t="nove">nové</span>', False, ("and", "andS", ""))}
+  {volba("Ari", "Beran", "rozkreslené · zbývá 1 kousek", '<span class="stitek aktivni" data-t="rozk">1 ze 2</span>', True, ("ber", "berS", ""))}
+  {volba("Per", "Perseus", "8 hvězd · nad severovýchodem", "", False, ("per", "perS", ""))}
+  {volba("And", "Andromeda", "14 hvězd · nad severovýchodem", "", False, ("and", "andS", ""))}
   </div>
   <a class="radek" href="3-atlas.html"><span style="flex:1" data-t="vse">Všechna souhvězdí</span>{ik("dal")}</a>
-  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="2-vysledek.html" data-t="spojit">Spojit Perseus</a></div>
+  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="2-vysledek.html" data-t="spojit">Spojit: Beran</a></div>
 </div></div>"""
-    vyber_js = mapa("Per", "['Cas', 'Ari']") + P + " P('Per', 0); P('Ari', 1); P('And', 0);"
+    vyber_js = mapa("Ari", "['Cas']") + P + " P('Per', 0); P('Ari', 1); P('And', 0);"
     strana("1-vyber.html", "1 · Výběr: Co spojíš teď?", vyber_telo, vyber_js, texty=TEXTY_RD)
     # 2 · Výsledek: sbalený detent, jedno hlavní tlačítko
     strana("2-vysledek.html", "2 · Výsledek (sbalený detent)", hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">3 z 88</p></div>', SVETLO(286) + menu) + f"""
@@ -1261,7 +1261,7 @@ def redesign():
   <h2 class="oddil">Dnes nad tebou · 3 z 8</h2>
   <section class="karta">
     {r("Per", "Perseus", "hotovo · 2 hvězdičky", '<span class="stitek ok"><span class="tecka"></span>Karta</span>')}
-    {r("Cas", "Kasiopeja", "hotovo · karta zamčená", '<span class="stitek pozor">Nakreslit znovu</span>')}
+    {r("Cas", "Kasiopeja", "hotovo · karta zamčená", '<span class="stitek">Nakreslit znovu</span>')}
     {r("Ari", "Beran", "kousek 1 ze 2", '<span class="stitek aktivni">1 ze 2</span>')}
     {r("Tau", "Býk", "3 kousky · nad jihovýchodem", "")}
   </section>
