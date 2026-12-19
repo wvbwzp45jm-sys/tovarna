@@ -206,3 +206,22 @@ Nastavení testu: localhost:8765, kořenové písmo 200 %, „Restart onboarding
 3. Tah odpouští: začátek 10–15 px vedle hvězdy a chvění ±4 px projdou, „Nikam to nespěchá.“ je přesně pro mě. Po dokončení se list sám sbalí a hlavní tlačítko je velké (342 × 47) „Otevřít kartu“ / „Další kousek“.
 
 **Neověřeno:** Kousek, který nejde jedním tahem, jsem nepotkala. Býk 1/2 a 2/2 i Kasiopeja šly jedním tahem a do limitu 8 snímků se jiný nevešel.
+
+### Mia (26, Sydney, jih 35° j. š.) · 390 × 844 · cs · SUS 55 · NPS 5 · syntetický uživatel
+**Příprava (není nález):** onboarding jsem restartovala ve vývojářském menu (Nastavení › 7× verze). Šířku 35° j. š. jsem nastavila v Nastavení a hodnotu v seznamu přes JS. Lomené tahy jsem skládala z JS pointer událostí, první segment byl skutečný tah. Andromedu jsem kvůli kolizi záložek (viz Technika) dohrála na mia.localhost, anglicky a na severu.
+
+**5 nejsilnějších výtek**
+1. **První tah pro jižní hráčku je Kasiopeja „pod obzorem“** (hlavička kreslení, i po restartu onboardingu). Po dokončení list tvrdí „Kasiopeja patří k tvé obloze“ a skupinu zařadí jako „Druhá polokoule: drobná · 0 z 3“. Hned v první minutě si hra protiřečí. Dopad: nedůvěra a riziko opuštění. Nápad: na jihu dát jako první tah Jižní kříž nebo Malý vodní had.
+2. **Karta Kasiopeji hned po prvním tahu nesedí s tím, co jsem udělala.** Píše „kousek 2 ze 14“, „0 z 13“, „Skupina je zatím zavřená“ a „Tvůj rekord: (88 %)“ s prázdnou hodnotou, přitom jsem právě spojila 5/5. V menu i po dvou dokončených souhvězdích stojí „Tvá obloha 1 z 88“ a Kasiopeja se nepočítá. Dopad: zmatení, nevím, co jsem vlastně získala.
+3. **Souhlas s reklamou mi přerušil první oslavu ve 2. návštěvě.** Po „Hotovo: Malý vodní had“ okamžitě vyskočil dialog „Souhlas s reklamou“. Pro mě je to přesně ten moment „nutí mě do reklam“. Odmítnutí proběhlo hladce, ale načasování je špatné. Výměnu (reklama za něco) jsem v té návštěvě nepotkala, takže nevím, k čemu souhlas slouží. Nápad: souhlas zobrazit až po kartě a s jednou větou, k čemu je.
+4. **List zespodu nejde skrýt.** Tah za úchyt dolů, myší i dotykem, ho nechá na 145 px se zeleným tlačítkem „Otevřít kartu“ nebo „Dobrou noc“, a ten zakrývá spodní třetinu mapy. Chtěla jsem si v klidu prohlížet svou oblohu. Nápad: třetí, úplně skrytý stav s malou úchytkou.
+5. **Kousek, který nejde jedním tahem (Andromeda):** po prvním tahu zbude větev dlouhá asi 25 px mezi dvěma hvězdami těsně u sebe, pod prstem. Tah na ni dvakrát nevzal a vrátila se nápověda „Continue from the glowing star“. Po „Enough“ hra napíše „7 of 7 stars · the rest can wait“, takže všechny hvězdy mám, a přesto prý něco počká. Dopad: zdržení a mrzutost. Nápad: krátké větve brát s větší tolerancí nebo je při pokračování přiblížit. U kreslení se navíc obraz po prvním segmentu posune (kamera jede za tahem), takže tah vedený podle původních poloh hvězd mine. Ověřovala jsem syntetickými tahy, proto to beru jako otázku pro Vojtu.
+
+**Menší:** „Dobrou noc“ v 1. návštěvě sezení neukončí, otevře „Tvá obloha“ a napíše „Připravené jsou 3 kousky“. Nebylo mi jasné, jestli mám pokračovat. Výzvu k upozorněním jsem v první ani druhé návštěvě nepotkala. Po výběru jazyka zůstane seznam jazyků otevřený a moje další klepnutí v Nastavení přepnulo hru do portugalštiny. Portugalský toast „Os grupos agora…“ pak visel dál i v české verzi. Tlačítko kompasu se jmenuje „Zpět na sever“, i když mám nastavený jih.
+
+**3 věci, které fungují**
+1. **Nápovědy při prvním tahu:** „Veď prst od hvězdy ke hvězdě“ s animovaným bodem a po přerušení „Pokračuj od Ruchbah. Nikam to nespěchá.“ s tlačítkem „Stačí“. Bez návodu jsem pochopila, co dělat. Klepnutí na hvězdu nic neudělá, pochopila jsem to ale do 5 s.
+2. **Jižní obloha po 1. tahu:** „Dnes nad tebou“ nabízí Malý vodní had (nad jihem) a Fénix, mapa má české popisky jižních souhvězdí (Jižní koruna, Tukan, Chameleon) a hotové souhvězdí je na ní zvýrazněné. Tohle je moje obloha.
+3. **Světlo a Vítej zpátky:** věta „Světlo se za peníze koupit nedá“ hned uklidní a „Vítej zpátky. Mezitím přibyly 3 kousky.“ je krátké a vlídné. Odmítnout reklamu šlo jedním klepnutím.
+
+**Technika:** Během testu moji záložku převzal jiný agent (navigace na catlight a emulace 390 × 844), takže se iframe ztratil. Herní klíče na localhost:8765 jsem obnovila ze zálohy (10/10, shodné). Záložka tab-22 zůstala otevřená, protože ji používá ten druhý agent. Pozor: Jaroslav ve stejném kole sdílí localStorage na localhost:8765. Pomocnou záložku na mia.localhost jsem vyčistila a zavřela. Použila jsem 8 snímků.
