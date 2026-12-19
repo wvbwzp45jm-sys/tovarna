@@ -228,3 +228,20 @@ Měření prohlizec.js, modál souhlasu (2. návštěva, celý kousek, pod ním 
 | hi | 720 | 1 (sh-ano) | ne | 0 | 0 | 0 | 0 | ano |
 
 Testy 65 OK, kontrola hra K1 9× (beze změny), build prošel.
+
+## Onboarding kroky 1–5 (19. 12.)
+
+**Prohlížeč:** prohlizec.js na 390 a 320 px, 100 a 200 % v cs, ar a hi, 12 kombinací na každý krok. Všechny obrazovky jsou zelené a mají nejvýš 1 hlavní tlačítko. Prošly tyto obrazovky:
+- tah s nápovědou a dotek mimo hvězdu;
+- výsledek, karta, menu, nastavení, jak hrát;
+- výměna, atlas s hledáním;
+- žádost o upozornění (1.9), souhlas (2.2), Obloha počká s přepínačem (3.3).
+
+**Ručně v prohlížeči:**
+- 1. kousek: nápověda zmizí po spojení 2 hvězd a posun oblohy je zamčený;
+- návštěva po 1 h se nepočítá, po 5 h ano;
+- trychtýř T1–T8 se zapíše po jednom a vypnutí statistik ho smaže.
+
+**Testy:** 70 OK. Nové jsou test_hledani_napoveda (příklad hledání ve 20 jazycích) a test_trychtyr. Kontrola hry K1 9× (beze změny), tajemství exit 0.
+
+**Neověřeno:** Android emulátor (skript android-emulator.sh pouští Vojta), telefon Android a iOS.

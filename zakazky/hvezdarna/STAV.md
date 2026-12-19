@@ -622,3 +622,16 @@ Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
 - CrB: o výbuchu T CrB nevíme, jestli už nastal, takže na kartě není.
 - Cru vlajky má jméno česky (z dřívějška).
 - Pro rodilé mluvčí: ar, hi, th, ja, ko (jména souhvězdí a přepisy kultur).
+
+## Onboarding kroky 1–5 (vývojář, 19. 12.)
+
+**Hotovo podle ONBOARDING.md a rozhodnutí vedoucí.** Commity v ~/kod/mirasky (nepushnuto):
+- 359c68a: krok 1, neutrální věty a čas se dnem;
+- fe58336: krok 2, zvýraznění čerstvého souhvězdí a věta „Světlo se za peníze koupit nedá.“;
+- 5a81d15: krok 3, postupné nápovědy;
+- 3f555de: krok 4, návštěva od 4 h a upozornění v 1. návštěvě, tichá nabídka ve 3.;
+- 02c5062: krok 5, lokální trychtýř T1–T8.
+
+**Neověřeno:** Android v emulátoru a na telefonu (systémový dialog upozornění, 48 dp, souhlas ve 2. návštěvě), iOS na telefonu (prázdná obrazovka se pořád řeší). Upozornění na webu jsem zkoušela jen přes mock (`upoz=1`).
+
+**Otevřené:** návrh 48 dp čeká na relaci Design systém (navrhy-ds/smaragd-2.3-dotyk.md). SDK v ~/kod/sit (consent.request, bez UMP a ATT při startu) je necommitnuté a musí ho commitnout vedoucí.
