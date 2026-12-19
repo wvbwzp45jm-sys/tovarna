@@ -274,3 +274,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Všechny spojnice vždy (Vojta, 19. 12.)
 - Doslova: „Někdy tam nejdou spojit všechny spojnice … Vždycky by měl uživatel spojit úplně všechny dots tak jak to souhvězdí má. nesmí se stát, že tam je samotná hvězda.“
 - Data: žádná hvězda bez spojnice (ověřeno na 88). 33 souhvězdí potřebuje víc tahů (And 4, Ara a Cen 3, …). Chyba je tedy v mechanice tahu nebo v rozdělení na kousky, ne v datech.
+
+## 19. 12.: příznaky a vývojářské menu (Vojta)
+
+- **Příznaky** jsou v `meta.flagy`, výchozí hodnoty v `hra/parametry.json › flagy` podle sestavení. Release je obchod a web. Debug je debug build appky, `?ladeni=1` nebo `sestav_native.py` bez `MIRASKY_RELEASE=1`. Nahled je náhled v Domově.
+- **`limit`** řídí zásobník, čekání 45 min a „Obloha počká“. Do vydání je vypnutý v debug i v náhledu a v release je zapnutý. Pro build do obchodu je nutné `MIRASKY_RELEASE=1`.
+- **Výjimka z 20 jazyků:** vývojářské menu je jen anglicky (ladicí nástroj, `lang="en" dir="ltr"`). V debug ho je vidět vždy, jinak se odemkne 7 klepnutími na verzi v Titulcích. Používá jen komponenty Smaragdu (`.spinac`, `.tlacitko`, `.karta`) a nemá hlavní tlačítko.
