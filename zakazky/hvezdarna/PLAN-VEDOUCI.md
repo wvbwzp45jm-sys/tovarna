@@ -58,3 +58,7 @@ Limity ve 22:10 jsou 5h 21 % a týden 56 % (reset 19. 12. v 18:00). Strop noci j
 - UT4 po opravách UT3;
 - vyhodnotit snímky ze simulátorů;
 - otestovat na Vojtově iPhonu přes Apple ID zdarma.
+
+## Onboarding (Vojta, 19. 12.)
+- Připravit během dne. Rešerše zadaná výzkumné relaci → VYZKUM-ONBOARDING.md.
+- Pak: designérka návrh (hraním hned, postupné odhalování, rytmus návratu, světlo, karta jako odměna, velké písmo), kritik, vývojář, uživatelský test kolo 4 se zaměřením na prvních 10 minut a 2. návštěvu.
