@@ -262,3 +262,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - Souhlas s reklamou zůstává ve 2. návštěvě. Nová návštěva se počítá od 4 h, ne od 15 min.
   - Odlišuje se to od rešerše (3. návštěva), protože Vojta chce notifikace kvůli tempu. Zprávu „za světlo se nic neplatí“ přeformulovat, ať platí i s prémiovými oblohami.
   - 48 dp jde jako návrh do relace Design systém.
+
+## Dalekohled (Vojta, 19. 12.)
+- Doslova: „K čemu je vlastně telescope?“, pak volba „B“: dalekohled zůstává nabízený, ale jednou větou a malou ukázkou řekne přesně, co udělá, s konkrétním účinkem v číslech (o kolik víc hvězd, od kdy slabé hvězdy a kruh za prstem).
+- K tomu: list zespodu musí jít vždy skrýt (Vojta: „Bottom sheet nelze skrýt“).
