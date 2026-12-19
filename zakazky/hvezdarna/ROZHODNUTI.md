@@ -266,3 +266,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Dalekohled (Vojta, 19. 12.)
 - Doslova: „K čemu je vlastně telescope?“, pak volba „B“: dalekohled zůstává nabízený, ale jednou větou a malou ukázkou řekne přesně, co udělá, s konkrétním účinkem v číslech (o kolik víc hvězd, od kdy slabé hvězdy a kruh za prstem).
 - K tomu: list zespodu musí jít vždy skrýt (Vojta: „Bottom sheet nelze skrýt“).
+
+## Rychlý kvíz při návratu (Vojta, 19. 12.)
+- Doslova: „když se vrátíš do appky, tak ti to dá rychlý kvíz z těch co už máš vyplněné - přiřaď souhvězdí, učí tě to jak vypadají.“
+- Návrh: designérka (QUIZ v ONBOARDING/DETAIL), pak vývojář.
