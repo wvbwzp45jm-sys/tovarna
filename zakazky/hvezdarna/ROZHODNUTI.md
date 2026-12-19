@@ -270,3 +270,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Rychlý kvíz při návratu (Vojta, 19. 12.)
 - Doslova: „když se vrátíš do appky, tak ti to dá rychlý kvíz z těch co už máš vyplněné - přiřaď souhvězdí, učí tě to jak vypadají.“
 - Návrh: designérka (QUIZ v ONBOARDING/DETAIL), pak vývojář.
+
+## Všechny spojnice vždy (Vojta, 19. 12.)
+- Doslova: „Někdy tam nejdou spojit všechny spojnice … Vždycky by měl uživatel spojit úplně všechny dots tak jak to souhvězdí má. nesmí se stát, že tam je samotná hvězda.“
+- Data: žádná hvězda bez spojnice (ověřeno na 88). 33 souhvězdí potřebuje víc tahů (And 4, Ara a Cen 3, …). Chyba je tedy v mechanice tahu nebo v rozdělení na kousky, ne v datech.
