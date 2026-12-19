@@ -606,3 +606,19 @@ Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
 - Testy 65 OK, kontrola hra K1 9× (beze změny).
 
 **Neověřeno:** skutečný Web Share na telefonu, dynamické písmo v native, stáhnutí listu skutečným prstem (jen syntetické události).
+
+## Karty dávka 3 (vývojář karet, 19. 12.)
+
+**Hotovo:** 15 nových karet, celkem 40. Sever: UMi, Cep, Dra, Her, Oph, CrB, Del. Jih (Sydney): Cen, Car, Vel, Pup, Eri, PsA, Lep, Tuc. Asi 445 tvrzení s citací v data/karty/obsah.json. Jména kultur jsou z Wikidat (CC0), kde tam jsou.
+- **Fotky:** 20 nových (ESO a ESA/Webb, CC BY 4.0, prošly povolena_fotka), celkem 53. Bez fotky jsou UMi, Dra a CrB, protože nemají vhodnou CC BY fotku ESO ani Webb.
+- **Texty:** cs a en napsané z citací, pak AI překlad do 18 jazyků a kontrola druhým modelem (Sonnet, asi 73 oprav, nejvíc es 25, ru 16, ko 8). Strojová kontrola klíčů, katalogových čísel, prázdných řetězců a míchání písem je bez nálezů. vi: Aqr sjednoceno na „Nam Ngư“ (stejně jako PsA).
+- **Build:** sestav_karty.py → karty 40, fotek 53. Náhled a dist mají karty.json, karty/, titulky.md a karty-data/ (přes hra/karty_rozdel.rozdel, soubor jsem neměnila).
+- **Ověřeno v prohlížeči:** localhost, vlastní záložka, iframe 390 px, emulace beze změny. cs: Cefeus, Kentaur, Tukan. ar (rtl): Tukan, Lodní kýl, Kentaur. Všechny 4 oddíly, fotky načtené, scrollWidth 390, nic nepřetéká. Nastavení oblohy jsem vrátila na Sever, jazyk na cs (původní hodnota).
+- **Commity (nepushnuto):** fcba60b, 839bf26, 86bbbe4.
+
+**Mezery a otázky:**
+- Vel nemá arabskou kulturu, protože zdroje se rozcházejí (λ Vel vs γ Vel). Jméno „False Cross“ je anglicky, stejně jako u vzorku Cru.
+- Polynéská jména u Del nemají Wikidata ID, jsou jen z citovaného zdroje.
+- CrB: o výbuchu T CrB nevíme, jestli už nastal, takže na kartě není.
+- Cru vlajky má jméno česky (z dřívějška).
+- Pro rodilé mluvčí: ar, hi, th, ja, ko (jména souhvězdí a přepisy kultur).
