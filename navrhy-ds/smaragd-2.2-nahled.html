@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smaragd 2.2 · písmo podle systému · náhled</title>
+<link rel="stylesheet" href="/design-system/tokeny.css"><link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+/* jen rám náhledu: dvojice před a po, přepínače písma, stránky a směru */
+.ovladani { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--m-2); margin: var(--m-3) 0; }
+.pary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 392px), 1fr)); gap: var(--m-3); }
+.pary figure { margin: 0; }
+.pary figcaption { margin-bottom: var(--m-1); }
+.ram { overflow: hidden; border-radius: var(--zaobleni-m); background: var(--pozadi); box-shadow: inset 0 0 0 1px var(--linka); }
+.ram iframe { display: block; border: 0; width: 390px; height: 760px; max-width: 100%; }
+</style></head><body>
+<main class="obrazovka prehledova">
+<header class="hlavicka"><div><h1>Smaragd 2.2</h1><p class="slabe">písmo podle systému · šedé popisky nejméně 14 · návrh 19. 12. 2026</p></div></header>
+<div class="hlaska"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#info"/></svg><div>Vlevo dnešní Smaragd 2.1.1, vpravo s vrstvou 2.2 (smaragd-2.2/vrstva.css). Velikost písma simuluje nastavení systému nebo prohlížeče (kořen 100, 125, 150 %). Dnes vlevo zvětšení nic neudělá.</div></div>
+<div class="ovladani">
+  <div class="prepinac" role="group" aria-label="Velikost písma"><button type="button" data-pct="100" aria-pressed="true">100 %</button><button type="button" data-pct="125" aria-pressed="false">125 %</button><button type="button" data-pct="150" aria-pressed="false">150 %</button></div>
+  <div class="prepinac" role="group" aria-label="Stránka"><button type="button" data-url="/?test&amp;souteze=nejhorsi&amp;vyhry=1#souteze" aria-pressed="true">Domov</button><button type="button" data-url="/design-system/ukazka.html" aria-pressed="false">Ukázka</button><button type="button" data-url="/projekty/tovarna/catlight/" aria-pressed="false">Catlight</button></div>
+  <div class="prepinac" role="group" aria-label="Směr"><button type="button" data-smer="ltr" aria-pressed="true">cs</button><button type="button" data-smer="rtl" aria-pressed="false">ar (RTL)</button></div>
+</div>
+<div class="pary">
+  <figure><figcaption class="slabe">Před (2.1.1)</figcaption><div class="ram"><iframe id="pred" title="Před"></iframe></div></figure>
+  <figure><figcaption class="slabe">Po (2.2)</figcaption><div class="ram"><iframe id="po" title="Po"></iframe></div></figure>
+</div>
+</main>
+<script>
+const stav = { pct: 100, url: "/?test&souteze=nejhorsi&vyhry=1#souteze", smer: "ltr" };
+const VRSTVA = new URL(location.pathname.endsWith("/smaragd-2.2/") ? "vrstva.css" : "smaragd-2.2/vrstva.css", location.href).href;
+function uprav(f, po) {
+  const d = f.contentDocument; if (!d) return;
+  d.documentElement.style.fontSize = stav.pct + "%";
+  d.documentElement.dir = stav.smer; if (stav.smer === "rtl") d.documentElement.lang = "ar";
+  if (po && !d.getElementById("vrstva-22")) { const l = d.createElement("link"); l.id = "vrstva-22"; l.rel = "stylesheet"; l.href = VRSTVA; d.head.appendChild(l); }
+}
+function nacti() {
+  for (const [id, po] of [["pred", false], ["po", true]]) {
+    const f = document.getElementById(id); f.onload = () => setTimeout(() => uprav(f, po), 300); f.src = stav.url;
+  }
+}
+document.querySelectorAll(".prepinac button").forEach(b => b.addEventListener("click", () => {
+  b.parentElement.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  if (b.dataset.pct) stav.pct = +b.dataset.pct;
+  if (b.dataset.smer) stav.smer = b.dataset.smer;
+  if (b.dataset.url) { stav.url = b.dataset.url; nacti(); return; }
+  uprav(document.getElementById("pred"), false); uprav(document.getElementById("po"), true);
+}));
+nacti();
+</script>
+</body></html>

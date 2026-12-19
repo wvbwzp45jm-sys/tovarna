@@ -1,0 +1,12 @@
+/* Smaragd 2.2 (NÁVRH, ne platný DS): písmo podle systému. Vrstva přes 2.1.1 pro náhled a měření. */
+/* 1. Škála v rem, při kořeni 16 px přesně stejné hodnoty jako dnes */
+:root { --vel-xs: .75rem; --vel-s: .875rem; --vel-ms: .9375rem; --vel-m: 1rem; --vel-karta: 1.1875rem; --vel-l: 1.25rem;
+  --vel-cislo: 1.375rem; --vel-xl: 1.75rem; --vel-xxl: 2.5rem; }
+/* 2. Šedé popisky nejméně --vel-s (14 px při 100 %) */
+.oddil, .cislice span, .pole small, .bublina small, .md th, .lista a, .stitek { font-size: var(--vel-s); }
+/* 3. Text v pevném rámečku roste s písmem (em místo px) */
+.odznak { min-width: 1.5em; height: 1.5em; line-height: 1.5em; }
+.osoba { width: 1.84em; height: 1.84em; }
+/* 4. Velké písmo (od ~150 %): hlavička karty se zalomí, popisek lišty roste nejvýš do 18 px (ikona nese význam, jako lišta v iOS) */
+.karta > h2 { flex-wrap: wrap; }
+.lista a { font-size: min(var(--vel-s), 18px); }
