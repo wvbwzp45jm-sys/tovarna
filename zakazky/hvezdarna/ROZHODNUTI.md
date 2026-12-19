@@ -251,3 +251,4 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - D) Oblohy událostí: noc přistání Apolla 11, narození, svatby (zadá hráč datum a místo).
   - E) Licence u držitele práv (jen dotaz, bez závazku). Dlouhé a nejisté.
 - **Platby:** nákup v aplikaci (App Store / Google Play) potřebuje placený vývojářský účet. Ten je v plánu na týden 2.
+- **Rozhodl Vojta (19. 12.): „ABCD - udělej výzkum, připrav to dneska v noci“.** E (licence) ne. Výzkum: výzkumná relace → VYZKUM-PREMIUM.md. Příprava v noci: designérka balíčky a obrazovka obchodu, datový model „obloha“ obecný (katalog), vzorky obsahu. Platby až s placeným účtem (týden 2).
