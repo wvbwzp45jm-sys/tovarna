@@ -230,3 +230,13 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 
 ## Karta jako odměna (Vojta, 19. 12.)
 - Detaily v kartě souhvězdí jsou vidět až po správném nakreslení, karta je odměna. Před nakreslením jen název, náhled a kdy/kde je vidět.
+- **Provedení (vývojář, 19. 12.):** karta se odemkne, když tah dokončí souhvězdí s aspoň 1 hvězdičkou (přesnost ≥ 0,40, stejný práh jako `PRAHY_HVEZD[0]`). Zamčená karta (Atlas, hledání, mapa, výsledek) ukazuje název, siluetu, pruh kousků, „kdy je dnes vidět“, tlačítka Spojit a „Ukázat na obloze“ a výzvu „Spoj celé souhvězdí aspoň na jednu hvězdičku…“. Nejjasnější hvězdu, příběh, fotky, kultury ani zdroje nezobrazí. Okamžik odemčení na výsledku: štítek „Odemčená“ u řádku karty, zvonek s hlasitostí a délkou podle přesnosti, vibrace od 0,7. Souhvězdí dokončená ve starších uloženích zůstávají odemčená.
+
+## Návrh: dokončení souhvězdí pod 1 hvězdičkou (19. 12., vývojář) — NÁVRH, rozhodne vedoucí
+- **Dá se to.** Kousek se započítá, když tah spojí všechny hvězdy, přesnost na to vliv nemá (jen na světlo a hvězdičky). Poslední kousek s přesností pod 0,40 tedy souhvězdí dokončí a karta zůstane zamčená. Hotové souhvězdí přitom nejde nakreslit znovu (tlačítko Spojit se u hotového skrývá), takže zamčená zůstane navždy.
+- **Varianty:**
+  - A) Kousek se započítá až od 1 hvězdičky, pod tím je to jako neúplný tah (zkusit znovu). Jednoduché a sjednotí „správně“ všude. Dopad: jádro jadro.py a jadro.js s paritou, tuning světla.
+  - B) U hotového souhvězdí se zamčenou kartou nabídnout „Nakreslit znovu a odemknout“ (jeden tah celého obrysu, bez světla). Dopad: nový druh plánu, texty ve 20 jazycích.
+  - C) Odemknout i pod 0,40, protože dokončení samo stačí. To je proti pokynu.
+- **Doporučení:** A. Teď platí přísné pravidlo z pokynu, bez únikové cesty.
+- **Rozhodla vedoucí (19. 12.): B.** Hra má pravidlo „prohrát nejde“ a v UT3 třesoucí se ruka (Jaroslav) chválila, že tah odpouští, proto A ne. Kousek se dál započítá při spojení všech hvězd. Když souhvězdí skončí pod 0,40, výsledek i karta nabídnou „Nakreslit znovu a odemknout“: jeden tah celého obrysu bez světla, opakovat lze kdykoli a odemčení přijde při ≥ 0,40. C ne, karta zůstává odměnou za správné nakreslení (Vojta).
