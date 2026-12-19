@@ -124,7 +124,7 @@ document.getElementById("plan").innerHTML =
   `<p class="uvod">Co běží a co přijde. U naplánovaných věcí je den a hodina, kdy je Továrna začne. Čas změníš v Domově (Projekty › Plán Továrny) nebo zprávou Minie, třeba „kvíz dnes v 1:00“. Termíny bez času jsou odhad.</p>` +
   `<p class="oddil">Čeká na tebe</p><section class="karta fz">${P.vojta.map(t => `<div class="p"><div>${esc(t)}</div>${st("ty", "pozor")}</div>`).join("")}</section>` +
   faze.map(f => { const ii = P.polozky.filter(i => i.faze === f); return `<p class="oddil">${esc(f)} · ${esc(ii[0].obdobi)}</p><section class="karta fz">${ii.map(i =>
-    `<div class="p"><div>${esc(i.nazev)}<span>${esc(i.kdo)}${i.pozn && !/^(běží|čeká|noc|od 18:07)$/.test(i.pozn) ? " · " + esc(i.pozn) : ""}${i.zmenil === "Vojta" ? " · čas od tebe" : ""}</span></div>${stavSt(i)}</div>`).join("")}</section>`; }).join("");
+    `<div class="p"><div>${esc(i.nazev)}<span>${esc(i.kdo)}${i.pozn && !/^(běží|čeká|noc|od 18:07)$/.test(i.pozn) ? " · " + esc(i.pozn) : ""}${i.zmenil === "Vojta" ? " · čas od tebe" : ""}${i.odhad_ai ? " · AI ~" + i.odhad_ai + " min" : ""}${i.po && !i.kdy ? " · po: " + esc(i.po) : ""}</span></div>${stavSt(i)}</div>`).join("")}</section>`; }).join("");
 const cast = c => { document.getElementById("plan").hidden = c !== "plan"; document.getElementById("obsah").hidden = c !== "obsah";
   document.getElementById("c-plan").setAttribute("aria-pressed", c === "plan"); document.getElementById("c-obsah").setAttribute("aria-pressed", c === "obsah"); };
 document.getElementById("c-plan").onclick = () => cast("plan");
