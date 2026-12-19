@@ -240,3 +240,14 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - C) Odemknout i pod 0,40, protože dokončení samo stačí. To je proti pokynu.
 - **Doporučení:** A. Teď platí přísné pravidlo z pokynu, bez únikové cesty.
 - **Rozhodla vedoucí (19. 12.): B.** Hra má pravidlo „prohrát nejde“ a v UT3 třesoucí se ruka (Jaroslav) chválila, že tah odpouští, proto A ne. Kousek se dál započítá při spojení všech hvězd. Když souhvězdí skončí pod 0,40, výsledek i karta nabídnou „Nakreslit znovu a odemknout“: jeden tah celého obrysu bez světla, opakovat lze kdykoli a odemčení přijde při ≥ 0,40. C ne, karta zůstává odměnou za správné nakreslení (Vojta).
+
+## Prémiové oblohy ze známých děl (Vojta, 19. 12., návrh, čeká na volbu)
+- **Doslova:** „Premium features - za platby - souhvězdí a mapy oblohy ze známých děl, filmů a her -> typicky z pána prstenů nebo třeba z Duny/MassEffectu apod.“
+- **Překážka:** Pán prstenů, Duna i Mass Effect jsou chráněná díla a značky (Tolkien Estate / Middle-earth Enterprises, Herbert Estate / Legendary, EA / BioWare). Jejich souhvězdí, jména a mapy bez licence prodávat nesmíme, licence jsou drahé a malému studiu je obvykle nedají.
+- **Varianty:**
+  - A) Volná díla: mýty a eposy (Homér, Ovidius, Gilgameš, Kalevala, Tisíc a jedna noc), obloha Julese Vernea a H. G. Wellse, Burroughsův Barsoom (ověřit stav práv po zemích).
+  - B) Skutečné historické oblohy: čínská, arabská, polynéská navigační, egyptská, inckých „temných souhvězdí“ a Ptolemaios. Data už částečně máme z karet.
+  - C) Vlastní fantasy a sci-fi světy Sítě her: originální oblohy „ve stylu“ bez převzatých jmen a tvarů.
+  - D) Oblohy událostí: noc přistání Apolla 11, narození, svatby (zadá hráč datum a místo).
+  - E) Licence u držitele práv (jen dotaz, bez závazku). Dlouhé a nejisté.
+- **Platby:** nákup v aplikaci (App Store / Google Play) potřebuje placený vývojářský účet. Ten je v plánu na týden 2.
