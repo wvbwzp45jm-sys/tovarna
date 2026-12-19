@@ -62,3 +62,10 @@ Limity ve 22:10 jsou 5h 21 % a týden 56 % (reset 19. 12. v 18:00). Strop noci j
 ## Onboarding (Vojta, 19. 12.)
 - Připravit během dne. Rešerše zadaná výzkumné relaci → VYZKUM-ONBOARDING.md.
 - Pak: designérka návrh (hraním hned, postupné odhalování, rytmus návratu, světlo, karta jako odměna, velké písmo), kritik, vývojář, uživatelský test kolo 4 se zaměřením na prvních 10 minut a 2. návštěvu.
+
+## Impeccable (od 19. 12., zpráva hlavní Minie)
+- Dovednost `impeccable:impeccable` slouží ke kritice, auditu a doladění před každým náhledem pro Vojtu, u Mirasky i před B5.
+- Vždy proti Smaragdu, nikdy místo něj. Při rozporu vyhrává Smaragd, odchylka jde přes relaci Design a Vojtovo OK.
+- `IMPECCABLE_HOME=/Users/hub/kod/.impeccable`. Žádné hooks ani `npx impeccable install`, ručně jen `detect --json --changed`.
+- DESIGN.md z `init` nesmí odporovat Smaragdu.
+- Předat designérce a kritičce při dalším zadání.
