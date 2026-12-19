@@ -66,7 +66,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Zdroj:** PREDAVKA-HVEZDARNA.md oddíl 4d a 11; pokyn vedoucí 18. 12.
 
 ## Odpovědi Vojty na otázky Výzkumu 4–7 a název (18. 12., předal Výzkum)
-- **Název:** Mirasky. V obchodech „Mirasky: Constellation Idle“, podtitul „Connect the Stars Before Sleep“.
+- **Název:** Mirasky. V obchodech „Mirasky: Constellation Idle“, podtitul „Chart Your Sky Before Sleep“ (od 19. 12., dřív „Connect the Stars Before Sleep“).
 - **Hudba:** procedurální v kódu, 0 $ (záložní placený balík se nekupuje).
 - **Zvuky a animace:** podle 4d ok.
 - **Zvuk při prvním spuštění:** zapnutý potichu.
@@ -297,3 +297,11 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Redesign listů a výběru (Vojta, 19. 12.)
 - Doslova: „redesign bottom sheetů a mechanik výběru konstalací karet apod. Je to na mě mega nepřehledné a nechápu co se po mě kde chce. Nech si to vyzkoumat továrnou a navržené řešení implementuj.“
 - Postup: audit a rešerše vzorů (designérka + Impeccable), návrh REDESIGN-LISTY.md, kritik, implementace (vývojář), UT kolo 5. Vojta chce rovnou implementovat, další OK nečeká.
+
+## Navigace a sloveso (Vojta, 19. 12.)
+- Vojta doslova „Ano vše ano“ (v relaci Výzkum) na návrh VYZKUM-NAVIGACE.md:
+  - navigace **V1 „Rohy a jedno menu“**, bez spodní lišty;
+  - hlavní sloveso **Zmapovat / Chart** ve 20 jazycích (navrhy/navigace/SLOVESO.md);
+  - list výběru „Kam teď?“ a živý pohled se jmenuje „obloha“;
+  - podtitul v obchodech „Chart Your Sky Before Sleep“ (nahrazuje „Connect the Stars Before Sleep“).
+- Body D-n1 až D-n4 (značka v HUD, sklo HUD, avatar, mapa dole) jdou přes relaci Design. Do jejího OK jsou jen v CSS hry.
