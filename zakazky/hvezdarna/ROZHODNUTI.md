@@ -283,3 +283,9 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 
 ## Ikona (Vojta, 19. 12.)
 - Doslova: „B“, směr okno do vlastní oblohy (navrhy/ikona/b-*). Ikona je bez kočky. To je odchylka od README Smaragdu (Větve značky), jde do relace Design. Finální ikonu a splash dělá designérka až po jejím závěru.
+
+## Po UT kole 4 (rozhodla vedoucí, 19. 12.)
+- Vývojářské menu je v náhledu dostupné přes Nastavení › Developer.
+- Souhlas s reklamou ve 2. návštěvě až po oslavě, tedy po klepnutí na výsledku.
+- Na jihu se při přepnutí přepočítají skupiny, první souhvězdí musí být nad obzorem.
+- Čísla na kartě (2/14, 0/13) se nepodařilo zreprodukovat. Ověří UT kolo 5.
