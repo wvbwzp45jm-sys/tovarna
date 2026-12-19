@@ -220,3 +220,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Přepočet 1. skupiny při změně oblohy o víc než 10°** (nejvýš 1 hotové souhvězdí): přijato jako výjimka z „tiery se zamknou“. Jde o opravu chybného startu, ne o cestování.
 - **Natočení souhvězdí podle skutečné oblohy** (sever i jih): přijato.
 - **Písmo v rem ve hře (O-mirasky-16):** jde o odchylku od Smaragdu (px), proto musí projít relací Design systém a Vojtovým OK. Ve hře zůstává jen v náhledu, dokud to nebude rozhodnuto. Návrh: Smaragd 2.2 s rem a velikostmi podle systému. Připraví správkyně DS.
+
+## Smaragd 2.2 zaveden, O-mirasky-16 ukončena (19. 12., správkyně DS)
+- Vojta schválil Smaragd 2.2 v chatu („Ano, přijmout“, ověřila vedoucí). Zavedeno do `~/minie/projekty/design-system/`: škála `--vel-*` v rem, šedý text nejméně `--vel-s`, odznak a iniciály v em, hlavička karty se zalamuje, popisek lišty nejvýš 18 px. Návrh a měření: `navrhy-ds/smaragd-2.2.md`.
+- **O-mirasky-16: ukončena.** Převod škály a minimum 14 jsou teď ve Smaragdu. Úkol pro vývojáře: v `hra/hra.css` odstranit vlastní blok `:root { --vel-*: …rem }` a převzít tokeny ze Smaragdu. Pravidla 14 px pro `.cislice span` a `.pole small` jsou teď v DS. Hra si nechá jen svá vlastní pravidla (`.jasna .slabe`, `figure.foto small` a odsazení v rem). Vzhled se tím nezmění, hodnoty jsou stejné.
