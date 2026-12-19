@@ -187,3 +187,22 @@ Pozn.: hra startovala s pražským pásmem a jih se přepínal ručně. Skutečn
   - stránka Soukromí a reklama;
   - kamera po tahu odveze hvězdu k okraji;
   - Titulky v surovém markdownu.
+
+## Kolo 4 (19. 12., onboarding)
+
+### Jaroslav (70, velké písmo 200 %, třes) · 390 · cs · SUS 62 · NPS 7 · syntetický uživatel
+Nastavení testu: localhost:8765, kořenové písmo 200 %, „Restart onboarding“ a „Simulate visit 2“ jsem spustila kliknutím z JS, protože vývojářský panel v náhledu vidět nebyl. Restart onboardingu nevrátil hru na začátek (začínala jsem u Býka 1/2, ne u Kasiopeji). Lomené tahy u Býka 2/2 a Kasiopeji jsem složila z JS pointer událostí s chvěním ±4 px, rovné tahy přes left_click_drag. Herní klíče jsem na konci obnovila (10) a záložku zavřela.
+
+**5 nejsilnějších výtek:**
+1. **„Vítej zpátky. Mezitím přibyly 3 kousky.“ se při 200 % kreslí přes hvězdy Kasiopeji** (2. návštěva, spodní třetina oblohy). Text se zvětšil, hvězdy pod ním ne · musím čekat, až zmizí, nebo kreslit naslepo · nápověda by měla jít nad hvězdy, nebo se pohled posunout.
+2. **List „Za světlo“ se při 200 % rozpadá.** Popis zůstane v úzkém sloupci po jednom slově („Otevře se, / až / dokončíš / 3…“) a tlačítko „Vyměnit za 50“ je uříznuté u pravého okraje · přečíst ani trefit nejde · řádek zalomit pod sebe (popis nahoře, tlačítko na celou šířku).
+3. **Na začátku tahu chybí nápověda.** „Veď prst od hvězdy ke hvězdě“ přijde až asi po 5 s a do té doby jsou jen tečky a čárky. Nadpis „kousek 1 ze 2 · p…“ je useknutý, takže nevím, kde to na nebi je · nápovědu zobrazit hned a podnadpis zalomit, ne uříznout.
+4. **Souhlas s reklamou vyskočí hned po prvním souhvězdí 2. návštěvy** a přes výsledek. Velké zelené „Souhlasím“, bledé „Odmítnout“ a o Googlu ani větu o tom, že hra je zdarma · nedůvěra · ukázat dialog až v klidu (třeba po „Dobrou noc“) a přidat větu „Hra je zdarma, reklamy ji platí“.
+5. **Ovládání se s písmem nezvětšuje.** Menu, +/− a kompas zůstávají 44 × 44 px, kroužek hvězdy taky. Hvězdy Býka jsou od sebe 25–45 px, takže se třesoucím se prstem netrefuju · cíle a mezery v tahu zvětšovat s písmem. Spodní list jde zavřít jen klepnutím na hlavičku, tah dolů (myší i JS touch) nic neudělá. Syntetické, otázka pro Vojtu.
+
+**3 věci, které fungují:**
+1. Text teď roste s písmem telefonu (rem; v kole 3 byla pevná px). „Hvězdičky ukazují přesnost tahu. Čím přesněji kreslíš, tím víc světla. **Světlo se za peníze koupit nedá.**“ uklidní hned, věta je v listu výsledku, v Jak hrát i v Za světlo.
+2. „Koupit · 60“ je teď „Vyměnit za 60 světla“. Strach z placení zmizel.
+3. Tah odpouští: začátek 10–15 px vedle hvězdy a chvění ±4 px projdou, „Nikam to nespěchá.“ je přesně pro mě. Po dokončení se list sám sbalí a hlavní tlačítko je velké (342 × 47) „Otevřít kartu“ / „Další kousek“.
+
+**Neověřeno:** Kousek, který nejde jedním tahem, jsem nepotkala. Býk 1/2 a 2/2 i Kasiopeja šly jedním tahem a do limitu 8 snímků se jiný nevešel.
