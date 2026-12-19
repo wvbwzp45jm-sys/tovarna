@@ -289,3 +289,6 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - Souhlas s reklamou ve 2. návštěvě až po oslavě, tedy po klepnutí na výsledku.
 - Na jihu se při přepnutí přepočítají skupiny, první souhvězdí musí být nad obzorem.
 - Čísla na kartě (2/14, 0/13) se nepodařilo zreprodukovat. Ověří UT kolo 5.
+- **Kvíz (73af242):**
+  - Typ C (mapa) je odložený, místo něj typ A.
+  - Výjimky po otevření z upozornění a při čtečce zatím nefungují, appka příznak nenastavuje. Doplnit s nativním mostem.
