@@ -224,3 +224,6 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 ## Smaragd 2.2 zaveden, O-mirasky-16 ukončena (19. 12., správkyně DS)
 - Vojta schválil Smaragd 2.2 v chatu („Ano, přijmout“, ověřila vedoucí). Zavedeno do `~/minie/projekty/design-system/`: škála `--vel-*` v rem, šedý text nejméně `--vel-s`, odznak a iniciály v em, hlavička karty se zalamuje, popisek lišty nejvýš 18 px. Návrh a měření: `navrhy-ds/smaragd-2.2.md`.
 - **O-mirasky-16: ukončena.** Převod škály a minimum 14 jsou teď ve Smaragdu. Úkol pro vývojáře: v `hra/hra.css` odstranit vlastní blok `:root { --vel-*: …rem }` a převzít tokeny ze Smaragdu. Pravidla 14 px pro `.cislice span` a `.pole small` jsou teď v DS. Hra si nechá jen svá vlastní pravidla (`.jasna .slabe`, `figure.foto small` a odsazení v rem). Vzhled se tím nezmění, hodnoty jsou stejné.
+
+## Jméno balíčku (19. 12.)
+- Vojta: „Balíček OK“, appId cz.sitter.mirasky platí pro iOS i Android.
