@@ -42,3 +42,40 @@ Pro Vojtu je všechno o dva palce níž, ale pořád na Přehledu. Anička má n
 - Kritik nad náhledem v Domově před vydáním.
 - Měření na 390 / 320 px, písmo 200 %, světlý a tmavý režim.
 - Postaví relace Domov po Vojtově OK.
+
+## D35 · Rozpočet týdne (`.rozpocet`)
+
+Pro Roadmapu v Domově (data/navrh-limity-roadmapa.md, bod 5, Vojta schválil 19. 12.). Náhled: Domov → `/projekty/tovarna/smaragd-2.4-roadmapa/`, samostatně `smaragd-2.4-roadmapa.html`.
+
+- **Nahoře věta, ne graf:** „**Použito 48 %** · tempo 43 % · reset so 18:00“. Hlavní informace je vždy textem.
+- **Pruh týdne 0–100 %**, 20 px. Segmenty jdou v pořadí: utraceno po oblastech → naplánováno → rezervy → volno.
+- **Barva podle pásma, ne podle oblasti.** Projekty mají `--graf-1` (zelená), domácnost `--graf-2` (srst), vy dva `--graf-3` (tlapky). Osm oblastí by potřebovalo osm barev, Smaragd jich na grafy má šest a obrazovka má zůstat klidná. Oblasti od sebe dělí mezera 2 px a jména jsou v legendě.
+- **Význam nenese jen barva:**
+  - utraceno = plná výplň,
+  - naplánováno = šrafa,
+  - rezerva = obrys 2 px,
+  - volno = prázdná stopa.
+- **Čára tempa** má 2 px v `--text` a popisek „tempo 43 %“ nad pruhem. U pravého okraje se popisek přiklopí dovnitř (`data-kraj="konec"`).
+- **5h okno** je pod tím jako tenký pruh 8 px s větou „5h okno · zbývá 22 % do 23:00“. Nad 90 % se barví `--pozor`.
+- **Legenda** jsou řádky „vzorek · oblast · 22 % · plán 15 %“. V úzké kartě nebo při velkém písmu jdou čísla pod název (kontejnerový dotaz v em).
+- **VoiceOver:** pruh je `aria-hidden`, všechno čte legenda a věta. 5h okno má `role="img"` s popisem.
+
+## D36 · Týdenní osa (`.osa`)
+
+- **Řádky jsou dny, ne oblasti.** 8 oblastí × 7 dní by na 320 px dalo řádky po 30 px s nečitelnými bloky. Každý den je jeden pás 24 h s půlnocí vlevo a s čárou poledne.
+- **V pásu:**
+  - pravidelná úloha = tečka 8 px (`--graf-2`),
+  - projektová položka = pruh od–do (`--graf-1`, nejmíň 6 px),
+  - noc a okna, kde limit propadne = šrafa ve 22 % `--hlavni`, „sem patří vývoj“.
+- **Oblast** je v popisu řádku a v seznamu pod osou (část 3 Roadmapy, sbalitelný seznam). Do pásu se nepíše.
+- **Na kompaktní šířce nebo při velkém písmu** jde den nad pás, takže pás zůstane přes celou šířku. Řídí to kontejnerový dotaz `34em`, který roste s písmem.
+- **VoiceOver:** pás je `aria-hidden` a `li` dostane větu „Neděle 20. 12.: 3 pravidelné úlohy, Rodokmen 2–4, noc 1–6 propadne“. Větu skládá appka.
+- **Legenda** je pod osou: tečka, pruh, šrafa a slovo.
+
+**Nové v CSS:** `.rozpocet` (+ `.pruh-tyden`, `.utraceno`, `.plan`, `.rezerva`, `.tempo`, `.pruh-okno`, `.legenda`), `.osa` (+ `.osa-obal`, `.pas`, `.tecka`, `.blok`, `.propadne`, `.hodiny`, `.osa-legenda`). Návrh CSS je v náhledu `vrstva.css`. Žádný nový token: používají se řady grafu, které byly dosud nevyužité (review N39).
+
+**Změřeno (náhled, ukázková data):**
+- 390 a 320 px ve světlém i tmavém režimu, písmo 100 a 200 %: nic nepřetéká, stránka se nikde nerozšíří (320 při 200 % → šířka dokumentu 320).
+- Popisek tempa nenaráží na větu nad ním při žádné velikosti písma, mezera je 10 px.
+- Neověřeno: VoiceOver na iPhonu a pravé písmo (RTL), i když návrh používá logické vlastnosti.
+- Šrafa „propadne“ je jemná a nedosahuje kontrastu 3:1. Smysl nese i věta a legenda, proto je to vědomě dekorace.
