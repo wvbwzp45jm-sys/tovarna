@@ -538,3 +538,71 @@ Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
   - ověřeno: karta → zavřít → menu → klepnutím zavřít → menu → konec.
 - **Šipka „N dalších“:** nahoře se za „mimo“ počítá jen to, co je pod HUD, ne celá horní třetina.
 - **Ověřeno** na 390 a 720 v cs a ar: Orion, Beran (zh, sa, ar), karta bez textů (Lep) a Zpět.
+
+## Po uživatelském testu 3 (19. 12., vývojář, mirasky 412a44b)
+
+**A. Silné signály**
+1. **Písmo podle systému.** Smaragd má škálu v px (tokeny.css `--vel-*`, README „Nikdy pod 12 px“), ne v rem. Hra ji proto v hra.css převádí na rem se stejnými hodnotami při kořeni 16 px. Výchozí vzhled se nemění a zvětšení písma ji zvětší. Šedé popisky pod čísly a u polí mají 14 místo 12, popisky na mapě a plátně taky 14 a rostou s kořenem (`pismo()` v kresleni.js). Odsazení pod HUD je v rem.
+   - **Odchylka O-mirasky-16** (rem místo px a 14 pro `.cislice span` a `.pole small`): návrh pro relaci Design systém. Lepší by bylo dát rem přímo do Smaragdu.
+   - **Ověřeno:** kořen 125 % a 150 % na 390 px v cs, ar a hi, obrazovky tah, výsledek (i rozbalený), menu, Nastavení (nahoře i dole) a Jak hrát. prohlizec.js 42/42 zelených. Při 150 % je písmo 24 px a HUD 30 px.
+   - **Native:** dynamické písmo zatím není napojené. iOS WebView potřebuje `font: -apple-system-body` na kořeni nebo nastavení textZoom z appky, Android WebView `textZoom`. Zapsáno, nedělala jsem to.
+2. **Vyměnit za světlo.**
+   - Tlačítko je „Vyměnit · {cena} světla“ ve 20 jazycích. Bez ✦: ten znak spadá do rozsahu emoji kontroly K1 a jednotka všude jinde je „světla“.
+   - Věta „Světlo získáváš hraním. Nic se tu neplatí penězi.“ je v Za světlo i v Jak hrát. Toast po výměně říká „Vyměněno“.
+3. **Sdílení.**
+   - Z profilu: obrázek celé oblohy, mapa jako ve hře. Hotová souhvězdí jsou zvýrazněná s popisky a mapa ukazuje hodinu v příštích 24 h, kdy je jich nad obzorem nejvíc. Nahoře „Moje obloha N/88“ a „Severní / Jižní obloha / Obloha u rovníku“, bez šířky a polohy.
+   - Z výsledku: dokončené souhvězdí.
+   - Před sdílením je vždy náhled se Sdílet a Zavřít. Je mimo `.scena`, aby ležel i nad Profilem.
+4. **Čísla a texty jedním zdrojem.**
+   - „kousek X z Y“ se počítá jednou na začátku návštěvy (`plan.kk`) a záhlaví i výsledek ho jen čtou. Orion 1, 2, 3 ze 3 sedí na obou místech.
+   - Šířka se bere z `sirkaHrace()`: ruční přesně, poloha telefonu na 1°, jinak pásmo. Atlas při ruční 35° ukazuje 35°.
+   - „Podle časového pásma“ je jen v Nastavení, když šířka opravdu je z pásma.
+   - Směr je všude `smerT()` z azimutu na 8 směrů (dřív návrhy a karta 4 směry). Karta dál říká směr v čase nejvyšší výšky („nejvýš ve 22:00 nad severem“), záhlaví směr teď. Obojí je ze skutečného azimutu, jen v jiném čase.
+
+**B. Jedna persona**
+5. **Hledání v atlasu:**
+   - podle jmen ve 20 jazycích, asterismů s aliasy (Velký vůz, Big Dipper, Saptarishi, Plough) a aliasů souhvězdí z Wikidata (skos:altLabel, CC0: Southern Cross, サザンクロス, Great Bear, Cruzeiro do Sul);
+   - aliasy jsou v novém souboru data/vystup/aliasy-souhvezdi.json (hra: aliasy.json). Načtou se až při hledání, protože mirasky-data.json by jinak přesáhl 300 kB (test);
+   - „Pluh“ v datech není: česká lidová jména Vůz, Kuřátka a Tři králové jdou, „Pluh“ by musel do dat.
+6. **Změna oblohy o víc než 10°** (ruční šířka, polokoule, poloha telefonu) proti pásmu 1. skupiny:
+   - když je v 1. skupině hotové nejvýš 1 souhvězdí, přepočítá se všech 8 skupin. Praha → 35° J: 1. skupina z Ari, Cam, Aur, Per… je teď Hyi, Ari, Lep, Pup, CMa, Gem, Ori, Eri;
+   - jinak se přeskupí zavřené skupiny a Nastavení nabídne „Začít s mou oblohou“;
+   - hotová souhvězdí zůstávají hotová. Zapsáno v ROZHODNUTI.
+7. **Crux v 1. skupině na jihu: jen návrh v ROZHODNUTI, neimplementováno.** Pevné kritérium tieru 1 ze ZADANI to neunese, Crux je v lednu mimo sezónu. Rozhodne vedoucí.
+8. **Hudba.** Na webu po 1. dokončeném souhvězdí jednou nenápadné tlačítko „Zapnout hudbu“ ve výsledku, žádný popup. Bez ♪, protože ten znak spadá do rozsahu emoji kontroly K1.
+9. **Soukromí a reklama** je stránka se 3 větami a tlačítkem Možnosti reklam (jen kde ho SDK nabízí). Na webu je pod tím věta, že souhlas řeší stránka.
+10. **Drobnosti:**
+   - po zvednutí prstu zůstane kotva, případně další hvězda, aspoň 15 % od okraje;
+   - hlavička s Zpět je přilepená na všech celých obrazovkách (karta ověřena po posunu o 600 px);
+   - list jde stáhnout dolů za úchyt (jen do 599 px). Zavře se vlastním tlačítkem, takže platí stejné kroky jako při klepnutí. Ověřeno na menu;
+   - „Pokračuj od…“ se přesune nahoru pod HUD, když by ležel přes hvězdu nebo čáru kousku;
+   - Titulky se vykreslují z markdownu jako odstavce (Co, zdroj s odkazem, licence), bez úvodu souboru, „Sestaveno skriptem“ a cest v `…`.
+11. **Data:**
+   - **Soustavy:** složky do 72″ se sečtou do jedné jasnosti a karta řekne „soustava hvězd, dohromady magnituda …“. Změnilo se to u 4 karet:
+
+     | Souhvězdí | Dřív | Teď |
+     |---|---|---|
+     | Crux | Mimosa 1,26 | Acrux 0,68 |
+     | Cen | Rigil Kentaurus 0,02 | −0,26 |
+     | CVn | Cor Caroli 2,9 | 2,81 |
+     | Mon, Vol | beze změny (beze jména) | beze změny |
+
+   - **Acrux:** literatura uvádí 0,76, naše složky z Wikidata (1,30 a 1,58) dávají 0,68. Rozdíl je v datech.
+   - **Vel:** hvězda bez jména IAU se přeskočí, karta dál ukazuje Alsephinu.
+   - **Viditelnost:** nikde není pevně Praha, viditelnost se počítá s `stav.misto.delka` z časového pásma (Sydney 151°). Pražská délka u Mii byla artefakt testu: hra startovala s pražským pásmem a jih se přepínal ručně.
+   - **Orion na jihu:** kousek se teď kreslí natočený jako na obloze (zenit nahoře). Úhel se bere z projekce mapy: sever souhvězdí proti směru k zenitu.
+
+     | Souhvězdí | Místo | Natočení |
+     |---|---|---|
+     | Orion | Praha | −26° |
+     | Orion | Sydney | −146° (vzhůru nohama) |
+
+     Natočený kousek se vejde do 84 % šířky a 60 % výšky. 49 návštěv na 390, 360 a 720 px mělo všechny hvězdy uvnitř a nad pásem tlačítek.
+   - **V testovacím režimu** posun UTC bere prohlížeč, ne `tz` v URL. Sydney se proto ověřovalo časem, při kterém je obloha stejná.
+
+**Ověření prohlizec.js**
+- Nové obrazovky na 390, 720 a 360 px v cs, ar, hi a en: hledání v atlasu, Nastavení po přepnutí na jih, Titulky, Soukromí a náhled sdílení. 72/72 zelených.
+- Za světlo v cs, en a ar na 390 px zelené, 1 hlavní tlačítko.
+- Testy 65 OK, kontrola hra K1 9× (beze změny).
+
+**Neověřeno:** skutečný Web Share na telefonu, dynamické písmo v native, stáhnutí listu skutečným prstem (jen syntetické události).

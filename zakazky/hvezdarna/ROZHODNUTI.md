@@ -205,3 +205,18 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - Dvojky jsou opravené, jedničky opravené až na #8.
 - **#8:** technická příloha exportu zpětné vazby zůstává anglicky. Je pro vývojáře a pochází ze sdíleného sit-sdk, takže překlad nemá přínos.
 - **Neověřeno:** světlý režim, 320 a 360 px u B5, Z2 simulátory (čeká na skripty, které spustí Vojta), Z3 skutečný dotyk.
+
+## Návrh: Jižní kříž v 1. skupině pro jižní start (19. 12., vývojář, UT3 B7) — NÁVRH, rozhodne vedoucí
+- **Stav:** neimplementováno. Kritérium tieru 1 v ZADANI (N) je pevné: „tvoje“ a v sezóně (sd ≤ 3 h, doplnění ≤ 6 h od hvězdného času ve 21:00 dne prvního spuštění), řazení podle jasných hvězd. Crux (RA 12,5 h) je pro start v prosinci a lednu mimo sezónu (sd ~8 h), proto ho Sydney 15. 1. dostane až v pozdější skupině. Cas na severu je v 1. skupině jen proto, že je v sezóně, ne jako výjimka. Pevný test ZADANI „tier 1 splňuje kritérium“ by výjimka porušila.
+- **Návrh odchylky:** pro |φ| ≥ 15° jih přidat do 1. skupiny Crux jako 9. souhvězdí (nebo místo posledního z 8), když je „tvoje“, bez ohledu na sezónu. Obdobně pro sever nic (Cas, UMa jsou kolem pólu v tieru 3). Dopad: změna obloha.js a data/tiery.py (parita), úprava pevného testu tierů. Odhad 1 h.
+- **Alternativa bez odchylky:** nechat pravidla a v hledání (UT3 B5) a v atlasu Jižní kříž snadno najít, což je hotové.
+
+## Přepočet 1. skupiny při změně oblohy (19. 12., vývojář, UT3 B6)
+- Při změně pásma o víc než 10° (ruční šířka, polokoule, poloha telefonu) proti pásmu 1. skupiny: když hráč v 1. skupině dokončil nejvýš 1 souhvězdí, přepočítá se všech 8 skupin pro novou oblohu. Jinak se jako dřív (DETAIL 11.6) přeskupí jen zavřené a Nastavení nabídne „Začít s mou oblohou“, který přepočítá všechny skupiny. Hotová souhvězdí zůstávají hotová vždy.
+- Odchylka od ZADANI („Tiery se spočítají při prvním spuštění a zamknou“) je jen pro tento případ, na pokyn vedoucí z UT3.
+
+## Rozhodnutí vedoucí k UT3 (19. 12. noc)
+- **Crux v 1. skupině na jihu: ne.** Platí pravidlo 1. skupiny ze ZADANI (v sezóně, s testem). Crux je pro jižního hráče v „Kolem tvého pólu“. Najde se hledáním a přes „Ukázat na obloze“. Vrátíme se k tomu, pokud skuteční jižní testeři potvrdí totéž co Mia.
+- **Přepočet 1. skupiny při změně oblohy o víc než 10°** (nejvýš 1 hotové souhvězdí): přijato jako výjimka z „tiery se zamknou“. Jde o opravu chybného startu, ne o cestování.
+- **Natočení souhvězdí podle skutečné oblohy** (sever i jih): přijato.
+- **Písmo v rem ve hře (O-mirasky-16):** jde o odchylku od Smaragdu (px), proto musí projít relací Design systém a Vojtovým OK. Ve hře zůstává jen v náhledu, dokud to nebude rozhodnuto. Návrh: Smaragd 2.2 s rem a velikostmi podle systému. Připraví správkyně DS.
