@@ -1132,6 +1132,64 @@ def onboarding():
 </div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari', 'Tau'], tier: 1, popisky: true });")
 
 
+# ---------------------------------------------------------------- Kvíz při návratu (19. 12., Vojta)
+STYL_KVIZ = """
+.kviz { position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(env(safe-area-inset-top) + 76px) var(--m-4) calc(env(safe-area-inset-bottom) + var(--m-4)); gap: var(--m-3); overflow-y: auto; }
+.kviz h2 { margin: 0; font-size: var(--vel-l); }
+.kviz .obrys { display: block; width: 100%; aspect-ratio: 1 / 1; max-height: 44dvh; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.kviz .odpovedi { display: flex; flex-direction: column; gap: var(--m-2); margin-top: auto; }
+.kviz .odpovedi .tlacitko { min-height: 56px; justify-content: flex-start; }
+.kviz .dlazdice { display: flex; flex-direction: column; gap: var(--m-2); }
+.kviz .dlazdice button { position: relative; display: block; width: 100%; min-height: 48px; padding: 0; border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: none; cursor: pointer; }
+.kviz .dlazdice canvas { display: block; width: 100%; height: clamp(120px, 19dvh, 170px); border-radius: calc(var(--zaobleni-m) - 2px); }
+.kviz .dlazdice .spravne { border-color: var(--limetka); }
+.kviz .dlazdice .zvolene { border-color: var(--srst); }
+.kviz .dlazdice .stitek { position: absolute; inset-block-start: var(--m-2); inset-inline-end: var(--m-2); }
+.kviz .tlacitka .tlacitko { width: 100%; }
+.tecky { display: inline-flex; gap: 6px; } .tecky i { display: block; width: 8px; height: 8px; border-radius: 50%; background: var(--srst); } .tecky i.ted { background: var(--limetka); }
+"""
+
+
+def kviz():
+    d = "kviz/"
+    def hlava(k):
+        tecky = "".join(f'<i class="{"ted" if i < k else ""}"></i>' for i in range(3))
+        return hud(f'<div><h1 class="na-radek">Rychlý kvíz</h1><p class="slabe na-radek"><span class="tecky" role="img" aria-label="otázka {k} ze 3">{tecky}</span></p></div>',
+                   '<a class="tlacitko jemne" href="../onboarding/8-druha.html">Přeskočit</a>')
+    def strana(soubor, titulek, telo, js, klik=None):
+        zapis(d + soubor, stranka("Mirasky · kvíz · " + titulek, scena(telo), kresli(js, klik), styl=STYL_C + STYL_OB + STYL_KVIZ))
+    portret = "var P = function (id, cid, hot) { MO.portret(MO.platno(document.getElementById(cid)), { id: id, hotovo: hot }); };"
+    strana("1-obrys.html", "1 · Obrys → jméno", hlava(1) + """
+<section class="kviz" aria-labelledby="q">
+  <p class="slabe">Vítej zpátky. Než začneš, tři rychlé otázky z tvé oblohy.</p>
+  <h2 id="q">Které souhvězdí to je?</h2>
+  <canvas class="obrys" id="o1" role="img" aria-label="Obrys souhvězdí, 7 hvězd"></canvas>
+  <div class="odpovedi"><a class="tlacitko" href="2-jmeno.html">Blíženci</a><a class="tlacitko" href="2-jmeno.html">Orion</a><a class="tlacitko" href="2-jmeno.html">Velký pes</a></div>
+</section>""", portret + " P('Ori', 'o1', 3);")
+    strana("2-jmeno.html", "2 · Jméno → obrys, po chybě", hlava(2) + """
+<section class="kviz" aria-labelledby="q">
+  <h2 id="q">Kde je Beran?</h2>
+  <div class="dlazdice">
+    <button type="button" class="zvolene" aria-label="Obrys 1, tvoje volba: Býk"><canvas id="d1"></canvas><span class="stitek">Býk</span></button>
+    <button type="button" class="spravne" aria-label="Obrys 2, správně: Beran"><canvas id="d2"></canvas><span class="stitek ok"><span class="tecka"></span>Beran</span></button>
+    <button type="button" aria-label="Obrys 3"><canvas id="d3"></canvas></button>
+  </div>
+  <p role="status">Skoro. Tohle je Beran. Zeptám se na něj zase brzy.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="3-mapa.html">Další</a></div>
+</section>""", portret + " P('Tau', 'd1', 0); P('Ari', 'd2', 3); P('Gem', 'd3', 0);")
+    strana("3-mapa.html", "3 · Kde je na obloze (volitelné)", hlava(3) + """
+<p class="napoveda nahore">Kde je teď na obloze Býk? Klepni na mapu.</p>
+""" + PAS_64('<a class="tlacitko jemne" href="4-hotovo.html">Ukaž mi</a>', ""),
+           "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.44 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari', 'Tau', 'Ori'], popisky: false });", "4-hotovo.html")
+    strana("4-hotovo.html", "4 · Hotovo a odměna", hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">6 z 88</p></div>', SVETLO(425)) + """
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Kvíz: 2 ze 3</h2>
+  <p>+15 světla</p>
+  <p class="slabe">Berana ti připomenu zítra. Orion a Býk přijdou za pár dní.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="../onboarding/8-druha.html">Hrát</a></div>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); var s = MIR.souhvezdi.filter(function (x) { return x.id === 'Tau'; })[0].stred, z = 1.8, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, hotovo: ['Ari', 'Ori'], cerstve: 'Tau', popisky: true });")
+
+
 # ---------------------------------------------------------------- Rozcestník náčrtů
 def index():
     def radek(href, text, vpravo=""):
@@ -1191,6 +1249,9 @@ def index():
         O("4-svetlo.html", "4 · Světlo vzniklo"), O("5-beran.html", "5 · Beran celý, karta odemčená"), O("5b-znovu.html", "5b · Pod 1 hvězdičkou: nakreslit znovu"),
         O("6-navrat.html", "6 · Zásobník prázdný: návrat"), O("7-upozorneni.html", "7 · Upozornění: vlastní vysvětlení"),
         O("8-druha.html", "8 · 2. návštěva: vítej zpátky"), O("9-vymena.html", "9 · První výměna světla"), O("10-hledani.html", "10 · 3. návštěva: hledání"), O("11-navrat3.html", "11 · 3. návštěva: poslední nabídka upozornění")])
+    K = lambda h, t: radek("kviz/" + h, t, "")
+    c += karta("Kvíz při návratu (19. 12.)", "Tři otázky z hotových souhvězdí. Popis v KVIZ.md.", [
+        K("1-obrys.html", "1 · Obrys → jméno"), K("2-jmeno.html", "2 · Jméno → obrys, po chybě"), K("3-mapa.html", "3 · Kde je na obloze"), K("4-hotovo.html", "4 · Hotovo a odměna")])
     s = karta("Společné · slupka sítě", "Stejná ve všech variantách, liší se jen vstup (A a C z menu, B z rohů úvodu). Další hry jsou skryté, dokud je v síti jen jedna appka.", [
         radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")])
     zapis("index.html", f"""<!DOCTYPE html>
@@ -1212,5 +1273,5 @@ def index():
 
 
 if __name__ == "__main__":
-    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); slupka(); index()
+    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); kviz(); slupka(); index()
     print("hotovo:", KOREN)

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · kvíz · 2 · Jméno → obrys, po chybě</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.minimapa { width: 56px; height: 56px; border-radius: 50%; flex: none; display: block; }
+.hud .zacatek.s-mapou { flex-direction: row; align-items: center; gap: var(--m-2); padding-top: 0; }
+.hud .zacatek.s-mapou > div { display: flex; flex-direction: column; gap: 2px; }
+.list.nizky { max-height: none; }
+.list .radek-svetlo { display: flex; align-items: baseline; justify-content: space-between; gap: var(--m-2); }
+/* Smaragd 2.0 Sklo, stejně jako hra.css: modální listy podle DS (sklo, rohy 32/28, odsazení 8/12, D23 od 704,
+   od 840 boční list); jen na 600–703 drží hra modální list v půlce. O-mirasky-5: list nad scénou v koncové půlce,
+   atlas (.pocatek) od 704 v počáteční, od 840 boční list u konce řádku. */
+@media (min-width: 600px) and (max-width: 839px) {
+  .list-pozadi.nad-scenou { justify-content: flex-end; padding: 0 8px calc(8px + env(safe-area-inset-bottom)) calc(50% + var(--mezera-mrizky) / 2); }
+  .list-pozadi.nad-scenou:dir(rtl) { padding: 0 calc(50% + var(--mezera-mrizky) / 2) calc(8px + env(safe-area-inset-bottom)) 8px; }
+  .list-pozadi.nad-scenou .list { border-radius: 32px; }
+  .stred { justify-items: start; padding-inline-end: calc(50% + var(--okraj)); }
+  .napoveda { inset-inline-end: calc(50% + var(--okraj)); }
+  .pas { justify-content: flex-end; padding-inline-start: calc(50% + var(--okraj)); }
+}
+@media (min-width: 600px) and (max-width: 703px) {
+  .list-pozadi:not(.nad-scenou) { justify-content: flex-end; padding-inline-start: calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  .list-pozadi.nad-scenou.pocatek { justify-content: flex-start; padding-inline: 8px calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 840px) {
+  .list-pozadi.nad-scenou { justify-content: flex-end; }
+  .list-pozadi.nad-scenou .list { animation-name: list-z-boku-rtl; }
+  .list-pozadi.nad-scenou .list:dir(rtl) { animation-name: list-z-boku; }
+}
+
+/* Toast: na 600–839 px v počáteční půlce u okraje, při modálním listu v počáteční půlce (704–839) v koncové;
+   od 840 px vedle otevřeného bočního listu, jinak uprostřed jako v DS. */
+@media (max-width: 599px) {
+  body:has(.list-pozadi:not([hidden])) .toast { bottom: auto; top: calc(env(safe-area-inset-top) + 76px); }
+}
+@media (min-width: 600px) and (max-width: 839px) {
+  .toast { left: auto; inset-inline-start: var(--okraj); max-width: calc(50% - var(--okraj) - var(--mezera-mrizky) / 2); transform: translateY(12px); }
+  .toast.videt { transform: none; }
+}
+@media (min-width: 704px) and (max-width: 839px) {
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden]), .list-pozadi.pocatek:not([hidden])) .toast { inset-inline-start: calc(50% + var(--mezera-mrizky) / 2); }
+}
+@media (min-width: 840px) {
+  body:has(.list-pozadi:not([hidden])) .toast { left: auto; inset-inline-start: var(--okraj); transform: translateY(12px); max-width: min(36rem, calc(100% - 424px - 2 * var(--okraj))); }
+  body:has(.list-pozadi:not(.nad-scenou):not([hidden])) .toast { inset-inline-start: calc(424px + var(--okraj)); }
+  body:has(.list-pozadi:not([hidden])) .toast.videt { transform: none; }
+}
+
+.list.atlas { max-height: 52dvh; }
+@media (min-width: 840px) { .list.atlas { max-height: none; } }
+.nahled-sceny { width: 88px; height: 64px; flex: none; display: block; border-radius: var(--zaobleni-m); background: var(--mir-nebe); }
+.pas .prepinac { padding: var(--m-1); }
+.pas .prepinac button { min-height: 64px; min-width: 64px; padding: 0 var(--m-5); font-size: var(--vel-m); }
+.hud .zacatek.s-mapou > div { min-width: 0; }
+@media (min-width: 600px) and (max-width: 839px) {
+  .hud .zacatek { max-inline-size: calc(50% - var(--okraj)); }
+}
+.zamavat { position: absolute; z-index: 2; width: 64px; height: 64px; border: 0; background: transparent; border-radius: 50%; cursor: pointer; }
+.zamavat:focus-visible { outline: 2px solid var(--hlavni); }
+.system { max-width: 320px; }
+.system .slabe { font-size: var(--vel-s); }
+
+.napoveda.nahore { bottom: auto; top: calc(env(safe-area-inset-top) + 88px); }
+.hvezdicky { display: inline-flex; gap: 2px; vertical-align: -0.12em; color: var(--sodik); }
+.hvezdicky svg { width: 1.1em; height: 1.1em; fill: currentColor; stroke: none; }
+.hvezdicky .prazdna { opacity: 0.3; }
+.list .radek .ikona.svetlo-ik { color: var(--sodik); }
+.list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
+
+.kviz { position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(env(safe-area-inset-top) + 76px) var(--m-4) calc(env(safe-area-inset-bottom) + var(--m-4)); gap: var(--m-3); overflow-y: auto; }
+.kviz h2 { margin: 0; font-size: var(--vel-l); }
+.kviz .obrys { display: block; width: 100%; aspect-ratio: 1 / 1; max-height: 44dvh; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.kviz .odpovedi { display: flex; flex-direction: column; gap: var(--m-2); margin-top: auto; }
+.kviz .odpovedi .tlacitko { min-height: 56px; justify-content: flex-start; }
+.kviz .dlazdice { display: flex; flex-direction: column; gap: var(--m-2); }
+.kviz .dlazdice button { position: relative; display: block; width: 100%; min-height: 48px; padding: 0; border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: none; cursor: pointer; }
+.kviz .dlazdice canvas { display: block; width: 100%; height: clamp(120px, 19dvh, 170px); border-radius: calc(var(--zaobleni-m) - 2px); }
+.kviz .dlazdice .spravne { border-color: var(--limetka); }
+.kviz .dlazdice .zvolene { border-color: var(--srst); }
+.kviz .dlazdice .stitek { position: absolute; inset-block-start: var(--m-2); inset-inline-end: var(--m-2); }
+.kviz .tlacitka .tlacitko { width: 100%; }
+.tecky { display: inline-flex; gap: 6px; } .tecky i { display: block; width: 8px; height: 8px; border-radius: 50%; background: var(--srst); } .tecky i.ted { background: var(--limetka); }
+</style>
+</head>
+<body>
+<main class="scena" data-sablona="hra" aria-label="Mirasky, noční obloha">
+<canvas id="platno" aria-hidden="true"></canvas>
+<header class="hud"><div class="zacatek"><div><h1 class="na-radek">Rychlý kvíz</h1><p class="slabe na-radek"><span class="tecky" role="img" aria-label="otázka 2 ze 3"><i class="ted"></i><i class="ted"></i><i class=""></i></span></p></div></div><div class="konec"><a class="tlacitko jemne" href="../onboarding/8-druha.html">Přeskočit</a></div></header>
+<section class="kviz" aria-labelledby="q">
+  <h2 id="q">Kde je Beran?</h2>
+  <div class="dlazdice">
+    <button type="button" class="zvolene" aria-label="Obrys 1, tvoje volba: Býk"><canvas id="d1"></canvas><span class="stitek">Býk</span></button>
+    <button type="button" class="spravne" aria-label="Obrys 2, správně: Beran"><canvas id="d2"></canvas><span class="stitek ok"><span class="tecka"></span>Beran</span></button>
+    <button type="button" aria-label="Obrys 3"><canvas id="d3"></canvas></button>
+  </div>
+  <p role="status">Skoro. Tohle je Beran. Zeptám se na něj zase brzy.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="3-mapa.html">Další</a></div>
+</section>
+</main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>
+MO.kresli(function (p) {
+var P = function (id, cid, hot) { MO.portret(MO.platno(document.getElementById(cid)), { id: id, hotovo: hot }); }; P('Tau', 'd1', 0); P('Ari', 'd2', 3); P('Gem', 'd3', 0);
+});
+</script>
+</body>
+</html>
