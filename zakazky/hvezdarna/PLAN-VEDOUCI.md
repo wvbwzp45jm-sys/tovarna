@@ -31,3 +31,30 @@ Limity ve 22:10 jsou 5h 21 % a týden 56 % (reset 19. 12. v 18:00). Strop noci j
 3. Uživatelský test kolo 2 po opravách: Tereza znovu (kalibrace oprav) a 2 nové persony, z toho jedna „po týdnu“ (Mlhovina, Expozice, nákupy, atlas).
 4. Tester a recenzentka: B5 na noční změny.
 5. Ráno souhrn pro Vojtu v 7:00, ne dřív (ticho 22–7).
+
+## Stav noci 19. 12. ~1:50 (týden 71 %, strop 80 %)
+**Hotovo:**
+- poloha bez ptaní;
+- zvuk a hudba;
+- minimapa;
+- šipka;
+- feedback a analytika (sdk 1.3.0);
+- Android a iOS slupka (APK, skripty pro simulátory čekají na Vojtu);
+- UT1–UT3 a opravy (412a44b);
+- B5 noc prošla (fb84f11);
+- karty 40 z 88 (dávky 2 a 3).
+
+**Běží:** správkyně DS připravuje návrh Smaragdu 2.2 (písmo v rem) k Vojtovu OK.
+
+**Ráno pro Vojtu (souhrn v 7:03 je naplánovaný v relaci přes cron):**
+- spustit 2 skripty simulátorů;
+- schválit jméno balíčku cz.sitter.mirasky;
+- dát OK ke Smaragdu 2.2;
+- poslechnout si hudbu;
+- rozhodnout odesílání analytiky (kam, později).
+
+**Další na řadě:**
+- karty dávka 4 (zbylých 48);
+- UT4 po opravách UT3;
+- vyhodnotit snímky ze simulátorů;
+- otestovat na Vojtově iPhonu přes Apple ID zdarma.
