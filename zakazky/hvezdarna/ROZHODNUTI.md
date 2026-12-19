@@ -257,3 +257,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Rozpor:** rešerše onboardingu (doporučení 5) chce žádost o upozornění až ve 3. návštěvě, platné rozhodnutí 18. 12. („A, B, A“) ji dává k „Dobrou noc“ po 1. návštěvě. Souhlas s reklamou je podle Síť her 30 ve 2. návštěvě na výsledku.
 - **Sjednocení:** platí rozhodnutí 18. 12. (1. návštěva, vlastní list před systémovým dialogem). Cíl rešerše se splní tím, že každá žádost je v jiné návštěvě a přijde po vlastní akci hráče. Kdo v 1. návštěvě řekne „Teď ne“, dostane ve 3. návštěvě poslední tichou nabídku jako přepínač v listu „Obloha počká“, bez okna. Ve 2. návštěvě se na upozornění neptáme. Na webu bez PWA vůbec.
 - **Podrobnosti:** ONBOARDING.md, oddíl 2 a kroky 1.9 a 3.3.
+- **Rozhodla vedoucí k onboardingu (19. 12.):**
+  - Návrh designérky je přijat. Upozornění se nabídnou v 1. návštěvě u „Dobrou noc“ se skutečným časem dalšího kousku. Po „Teď ne“ přijde jedna tichá nabídka ve 3. návštěvě, pak už nic.
+  - Souhlas s reklamou zůstává ve 2. návštěvě. Nová návštěva se počítá od 4 h, ne od 15 min.
+  - Odlišuje se to od rešerše (3. návštěva), protože Vojta chce notifikace kvůli tempu. Zprávu „za světlo se nic neplatí“ přeformulovat, ať platí i s prémiovými oblohami.
+  - 48 dp jde jako návrh do relace Design systém.
