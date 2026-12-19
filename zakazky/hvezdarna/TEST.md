@@ -245,3 +245,37 @@ Testy 65 OK, kontrola hra K1 9× (beze změny), build prošel.
 **Testy:** 70 OK. Nové jsou test_hledani_napoveda (příklad hledání ve 20 jazycích) a test_trychtyr. Kontrola hry K1 9× (beze změny), tajemství exit 0.
 
 **Neověřeno:** Android emulátor (skript android-emulator.sh pouští Vojta), telefon Android a iOS.
+
+## 19. 12.: redesign listů, kroky 1–5 (před UT kolem 5)
+
+Skutečný tah myší (left_click_drag) v náhledu dist, 320 × 568, cs:
+- výsledek sbalený → tah nahoru → plný; plný → tah dolů → sbalený; sbalený → tah dolů → skrytý (kapsle 72 px); kapsle → tah nahoru → sbalený. Vše prošlo.
+- domov „Co spojíš teď?“: tah za nadpis dolů → skrytý, skutečné klepnutí na kapsli → zpět střední.
+- klepnutí vedle: skutečné klepnutí na zatemnění nad menu menu zavřelo.
+- systémové Zpět na webu: history.back() v iframu (popstate) zavřelo menu a rozbalený výsledek sbalilo. Na domově bez listu Zpět stránku opustí (záměr K12).
+- prohlizec.js zelený po každém kroku: cs, ar, hi × 390/320 × 100/200 %.
+Neověřeno: Android emulátor (adb ze sandboxu nejde), iOS gesto zpět.
+
+## 19. 12.: opravy z UT5 (skutečné klepnutí a tah, computer left_click / left_click_drag, 390 × 700/844)
+1. Menu otevřené skutečným klepnutím nad „Co spojíš teď?“: viditelný jen list menu. Klepnutí vedle ho zavřelo a výběr se vrátil.
+2. Křížek menu: skutečné klepnutí menu zavřelo. Příčina: tah listu chytal ukazatel už při stisku, teď až po pohybu > 8 px.
+3. Zpět prohlížeče v režimu portal/unknown (?sit-mod=portal, jako mia.localhost): history.back zavřelo menu i kartu. Dřív byl Zpět prohlížeče na neznámé doméně vypnutý.
+4. Restart, pak en, Nastavení → Jih (klepnutí) → Zpět (klepnutí): první tah je Hydrus, ne Kasiopeja/Beran.
+5. Po jižním tahu jsou Souhvězdí (klepnutí): Hydrus ✓ v otevřené skupině „Above you today 1 of 8“, nadpis 1 of 88. Karta „1 of 1, Fully connected“.
+6. Výsledek: klepnutí na hlavičku → plný, další klepnutí → sbalený. Při 200 % na 390 × 760 jsou tlačítka přišpendlená dole (616–736 px).
+7. Spojit: X má neprůhledný pruh a řádek Dalekohled pod ním nekouká (snímek).
+8. Nápověda jmenuje hvězdu, je-li pojmenovaná (Andromeda: jen Alpheratz, jinak dál „zářící“). Kousek s hvězdami blíž než 20 px se zvětší. Netestováno skutečným tahem.
+9. Při 200 %: karta ze Souhvězdí (klepnutí) začíná nahoře (scrollTop 0). „Spojit další souhvězdí“ je 41–349 px bez přetečení. V Nastavení nic nepřesahuje 390 px. Podnadpis tahu se nezalamuje.
+10. „zásobník“ je pryč.
+Doplněk: toast zmizel po tahu přes nebe, Dobrou noc (klepnutí) ukáže domov se skrytým listem a větou. Tvá obloha je z menu pryč. prohlizec.js zelený (cs/ar/hi × 390/320 × 100/200 %).
+
+## 19. 12.: Andromeda (skutečný tah, left_click_drag, cs 390 × 700, datum 15. 10. 21:00)
+- Nejmenší vzdálenost hvězd kousku po zvětšení je 20 px (Jaroslav měl 10–17 px).
+- Tahy 0→1, 2→3, z vidličky 2→4, 4→5, 5→6 skutečnou myší: Andromeda spojená celá, výsledek „Kousek je spojený“.
+- Po 1. tahu i při návratu k vidličce: „Pokračuj od hvězdy v zeleném kroužku.“ Kroužek (poloměr ≤ 45 % vzdálenosti k sousedce) a zelená šipka jsou jen nad hvězdou vidličky (snímek). Pojmenovaná hvězda se jmenuje („Pokračuj od Alpheratz…“).
+
+## 19. 12.: redesign listů, kroky 8–10
+- Krok 8, skutečné klepnutí: menu „Kam dál?“ má 4 volby. Nastavení → Jak se ti hraje? otevře list a křížek ho zavře (dřív list ležel pod Nastavením, protože .scena má position: fixed). Nastavení → Profil → Zpět vede zpět do Nastavení.
+- Krok 9, skutečné klepnutí: domov cs → Nastavení → Jazyk → English → Zpět, Zpět, klepnutí vedle menu. Jazyk zůstal otevřený a domov je v angličtině („Connect: Camelopardalis“). HUD „3 pieces ready“.
+- Krok 10: testy/test_listy.py (5 testů), celkem 87 OK. prohlizec.js zelený v cs, ar a ja × 390/720 × 100/200 % na stavech tah, výsledek, plný, domov, menu, Souhvězdí, karta, Za světlo a Nastavení.
+- Neověřeno: Android emulátor (adb ze sandboxu nejde), iOS gesto zpět. Meteor zhasíná dál, Jak hrát to teď říká.
