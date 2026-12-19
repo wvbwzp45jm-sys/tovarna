@@ -47,3 +47,54 @@ Všechny tři jsou od sebe na první pohled odlišné: A je diagonála s bodem, 
 
 ## Volba Vojty (19. 12.)
 Vojta: „B okno“. Další krok: odchylka „ikona hry bez kočky Studia“ jde do relace Design systém a ke schválení Vojtovi. Pro designérku: u B na 29 px splývá souhvězdí v okně, proto zjednodušit na 3 větší hvězdy a silnější rám.
+
+## Finál B (19. 12., Smaragd 2.3.1)
+Soubory jsou v `navrhy/ikona/final/` a vytváří je `navrhy/nastroje/ikona_final.py`.
+
+**Úpravy proti b-ikona:**
+- největší hvězda je 4cípá jiskra r 104, dvě hvězdy jsou body r 46 (dřív 3 stejné kruhy);
+- čára 32, rám okna 56 místo 40, parapet o 8 px širší;
+- bez příček;
+- čára souhvězdí `--oci` #2FB565 (v b-ikona už byla, #5BD38E tam nebyl);
+- bez písma.
+
+**Výstupy:**
+
+| Platforma | Soubory | Poznámka |
+|---|---|---|
+| iOS | `ios-ikona.svg` a `-1024.png` (8 bit, bez alfa) | výchozí |
+| | `ios-tmava` | pozadí tmavé `--pozadi` #0E1418, sklo okna Studio `--plocha-2` |
+| | `ios-tonovana` | mono na průhledné ploše, tón dodá systém. Mono je vlastní kresba: body o 8 menší, čára 24. |
+| | vrstvy `ios-vrstva-1-pozadi`, `-2-okno`, `-3-souhvezdi` | pro Icon Composer |
+| Android | `ic_launcher.xml` (adaptive-icon) | |
+| | `ic_launcher_foreground.xml` a `ic_launcher_monochrome.xml` | VectorDrawable 108 dp, obsah zmenšený na 0,86, rohy parapetu v kruhu 66 dp |
+| | `ic_launcher_background.xml` | `--noc` |
+| | `android-*-432.png` | |
+| Play | `play-512.png` | |
+| Splash | `splash-ikona` | Android 12+, obsah v kruhu 2/3 |
+| | `splash-znacka.svg` | branding 200 × 80 dp, znak Minie |
+| | `splash-ios.png` 1170 × 2532, `splash-android.png` 1236 × 2745 | motiv na `--noc`, motiv na polovinu šířky, malá kočka 40 bodů dole jako značka vydavatele |
+
+**Náhled:** `nahled.html` a `nahled-velikosti.png` ukazují velikosti 180, 48 a 29 na světlé #FFFFFF a tmavé #0E1418 ploše, kruhovou masku a mono.
+
+**Kontrola `/impeccable` proti Smaragdu** (inline, bez launcheru):
+- **Barvy:** všechny hex jsou tokeny: `--noc`, `--pozadi` tmavá, Studio `--plocha-2` a `--linka`, `--srst-svetla`, `--sodik`, `--oci`, `--oci-zariva`, Studio `--text`; ve znaku `--srst`, `--text` a `--tlapky`. Android monochrome je #FFFFFF, protože barvu systém ignoruje.
+- **Text:** v ikoně ani ve splashi není písmo.
+- **Hlavní tvar:** je jeden, klenba na lince.
+- **29 px:** čte se okno, oranžová linka a 3 zelené body. Souhvězdí už nesplývá.
+- **Mono:** obrys, linka a body jsou čitelné i ve 29.
+- **Znak Minie** je jen na splashi, ne v ikoně (README › Ikona hry do obchodu).
+- **Riziko:** tmavá varianta na tmavé tapetě splývá okrajem (viz Rizika výše), okno ale zůstává vidět.
+
+**Ještě zbývá:**
+- vrstvy projít v Icon Composeru (Liquid Glass) a na zařízení (kruh, squircle, tematický režim);
+- zpětné hledání obrázků;
+- ikona upozornění 24 dp.
+
+**Kritika** (6 připomínek), co se změnilo:
+1. 3 stejné kruhy připomínaly symbol Sdílet nebo molekulu. Teď je jedna jiskra a dva body: na 29 px se čte hvězda v okně. Test na 2–3 lidech bez kontextu zbývá do UT.
+2. Příčky na malých velikostech nepracovaly, proto jsou pryč.
+3. Tmavá varianta má světlejší sklo (`--plocha-2`). Na zařízení ji ještě ověří Icon Composer.
+4. Mono má vlastní kresbu.
+5. Splash má motiv na polovinu šířky. Barva nebe hry místo `--noc` je otázka pro vývojáře, až se ukáže přechod do scény.
+6. Ikona bere tokeny Studia a navíc jen tmavé `--pozadi` u tmavé varianty iOS. Barvu tmavé ikony určuje systém, ne větev.
