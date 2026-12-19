@@ -252,3 +252,8 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - E) Licence u držitele práv (jen dotaz, bez závazku). Dlouhé a nejisté.
 - **Platby:** nákup v aplikaci (App Store / Google Play) potřebuje placený vývojářský účet. Ten je v plánu na týden 2.
 - **Rozhodl Vojta (19. 12.): „ABCD - udělej výzkum, připrav to dneska v noci“.** E (licence) ne. Výzkum: výzkumná relace → VYZKUM-PREMIUM.md. Příprava v noci: designérka balíčky a obrazovka obchodu, datový model „obloha“ obecný (katalog), vzorky obsahu. Platby až s placeným účtem (týden 2).
+
+## Onboarding: upozornění v 1. a 3. návštěvě (19. 12., designérka) — NÁVRH, rozhodne vedoucí
+- **Rozpor:** rešerše onboardingu (doporučení 5) chce žádost o upozornění až ve 3. návštěvě, platné rozhodnutí 18. 12. („A, B, A“) ji dává k „Dobrou noc“ po 1. návštěvě. Souhlas s reklamou je podle Síť her 30 ve 2. návštěvě na výsledku.
+- **Sjednocení:** platí rozhodnutí 18. 12. (1. návštěva, vlastní list před systémovým dialogem). Cíl rešerše se splní tím, že každá žádost je v jiné návštěvě a přijde po vlastní akci hráče. Kdo v 1. návštěvě řekne „Teď ne“, dostane ve 3. návštěvě poslední tichou nabídku jako přepínač v listu „Obloha počká“, bez okna. Ve 2. návštěvě se na upozornění neptáme. Na webu bez PWA vůbec.
+- **Podrobnosti:** ONBOARDING.md, oddíl 2 a kroky 1.9 a 3.3.

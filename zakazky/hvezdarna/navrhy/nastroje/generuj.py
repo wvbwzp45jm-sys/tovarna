@@ -1032,6 +1032,104 @@ MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ori', popisky: true });""")
         styl=STYL_C))
 
 
+# ---------------------------------------------------------------- Onboarding (19. 12.): prvních 10 minut, 2. a 3. návštěva
+STYL_OB = """
+.napoveda.nahore { bottom: auto; top: calc(env(safe-area-inset-top) + 88px); }
+.hvezdicky { display: inline-flex; gap: 2px; vertical-align: -0.12em; color: var(--sodik); }
+.hvezdicky svg { width: 1.1em; height: 1.1em; fill: currentColor; stroke: none; }
+.hvezdicky .prazdna { opacity: 0.3; }
+.list .radek .ikona.svetlo-ik { color: var(--sodik); }
+.list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+"""
+
+
+def onboarding():
+    d = "onboarding/"
+    menu = f'<a class="tlacitko ikonove" href="../smer-c/menu.html" aria-label="Menu">{ik("menu", True)}</a>'
+
+    def hud_ob(nazev, pod, svetlo="", mapa=False):
+        mm = '<canvas class="minimapa" id="minimapa" aria-hidden="true"></canvas>' if mapa else ""
+        h = hud(f'{mm}<div><h1 class="na-radek">{nazev}</h1><p class="slabe na-radek">{pod}</p></div>', (svetlo + menu) if svetlo else menu)
+        return h.replace('class="zacatek"', 'class="zacatek s-mapou"', 1) if mapa else h
+
+    def strana(soubor, titulek, telo, js, klik=None, texty=None):
+        zapis(d + soubor, stranka("Mirasky · onboarding · " + titulek, scena(telo), kresli(js, klik), styl=STYL_C + STYL_OB, texty=texty))
+
+    prsten = "var c = p.c; c.strokeStyle = MO.B.limetka; c.lineWidth = 3; c.beginPath(); c.arc(X, Y, 26, 0, 7); c.stroke(); c.globalAlpha = .35; c.lineWidth = 8; c.beginPath(); c.arc(X, Y, 34, 0, 7); c.stroke(); c.globalAlpha = 1;"
+    mapa_ari = "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Ari', hotovo: 'nic', popisky: true });"
+
+    strana("1-start.html", "1 · Start: rovnou tah", hud_ob("Beran", "vysoko nad jihozápadem") +
+           '\n<p class="napoveda nahore">Veď prst od hvězdy ke hvězdě.</p>',
+           "MO.pozadi(p); MO.kus(p, { id: 'Ari', n: 6, spojeno: 0, voditko: 'cele', duch: true });", "2-mimo.html")
+    strana("2-mimo.html", "2 · Dotek mimo hvězdu", hud_ob("Beran", "vysoko nad jihozápadem") +
+           '\n<p class="napoveda nahore">Začni na zářící hvězdě.</p>',
+           "MO.pozadi(p); var b = MO.kus(p, { id: 'Ari', n: 6, spojeno: 0, voditko: 'cele' }); var X = b[0][0], Y = b[0][1]; " + prsten +
+           " c.fillStyle = 'rgba(238,230,211,.18)'; c.beginPath(); c.arc(p.W * 0.5, p.H * 0.33, 22, 0, 7); c.fill();", "3-zvednuti.html")
+    strana("3-zvednuti.html", "3 · Prst zvednutý uprostřed", hud_ob("Beran", "3 ze 6 hvězd") +
+           '\n<p class="napoveda nahore">Pokračuj od zářící hvězdy. Nikam to nespěchá.</p>' +
+           PAS_64('<a class="tlacitko jemne" href="4-svetlo.html">Stačí</a>', ""),
+           "MO.pozadi(p); var b = MO.kus(p, { id: 'Ari', n: 6, spojeno: 3, voditko: 'cele' }); var X = b[2][0], Y = b[2][1]; " + prsten, "4-svetlo.html")
+    strana("4-svetlo.html", "4 · Světlo vzniklo", hud_ob("Beran", "kousek 1 ze 2", SVETLO(46)) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Beran · kousek 1 ze 2</h2>
+  <p><span class="hvezdicky" aria-label="2 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> Přesný tah</p>
+  <div class="radek"><svg class="ikona svetlo-ik" aria-hidden="true"><use href="{DS}/ikony.svg#svetlo"/></svg><span style="flex:1"><b>+46 světla</b><br><span class="slabe">Čím přesněji kreslíš, tím víc světla. Za světlo se nic neplatí, jen se hraje.</span></span></div>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="5-beran.html">Další kousek</a></div>
+</div></div>""", mapa_ari)
+    beran = lambda: "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }), z = 2.2, s = MIR.souhvezdi.filter(function (x) { return x.id === 'Ari'; })[0].stred, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, cerstve: 'Ari', hotovo: 'nic', popisky: true });"
+    strana("5-beran.html", "5 · Beran celý, karta odemčená", hud_ob("Tvá obloha", "1 z 88", SVETLO(120)) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Beran je celý</h2>
+  <p><span class="hvezdicky" aria-label="2 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla · 1 z 88 na tvé obloze</p>
+  <a class="radek" href="../smer-c/karta.html"><span style="flex:1">Karta Berana<br><span class="slabe">příběh, hvězdy a jiné kultury</span></span><span class="stitek ok"><span class="tecka"></span>Odemčená</span>{ik("dal")}</a>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="../smer-c/karta.html">Otevřít kartu</a><a class="tlacitko jemne" href="../smer-c/vyber.html">Vybrat další souhvězdí</a></div>
+</div></div>""", beran(), "6-navrat.html")
+    strana("5b-znovu.html", "5b · Beran celý pod 1 hvězdičkou", hud_ob("Tvá obloha", "1 z 88", SVETLO(64)) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Beran je celý</h2>
+  <p><span class="hvezdicky" aria-label="0 ze 3 hvězdiček" role="img"><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +18 světla · 1 z 88 na tvé obloze</p>
+  <p class="slabe">Kartu Berana odemkne tah aspoň na jednu hvězdičku. Zkusit to můžeš kdykoli, bez čekání.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="1-start.html">Nakreslit znovu a odemknout</a><a class="tlacitko jemne" href="../smer-c/vyber.html">Vybrat další souhvězdí</a></div>
+</div></div>""", beran())
+    strana("6-navrat.html", "6 · Zásobník prázdný: návrat", hud_ob("Tvá obloha", "2 z 88", SVETLO(212)) + """
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Obloha počká</h2>
+  <p>Další kousek bude ve 21:45. Celá obloha bude připravená ve 23:15.</p>
+  <p class="slabe">Hvězdy přibývají, i když nehraješ.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="7-upozorneni.html">Dobrou noc</a></div>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari'], tier: 1, popisky: true });")
+    strana("7-upozorneni.html", "7 · Upozornění: vlastní vysvětlení", hud_ob("Tvá obloha", "2 z 88", SVETLO(212)) + """
+<div class="list-pozadi"><div class="list" role="dialog" aria-modal="true" aria-labelledby="n">
+  <h2 id="n">Mám ti dát vědět?</h2>
+  <p>Nejvýš jednou denně, až bude obloha připravená. Nikdy mezi 22:00 a 7:00. Vypneš to v Nastavení.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="8-druha.html" onclick="ukazToast('Teď se zeptá systém.')">Povolit upozornění</a><a class="tlacitko jemne" href="8-druha.html">Teď ne</a></div>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari'], tier: 1, popisky: true }); MO.ztlum(p, 0.3);")
+    strana("8-druha.html", "8 · 2. návštěva: vítej zpátky", hud_ob("Býk", "kousek 2 ze 3 · vysoko nad jihem", SVETLO(212), mapa=True) +
+           '\n<p class="napoveda nahore">Vítej zpátky. Mezitím přibyly 3 kousky.</p>',
+           "MO.pozadi(p); MO.kus(p, { id: 'Tau', n: 4, spojeno: 0, voditko: 'cele', duch: true }); var mm = document.getElementById('minimapa'), q = MO.platno(mm); MO.mapa(q, { cx: q.W / 2, cy: q.H / 2, R: q.W / 2 - 1, zvyraznit: 'Tau', svetove: ['', '', '', ''] });", "../smer-c/souhlas-ump.html")
+    strana("9-vymena.html", "9 · 2. návštěva: první výměna světla", hud_ob("Tvá obloha", "3 z 88", SVETLO(286)) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Býk · kousek 2 ze 3</h2>
+  <p><span class="hvezdicky" aria-label="3 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla</p>
+  <div class="radek"><span style="flex:1"><b>Větší dalekohled</b><br><span class="slabe">Víc nových hvězd za hodinu. Světlo se jen hraje, nic neplatíš.</span></span></div>
+  <div class="tlacitka"><button class="tlacitko" type="button" onclick="ukazToast('Vyměněno. Dalekohled úroveň 1.')"><svg class="ikona svetlo-ik" aria-hidden="true"><use href="{DS}/ikony.svg#svetlo"/></svg>Vyměnit za 60 světla</button><a class="tlacitko hlavni" href="10-hledani.html">Další kousek</a></div>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Tau', hotovo: ['Ari'], popisky: true });")
+    strana("11-navrat3.html", "11 · 3. návštěva: poslední nabídka upozornění", hud_ob("Tvá obloha", "6 z 88", SVETLO(410)) + """
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Obloha počká</h2>
+  <p>Další kousek bude v 7:30. Celá obloha bude připravená v 9:00.</p>
+  <label class="spinac">Dej mi vědět, až bude obloha připravená<input type="checkbox" onchange="ukazToast(this.checked ? 'Teď se zeptá systém.' : 'Vypnuto.')"></label>
+  <p class="slabe">Nejvýš jednou denně, nikdy mezi 22:00 a 7:00. Víckrát se nezeptám, najdeš to v Nastavení.</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="1-start.html">Dobrou noc</a></div>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari', 'Tau'], tier: 1, popisky: true });")
+    strana("10-hledani.html", "10 · 3. návštěva: hledání", hud_ob("Tvá obloha", "5 z 88", SVETLO(340)) + """
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <h2 id="n">Najdi, co znáš</h2>
+  <label class="pole"><span>Najít souhvězdí</span><input type="search" placeholder="Třeba Velký vůz" autocomplete="off"></label>
+  <p class="slabe">Stačí začátek jména, i bez háčků. Najde i lidová jména.</p>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari', 'Tau'], tier: 1, popisky: true });")
+
+
 # ---------------------------------------------------------------- Rozcestník náčrtů
 def index():
     def radek(href, text, vpravo=""):
@@ -1085,6 +1183,12 @@ def index():
         R("notifikace.html", "Žádost o upozornění (Dobrou noc 1. návštěvy)"), R("vyber.html", "Vyber si další souhvězdí (1. den)"),
         R("cekani.html", "Čekání na další kousek (rytmus A)"), R("poloha.html", "Žádost o polohu (první vlastní otevření mapy)"),
         radek("spolecne/nastaveni.html", "Nastavení · upozornění a tlačítka pohledu")])
+    O = lambda h, t, v="": radek("onboarding/" + h, t, v)
+    c += karta("Onboarding (19. 12.)", "Prvních 10 minut a 2. a 3. návštěva. Popis v ONBOARDING.md. Na nebi klepni kamkoli a tok jde dál.", [
+        O("1-start.html", "1 · Start: rovnou tah"), O("2-mimo.html", "2 · Dotek mimo hvězdu"), O("3-zvednuti.html", "3 · Prst zvednutý uprostřed"),
+        O("4-svetlo.html", "4 · Světlo vzniklo"), O("5-beran.html", "5 · Beran celý, karta odemčená"), O("5b-znovu.html", "5b · Pod 1 hvězdičkou: nakreslit znovu"),
+        O("6-navrat.html", "6 · Zásobník prázdný: návrat"), O("7-upozorneni.html", "7 · Upozornění: vlastní vysvětlení"),
+        O("8-druha.html", "8 · 2. návštěva: vítej zpátky"), O("9-vymena.html", "9 · První výměna světla"), O("10-hledani.html", "10 · 3. návštěva: hledání"), O("11-navrat3.html", "11 · 3. návštěva: poslední nabídka upozornění")])
     s = karta("Společné · slupka sítě", "Stejná ve všech variantách, liší se jen vstup (A a C z menu, B z rohů úvodu). Další hry jsou skryté, dokud je v síti jen jedna appka.", [
         radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")])
     zapis("index.html", f"""<!DOCTYPE html>
@@ -1106,5 +1210,5 @@ def index():
 
 
 if __name__ == "__main__":
-    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); slupka(); index()
+    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); slupka(); index()
     print("hotovo:", KOREN)

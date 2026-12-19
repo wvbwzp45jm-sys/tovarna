@@ -113,15 +113,20 @@
     c.fillStyle = ag; c.fillRect(cx - R, cy - R, 2 * R, 2 * R);
     M.pozadi.forEach(function (s) { var alt = 90 * (1 - Math.hypot(s[0], s[1])), ext = Math.max(0.15, Math.min(1, alt / 25)), q = rt(s);
       if (s[2] < 5.0) hvezda(c, cx + q[0] * R, cy + q[1] * R, s[2], s[3], { r: Math.max(0.5, velikost(s[2]) * 0.55), jas: jasMag(s[2]) * ext, zare: velikost(s[2]) * 1.6 }); });
-    var hot = function (s) { return o.hotovo === "vse" ? true : o.hotovo === "nic" ? false : s.hotovo; };
+    var hot = function (s) { return o.hotovo === "vse" ? true : o.hotovo === "nic" ? false : Array.isArray(o.hotovo) ? o.hotovo.indexOf(s.id) >= 0 : s.hotovo; };
     M.souhvezdi.forEach(function (s) {
-      var akt = s.id === o.zvyraznit, barvaC, sir;
-      if (akt) { barvaC = B.limetka; sir = 2; }
+      var akt = s.id === o.zvyraznit || s.id === o.cerstve, barvaC, sir;
+      if (s.id === o.cerstve) { // právě dokreslené: záře pod souhvězdím, silná čára (onboarding, Android: „jen malá zelená čárka“)
+        var q0 = rt(s.stred), gx = cx + q0[0] * R, gy = cy + q0[1] * R, gr = Math.max(36, R * 0.16), gz = c.createRadialGradient(gx, gy, 0, gx, gy, gr * 1.6);
+        gz.addColorStop(0, rgba(B.limetka, 0.28)); gz.addColorStop(1, rgba(B.limetka, 0)); c.fillStyle = gz; c.beginPath(); c.arc(gx, gy, gr * 1.6, 0, 7); c.fill();
+        barvaC = B.limetka; sir = 4; }
+      else if (akt) { barvaC = B.limetka; sir = 2; }
       else if (o.tier && s.tier === o.tier && !hot(s)) { barvaC = rgba(B.sodik, 0.75); sir = 1.4; }
       else if (hot(s)) { barvaC = rgba(B.text, 0.6); sir = 1.3; }
       else if (s.tier <= 3) { barvaC = rgba(B.srst, 0.38); sir = 1; }
       else { barvaC = rgba(B.srst, 0.16); sir = 1; }
       s.cary.forEach(function (ca) { cara(c, ca.map(function (b) { var q = rt(b); return [cx + q[0] * R, cy + q[1] * R]; }), barvaC, sir, akt); });
+      if (s.id === o.cerstve) s.cary.forEach(function (ca) { ca.forEach(function (b) { var q = rt(b); hvezda(c, cx + q[0] * R, cy + q[1] * R, 2, 0.5, { r: 4.5, zare: 16, jas: 1 }); }); });
     });
     c.restore();
     if (o.vyrez) { // výřez displeje kolem souhvězdí (minimapa ve stupni 3)
@@ -140,13 +145,17 @@
     [[0, -1], [0, 1], [-1, 0], [1, 0]].forEach(function (b, i) { var q = rt(b); c.fillText(sv[i], cx + q[0] * (R + 10), cy + q[1] * (R + 10)); });
     if (o.popisky) {
       c.font = "12px " + pismo();
-      var kand = M.souhvezdi.filter(function (s) { return (o.popiskyVse || hot(s) || s.id === o.zvyraznit || (o.tier && s.tier === o.tier)) && s.alt >= 8; })
-        .sort(function (a, b) { return (b.id === o.zvyraznit) - (a.id === o.zvyraznit) || b.alt - a.alt; });
+      var kand = M.souhvezdi.filter(function (s) { return (o.popiskyVse || hot(s) || s.id === o.zvyraznit || s.id === o.cerstve || (o.tier && s.tier === o.tier)) && s.alt >= 8; })
+        .sort(function (a, b) { return (b.id === o.cerstve) - (a.id === o.cerstve) || (b.id === o.zvyraznit) - (a.id === o.zvyraznit) || b.alt - a.alt; });
       kand.forEach(function (s) {
         var q = rt(s.stred), t = s.jm[o.jazyk || "cs"], x = cx + q[0] * R, y = cy + q[1] * R, w = c.measureText(t).width + 6, h = 16;
         var bx = { x0: x - w / 2, x1: x + w / 2, y0: y - h / 2, y1: y + h / 2 };
         if (obsazeno.some(function (q) { return bx.x0 < q.x1 && bx.x1 > q.x0 && bx.y0 < q.y1 && bx.y1 > q.y0; })) return;
-        obsazeno.push(bx); c.fillStyle = s.id === o.zvyraznit ? B.text : rgba(B.text, 0.7); c.fillText(t, x, y);
+        obsazeno.push(bx);
+        if (s.id === o.cerstve) { var vel = 16; c.font = "600 " + vel + "px " + pismo(); var w2 = c.measureText(t).width + 20, yy = y + Math.max(40, R * 0.2);
+          c.fillStyle = rgba(B.nebe, 0.85); c.beginPath(); if (c.roundRect) c.roundRect(x - w2 / 2, yy - 15, w2, 30, 15); else c.rect(x - w2 / 2, yy - 15, w2, 30); c.fill();
+          c.strokeStyle = B.limetka; c.lineWidth = 1.5; c.stroke(); c.fillStyle = B.text; c.fillText(t, x, yy); c.font = "12px " + pismo(); return; }
+        c.fillStyle = s.id === o.zvyraznit ? B.text : rgba(B.text, 0.7); c.fillText(t, x, y);
       });
     }
   }
