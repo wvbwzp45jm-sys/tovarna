@@ -79,3 +79,25 @@ Pro Roadmapu v Domově (data/navrh-limity-roadmapa.md, bod 5, Vojta schválil 19
 - Popisek tempa nenaráží na větu nad ním při žádné velikosti písma, mezera je 10 px.
 - Neověřeno: VoiceOver na iPhonu a psaní zprava doleva (RTL), i když návrh používá logické vlastnosti.
 - Šrafa „propadne“ je jemná a nedosahuje kontrastu 3:1. Smysl nese i věta a legenda, proto je to vědomě dekorace.
+
+## D37 · Stav Minie nahoře na Přehledu (doplněk D34)
+
+Vojta 19. 12. chce na Přehledu vidět stavy („limitové, jestli vše ok“). Návrh Výzkumu: `~/kod/vyzkum/interni/domov/NAVRH-STAVY-2026-12-19.md`. D34 zůstává (detaily jsou v Dílně), nahoru jde jen jedna lidská věta o celku:
+
+- **Vše běží:** poslední úsek souhrnu v hlavičce „· Minie běží“ se zelenou tečkou (`.stitek .tecka`, stav OK je klidný). Je šedý, bez čísel a bez žargonu. Když se souhrn nevejde na řádek, ustoupí nejdřív počasí, stejně jako dnes.
+- **Něco nehraje:** do slotu hlášky (nejvýš 1) přijde `a.hlaska.pozor` „Minie: 1 věc potřebuje Vojtu ›“, odkaz do Stavu Minie. Věta nesmí obsahovat cesty k souborům ani názvy rutin. Adresát je jmenovaný, takže Anička ví, že to není její. Hláška o domácnosti (offline, Rohlík) má přednost a Minie pak spadne do souhrnu jako „· 1 věc pro Vojtu“.
+- **Oprava 2.3:** 2.3 hlášku zneutrálnila, protože ukazovala technický text. Barva `--pozor` pro skutečnou poruchu je podle pravidel v pořádku, vadil žargon. Proto se při problému vrací `.pozor`, ale jen s lidskou větou.
+- **Přehled:** Přehled ukazuje jen „běží“ nebo „potřebuje Vojtu“, žádná procenta limitů (D34). Ta jsou v Dílně v řádku stavu karty Stav Minie: „✓ vše běží · 5h 45 % · týden 86 % (stíháme)“.
+
+**Nové v CSS:** nic.
+
+## D38 · Limity s tempem ve Stavu Minie = D35
+
+Žádná druhá komponenta. Stav Minie použije `.rozpocet` z D35 v jednoduché podobě:
+
+- **Týden:** pruh s jedním segmentem `.utraceno` a čárou `.tempo` („čas 97 %“).
+- **5h okno:** `.pruh-okno`.
+- **Nad pruhy věta**, třeba „Týden 86 % · stíháme“ nebo „Týden 86 % · nestíháme, čas 60 %“. „Nestíháme“ je `.stitek.pozor`.
+- **Bez legendy**, protože je tu jen jedno pásmo.
+
+Tempo počítá appka bez AI: čas = 1 − (reset − teď) / 7 dní. Stíháme, když spotřeba ≤ čas + rezerva tempa. Roadmapa a Stav Minie tak mají jednu komponentu, která má v každém místě jinou hustotu.
