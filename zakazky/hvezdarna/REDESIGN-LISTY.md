@@ -111,10 +111,10 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 
 | Místo | Druh | Hlavní tlačítko | Kam vede |
 |---|---|---|---|
-| **Co spojíš teď?** (domov) | list nad oblohou, střední | Spojit {souhvezdi} | Kreslení |
+| **Co spojíš teď?** (domov) | list nad oblohou, střední | Spojit: {souhvezdi} | Kreslení |
 | **Kreslení** | scéna, HUD (název, světlo, menu) | – | Výsledek |
 | **Výsledek** | list, sbalený | Další kousek · Otevřít kartu · Nakreslit znovu a odemknout · Dobrou noc (vždy jen jedno, podle stavu) | Kreslení / Karta / Obloha počká |
-| **Karta** | celá obrazovka (Detail) | Spojit další (nebo Spojit {souhvezdi}, když je zamčená a nehotová) | Co spojíš teď? / Kreslení |
+| **Karta** | celá obrazovka (Detail) | Spojit další (nebo Spojit: {souhvezdi}, když je zamčená a nehotová) | Co spojíš teď? / Kreslení |
 | **Obloha počká** | list, střední | Dobrou noc | konec návštěvy |
 
 **Vedlejší** (nikdy v cestě smyčce):
@@ -122,7 +122,7 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 | Místo | Druh | Vchod |
 |---|---|---|
 | Souhvězdí (dřív Atlas + hledání) | celá obrazovka (Seznam) | „Všechna souhvězdí“ v listu výběru, menu |
-| Za světlo (dalekohled, skupiny) | celá obrazovka (Formulář) | klepnutí na „212 světla“ v HUD, menu |
+| Za světlo (dalekohled, skupiny) | celá obrazovka (Formulář) | menu a řádek u zavřené skupiny v Souhvězdích. HUD světla je jen údaj (K10). |
 | Menu | list, střední | ikona menu: Souhvězdí, Za světlo, Jak hrát, Nastavení (4) |
 | Nastavení, Profil, Jazyk | celá obrazovka | menu |
 | Kvíz | celá obrazovka | sám při návratu (KVIZ.md) |
@@ -137,7 +137,7 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 - „Tvá obloha“ v menu;
 - zpětná vazba v menu (přesouvá se do Nastavení).
 
-**Minimapa** během tahu jen ukazuje polohu. Klepnutí otevře mapu jako náhled bez výběru, zavře se tahem dolů.
+**Minimapa** během tahu jen ukazuje polohu a není klikatelná (K11). Celá mapa je až mezi tahy.
 
 ### 3.2 Jednotný systém listů
 
@@ -146,7 +146,7 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 
    | Detent | Výška | Co je vidět | Kde |
    |---|---|---|---|
-   | skrytý | úchyt 24 px a název v kapsli | obloha | každý nemodální list |
+   | skrytý | kapsle s úchytem a názvem, dotykový cíl celá kapsle ≥ 48 px (K4) | obloha | každý nemodální list |
    | sbalený | nadpis, 1 řádek stavu, hlavní tlačítko | obloha a hlavní akce | výsledek (výchozí) |
    | střední | obsah do 60 % výšky | rozhodnutí | výběr, menu, Obloha počká, souhlas |
    | plný | do `100dvh − 88px`, roluje | podrobnosti | výsledek rozbalený |
@@ -154,8 +154,8 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
    Při písmu ≥ 150 % se střední detent rovná plnému a hlavní tlačítko se lepí dole (`.akce-dole`, Smaragd už má `.list .akce-dole`).
 3. **Zavírání** je u každého listu stejné:
    - tah za úchyt nebo hlavičku dolů o jeden detent;
-   - klepnutí vedle (na oblohu) sbalí nebo skryje nemodální list a zavře modální;
-   - systémové Zpět udělá totéž co klepnutí vedle.
+   - klepnutí vedle zavře **jen modální** list (menu, souhlas). Na domově je klepnutí na oblohu vyhrazené výběru souhvězdí a list nesbaluje (K2), takže klepnutí má všude jeden význam;
+   - systémové Zpět zavře modální list a rozbalený výsledek sbalí. Na domovském listu odejde z appky (Android), list neskrývá (K12).
 
    Křížek (`zavrit`) mají jen modální listy, vpravo v hlavičce. Slovní zavírače („Pokračovat“, „Zavřít“, „Zpět ke hvězdám“) mizí.
 4. **Nejvýš 1 hlavní tlačítko** (`.tlacitko.hlavni`). Vedlejší akce jsou řádky (`.radek`) nebo jemná tlačítka, nikdy druhé plné.
@@ -163,7 +163,7 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 
    | List | Nadpis | Podnadpis (1 řádek) |
    |---|---|---|
-   | výběr | Co spojíš teď? | 3 kousky jsou připravené. Vyber jedno, zbytek počká. |
+   | výběr | Co spojíš teď? | Vyber souhvězdí. Kousky na něj čekají v zásobníku. (Počet kousků je v HUD, K3.) |
    | výsledek, kousek | Kousek je spojený | hvězdičky · +46 světla |
    | výsledek, celé | Hotovo: {souhvezdi} | hvězdičky · +74 světla · štítek karty |
    | výsledek pod 0,40 | Hotovo: {souhvezdi} | Kartu odemkne tah aspoň na jednu hvězdičku. |
@@ -174,20 +174,21 @@ Obloha + list „Co spojíš teď?“ ──[Spojit X]──> Kreslení (bez lis
 ### 3.3 Výběr souhvězdí a stavy
 
 **Jedno místo výběru:** list „Co spojíš teď?“.
-- **3 doporučené volby** (DETAIL 11.3) jako `role="radio"` dlaždice s obrysem 56 px, jménem, jedním řádkem a štítkem stavu. Jedna je předvybraná.
+- **3 doporučené volby** (DETAIL 11.3) jako `role="radio"` dlaždice v `role="radiogroup"` se šipkami (v RTL obráceně, K12), s obrysem 56 px, jménem, jedním řádkem a štítkem stavu. **Předvybrané je rozkreslené souhvězdí**, když nějaké je, jinak první doporučené (K6).
 - Pod nimi je řádek **Všechna souhvězdí** na celou obrazovku Souhvězdí.
 - Klepnutí na souhvězdí na mapě **jen vybere** (dlaždice se nahradí tímto souhvězdím a na mapě se zvýrazní).
-- **Spouští jen hlavní tlačítko „Spojit {souhvezdi}“.** Jméno je v 1. pádě, „Spojit“ je infinitiv, takže to jde bez rodu. V jazycích, kde to nejde, platí „Spojit: {souhvezdi}“.
-- V Souhvězdích vede klepnutí na řádek na Kartu. Karta má hlavní „Spojit {souhvezdi}“ (zamčená, nehotová), „Nakreslit znovu a odemknout“ (hotová pod 0,40), nebo „Spojit další souhvězdí“ (odemčená).
+- **Spouští jen hlavní tlačítko „Spojit: {souhvezdi}“.** Dvojtečka drží jméno v 1. pádě, protože „Spojit Persea“ by byl 4. pád (K1). Totéž ve všech 20 jazycích.
+- Při písmu ≥ 150 % je mapa nad listem jen pruh a výběr klepnutím na mapu se vědomě nahrazuje dlaždicemi a Souhvězdími. HUD se zkrátí na ikonu a číslo (K5).
+- V Souhvězdích vede klepnutí na řádek na Kartu. Karta má hlavní „Spojit: {souhvezdi}“ (zamčená, nehotová), „Nakreslit znovu a odemknout“ (hotová pod 0,40), nebo „Spojit další souhvězdí“ (odemčená).
 
 **5 stavů, jeden štítek všude** (výběr, Souhvězdí, karta, výsledek):
 
 | Stav | Štítek | Obrys | Na mapě |
 |---|---|---|---|
 | zavřená skupina | bez štítku, řádek 62 % neprůhledný, věta „Otevře se za 50 světla“ jen v nadpisu skupiny | žádný | nezobrazuje se |
-| nové | `.stitek` „nové“ | čárkovaný | oranžově (tier dnes) |
+| nové (výchozí) | bez štítku, štítky jen pro odchylky (K7) | čárkovaný | oranžově (tier dnes) |
 | rozkreslené | `.stitek.aktivni` „1 ze 2“ | z části limetkový | oranžově a limetkový kus |
-| hotové, karta zamčená | `.stitek.pozor` „Nakreslit znovu“ | bíle | bíle |
+| hotové, karta zamčená | neutrální `.stitek` „Nakreslit znovu“ (ne `.pozor`, protože prohrát nejde, K8) | bíle | bíle |
 | hotové, karta odemčená | `.stitek.ok` „Karta“ | bíle s limetkovou | bíle, čerstvé se zvýrazní (ONBOARDING 5) |
 
 Legenda se ukáže jednou, v Souhvězdích nad prvním oddílem, a je v Jak hrát.
@@ -196,9 +197,9 @@ Legenda se ukáže jednou, v Souhvězdích nad prvním oddílem, a je v Jak hrá
 
 | Snímek | Co ukazuje |
 |---|---|
-| `390-tmave-1-vyber.png` | „Co spojíš teď?“: 3 volby s obrysem a stavem, Všechna souhvězdí, jedno hlavní tlačítko. |
-| `390-tmave-1-vyber-ar.png` | Totéž v RTL arabsky: obrysy vpravo, štítky vlevo. HUD náčrtu zůstal česky, je to jen náčrt. Snímek je z verze před přesunem Všechna souhvězdí do řádku. |
-| `390-tmave-1-vyber-pismo200.png` | 200 %: list roluje, Spojit se lepí dole. Na tomto snímku ještě prosvítá obsah pod tlačítkem. Ve hře je to `.list .akce-dole` s pozadím listu, v náčrtu ho přebíjí styl scény. |
+| `390-tmave-1-vyber.png` | „Co spojíš teď?“: předvybraný rozkreslený Beran, nová souhvězdí bez štítku, Všechna souhvězdí, jedno hlavní „Spojit: Beran“. |
+| `390-tmave-1-vyber-ar.png` | Totéž v RTL arabsky: obrysy vpravo, štítky vlevo. HUD náčrtu zůstal česky, je to jen náčrt. |
+| `390-tmave-1-vyber-pismo200.png` | 200 %: list roluje, hlavní tlačítko se lepí dole. **Snímek je z verze před kritikou:** předvybraný Perseus, „Spojit Perseus“ a HUD přes mapu. Opravy K1, K5 a K6 jsou v textu.
 | `390-tmave-2-vysledek.png` | Sbalený výsledek: Hotovo, štítek karty, hvězdičky, jedno tlačítko. Dokreslené souhvězdí je vidět nad listem. |
 | `390-tmave-3-atlas.png` | Souhvězdí jako celá obrazovka: hledání, filtr (3 volby), stavy jedním štítkem, zavřená skupina tlumeně. |
 | `390-tmave-4-karta.png` | Karta s odpovědí a hlavní akcí „Spojit další souhvězdí“ na první obrazovce. |
@@ -220,36 +221,62 @@ Legenda se ukáže jednou, v Souhvězdích nad prvním oddílem, a je v Jak hrá
 
 Nové a změněné klíče jsou bez rodu a pádu:
 - `vyber_titulek` „Co spojíš teď?“
-- `vyber_veta` „{n} kousky jsou připravené. Vyber jedno, zbytek počká.“ (plurál přes `Intl.PluralRules`)
-- `spojit_x` „Spojit {souhvezdi}“
+- `vyber_veta` „Vyber souhvězdí. Kousky na něj čekají v zásobníku.“
+- `hud_kousky` „{n} kousky připravené“ (plurál přes `Intl.PluralRules`)
+- `spojit_x` „Spojit: {souhvezdi}“
 - `vsechna_souhvezdi` „Všechna souhvězdí“
 - `kousek_spojeny` „Kousek je spojený“
 - `spojit_dalsi` „Spojit další souhvězdí“
 - `menu_titulek` „Kam dál?“
-- `stav_nove` „nové“
 - `stav_znovu` „Nakreslit znovu“
 - `stav_karta` „Karta“
 - `souhvezdi_titulek` „Souhvězdí · {n} z 88“
 - `jak_1b` „Hvězdičky ukazují přesnost tahu.“ (místo „jak přesně jsi tah vedl“)
 
-Je to 12 klíčů v 20 jazycích, dodá vývojář.
+Je to 12 klíčů v 20 jazycích (místo `stav_nove` je `hud_kousky`), dodá vývojář.
 
 ### 3.7 Pořadí změn pro vývojáře a odhad
 
 | # | Změna | Soubory | Dní |
 |---|---|---|---|
-| 1 | Klepnutí na souhvězdí jen vybírá (mapa, návrhy). Spouští jen „Spojit X“. | hra.js, mapa.js | 0,5 |
+| 1 | Klepnutí na souhvězdí jen vybírá (mapa, návrhy). Spouští jen „Spojit: X“. Minimapa a HUD světla jsou během tahu neklikatelné. | hra.js, mapa.js | 0,5 |
 | 2 | List „Co spojíš teď?“ místo `details` mapy: 3 volby s obrysem (`portret` 56 px), Všechna souhvězdí, Spojit X lepivě. Pryč „Další · změnit“. | index.html, hra.js, hra.css | 1,5 |
 | 3 | Systém listů: jedna vrstva (zásobník listů nahradit jedním aktivním), detenty skrytý, sbalený, střední a plný, zavírání tahem, vedle a Zpět, křížek u modálních, pryč slovní zavírače | hra.js, hra.css | 1,5 |
 | 4 | Výsledek: sbalený s 1 tlačítkem podle stavu, rozbalený bez duplicitního řádku Karta, Sdílet a Hudba jako jemné řádky | index.html, hra.js | 0,5 |
 | 5 | Karta: hlavní akce na 1. obrazovce podle stavu, Zpět vede na výběr | hra.js | 0,25 |
 | 6 | Souhvězdí jako celá obrazovka (Seznam): hledání nahoře vždy, filtr Vše, Rozkreslená a Hotová, stavy jedním štítkem, zavřené skupiny tlumeně, otevírání skupin jen v Za světlo | index.html, atlas.js, hra.js | 1,25 |
-| 7 | Za světlo jako celá obrazovka (Formulář) z HUD světla: řádky pod sebou, tlačítko na celou šířku, u neaktivní jen „Chybí N světla“ | index.html, hra.js, hra.css | 0,5 |
+| 7 | Za světlo jako celá obrazovka (Formulář) z menu: řádky pod sebou, tlačítko na celou šířku, u neaktivní jen „Chybí N světla“ | index.html, hra.js, hra.css | 0,5 |
 | 8 | Menu na 4 volby, zpětná vazba do Nastavení. Jak hrát bez rodu a meteor bez limitu. | index.html, texty | 0,25 |
 | 9 | Texty: 12 klíčů × 20 jazyků, překreslení listu po změně jazyka (F11) | texty/*.json, hra.js | 0,5 |
 | 10 | Testy: jednotkové (výběr nespouští, jedna vrstva), prohlížeč 390 a 720, cs, ar a ja, 200 %, Android emulátor | testy | 1 |
 | | **Celkem** | | **8** |
 
+**Na DS se nečeká:** detenty a křížek zůstávají zatím v CSS hry. Návrhy D-a až D-c jdou samostatně do relace Design systém (pravidlo 12). Body 1–5 a UT kolo 5 na ně nečekají (K13).
+
 **Pořadí:** 1 a 2 (největší zmatek: výběr), pak 3 (listy), 4 a 5 (smyčka), 6 a 7 (vedlejší), 8–10. Po bodech 1–5 je hratelná ukázka pro UT kolo 5.
 
-**Zachovává se:** kvíz (KVIZ.md), onboarding (ONBOARDING.md: nápovědy, Obloha počká, pořadí žádostí), varianta B (Nakreslit znovu a odemknout), zvýraznění dokresleného a rytmus A.
+**Zachovává se:** kvíz (KVIZ.md), onboarding (ONBOARDING.md: nápovědy, Obloha počká, pořadí žádostí; cesty v krocích 1.6 a 1.7 podle oddílu 3.8), varianta B (Nakreslit znovu a odemknout), zvýraznění dokresleného a rytmus A.
+
+### 3.8 Návaznost na ONBOARDING.md (K9)
+
+- **Krok 1.6:** zavření karty vede na „Co spojíš teď?“, ne na výsledek.
+- **Krok 1.7:** výběr je list „Co spojíš teď?“ s předvybraným Býkem a tlačítkem „Spojit: Býk“. T4 a T5 měří stejné události, T5 vzniká klepnutím na Spojit.
+- **Vítej zpátky a kvíz** zůstávají před domovem. Po kvízu se ukáže rovnou „Co spojíš teď?“.
+
+## 4. Kritika (19. 12.)
+
+Kritik poslal 13 připomínek a všechny jsou zapracované:
+
+- K1: pád ve „Spojit: X“
+- K2: klepnutí na oblohu jen vybírá
+- K3: kousky jsou v HUD
+- K4: kapsle ≥ 48
+- K5: 200 % (zkrácený HUD, mapa jako pruh)
+- K6: předvybrané rozkreslené
+- K7: „nové“ bez štítku
+- K8: neutrální štítek
+- K9: oddíl 3.8
+- K10: Za světlo není v HUD
+- K11: minimapa neklikatelná
+- K12: radiogroup, šipky a Zpět
+- K13: DS samostatně
