@@ -635,3 +635,38 @@ Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
 **Neověřeno:** Android v emulátoru a na telefonu (systémový dialog upozornění, 48 dp, souhlas ve 2. návštěvě), iOS na telefonu (prázdná obrazovka se pořád řeší). Upozornění na webu jsem zkoušela jen přes mock (`upoz=1`).
 
 **Otevřené:** návrh 48 dp čeká na relaci Design systém (navrhy-ds/smaragd-2.3-dotyk.md). SDK v ~/kod/sit (consent.request, bez UMP a ATT při startu) je necommitnuté a musí ho commitnout vedoucí.
+
+## Spojnice: skutečná příčina a oprava (vývojář, 19. 12.)
+
+**Příčina.** Data jsou v pořádku, chyba byla v mechanice. Hra neznala hrany, jen hvězdy:
+1. „Spojeno“ znamenalo, že se tah hvězdy jen dotkl. Kousek se dokončil, když byly dotčené všechny hvězdy, ať už spojnice nakreslená byla, nebo ne.
+2. Vodítko (tečkovaná čára) a přesnost vedly hvězdy po sobě podle indexu (k → k+1). U rozvětvených souhvězdí to nejsou skutečné hrany: u And vede hrana 2–4, ne 3–4.
+3. Kousky (`kousky()`) dělily hvězdy jen podle počtu, takže hrana mohla vést do dřívějšího kousku. Příklad je Cyg 4–7: hvězdy 4 a 5 mají hranu jen ke hvězdám 3 a 2 z prvního kousku. V kousku pak stály samotné, bez spojnice, a hra k nim chtěla „nakreslit“ čáru.
+4. Neúplný tah (Stačí, 30 s, minimapa) přičetl počet dotčených hvězd, ne které to byly. Ve výsledku pak mohla zůstat hvězda bez čáry.
+
+`sloucTahy` ani přichycení příčinou nebyly.
+
+**Oprava (jadro.js i jadro.py, parita):**
+- Hrany se berou z čar (`hranyCar`). Hrana patří kousku své pozdější hvězdy, takže se nikdy nerozdělí. Hranice kousků se posunou, aby každá hvězda měla v kousku hranu.
+- Cíle kousku jsou nové hvězdy plus kotvy, tedy už svítící konce hran z dřívějších kousků.
+- `prechodyTahu` spojí hranu, když tah vede z poslední potvrzené hvězdy. Dotyk cizí hvězdy cestou nevadí a přednost má nespojená hrana.
+- `kousekHotov` pustí kousek dál až se všemi hranami. Neúplný kousek nic nepřidá a počká.
+- Po zvednutí prstu hra ukáže zbylé hrany tečkovaně a pulzující hvězdu. „Pokračuj od zářící hvězdy“ se ukáže jen poprvé a po 8 s nečinnosti znovu.
+- Ladicí můstek posílá zbylé tahy a `android-emulator.sh` jede po jednom tahu.
+
+**Test:** `test_hrany.py` + `hrany_test.mjs` projdou všech 88 souhvězdí a 139 kousků. 40 kousků potřebuje víc tahů, nejvíc 3 (Ori 2). Zkouší se tah po rozkladu (Euler, nejmenší počet), náhodné pořadí a směr, začátek u prostřední hvězdy a začátek uprostřed hrany. Kontroluje se, že dokonci přidá postup jen za celý kousek. Prohlížeč na 390 px: Cru (2 tahy) a And a Ori (4 tahy, celý obrazec přes „Nakreslit znovu“) v cs a ar se dokončí, mezitím je všechno zelené.
+
+**Otevřené:**
+- Slabé hvězdy mimo čáry (`sx`, stupně 4–5 s dalekohledem) jsou dál samostatné cíle bez spojnice a jsou to samostatné kousky za obrazcem, po staru. Tvoří asi 80 % hvězd tierů 4–8 (3265 proti 699). Kdyby z nich přestaly být cíle, atlas by trval 2,5 týdne místo 5–10, takže ekonomika potřebuje rozhodnutí (Vojta / vedoucí).
+- Hvězdy blíž než 2 × tolerance (Sgr) jsou na 335 px nerozlišitelné, takže jejich hrana se může spojit „zadarmo“.
+- Android emulátor: adb ze sandboxu nejde. Skript jede po tazích, první souhvězdí (Ari) je ale jednotahové, a vícetahový případ v emulátoru tak nevyzkouší.
+
+## Karty: citace Ori/Cas/Cru a licence fotek (vývojář karet, 19. 12.)
+
+- **Citace:** Ori má 32 tvrzení, Cas 20 a Cru 20, každé s doslovnou citací (commit bf8415e). Odvozené údaje jsou v poznámkách karet: u Orionu „nad jihem“, u Cru příklady míst.
+- **Licence fotek (rozhodnutí koordinátora 19. 12.):** pravidlo je „CC BY nebo PD, bez SA, NC a ND“. Povolené zdroje fotek jsou ESO (kredit začíná ESO), ESA/Webb a nově ESA/Hubble (esahubble.org, CC BY 4.0, https://esahubble.org/copyright/). Kredit se uvádí doslovně.
+  - Filtr povolena_fotka v data/stahni.py teď pouští i ESA/Hubble a stahuje z cdn.esahubble.org thumb700x.
+  - Text u karty (k_zdroje_uvod, 20 jazyků) zní „Fotky ESO, ESA/Webb a ESA/Hubble …“.
+  - Řádek fotek v TITULKY.md (přes sestav.py) uvádí i ESA/Hubble.
+- **Beran:** přidaná fotka potw1945a (NGC 772, Constellation: Aries), kredit „ESA/Hubble & NASA, A. Seth et al.“. Popisek je ve 20 jazycích s citací ze stránky ESA/Hubble. Druhým modelem ho nikdo nekontroloval, je to jedna věta.
+- **Pro vývojáře hry:** komentář v hra/hra.js:1389 pořád říká „fotky jen ESO a ESA/Webb“. Neměnila jsem ho.

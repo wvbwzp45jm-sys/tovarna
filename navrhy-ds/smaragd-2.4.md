@@ -75,7 +75,7 @@ Pro Roadmapu v Domově (data/navrh-limity-roadmapa.md, bod 5, Vojta schválil 19
 **Nové v CSS:** `.rozpocet` (+ `.pruh-tyden`, `.utraceno`, `.plan`, `.rezerva`, `.tempo`, `.pruh-okno`, `.legenda`), `.osa` (+ `.osa-obal`, `.pas`, `.tecka`, `.blok`, `.propadne`, `.hodiny`, `.osa-legenda`). Návrh CSS je v náhledu `vrstva.css`. Žádný nový token: používají se řady grafu, které byly dosud nevyužité (review N39).
 
 **Změřeno (náhled, ukázková data):**
-- 390 a 320 px ve světlém i tmavém režimu, písmo 100 a 200 %: nic nepřetéká, stránka se nikde nerozšíří (320 při 200 % → šířka dokumentu 320).
+- 390 px světlý a tmavý, 320 px tmavý při písmu 100 a 200 %: nic nepřetéká a stránka se nerozšíří (320 px při 200 %: šířka dokumentu 320).
 - Popisek tempa nenaráží na větu nad ním při žádné velikosti písma, mezera je 10 px.
-- Neověřeno: VoiceOver na iPhonu a pravé písmo (RTL), i když návrh používá logické vlastnosti.
+- Neověřeno: VoiceOver na iPhonu a psaní zprava doleva (RTL), i když návrh používá logické vlastnosti.
 - Šrafa „propadne“ je jemná a nedosahuje kontrastu 3:1. Smysl nese i věta a legenda, proto je to vědomě dekorace.
