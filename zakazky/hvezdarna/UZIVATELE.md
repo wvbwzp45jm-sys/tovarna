@@ -225,3 +225,57 @@ Nastavení testu: localhost:8765, kořenové písmo 200 %, „Restart onboarding
 3. **Světlo a Vítej zpátky:** věta „Světlo se za peníze koupit nedá“ hned uklidní a „Vítej zpátky. Mezitím přibyly 3 kousky.“ je krátké a vlídné. Odmítnout reklamu šlo jedním klepnutím.
 
 **Technika:** Během testu moji záložku převzal jiný agent (navigace na catlight a emulace 390 × 844), takže se iframe ztratil. Herní klíče na localhost:8765 jsem obnovila ze zálohy (10/10, shodné). Záložka tab-22 zůstala otevřená, protože ji používá ten druhý agent. Pozor: Jaroslav ve stejném kole sdílí localStorage na localhost:8765. Pomocnou záložku na mia.localhost jsem vyčistila a zavřela. Použila jsem 8 snímků.
+
+## Kolo 5 (19. 12., redesign listů)
+
+### Jaroslav (70, písmo 200 %, třes) · 390 · cs · mirasky 27fd11a · SUS 68 · NPS 7 · syntetický uživatel
+Nastavení: jaroslav.localhost:8765 (začátek bez herních klíčů), kořenové písmo 200 %. Jazyk a „Restart onboarding“ jsem nastavila z JS, je to příprava testu. Lomené tahy jsou složené z JS pointer událostí s chvěním ±4 px, listy jsem tahala přes left_click_drag. Na konci jsem herní klíče smazala (začátek byl prázdný) a záložku zavřela.
+
+**Do 3 s, co se po mně chce (moje věta):**
+- Kasiopeja (start): „Obtáhni prstem ty tečky.“ ✓ Nápověda je nahoře a nekryje hvězdy, podnadpis „kousek 1 ze 1 · nad…“ je ale pořád useknutý.
+- Výsledek, nízký list: „Hotovo, tři hvězdičky, dostal jsem světlo, můžu si otevřít kartu.“ ✓ Jedno velké tlačítko, jasné.
+- Výsledek, vysoký list: „Tady je toho moc: 1/88, přesnost, Sdílet, Dnes nad tebou 13 % · +1, Dobrou noc, Zapnout hudbu…“ ✗ Tlačítka jsou až pod okrajem (y 1083–1187 při výšce 760) a musím rolovat.
+- Karta: „Čtení o souhvězdí, dole zelené Spojit další.“ ✓ Zpět drží nahoře.
+- „Co spojíš teď?“: „Vyber si jedno, dole se spojí.“ ✓ Nejjasnější obrazovka hry. „Kousky na něj čekají v zásobníku“ ale nechápu (zásobník?).
+- Atlas: „Seznam zamčených skupin za světlo…“ ~ Kasiopeju s ✓ najdu, jen je to 7 skupin pod sebou.
+- Andromeda: „Je tam vidlička, nejde to jedním tahem.“ Po prvním tahu „Pokračuj od zářící hvězdy.“ Která září? Tři hvězdy jsou 10–17 px od sebe.
+
+**5 výtek:**
+1. **„Zpět na mapu“ v Atlasu (vlevo nahoře v listu, 44 px) dvakrát nic neudělal.** Klik trefil ikonu, Atlas ale zůstal. Ven jsem se dostal až tahem listu dolů · zaseknutí · otázka pro Vojtu, jestli je to jen syntetický klik.
+2. **Vysoký list výsledku je přeplněný a jeho tlačítka jsou pod okrajem** (Otevřít kartu, Dobrou noc, Zapnout hudbu). Klepnutí vedle ani na hlavičku list nezmenší, jen tah · nevím, kde je „další krok“ · ve vysokém stavu nechat nahoře jen hlavní tlačítko.
+3. **„Spojit: Andromeda“ (lepivé dole) překrývá řádek „Dalekohled · úroveň 0“** (oba kolem y 713–725) a pod tlačítkem kouká „úroveň 0“ · zmatek, co je co · lepivé tlačítko potřebuje vlastní pruh s pozadím a list pod ním odsazení.
+4. **Andromeda s vidličkou a hvězdami 10–17 px od sebe** · pro třesoucí se prst skoro nemožné. Nápověda „Pokračuj od zářící hvězdy“ neřekne, od které · u vidličky ukázat šipku nebo pulz, malé shluky přiblížit.
+5. **Při 200 % přetékají drobnosti:** „Spojit další souhvězdí“ v kartě je uříznuté vpravo, „Poslat zpětnou vazbu vývojářům“ v Nastavení má 501 px na 390, podnadpis na tahu je useknutý. Karta otevřená z Atlasu začne v půlce a obrázek souhvězdí je nad okrajem.
+
+**3 věci, které fungují:**
+1. „Co spojíš teď?“: dvě velké dlaždice (342 × 144) s obrázkem, výběr se zeleně orámuje a tlačítko řekne přesně „Spojit: Andromeda“. Poprvé vím, co se po mně chce.
+2. List jde tahem skrýt i vytáhnout (krátký, skrytý s okrajem ~70 px, vysoký). Trefil jsem ho i 6–8 px vedle úchytu a nic v nízkém stavu nekryje hvězdy.
+3. Nízký list po souhvězdí: „Hotovo: Kasiopeja ★★★ · +92 světla“ a jedno tlačítko „Otevřít kartu“. Karta pak vede dál přes „Spojit další souhvězdí“, smyčka je jasná.
+
+**Srovnání s kolem 4:** List teď jde tahem skrýt (v kole 4 ne). Výběr dalšího souhvězdí je čitelný, nápověda na tahu nekryje hvězdy a Zpět v kartě drží nahoře. Zůstává useknutý podnadpis a malé cíle (44 px, hvězdy blízko sebe). Nově jsem narazil na zaseknutí v Atlasu, přeplněný vysoký list a překryv lepivého tlačítka. SUS 62 → 68, NPS 7 → 7.
+
+### Mia (26, Sydney, jih 35° j. š.) · 390 × 844 · en · mirasky 27fd11a · SUS 60 · NPS 6 · syntetický uživatel
+**Příprava (není nález):** hrála jsem na mia.localhost:8765. Vývojářské menu jsem odemkla 7 klepnutími na verzi a dala Restart onboarding s potvrzovacím listem. Hned po „Restart“ zbělel celý iframe a musela jsem ho založit znovu, možná jde o artefakt iframe. Jih jsem zapnula klepnutím na South a 35° přes JS. Tahy jsem skládala z JS pointer událostí, Zpět prohlížeče z `history.back()` uvnitř iframe. Použila jsem 7 snímků.
+
+**Obrazovky do 3 s (jak jim rozumím):**
+- Kreslení: „Trace from star to star.“ Mám tahat po tečkované čáře. Jasné.
+- Po tahu: „Piece connected · +96 light“ a jediné tlačítko „Good night“. Asi mám skončit? Matoucí.
+- Po „Good night“: „What will you connect now? Pick a constellation.“ Mám si vybrat další souhvězdí. Jasné, ale odporuje tomu, že jsem dala dobrou noc.
+- Menu: seznam s křížkem. Jasné.
+- „Your sky“ z menu: otevře stejný výběr „What will you connect now?“. Čekala jsem přehled své oblohy.
+- Atlas („All constellations“): skupiny se zámky a cenami. Rozumím, ale hotové souhvězdí v něm nenajdu.
+- Karta: velký náhled s vyznačeným W a pod ním „piece 2 of 14 · 0 of 13“. Nevím, jestli mám Kasiopeju hotovou.
+
+**5 výtek**
+1. **Nad výběrem se otevře druhý list.** Když je otevřený list „What will you connect now?“ a klepnu na Menu, menu (513–837 px) se otevře přes ztlumený výběr (355–837 px). Vojtovo pravidlo „nesmí 2 listy nad sebou“ to porušuje. Nápad: menu nejdřív výběr zavře, nebo ho nahradí.
+2. **Křížek (Close) na menu klepnutím myší nefunguje.** Otestovala jsem to 3× a JS `click()` na stejné tlačítko funguje. Nejspíš tah za list sežere klepnutí. Klepnutí vedle listu zavírá spolehlivě. Dopad: zaseknutí, „jak to zavřu?“. Kvůli syntetickému vstupu to dávám jako otázku pro Vojtu na skutečném telefonu.
+3. **Zpět prohlížeče nezavře list, menu ani kartu.** `history.length` zůstává 2, takže listy nepoužívají historii. Na Androidu by systémové Zpět nejspíš zavřelo celou hru (hypotéza).
+4. **Karta hotového souhvězdí se špatně hledá a popisuje.** Kasiopeju jsem po 1. tahu našla až v cestě All constellations › „Other hemisphere: small“ (zamčená skupina) › „Cassiopeia 0 of 13“. Karta píše „piece 2 of 14 · 0 of 13 · This group is still closed“, přitom při hraní stálo „piece 1 of 1“. „All constellations 0 of 88“ ji nepočítá. Nápad: sekce „Done / Hotové“ nahoře v atlasu a karta „1 of 14 pieces done“.
+5. **Jižní hráčka pořád začíná Kasiopejou „in the northeast“** i po přepnutí na 35° j. š. (stejně jako v kolech 3 a 4). Toast „Groups are now set for your sky: 35° south latitude.“ visí přes obrazovku dlouhé minuty, i během kreslení.
+
+**3 věci, které fungují**
+1. **Výběr „What will you connect now?“** nabízí jižní Hydrus a Phoenix. Klepnutí na řádek přepne hlavní tlačítko na „Connect: Phoenix“ a po klepnutí se Phoenix hned spustí. Úkol 2 je splněný bez zaváhání.
+2. **Tah listu dolů a nahoru funguje:** dolů se schová na úchytku (asi 70 px) a mapa je volná, nahoru se vrátí s celým obsahem. Proti kolu 4 je to velké zlepšení.
+3. **Klepnutí vedle listu zavře menu** a menu má viditelný křížek. Restart onboardingu se ptá potvrzovacím listem („Restart“ / „Not now“).
+
+**Srovnání s kolem 4:** lepší je skrývání listu tahem (dřív nešlo), jasný výběr dalšího souhvězdí s tlačítkem „Connect: X“ a zavírání klepnutím vedle. Beze změny zůstává severní první tah na jihu, chybné počty na kartě Kasiopeji a „Good night“, které nevede k dobré noci. Nově se objevilo překrytí dvou listů (menu přes výběr) a nefunkční křížek. Ve 2. kole menu „Your sky“ vede do stejného výběru, takže přehled oblohy chybí. SUS 55 → 60, NPS 5 → 6.
