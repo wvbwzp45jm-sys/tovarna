@@ -131,3 +131,59 @@ Metoda: hra v iframe o šířce zařízení, rovné tahy přes left_click_drag, 
   - ruční šířka (Jonas);
   - feedback bez adresy (Jonas).
 - **Rozhodnutí vedoucí k bodu 2:** kousek zůstane po zvednutí prstu otevřený. Pokračuje se od poslední spojené hvězdy, ta je zvýrazněná a chytitelná. Výsledek přijde po spojení všech hvězd nebo po klepnutí na „Stačí“. Logika B5 #1 (počítá se jen spojené) platí dál.
+
+## Kolo 3 (19. 12. noc, mirasky c69c72e a karty dávka 2)
+
+### Jaroslav, 70, Olomouc (okrajový, starší, velké písmo, třes) · 390 · cs · SUS 55 · NPS 6
+- **Výtky:**
+  1. Pevná px: zvětšení rootu na 125 % nezměnilo nic, popisky mají 12–14 px šedě. Hra nerespektuje systémové písmo.
+  2. „Koupit · 60“ v „Za světlo“ vyvolá strach z platby. Nikde nestojí „zdarma, nic neplatíš“.
+  3. Velký vůz nejde najít podle jména (jen „Velká medvědice“ v zavřené skupině).
+  4. „Soukromí a reklama“ jen blikne průhledným toastem a chybí vysvětlení, proč jsou tu reklamy.
+  5. Sdílet a zpětná vazba vnukovi nedojdou. Na webu je jen stažení nebo „zůstane v telefonu“, na telefonu by šel Web Share, to je částečně artefakt.
+  6. Menší chyby:
+     - kamera po tahu odveze aktivní hvězdu k okraji;
+     - „Zpět“ v kartě odjede při posunu;
+     - panel nejde stáhnout tahem;
+     - „Pokračuj od…“ překrývá čáru;
+     - Titulky ukazují surový markdown s interní poznámkou.
+- **Potěšilo:**
+  - karty (magnituda, mýty, Mizar a Alkor);
+  - tah odpustí začátek 16–25 px vedle hvězdy;
+  - „Prohrát nejde“.
+
+### Mia, 26, Sydney (typická, jih) · iPhone 393 · en · SUS 60 · NPS 5
+Pozn.: hra startovala s pražským pásmem a jih se přepínal ručně. Skutečný hráč ze Sydney dostane jih rovnou, takže výtka 1 platí hlavně pro ruční změnu a cestování.
+- **Výtky:**
+  1. Po přepnutí na jih zůstala otevřená 1. skupina severní: Cas, Ari, Per…
+  2. Jižní kříž je ve skupině 6 („Drobná“, 400 světla), přitom je to ikona jihu.
+  3. Sdílení „Moje obloha“ ukáže jen poslední souhvězdí, bez náhledu a bez celé oblohy.
+  4. Čísla nesedí:
+     - atlas 30° při nastavených 35°;
+     - „podle časového pásma 50° jižně“;
+     - Orion „na severu“ / „na severozápadě“;
+     - „kousek 1 ze 3“ po 2. dílu.
+  5. Hudba je na webu výchozí vypnutá a nic na ni neupozorní.
+- **Hypotézy:**
+  - Crux: „nejjasnější Mimosa 1,3“, správně je Acrux 0,76 jako soustava;
+  - Orion kreslený v severní orientaci;
+  - viditelnost počítaná s pražskou délkou.
+- **Potěšilo:**
+  - upřímné „pod obzorem, odsud dnes nevyjde“;
+  - „Ukázat na obloze“ s jižními popisky;
+  - žádné reklamy.
+
+### Souhrn vedoucí, kolo 3
+- **Silné signály:**
+  1. **Písmo se neřídí systémem**: pevná px. Hlásili Jaroslav a Layla v kole 1.
+  2. **„Koupit“ budí strach z peněz**. Hlásili Jaroslav, Tereza v kole 2 a Layla v kole 1. Chybí věta „zdarma, světlo se jen hraje“.
+  3. **Sdílení**: obrázek má být celá moje obloha s nakreslenými souhvězdími a náhledem. Hlásili Mia, Jaroslav a Priya v kole 2.
+  4. **Nesouhlasící čísla a texty**: kousek X z Y, šířka, směr. Hlásili Mia, Tereza v kole 2 a Daniel v kole 1.
+- **Jedna persona:**
+  - vyhledávání podle jména a aliasu (Velký vůz);
+  - jižní ikony v 1. skupině;
+  - přepočet otevřené skupiny při ruční změně polokoule;
+  - nabídka hudby;
+  - stránka Soukromí a reklama;
+  - kamera po tahu odveze hvězdu k okraji;
+  - Titulky v surovém markdownu.
