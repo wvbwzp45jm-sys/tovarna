@@ -1155,16 +1155,16 @@ def kviz():
     def hlava(k):
         tecky = "".join(f'<i class="{"ted" if i < k else ""}"></i>' for i in range(3))
         return hud(f'<div><h1 class="na-radek">Rychlý kvíz</h1><p class="slabe na-radek"><span class="tecky" role="img" aria-label="otázka {k} ze 3">{tecky}</span></p></div>',
-                   '<a class="tlacitko jemne" href="../onboarding/8-druha.html">Přeskočit</a>')
+                   '<a class="tlacitko jemne" href="../onboarding/8-druha.html">Rovnou hrát</a>')
     def strana(soubor, titulek, telo, js, klik=None):
         zapis(d + soubor, stranka("Mirasky · kvíz · " + titulek, scena(telo), kresli(js, klik), styl=STYL_C + STYL_OB + STYL_KVIZ))
     portret = "var P = function (id, cid, hot) { MO.portret(MO.platno(document.getElementById(cid)), { id: id, hotovo: hot }); };"
     strana("1-obrys.html", "1 · Obrys → jméno", hlava(1) + """
 <section class="kviz" aria-labelledby="q">
-  <p class="slabe">Vítej zpátky. Než začneš, tři rychlé otázky z tvé oblohy.</p>
+  <p class="slabe">Vítej zpátky, přibyly 3 kousky. Zatím tři rychlé otázky z tvé oblohy, nebo rovnou hraj.</p>
   <h2 id="q">Které souhvězdí to je?</h2>
   <canvas class="obrys" id="o1" role="img" aria-label="Obrys souhvězdí, 7 hvězd"></canvas>
-  <div class="odpovedi"><a class="tlacitko" href="2-jmeno.html">Blíženci</a><a class="tlacitko" href="2-jmeno.html">Orion</a><a class="tlacitko" href="2-jmeno.html">Velký pes</a></div>
+  <div class="odpovedi"><a class="tlacitko" href="2-jmeno.html">Beran</a><a class="tlacitko" href="2-jmeno.html">Orion</a><a class="tlacitko" href="2-jmeno.html">Býk</a></div>
 </section>""", portret + " P('Ori', 'o1', 3);")
     strana("2-jmeno.html", "2 · Jméno → obrys, po chybě", hlava(2) + """
 <section class="kviz" aria-labelledby="q">
@@ -1174,7 +1174,7 @@ def kviz():
     <button type="button" class="spravne" aria-label="Obrys 2, správně: Beran"><canvas id="d2"></canvas><span class="stitek ok"><span class="tecka"></span>Beran</span></button>
     <button type="button" aria-label="Obrys 3"><canvas id="d3"></canvas></button>
   </div>
-  <p role="status">Skoro. Tohle je Beran. Zeptám se na něj zase brzy.</p>
+  <p role="status">Skoro. Tohle je Beran. Zeptám se zase brzy.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="3-mapa.html">Další</a></div>
 </section>""", portret + " P('Tau', 'd1', 0); P('Ari', 'd2', 3); P('Gem', 'd3', 0);")
     strana("3-mapa.html", "3 · Kde je na obloze (volitelné)", hlava(3) + """
@@ -1185,7 +1185,7 @@ def kviz():
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Kvíz: 2 ze 3</h2>
   <p>+15 světla</p>
-  <p class="slabe">Berana ti připomenu zítra. Orion a Býk přijdou za pár dní.</p>
+  <p class="slabe">Zítra znovu: Beran. Za pár dní: Orion a Býk.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="../onboarding/8-druha.html">Hrát</a></div>
 </div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); var s = MIR.souhvezdi.filter(function (x) { return x.id === 'Tau'; })[0].stred, z = 1.8, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, hotovo: ['Ari', 'Ori'], cerstve: 'Tau', popisky: true });")
 

@@ -9,27 +9,29 @@ Designérka, 19. 12. Zadání od Vojty: při návratu do appky krátký kvíz ze
 Kvíz se ukáže, jen když platí všechno:
 1. Je to nová návštěva onboardingu: od konce předchozí uplynuly aspoň 4 h (ONBOARDING oddíl 2). Návrat po 15 min kvíz nespustí.
 2. Hráč má aspoň **3 hotová souhvězdí**. Jsou potřeba aspoň 2 různé správné odpovědi, aby se otázky neopakovaly. Typicky to nastane ve 3. nebo 4. návštěvě, nikdy v 1.
-3. V této návštěvě nečeká souhlas s reklamou. Souhlas má přednost a kvíz se odloží na další návštěvu.
+3. Nejde o 2. návštěvu onboardingu, kde je souhlas s reklamou. Pozdější opakované žádosti UMP (vypršení, offline) kvíz neodkládají, ty jdou až na výsledek kousku (kritika #11).
 4. Kvíz dnes ještě nebyl a v Nastavení je zapnutý („Kvíz při návratu“, výchozí stav je zapnuto).
-5. Hráč nepřeskočil kvíz 3× po sobě. Když ano, kvíz se dál nabízí jen každou 3. návštěvu a poprvé v takové návštěvě přidá řádek „Kvíz vypneš v Nastavení“.
+5. Hra se neotevřela z upozornění (žádného, nejen Roj): kdo klepne na upozornění, přišel hrát (kritika #7).
+6. Neběží čtečka obrazovky (v appce iOS `UIAccessibility.isVoiceOverRunning`, Android `isTouchExplorationEnabled`). Typy A a B jsou postavené na tvaru, se čtečkou by se jen hádalo (kritika #4). Na webu to zjistit nejde a zůstává tam „Rovnou hrát“.
+7. Hráč nepřeskočil kvíz 3× po sobě. Když ano, kvíz se dál nabízí jen každou 3. návštěvu a poprvé v takové návštěvě přidá řádek „Kvíz vypneš v Nastavení“.
 
 **Pořadí v návštěvě** (sjednocení s ONBOARDING):
 
 | Pořadí | Co | Kdy |
 |---|---|---|
-| 1 | Kvíz | Hned po otevření, místo nápovědy „Vítej zpátky“. Uvítání je první věta kvízu. |
-| 2 | Kousek | Po kvízu nebo po Přeskočit. Nápověda „Vítej zpátky“ se po kvízu už neukáže, aby nebyla dvakrát. |
-| 3 | Souhlas s reklamou | Jen ve 2. návštěvě onboardingu, na výsledku. Kvíz v ní nikdy není (bod 3). |
+| 1 | Kvíz | Hned po otevření, místo nápovědy „Vítej zpátky“. Uvítání i počet nových kousků jsou v první větě kvízu (kritika #6). |
+| 2 | Kousek | Po kvízu nebo po „Rovnou hrát“. Nápověda „Vítej zpátky“ se po kvízu už neukáže, aby nebyla dvakrát. |
+| 3 | Souhlas s reklamou | Jen ve 2. návštěvě onboardingu, na výsledku. Kvíz v ní není (bod 3). |
 | 4 | Upozornění | Jen při Dobrou noc (1. návštěva, poslední nabídka ve 3.). Kvíz je na začátku návštěvy, takže se nesetkají. |
 | – | Hledání (ONBOARDING 3.1) | Jednorázová nápověda při prvním otevření mapy ve 3. návštěvě. S kvízem se nesetká. |
 
-Kvíz se nespustí ani z upozornění „Roj dnes v noci“, když hráč přijde kvůli roji. Pak má přednost roj.
+**Nabídka, ne povinnost (kritika #5):** úvod je nabídka („Zatím tři rychlé otázky z tvé oblohy, nebo rovnou hraj.“) a tlačítko vpravo nahoře se jmenuje **Rovnou hrát**, ne Přeskočit. Kvíz odsouvá první tah jednou denně o ~30 s. Zásada „hrát hned“ platí dál pro 1. a 2. návštěvu. Ověří se v testu podílem `kviz_preskocen` a dobou do 1. tahu (`play` `sek` od otevření). Když přeskočení přesáhne 50 %, kvíz přejde na výchozí stav vypnuto a nabídne se jako řádek na výsledku.
 
 ## 2. Průběh
 
 - 3 otázky, celkem pod 30 s (asi 5–8 s na otázku a 3 s na výsledek).
 - Ani u otázky, ani u kvízu neběží čas.
-- Vpravo nahoře je vždy **Přeskočit**, jedno klepnutí a hráč je rovnou u kousku. Přeskočení nic nestojí a nic nemaže.
+- Vpravo nahoře je vždy **Rovnou hrát**, jedno klepnutí a hráč je u kousku. Přeskočení nic nestojí a nic nemaže.
 - Vlevo nahoře jsou 3 tečky průběhu (`role="img"`, „otázka 2 ze 3“).
 - **Prohrát nejde.** Špatná odpověď jen ukáže tu správnou. Červená barva ani „chyba“ se nepoužívají, je to „Skoro“. Za každou správnou odpověď je světlo, za špatnou nic se nebere.
 
@@ -37,42 +39,40 @@ Kvíz se nespustí ani z upozornění „Roj dnes v noci“, když hráč přijd
 |---|---|---|---|
 | A · obrys → jméno | „Které souhvězdí to je?“ a velký obrys (celá šířka, nejvýš 44 % výšky) | 3 tlačítka se jmény, 56 px vysoká, celá šířka, pod sebou | 1 |
 | B · jméno → obrys | „Kde je {souhvezdi}?“ | 3 dlaždice s obrysy pod sebou, celá šířka, 120–170 px vysoké | 2 (stav po chybné odpovědi) |
-| C · kde na obloze (volitelné) | „Kde je teď na obloze {souhvezdi}? Klepni na mapu.“ | Klepnutí na mapu, uznává se do 48 px od obrysu. Vedle je jemné „Ukaž mi“. | 3 |
+| C · kde na obloze (volitelné) | „Kde je teď na obloze {souhvezdi}? Klepni na mapu.“ | Klepnutí na mapu, uznává se v obalu obrysu + 24 px, nejméně 48 px (kritika #8). Vedle je jemné „Ukaž mi“, které se počítá jako `spravne: false` a krabičku neposune. | 3 |
 
 - **Obrysy** se kreslí z dat (`portret`): čáry a hvězdy souhvězdí bez okolních jmen.
 - **Před odpovědí** mají všechny obrysy stejný neutrální styl (čárkovaná čára). Hotové a nehotové se nesmí lišit, jinak by to prozradilo odpověď.
 - **Po odpovědi** se správný obrys vybarví limetkou a dostane štítek se jménem, zvolený špatný štítek bez barvy. Pak přijde jedna klidná věta a tlačítko Další. Snímek 2 ukazuje tento stav.
-- **Typ C** se použije jen tehdy, když je souhvězdí teď nad obzorem a hráč nemá zapnutou čtečku obrazovky. V appce to hlásí platforma (iOS `UIAccessibility.isVoiceOverRunning`, Android `AccessibilityManager.isTouchExplorationEnabled`). Na webu to zjistit nejde, proto má C vždy i tlačítko „Ukaž mi“, které funguje jako odpověď. Jinak místo C přijde A.
+- **Typ C** se použije jen tehdy, když je souhvězdí teď nad obzorem. Jinak místo C přijde A.
 - Mapa v C je **bez popisků** a bez zvýraznění. Po klepnutí nebo „Ukaž mi“ se souhvězdí zvýrazní jako čerstvé (ONBOARDING oddíl 5).
 - **Výsledek** (snímek 4): list „Kvíz: 2 ze 3“, světlo, jedna věta o tom, co přijde příště, a hlavní tlačítko Hrát. Mapa za listem ukazuje poslední souhvězdí z otázky.
 
 ### Výběr otázek a chytáků
 
 - **Správné odpovědi** jsou jen z hotových souhvězdí (odemčená karta není podmínkou, dokončení stačí).
-- **Chytáky** jsou z nehotových souhvězdí:
-  - přednostně z odemčených skupin;
-  - s podobným počtem hvězd (±3), aby nebyly hned vidět;
-  - nikdy ne dvě souhvězdí, která se na obloze překrývají jménem (např. Velká a Malá medvědice ve stejné otázce).
-- Když nehotových chytáků není dost, doplní se hotovými.
+- **Chytáky jsou přednostně z hotových souhvězdí** (kritika #1). Hráč zná jejich jména, takže u typu A nemůže odpovědět vyloučením neznámého jména a musí poznat tvar. Od 3 hotových je to vždy možné.
+  - Při 3–4 hotových se chytáky mezi otázkami opakují, ale vždy v jiné kombinaci.
+  - Nehotová souhvězdí doplní, jen když jich je méně, a jen u typu B (tam rozhoduje tvar, jméno chytáku se neukazuje).
+  - Mají podobný počet hvězd (±3) a nikdy to nejsou dvě souhvězdí se zaměnitelným jménem (Velká a Malá medvědice) ve stejné otázce.
 - Jména jsou v jazyce hráče (`jmenoS`).
 - Typ se střídá: v jednom kvízu nejvýš 2× stejný typ, C nejvýš 1×.
 
 ### Opakování rozložené v čase
 
-Každé hotové souhvězdí má krabičku 0–4 (`meta.kviz[id] = {k, dalsi}`, kde `dalsi` je herní čas v hodinách).
+Každé hotové souhvězdí má krabičku 1–4 (`meta.kviz[id] = {k, dalsi}`, kde `dalsi` je **reálný čas** v ms, ne herní; kritika #9). Kvíz je nejvýš jednou denně, proto krabička 0 není. Nové i spletené souhvězdí jde do krabičky 1 a `dalsi` je teď, takže přijde v příštím kvízu jako první.
 
 | Krabička | Další opakování za |
 |---|---|
-| 0 (nové nebo spletené) | hned v příštím kvízu |
-| 1 | 1 den |
+| 1 (nové nebo spletené) | v příštím kvízu |
 | 2 | 3 dny |
 | 3 | 7 dní |
 | 4 | 21 dní |
 
-- **Správně** posune o 1 výš. **Špatně** vrátí na 0, takže souhvězdí přijde v příštím kvízu jako první.
+- **Správně** posune o 1 výš (2 → 3 dny, 3 → 7, 4 → 21). **Špatně** vrátí na 1.
 - **Přeskočení** krabičky nemění.
 - **Výběr otázek:** nejdřív souhvězdí s prošlým `dalsi` (nejnižší krabička dřív), pak nejdéle neopakovaná, pak náhodně. Stejné souhvězdí v jednom kvízu nejvýš 1×.
-- Věta na výsledku vychází z krabiček: „Berana ti připomenu zítra. Orion a Býk přijdou za pár dní.“
+- Věta na výsledku vychází z krabiček: „Zítra znovu: Beran. Za pár dní: Orion a Býk.“ Seznam se skládá přes `Intl.ListFormat`.
 
 ### Odměna
 
@@ -87,35 +87,35 @@ Všechny věty jsou bez rodu a pádu jména souhvězdí (stejné pravidlo jako v
 | Klíč | cs | en |
 |---|---|---|
 | `kviz_titulek` | Rychlý kvíz | Quick quiz |
-| `kviz_uvod` | Vítej zpátky. Než začneš, tři rychlé otázky z tvé oblohy. | Welcome back. Three quick questions from your sky first. |
-| `kviz_preskocit` | Přeskočit | Skip |
+| `kviz_uvod` | Vítej zpátky, přibyly {n} kousky. Zatím tři rychlé otázky z tvé oblohy, nebo rovnou hraj. (plurál přes `Intl.PluralRules`) | Welcome back, {n} new pieces arrived. Three quick questions from your sky meanwhile, or just play. |
+| `kviz_preskocit` | Rovnou hrát | Just play |
 | `kviz_a` | Které souhvězdí to je? | Which constellation is this? |
 | `kviz_b` | Kde je {souhvezdi}? | Which one is {souhvezdi}? |
 | `kviz_c` | Kde je teď na obloze {souhvezdi}? Klepni na mapu. | Where is {souhvezdi} in the sky now? Tap the map. |
 | `kviz_ukaz` | Ukaž mi | Show me |
 | `kviz_ano` | Přesně tak. | That’s right. |
-| `kviz_skoro` | Skoro. Tohle je {souhvezdi}. Zeptám se na něj zase brzy. | Almost. This is {souhvezdi}. It will come up again soon. |
+| `kviz_skoro` | Skoro. Tohle je {souhvezdi}. Zeptám se zase brzy. | Almost. This is {souhvezdi}. I’ll ask again soon. |
 | `kviz_dalsi` | Další | Next |
 | `kviz_vysledek` | Kvíz: {n} ze 3 | Quiz: {n} of 3 |
-| `kviz_pristi_zitra` | {souhvezdi} ti připomenu zítra. | {souhvezdi} will come back tomorrow. |
-| `kviz_pristi_pozdeji` | Ostatní přijdou za pár dní. | The others will come back in a few days. |
+| `kviz_pristi_zitra` | Zítra znovu: {seznam}. | Again tomorrow: {seznam}. |
+| `kviz_pristi_pozdeji` | Za pár dní: {seznam}. | In a few days: {seznam}. |
 | `kviz_hrat` | Hrát | Play |
 | `kviz_vypnout` | Kvíz vypneš v Nastavení. | You can turn off the quiz in Settings. |
 | `kviz_nastaveni` | Kvíz při návratu | Quiz when I return |
-| `kviz_obrys_popis` | Obrys souhvězdí, {n} hvězd | Constellation outline, {n} stars |
+| `kviz_obrys_popis` | Obrys souhvězdí, {n} hvězd (plurál přes `Intl.PluralRules`: 3 hvězdy, 5 hvězd; kritika #3) | Constellation outline, {n} stars |
 
 - Ručně psaný popis tvaru („ten zahnutý“) záměrně není: pro 88 souhvězdí × 20 jazyků ho nemáme a má rod.
-- Věta „{souhvezdi} ti připomenu zítra“ má jméno v 1. pádě na začátku, takže rod nevadí. V jazycích, kde vadí, ji překladatel smí přeformulovat (komentář v klíči).
+- Jména jsou jen za dvojtečkou nebo v seznamu (`Intl.ListFormat`), nikdy v pádě ani se zájmenem (kritika #2).
 
 ## 4. Přístupnost
 
-- **Bez časových limitů.** Otázka čeká, dokud hráč neodpoví nebo nepřeskočí.
+- **Bez časových limitů.** Otázka čeká, dokud hráč neodpoví nebo nezvolí Rovnou hrát.
 - **Cíle:** tlačítka odpovědí mají 56 px, dlaždice nejméně 120 px. Přeskočit, Další, Hrát a Ukaž mi jsou tlačítka ze Smaragdu (44 px, 48 dp viz návrh v ONBOARDING oddíl 7). Měření je v oddílu 6.
 - **Obrysy** jsou velké: A má celou šířku, B celou šířku × 120–170 px. Čára je 2 px, hvězdy mají poloměr 3,2 px a záři.
 - **Čtečka obrazovky:**
   - obrys má `aria-label` „Obrys souhvězdí, {n} hvězd“, který neprozradí jméno;
   - dlaždice jsou tlačítka „Obrys 1/2/3“;
-  - typ C se nepoužije;
+  - při běžící čtečce se kvíz nenabízí vůbec (oddíl 1, bod 6), popisky výše platí pro web, kde čtečku nepoznáme;
   - výsledek je `role="status"`.
 - **200 % písma:** sekce kvízu roluje, obrys se zmenší (`max-height: 44dvh`) a tlačítka zůstanou pod ním.
 - **RTL:** štítky v dlaždicích jsou přes `inset-inline-end`, tečky průběhu jdou zprava. Obrysy se nezrcadlí, protože obloha je obloha.
@@ -127,7 +127,7 @@ Všechny věty jsou bez rodu a pádu jména souhvězdí (stejné pravidlo jako v
 |---|---|---|
 | `mechanic` `kviz_ukazan` | Kvíz se otevřel | `hotovych` (počet hotových), `navsteva` |
 | `mechanic` `kviz_preskocen` | Přeskočit | `otazka` (0–3, u které) |
-| `mechanic` `kviz_spravne` | Každá odpověď | `typ` (`a`, `b`, `c`), `spravne` (true/false), `krabicka` (0–4), `sek` (zaokrouhleno) |
+| `mechanic` `kviz_odpoved` (přejmenováno, kritika #10) | Každá odpověď | `typ` (`a`, `b`, `c`), `spravne` (true/false), `krabicka` (0–4), `sek` (zaokrouhleno) |
 
 Z toho se dá spočítat:
 - podíl přeskočení;
@@ -155,8 +155,26 @@ Měřila jsem 4 stránky ve vlastní záložce, v iframe, při 390 × 844 / 100 
 | Čistá funkce výběru (podmínky, krabičky, chytáky, střídání typů) a jednotkové testy | 0,75 |
 | Obrazovka kvízu: typy A a B, stav po odpovědi, Přeskočit, výsledek a světlo | 1,25 |
 | Typ C na mapě (zásah 48 px, Ukaž mi, zvýraznění) | 0,5 |
-| Pořadí v návštěvě (souhlas, Vítej zpátky, roj), Nastavení, 3× přeskočeno | 0,25 |
+| Pořadí v návštěvě (souhlas, Vítej zpátky, upozornění, čtečka), Nastavení, 3× přeskočeno | 0,5 |
 | Texty: 17 klíčů × 20 jazyků | 0,25 |
 | Měření `mechanic`, simulace rytmu s kvízem | 0,25 |
 | Testy prohlížečem (390, 320 při 200 %, cs/ar/ja) a opravy | 0,75 |
-| **Celkem** | **4** |
+| **Celkem** | **4,25** |
+
+## 9. Kritika (19. 12.) a zapracování
+
+| # | Váha | Připomínka | Kde |
+|---|---|---|---|
+| 1 | 1 | Chytáky z nehotových se poznají podle neznámého jména | Chytáky přednostně z hotových, oddíl 2. Snímek 1: Beran, Orion, Býk. |
+| 2 | 1 | „na něj“, „{souhvezdi} ti připomenu“ | `kviz_skoro`, `kviz_pristi_*` se seznamem, snímky 2 a 4. |
+| 3 | 2 | Plurál „{n} hvězd“ | `kviz_obrys_popis`. |
+| 4 | 2 | Čtečka obrazovky | Kvíz se při čtečce nenabízí (bod 6). |
+| 5 | 2 | Kvíz před kouskem | Nabídka a „Rovnou hrát“, ověření `kviz_preskocen` a doby do 1. tahu, pravidlo nad 50 %. |
+| 6 | 2 | Počet kousků z Vítej zpátky | `kviz_uvod` s {n}. |
+| 7 | 2 | Otevření z upozornění | Bod 5: žádné upozornění. |
+| 8 | 3 | Tolerance typu C, „Ukaž mi“ | Obal + 24 px, „Ukaž mi“ = nesprávně. |
+| 9 | 3 | Krabičky 0 a 1, čas | Krabičky 1–4, reálný čas. |
+| 10 | 3 | `kviz_spravne` | `kviz_odpoved`. |
+| 11 | 3 | Souhlas odkládá kvíz | Jen 2. návštěva onboardingu. |
+
+Měřené události: `kviz_ukazan`, `kviz_preskocen`, `kviz_odpoved`. Zadání chtělo `kviz_spravne`, přejmenování je návrh na základě kritiky (#10).
