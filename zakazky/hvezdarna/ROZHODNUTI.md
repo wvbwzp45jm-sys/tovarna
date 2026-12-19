@@ -293,3 +293,7 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - Typ C (mapa) je odložený, místo něj typ A.
   - Výjimky po otevření z upozornění a při čtečce zatím nefungují, appka příznak nenastavuje. Doplnit s nativním mostem.
 - **Ikona B schválena (Vojta, Smaragd 2.3.1):** ikona hry do obchodu je bez kočky, kočka je na splashi a v menu. Čára souhvězdí je --oci.
+
+## Redesign listů a výběru (Vojta, 19. 12.)
+- Doslova: „redesign bottom sheetů a mechanik výběru konstalací karet apod. Je to na mě mega nepřehledné a nechápu co se po mě kde chce. Nech si to vyzkoumat továrnou a navržené řešení implementuj.“
+- Postup: audit a rešerše vzorů (designérka + Impeccable), návrh REDESIGN-LISTY.md, kritik, implementace (vývojář), UT kolo 5. Vojta chce rovnou implementovat, další OK nečeká.
