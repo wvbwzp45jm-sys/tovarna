@@ -1,0 +1,132 @@
+--------- beginning of main
+12-19 09:47:30.728  1783  1783 D Capacitor: Starting BridgeActivity
+12-19 09:47:30.747  1783  1783 D Capacitor: Registering plugin instance: CapacitorCookies
+12-19 09:47:30.750  1783  1783 D Capacitor: Registering plugin instance: WebView
+12-19 09:47:30.750  1783  1783 D Capacitor: Registering plugin instance: CapacitorHttp
+12-19 09:47:30.754  1783  1783 D Capacitor: Registering plugin instance: SystemBars
+12-19 09:47:30.757  1783  1783 D Capacitor: Registering plugin instance: AdMob
+12-19 09:47:30.781  1783  1783 D Capacitor: Registering plugin instance: App
+12-19 09:47:30.795  1783  1783 D Capacitor: Registering plugin instance: Haptics
+12-19 09:47:30.798  1783  1783 D Capacitor: Registering plugin instance: LocalNotifications
+12-19 09:47:30.811  1783  1783 D Capacitor: Registering plugin instance: Preferences
+12-19 09:47:30.814  1783  1783 D Capacitor: Registering plugin instance: StatusBar
+12-19 09:47:30.830  1783  1783 W Capacitor: Unable to read file at path public/plugins
+12-19 09:47:30.858  1783  1783 D Capacitor: Loading app at https://localhost
+12-19 09:47:30.933  1783  1783 D Capacitor: App started
+12-19 09:47:30.938  1783  1783 D Capacitor: App resumed
+12-19 09:47:30.966  1783  1928 D Capacitor: Handling local request: https://localhost/
+12-19 09:47:31.741  1783  1928 D Capacitor: Handling local request: https://localhost/design-system/tokeny.css
+12-19 09:47:31.746  1783  1929 D Capacitor: Handling local request: https://localhost/design-system/komponenty.css
+12-19 09:47:31.746  1783  1930 D Capacitor: Handling local request: https://localhost/hra.css
+12-19 09:47:31.765  1783  1928 D Capacitor: Handling local request: https://localhost/hra.js
+12-19 09:47:31.798  1783  1929 D Capacitor: Handling local request: https://localhost/design-system/ikony.svg#menu
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.309  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:33.343  1783  1929 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:47:33.453  1783  1783 V Capacitor: callback: 5879724, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:47:33.455  1783  1783 V Capacitor: callback: 5879725, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:47:33.456  1783  1783 V Capacitor: callback: 5879726, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:47:33.456  1783  1783 V Capacitor: callback: 5879727, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:47:33.456  1783  1783 V Capacitor: callback: 5879728, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:47:33.456  1783  1783 V Capacitor: callback: 5879729, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:47:33.456  1783  1783 V Capacitor: callback: 5879730, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:47:34.895  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:34.898  1783  1928 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:47:34.915  1783  1928 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:47:34.916  1783  1930 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:47:34.917  1783  1928 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:47:34.950  1783  1929 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:47:34.957  1783  1928 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:47:35.050  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:35.056  1783  1783 V Capacitor: callback: 5879731, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:47:35.067  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: {"value":null}
+12-19 09:47:36.182  1783  1783 I Capacitor/Console: File: https://localhost/hra.js - Line 7043 - Msg: MIRASKY-TAH {"cil":"Cas","body":[[87,1497],[396,1628],[599,1478],[883,1637],[995,1313]],"vyska":2213}
+12-19 09:47:41.943  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:41.983  1783  1783 V Capacitor: callback: 5879732, pluginId: Haptics, methodName: impact, methodData: {"style":"LIGHT"}
+12-19 09:47:42.038  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:42.291  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:42.337  1783  1783 V Capacitor: callback: 5879733, pluginId: Haptics, methodName: impact, methodData: {"style":"LIGHT"}
+12-19 09:47:42.401  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:42.650  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:42.716  1783  1783 V Capacitor: callback: 5879734, pluginId: Haptics, methodName: impact, methodData: {"style":"LIGHT"}
+12-19 09:47:42.866  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:43.371  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:43.375  1783  1783 V Capacitor: callback: 5879735, pluginId: Haptics, methodName: impact, methodData: {"style":"LIGHT"}
+12-19 09:47:43.444  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:43.664  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:43.689  1783  1783 V Capacitor: callback: 5879736, pluginId: Haptics, methodName: impact, methodData: {"style":"LIGHT"}
+12-19 09:47:43.833  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:43.969  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:43.985  1783  1783 V Capacitor: callback: 5879737, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:47:44.060  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: {"value":null}
+12-19 09:47:44.062  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:44.065  1783  1783 V Capacitor: callback: 5879738, pluginId: Haptics, methodName: notification, methodData: {"type":"SUCCESS"}
+12-19 09:47:44.103  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:45.128  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:45.180  1783  1783 V Capacitor: callback: 5879739, pluginId: Preferences, methodName: set, methodData: {"key":"sit:mirasky:postup","value":"{\"stav\":{\"verze\":1,\"start\":236385.79305555555,\"seed\":3423353328,\"tiery\":[[\"Cas\",\"Ari\",\"Aur\",\"Per\",\"Tau\",\"Cet\",\"And\",\"Ori\"],[\"Cnc\",\"Vir\",\"Lib\",\"Cap\",\"Aqr\",\"Leo\",\"Sco\",\"Psc\",\"Gem\",\"Sgr\"],[\"Cep\",\"Cam\",\"Lyn\",\"UMi\",\"Lac\",\"Dra\",\"UMa\"],[\"Mon\",\"Peg\"],[\"Del\",\"Lyr\",\"CrB\",\"Oph\",\"Crt\",\"Boo\",\"Cyg\",\"Aql\",\"Ser\",\"Her\"],[\"CMi\",\"CVn\",\"Com\",\"LMi\",\"Sex\",\"Vul\",\"Equ\",\"Tri\",\"Sct\",\"Sge\"],[\"CrA\",\"Dor\",\"Lep\",\"Tuc\",\"Vol\",\"Col\",\"Hor\",\"Ind\",\"Mus\",\"Phe\",\"Pup\",\"Ara\",\"Car\",\"Gru\",\"PsA\",\"Pav\",\"Vel\",\"Lup\",\"CMa\",\"Hya\",\"Cen\",\"Eri\"],[\"Cae\",\"Cir\",\"For\",\"Nor\",\"Pic\",\"Pyx\",\"Tel\",\"Ant\",\"Aps\",\"Cru\",\"Men\",\"Mic\",\"Oct\",\"Scl\",\"Hyi\",\"TrA\",\"Cha\",\"Crv\",\"Ret\"]],\"misto\":{\"sirka\":50.1,\"delka\":14},\"otevrene\":[1],\"postup\":{\"And\":0,\"Ant\":0,\"Aps\":0,\"Aql\":0,\"Aqr\":0,\"Ara\":0,\"Ari\":0,\"Aur\":0,\"Boo\":0,\"CMa\":0,\"CMi\":0,\"CVn\":0,\"Cae\":0,\"Cam\":0,\"Cap\":0,\"Car\":0,\"Cas\":5,\"Cen\":0,\"Cep\":0,\"Cet\":0,\"Cha\":0,\"Cir\":0,\"Cnc\":0,\"Col\":0,\"Com\":0,\"CrA\":0,\"CrB\":0,\"Crt\":0,\"Cru\":0,\"Crv\":0,\"Cyg\":0,\"Del\":0,\"Dor\":0,\"Dra\":0,\"Equ\":0,\"Eri\":0,\"For\":0,\"Gem\":0,\"Gru\":0,\"Her\":0,\"Hor\":0,\"Hya\":0,\"Hyi\":0,\"Ind\":0,\"LMi\":0,\"Lac\":0,\"Leo\":0,\"Lep\":0,\"Lib\":0,\"Lup\":0,\"Lyn\":0,\"Lyr\":0,\"Men\":0,\"Mic\":0,\"Mon\":0,\"Mus\":0,\"Nor\":0,\"Oct\":0,\"Oph\":0,\"Ori\":0,\"Pav\":0,\"Peg\":0,\"Per\":0,\"Phe\":0,\"Pic\":0,\"PsA\":0,\"Psc\":0,\"Pup\":0,\"Pyx\":0,\"Ret\":0,\"Scl\":0,\"Sco\":0,\"Sct\":0,\"Ser\":0,\"Sex\":0,\"Sge\":0,\"Sgr\":0,\"Tau\":0,\"Tel\":0,\"TrA\":0,\"Tri\":0,\"Tuc\":0,\"UMa\":0,\"UMi\":0,\"Vel\":0,\"Vir\":0,\"Vol\":0,\"Vul\":0},\"svetlo\":64,\"dalekohled\":0,\"montaz\":false,\"mlhovina\":null,\"posledni\":236385.79305555555,\"posledniNova\":null,\"predchoziNova\":false,\"zaverka\":null,\"posledniMlhovina\":null,\"n\":1,\"udalosti\":{\"hotovo:Cas\":{\"den\":1,\"t\":236385.79305555555}},\"roje\":{},\"santa\":null,\"zasobnik\":1,\"doplneno\":236385.79305555555,\"vybrane\":null,\"mechanika\":true},\"meta\":{\"verze\":1,\"souhlas\":false,\"odemcene\":{\"Cas\":true},\"jasna\":{\"den\":0,\"n\":0},\"videno\":[],\"polokoule\":null,\"zvukV\":1,\"instalaceH\":236385.79305555555,\"nastaveni\":{\"zvuky\":true,\"hudba\":true,\"vibrace\":true,\"pohyb\":false},\"prvniPasmo\":50,\"pasmo1\":50,\"navstevy\":1,\"retence\":{},\"hodiny\":[9.75],\"otevrenoH\":236385.79305555555,\"rekordy\":{\"Cas\":0.6886}},\"ulozeno\":1797670063926}"}
+12-19 09:47:45.301  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:46.599  1783  1928 D Capacitor: Handling local request: https://localhost/design-system/fonty/gmono.woff2
+12-19 09:47:54.874  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: {"canGoBack":false}
+12-19 09:47:57.546  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: {"canGoBack":false}
+12-19 09:47:57.547  1783  1783 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:47:57.548  1783  1783 V Capacitor: callback: 5879740, pluginId: App, methodName: exitApp, methodData: {}
+12-19 09:47:57.645  1783  1783 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:47:57.649  1783  1783 D Capacitor: App paused
+12-19 09:47:58.624  1783  1783 D Capacitor: App stopped
+12-19 09:47:58.630  1783  1783 D Capacitor: App destroyed
+12-19 09:48:01.413  2449  2472 E chromium: [1219/094801.412880:ERROR:variations_seed_loader.cc(39)] Seed missing signature.
+12-19 09:48:01.563  2449  2499 E chromium: [ERROR:simple_version_upgrade.cc(151)] Failed to write a new fake index.
+12-19 09:48:01.578  2449  2499 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/cz.sitter.mirasky/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-19 09:48:01.578  2449  2499 E chromium: [ERROR:simple_index_file.cc(613)] Could not reconstruct index from disk
+12-19 09:48:01.920  2449  2449 D Capacitor: Starting BridgeActivity
+12-19 09:48:01.937  2449  2449 D Capacitor: Registering plugin instance: CapacitorCookies
+12-19 09:48:01.943  2449  2449 D Capacitor: Registering plugin instance: WebView
+12-19 09:48:01.947  2449  2449 D Capacitor: Registering plugin instance: CapacitorHttp
+12-19 09:48:01.948  2449  2449 D Capacitor: Registering plugin instance: SystemBars
+12-19 09:48:01.949  2449  2449 D Capacitor: Registering plugin instance: AdMob
+12-19 09:48:01.969  2449  2449 D Capacitor: Registering plugin instance: App
+12-19 09:48:01.972  2449  2449 D Capacitor: Registering plugin instance: Haptics
+12-19 09:48:01.975  2449  2449 D Capacitor: Registering plugin instance: LocalNotifications
+12-19 09:48:01.980  2449  2449 D Capacitor: Registering plugin instance: Preferences
+12-19 09:48:01.982  2449  2449 D Capacitor: Registering plugin instance: StatusBar
+12-19 09:48:01.999  2449  2449 W Capacitor: Unable to read file at path public/plugins
+12-19 09:48:02.024  2449  2449 D Capacitor: Loading app at https://localhost
+12-19 09:48:02.063  2449  2449 D Capacitor: App started
+12-19 09:48:02.065  2449  2449 D Capacitor: App resumed
+12-19 09:48:02.133  2449  2499 D Capacitor: Handling local request: https://localhost/
+12-19 09:48:02.562  2449  2477 D Capacitor: Handling local request: https://localhost/design-system/tokeny.css
+12-19 09:48:02.563  2449  2476 D Capacitor: Handling local request: https://localhost/design-system/komponenty.css
+12-19 09:48:02.563  2449  2478 D Capacitor: Handling local request: https://localhost/hra.css
+12-19 09:48:02.668  2449  2482 D Capacitor: Handling local request: https://localhost/hra.js
+12-19 09:48:02.669  2449  2479 D Capacitor: Handling local request: https://localhost/design-system/ikony.svg#menu
+12-19 09:48:02.795  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.795  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078638, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078639, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078640, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078641, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078642, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078643, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078644, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:48:02.873  2449  2476 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:48:03.299  2449  2449 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:48:03.316  2449  2477 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:48:03.363  2449  2478 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:48:03.363  2449  2478 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:48:03.364  2449  2478 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:48:03.383  2449  2478 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:48:03.383  2449  2477 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:48:03.533  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:03.534  2449  2449 V Capacitor: callback: 18078645, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:48:03.550  2449  2449 I Capacitor/Console: File:  - Line 334 - Msg: {"value":"{\"stav\":{\"verze\":1,\"start\":236385.79305555555,\"seed\":3423353328,\"tiery\":[[\"Cas\",\"Ari\",\"Aur\",\"Per\",\"Tau\",\"Cet\",\"And\",\"Ori\"],[\"Cnc\",\"Vir\",\"Lib\",\"Cap\",\"Aqr\",\"Leo\",\"Sco\",\"Psc\",\"Gem\",\"Sgr\"],[\"Cep\",\"Cam\",\"Lyn\",\"UMi\",\"Lac\",\"Dra\",\"UMa\"],[\"Mon\",\"Peg\"],[\"Del\",\"Lyr\",\"CrB\",\"Oph\",\"Crt\",\"Boo\",\"Cyg\",\"Aql\",\"Ser\",\"Her\"],[\"CMi\",\"CVn\",\"Com\",\"LMi\",\"Sex\",\"Vul\",\"Equ\",\"Tri\",\"Sct\",\"Sge\"],[\"CrA\",\"Dor\",\"Lep\",\"Tuc\",\"Vol\",\"Col\",\"Hor\",\"Ind\",\"Mus\",\"Phe\",\"Pup\",\"Ara\",\"Car\",\"Gru\",\"PsA\",\"Pav\",\"Vel\",\"Lup\",\"CMa\",\"Hya\",\"Cen\",\"Eri\"],[\"Cae\",\"Cir\",\"For\",\"Nor\",\"Pic\",\"Pyx\",\"Tel\",\"Ant\",\"Aps\",\"Cru\",\"Men\",\"Mic\",\"Oct\",\"Scl\",\"Hyi\",\"TrA\",\"Cha\",\"Crv\",\"Ret\"]],\"misto\":{\"sirka\":50.1,\"delka\":14},\"otevrene\":[1],\"postup\":{\"And\":0,\"Ant\":0,\"Aps\":0,\"Aql\":0,\"Aqr\":0,\"Ara\":0,\"Ari\":0,\"Aur\":0,\"Boo\":0,\"CMa\":0,\"CMi\":0,\"CVn\":0,\"Cae\":0,\"Cam\":0,\"Cap\":0,\"Car\":0,\"Cas\":5,\"Cen\":0,\"Cep\":0,\"Cet\":0,\"Cha\":0,\"Cir\":0,\"Cnc\":0,\"Col\":0,\"Com\":0,\"CrA\":0,\"CrB\":0,\"Crt\":0,\"Cru\":0,\"Crv\":0,\"Cyg\":0,\"Del\":0,\"Dor\":0,\"Dra\":0,\"Equ\":0,\"Eri\":0,\"For\":0,\"Gem\":0,\"Gru\":0,\"Her\":0,\"Hor\":0,\"Hya\":0,\"Hyi\":0,\"Ind\":0,\"LMi\":0,\"Lac\":0,\"Leo\":0,\"Lep\":0,\"Lib\":0,\"Lup\":0,\"Lyn\":0,\"Lyr\":0,\"Men\":0,\"Mic\":0,\"Mon\":0,\"Mus\":0,\"Nor\":0,\"Oct\":0,\"Oph\":0,\"Ori\":0,\"Pav\":0,\"Peg\":0,\"Per\":0,\"Phe\":0,\"Pic\":0,\"PsA\":0,\"Psc\":0,\"Pup\":0,\"Pyx\":0,\"Ret\":0,\"Scl\":0,\"Sco\":0,\"Sct\":0,\"Ser\":0,\"Sex\":0,\"Sge\":0,\"Sgr\":0,\"Tau\":0,\"Tel\":0,\"TrA\":0,\"Tri\":0,\"Tuc\":0,\"UMa\":0,\"UMi\":0,\"Vel\":0,\"Vir\":0,\"Vol\":0,\"Vul\":0},\"svetlo\":64,\"dalekohled\":0,\"montaz\":false,\"mlhovina\":null,\"posledni\":236385.79305555555,\"posledniNova\":null,\"predchoziNova\":false,\"zaverka\":null,\"posledniMlhovina\":null,\"n\":1,\"udalosti\":{\"hotovo:Cas\":{\"den\":1,\"t\":236385.79305555555}},\"roje\":{},\"santa\":null,\"zasobnik\":1,\"doplneno\":236385.79305555555,\"vybrane\":null,\"mechanika\":true},\"meta\":{\"verze\":1,\"souhlas\":false,\"odemcene\":{\"Cas\":true},\"jasna\":{\"den\":0,\"n\":0},\"videno\":[],\"polokoule\":null,\"zvukV\":1,\"instalaceH\":236385.79305555555,\"nastaveni\":{\"zvuky\":true,\"hudba\":true,\"vibrace\":true,\"pohyb\":false},\"prvniPasmo\":50,\"pasmo1\":50,\"navstevy\":1,\"retence\":{},\"hodiny\":[9.75],\"otevrenoH\":236385.79305555555,\"rekordy\":{\"Cas\":0.6886}},\"ulozeno\":1797670063926}"}
+12-19 09:48:04.641  2449  2449 I Capacitor/Console: File: https://localhost/hra.js - Line 7043 - Msg: MIRASKY-TAH {"cil":"Ari","body":[[87,1699],[210,1576],[225,1251],[761,1271],[952,1341],[995,1409]],"vyska":2213}

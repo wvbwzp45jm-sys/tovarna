@@ -1,0 +1,83 @@
+
+== 09:50:32 Xcode a simulátory
+Xcode 27.3
+Build version 27C47
+iOS 27.3 (27.3 - 24C64) - com.apple.CoreSimulator.SimRuntime.iOS-27-3
+
+== 09:50:33 Web build a cap sync ios
+/Users/hub/kod/mirasky/dist/mirasky-hra: 8677 KB
+/Users/hub/kod/mirasky/dist/native: 9038 KB
+✔ Copying web assets from native to ios/App/App/public in 30.60ms
+✔ Creating capacitor.config.json in ios/App/App in 978.29μs
+✔ copy ios in 86.32ms
+✔ Updating iOS plugins in 378.54μs
+[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift
+[info] Writing Package.swift
+[info] Found 6 Capacitor plugins for ios:
+       @capacitor-community/admob@9.1.0
+       @capacitor/app@9.0.2
+       @capacitor/haptics@9.0.0
+       @capacitor/local-notifications@9.0.1
+       @capacitor/preferences@9.0.2
+       @capacitor/status-bar@9.0.2
+✔ update ios in 51.16ms
+[info] Sync finished in 0.153s
+
+== 09:50:34 xcodebuild pro simulátor (bez podpisu)
+2026-12-19 09:50:38.994 xcodebuild[35537:21752177] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 09:50:39.018 xcodebuild[35537:21752177] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x7a025621c0 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+
+Copy /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/WebViewNativeUIEngine_WebViewNativeUIEngine.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/WebViewNativeUIEngine_WebViewNativeUIEngine.bundle (in target 'App' from project 'App')
+    cd /Users/hub/kod/mirasky/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/WebViewNativeUIEngine_WebViewNativeUIEngine.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app
+
+Copy /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/CapacitorCommunityAdmob_AdMobPlugin.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/CapacitorCommunityAdmob_AdMobPlugin.bundle (in target 'App' from project 'App')
+    cd /Users/hub/kod/mirasky/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/CapacitorCommunityAdmob_AdMobPlugin.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app
+
+Copy /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Capacitor.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/Capacitor_Capacitor.bundle (in target 'App' from project 'App')
+    cd /Users/hub/kod/mirasky/ios/App
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/Capacitor_Capacitor.bundle /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app
+
+ProcessInfoPlistFile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist /Users/hub/kod/mirasky/ios/App/App/Info.plist (in target 'App' from project 'App')
+    cd /Users/hub/kod/mirasky/ios/App
+    builtin-infoPlistUtility /Users/hub/kod/mirasky/ios/App/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/hub/kod/nastroje/xcode-dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/Base.lproj/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /Users/hub/kod/nastroje/xcode-dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/CapacitorCommunityAdmob_AdMobPlugin.bundle -scanforprivacyfile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Capacitor_Capacitor.bundle -scanforprivacyfile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks/GoogleMobileAds.framework -scanforprivacyfile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks/UserMessagingPlatform.framework -scanforprivacyfile /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/WebViewNativeUIEngine_WebViewNativeUIEngine.bundle -o /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Info.plist
+
+CopySwiftLibs /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app (in target 'App' from project 'App')
+    cd /Users/hub/kod/mirasky/ios/App
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/App.debug.dylib --scan-folder /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks --scan-folder /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/PlugIns --scan-folder /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/SystemExtensions --scan-folder /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/hub/kod/nastroje/xcode-dd/Build/Products/Debug-iphonesimulator/App.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/hub/kod/nastroje/xcode-dd/Build/Intermediates.noindex/App.build/Debug-iphonesimulator/App.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+PruneExplicitPrecompiledModules /Users/hub/kod/nastroje/xcode-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/hub/kod/nastroje/xcode-dd/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/hub/kod/nastroje/xcode-dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+** BUILD SUCCEEDED **
+
+
+== 09:50:44 Výběr iPhonu
+    iPhone Air (3EE7C09C-674F-48F8-A82E-41A9B8F78309) (Booted) 
+Monitoring boot status for iPhone Air (3EE7C09C-674F-48F8-A82E-41A9B8F78309).
+Device already booted, nothing to do.
+
+(okno Simulátoru se neotevřelo, snímky jdou i bez něj)
+
+== 09:50:46 Čistá instalace
+
+== 09:50:48 1. spuštění
+cz.sitter.mirasky: 35773
+
+== 09:51:04 Uložení po 1. spuštění (Preferences = CapacitorStorage v UserDefaults)
+(zatím žádné klíče sit:)
+
+== 09:51:07 Restart appky
+cz.sitter.mirasky: 35912
+(žádné klíče sit: ani po restartu)
+
+== 09:51:21 Log appky (WebView, konzole, chyby) za poslední 3 min
+2026-12-19 09:51:14.643 Df App[35912:14bf77d] [com.apple.xpc:connection] [0x13f3d6800] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+
+== 09:51:24 Hotovo. Snímky a log: /Users/hub/kod/tovarna/zakazky/hvezdarna/snimky (ios-20261219-0950-*)
+Simulátor nechávám běžet; vypnutí: xcrun simctl shutdown 3EE7C09C-674F-48F8-A82E-41A9B8F78309

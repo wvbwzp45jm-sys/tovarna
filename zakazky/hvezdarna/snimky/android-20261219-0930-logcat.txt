@@ -1,0 +1,117 @@
+--------- beginning of main
+12-19 09:31:33.254  1873  1873 D Capacitor: Starting BridgeActivity
+12-19 09:31:33.272  1873  1873 D Capacitor: Registering plugin instance: CapacitorCookies
+12-19 09:31:33.274  1873  1873 D Capacitor: Registering plugin instance: WebView
+12-19 09:31:33.275  1873  1873 D Capacitor: Registering plugin instance: CapacitorHttp
+12-19 09:31:33.276  1873  1873 D Capacitor: Registering plugin instance: SystemBars
+12-19 09:31:33.278  1873  1873 D Capacitor: Registering plugin instance: AdMob
+12-19 09:31:33.291  1873  1873 D Capacitor: Registering plugin instance: App
+12-19 09:31:33.292  1873  1873 D Capacitor: Registering plugin instance: Haptics
+12-19 09:31:33.296  1873  1873 D Capacitor: Registering plugin instance: LocalNotifications
+12-19 09:31:33.307  1873  1873 D Capacitor: Registering plugin instance: Preferences
+12-19 09:31:33.309  1873  1873 D Capacitor: Registering plugin instance: StatusBar
+12-19 09:31:33.341  1873  1873 W Capacitor: Unable to read file at path public/plugins
+12-19 09:31:33.371  1873  1873 D Capacitor: Loading app at https://localhost
+12-19 09:31:33.456  1873  1873 D Capacitor: App started
+12-19 09:31:33.464  1873  1873 D Capacitor: App resumed
+12-19 09:31:33.612  1873  2010 D Capacitor: Handling local request: https://localhost/
+12-19 09:31:34.131  1873  1997 D Capacitor: Handling local request: https://localhost/design-system/tokeny.css
+12-19 09:31:34.148  1873  1998 D Capacitor: Handling local request: https://localhost/design-system/komponenty.css
+12-19 09:31:34.165  1873  2001 D Capacitor: Handling local request: https://localhost/hra.css
+12-19 09:31:34.358  1873  2002 D Capacitor: Handling local request: https://localhost/hra.js
+12-19 09:31:34.379  1873  2010 D Capacitor: Handling local request: https://localhost/design-system/ikony.svg#menu
+12-19 09:31:34.755  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.757  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.759  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.760  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.760  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.761  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.761  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:34.795  1873  1873 V Capacitor: callback: 121674281, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:31:34.796  1873  1873 V Capacitor: callback: 121674282, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:31:34.806  1873  1873 V Capacitor: callback: 121674283, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:31:34.806  1873  1873 V Capacitor: callback: 121674284, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:31:34.806  1873  1873 V Capacitor: callback: 121674285, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:31:34.806  1873  1873 V Capacitor: callback: 121674286, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:31:34.806  1873  1873 V Capacitor: callback: 121674287, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:31:34.850  1873  1998 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:31:35.534  2103  2103 E chromium: [1219/093135.534244:ERROR:aw_component_update_service.cc(285)] No directory found for component cffplpkejcbdpfnfabnjikeicbedmifn
+12-19 09:31:35.534  2103  2103 E chromium: [1219/093135.534395:ERROR:aw_component_update_service.cc(285)] No directory found for component llkgjffcdpffmhiakmfcdcblohccpfmo
+12-19 09:31:38.003  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:31:38.005  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:38.006  1873  1873 V Capacitor: callback: 121674288, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-19 09:31:38.007  1873  1997 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:31:38.024  1873  1997 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:31:38.026  1873  1998 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:31:38.026  1873  2002 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:31:38.042  1873  1997 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:31:38.042  1873  1998 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:31:38.138  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:38.140  1873  1873 V Capacitor: callback: 121674289, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:31:38.149  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: {"value":null}
+12-19 09:31:41.576  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: {"status":"REQUIRED","isConsentFormAvailable":true,"canRequestAds":false,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-19 09:31:41.576  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:41.591  1873  1873 V Capacitor: callback: 121674290, pluginId: AdMob, methodName: showConsentForm, methodData: {}
+12-19 09:31:51.081  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: {"status":"OBTAINED","canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-19 09:31:51.081  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:51.084  1873  1873 V Capacitor: callback: 121674291, pluginId: AdMob, methodName: prepareRewardVideoAd, methodData: {"adId":"ca-app-pub-3940256099942544\/5224354917","isTesting":true,"npa":true}
+12-19 09:31:56.254  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: {"canGoBack":false}
+12-19 09:31:59.717  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: {"canGoBack":false}
+12-19 09:31:59.717  1873  1873 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:31:59.718  1873  1873 V Capacitor: callback: 121674292, pluginId: App, methodName: exitApp, methodData: {}
+12-19 09:31:59.780  1873  1873 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:31:59.860  1873  1873 D Capacitor: App paused
+12-19 09:32:01.604  1873  1873 D Capacitor: App stopped
+12-19 09:32:01.609  1873  1873 D Capacitor: App destroyed
+12-19 09:32:03.550  2648  2672 E chromium: [1219/093203.549522:ERROR:variations_seed_loader.cc(39)] Seed missing signature.
+12-19 09:32:03.788  2648  2648 D Capacitor: Starting BridgeActivity
+12-19 09:32:03.795  2648  2648 D Capacitor: Registering plugin instance: CapacitorCookies
+12-19 09:32:03.799  2648  2648 D Capacitor: Registering plugin instance: WebView
+12-19 09:32:03.800  2648  2648 D Capacitor: Registering plugin instance: CapacitorHttp
+12-19 09:32:03.801  2648  2648 D Capacitor: Registering plugin instance: SystemBars
+12-19 09:32:03.803  2648  2648 D Capacitor: Registering plugin instance: AdMob
+12-19 09:32:03.818  2648  2648 D Capacitor: Registering plugin instance: App
+12-19 09:32:03.818  2648  2648 D Capacitor: Registering plugin instance: Haptics
+12-19 09:32:03.819  2648  2648 D Capacitor: Registering plugin instance: LocalNotifications
+12-19 09:32:03.821  2648  2648 D Capacitor: Registering plugin instance: Preferences
+12-19 09:32:03.822  2648  2648 D Capacitor: Registering plugin instance: StatusBar
+12-19 09:32:03.836  2648  2648 W Capacitor: Unable to read file at path public/plugins
+12-19 09:32:03.853  2648  2648 D Capacitor: Loading app at https://localhost
+12-19 09:32:03.889  2648  2648 D Capacitor: App started
+12-19 09:32:03.890  2648  2648 D Capacitor: App resumed
+12-19 09:32:03.940  2648  2679 D Capacitor: Handling local request: https://localhost/
+12-19 09:32:04.276  2648  2677 D Capacitor: Handling local request: https://localhost/design-system/tokeny.css
+12-19 09:32:04.291  2648  2691 D Capacitor: Handling local request: https://localhost/hra.css
+12-19 09:32:04.291  2648  2678 D Capacitor: Handling local request: https://localhost/design-system/komponenty.css
+12-19 09:32:04.610  2648  2676 D Capacitor: Handling local request: https://localhost/hra.js
+12-19 09:32:04.611  2648  2677 D Capacitor: Handling local request: https://localhost/design-system/ikony.svg#menu
+12-19 09:32:04.728  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.732  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.732  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.733  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.738  2648  2648 V Capacitor: callback: 85852797, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:32:04.738  2648  2677 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852798, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852799, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852800, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852801, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852802, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:32:04.740  2648  2648 V Capacitor: callback: 85852803, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:32:05.209  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:32:05.210  2648  2677 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:32:05.210  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:05.211  2648  2648 V Capacitor: callback: 85852804, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-19 09:32:05.224  2648  2677 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:32:05.225  2648  2678 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:32:05.234  2648  2678 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:32:05.241  2648  2677 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:32:05.241  2648  2678 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:32:05.310  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:05.311  2648  2648 V Capacitor: callback: 85852805, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:32:05.342  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: {"value":null}
+12-19 09:32:07.111  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: {"status":"OBTAINED","isConsentFormAvailable":true,"canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-19 09:32:07.111  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:07.168  2648  2648 V Capacitor: callback: 85852806, pluginId: AdMob, methodName: prepareRewardVideoAd, methodData: {"adId":"ca-app-pub-3940256099942544\/5224354917","isTesting":true,"npa":true}

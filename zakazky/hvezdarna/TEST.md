@@ -279,3 +279,14 @@ Doplněk: toast zmizel po tahu přes nebe, Dobrou noc (klepnutí) ukáže domov 
 - Krok 9, skutečné klepnutí: domov cs → Nastavení → Jazyk → English → Zpět, Zpět, klepnutí vedle menu. Jazyk zůstal otevřený a domov je v angličtině („Connect: Camelopardalis“). HUD „3 pieces ready“.
 - Krok 10: testy/test_listy.py (5 testů), celkem 87 OK. prohlizec.js zelený v cs, ar a ja × 390/720 × 100/200 % na stavech tah, výsledek, plný, domov, menu, Souhvězdí, karta, Za světlo a Nastavení.
 - Neověřeno: Android emulátor (adb ze sandboxu nejde), iOS gesto zpět. Meteor zhasíná dál, Jak hrát to teď říká.
+
+## 19. 12. Záběr celého souhvězdí a listy podle návrhů (a6fb4ce)
+- Záběr: Hya, Eri, UMa, And, Dra, Her, Cen, Ori × 390x844/360x640 × 100/200 % × sever/jih: všechny hvězdy ve viditelném obdélníku (HUD+24 až nápověda/list−24), nápověda nahoru neuhýbá. testy/test_zaber.py (syntetické sady × rotace × 4 obdélníky) OK.
+- Listy: snímky návrh/hra v snimky/navrh-hra-1912/ (1-vyber, 2-vysledek, 3-atlas, 4-karta). Výsledek bez šipky summary, list jde stáhnout dolů (skryty), 1. návštěva: Dobrou noc → „Co spojíš teď?“ se 3 náhledy a „Spojit: Žirafa“.
+- Native: sestav_native + cap copy, kontrola_native OK (240 souborů), testy 89 OK.
+
+## 19. 12. Navigace V1 „Rohy a jedno menu“ (853f6da)
+- Překryvy (kapsle HUD, kapsle mapy, list, minimapa) a záběr: cs 390x844/360x640 × 100/200 % × domov/výsledek/tah ok; ar 390/360@200, cs 320x568 @100/200, ja 390@200, nl 360@200 ok. Hya, Eri, UMa, Dra, Cen na 390@100 a 360x640@200: celé v záběru.
+- Avatar → Profil (celá obrazovka), klepnutí na světlo → toast, řádek Profil z Nastavení pryč. Kapsle mapy se pod 200 px oblohy schová.
+- Snímky návrh/hra: snimky/navigace-v1-1912/. Testy 89 OK, kontrola_native OK (241 souborů).
+- Podtitul „Chart Your Sky Before Sleep“: v repu žádná metadata obchodu nejsou; doplněn do manifest.webmanifest a meta description.

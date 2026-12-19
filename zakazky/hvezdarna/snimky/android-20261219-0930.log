@@ -1,0 +1,96 @@
+
+== 09:30:16 Web build, cap sync, assembleDebug
+/Users/hub/kod/mirasky/dist/mirasky-hra: 8663 KB
+/Users/hub/kod/mirasky/dist/native: 9023 KB
+✔ Copying web assets from native to android/app/src/main/assets/public in 23.59ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 395.79μs
+✔ copy android in 35.80ms
+✔ Updating Android plugins in 561.67μs
+[info] Found 6 Capacitor plugins for android:
+       @capacitor-community/admob@9.1.0
+       @capacitor/app@9.0.2
+       @capacitor/haptics@9.0.0
+       @capacitor/local-notifications@9.0.1
+       @capacitor/preferences@9.0.2
+       @capacitor/status-bar@9.0.2
+✔ update android in 33.93ms
+[info] Sync finished in 0.079s
+-rw-r--r--@ 1 hub  staff  24971667 Dec 19 09:30 /Users/hub/kod/mirasky/android/app/build/outputs/apk/debug/app-debug.apk
+
+== 09:30:35 Emulátor (AVD mirasky36)
+Night mode: yes
+16
+
+== 09:31:28 Čistá instalace a 1. spuštění
+Performing Streamed Install
+Success
+args: [-p, cz.sitter.mirasky, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "cz.sitter.mirasky"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="cz.sitter.mirasky"
+data="android.intent.category.LAUNCHER"
+snímek 1-start
+obrazovka 1080x2400
+
+== 09:31:44 Tah přes spodní 2/3 obrazovky (nejde pokazit; spojí, co potká)
+snímek 2-po-tahu
+snímek 3-po-klepnuti
+
+== 09:31:54 Uložení (Preferences = shared_prefs/CapacitorStorage.xml)
+cat: shared_prefs/CapacitorStorage.xml: No such file or directory
+prefs zatím nejsou
+
+== 09:31:56 Zpět (1× = pauza/menu, 2× = konec appky)
+snímek 4-zpet-1
+1873
+appka po 2× Zpět běží
+
+== 09:32:02 Restart appky
+args: [-p, cz.sitter.mirasky, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "cz.sitter.mirasky"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="cz.sitter.mirasky"
+data="android.intent.category.LAUNCHER"
+snímek 5-po-restartu
+cat: shared_prefs/CapacitorStorage.xml: No such file or directory
+uložení po restartu: stejné jako před ním
+
+== 09:32:13 Logcat (jen appka, chyby a konzole)
+12-19 09:32:04.728  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.730  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.732  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.732  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.733  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:04.738  2648  2648 V Capacitor: callback: 85852797, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:32:04.738  2648  2677 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852798, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852799, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852800, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852801, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:32:04.739  2648  2648 V Capacitor: callback: 85852802, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:32:04.740  2648  2648 V Capacitor: callback: 85852803, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:32:05.209  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:32:05.210  2648  2677 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:32:05.210  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:05.211  2648  2648 V Capacitor: callback: 85852804, pluginId: AdMob, methodName: requestConsentInfo, methodData: {}
+12-19 09:32:05.224  2648  2677 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:32:05.225  2648  2678 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:32:05.234  2648  2678 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:32:05.241  2648  2677 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:32:05.241  2648  2678 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:32:05.310  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:05.311  2648  2648 V Capacitor: callback: 85852805, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:32:05.342  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: {"value":null}
+12-19 09:32:07.111  2648  2648 I Capacitor/Console: File:  - Line 334 - Msg: {"status":"OBTAINED","isConsentFormAvailable":true,"canRequestAds":true,"privacyOptionsRequirementStatus":"REQUIRED"}
+12-19 09:32:07.111  2648  2648 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:32:07.168  2648  2648 V Capacitor: callback: 85852806, pluginId: AdMob, methodName: prepareRewardVideoAd, methodData: {"adId":"ca-app-pub-3940256099942544\/5224354917","isTesting":true,"npa":true}
+
+== 09:32:14 Hotovo. Snímky a log: /Users/hub/kod/tovarna/zakazky/hvezdarna/snimky (android-20261219-0930-*). Emulátor běží dál; vypnutí: adb -s emulator-5560 emu kill

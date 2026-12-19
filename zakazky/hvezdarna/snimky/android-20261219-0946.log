@@ -1,0 +1,97 @@
+
+== 09:46:49 Web build, cap sync, assembleDebug
+/Users/hub/kod/mirasky/dist/mirasky-hra: 8670 KB
+ladicí můstek zapnutý (MIRASKY_LADENI=1)
+/Users/hub/kod/mirasky/dist/native: 9031 KB
+✔ Copying web assets from native to android/app/src/main/assets/public in 30.59ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 301.21μs
+✔ copy android in 36.50ms
+✔ Updating Android plugins in 1.62ms
+[info] Found 6 Capacitor plugins for android:
+       @capacitor-community/admob@9.1.0
+       @capacitor/app@9.0.2
+       @capacitor/haptics@9.0.0
+       @capacitor/local-notifications@9.0.1
+       @capacitor/preferences@9.0.2
+       @capacitor/status-bar@9.0.2
+✔ update android in 46.73ms
+[info] Sync finished in 0.092s
+-rw-r--r--@ 1 hub  staff  24986114 Dec 19 09:46 /Users/hub/kod/mirasky/android/app/build/outputs/apk/debug/app-debug.apk
+
+== 09:46:55 Emulátor (AVD mirasky36)
+Night mode: yes
+16
+
+== 09:47:24 Čistá instalace a 1. spuštění
+Performing Streamed Install
+Success
+args: [-p, cz.sitter.mirasky, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "cz.sitter.mirasky"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="cz.sitter.mirasky"
+data="android.intent.category.LAUNCHER"
+snímek 1-start
+obrazovka 1080x2400
+
+== 09:47:41 Tah přes hvězdy kousku (body z ladicího můstku v logcatu, jedním nepřerušeným tahem)
+MIRASKY-TAH {"cil":"Cas","body":[[87,1497],[396,1628],[599,1478],[883,1637],[995,1313]],"vyska":2213}
+snímek 2-po-tahu
+
+== 09:47:50 Uložení (Preferences = shared_prefs/CapacitorStorage.xml), čekám na klíč sit:mirasky:postup
+name="sit:mirasky:postup"
+OK: po tahu je v prefs sit:mirasky:postup
+snímek 3-po-klepnuti
+
+== 09:47:54 Zpět (1× = pauza/menu, 2× = konec appky)
+snímek 4-zpet-1
+1783
+appka po 2× Zpět běží
+
+== 09:47:59 Restart appky
+args: [-p, cz.sitter.mirasky, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "cz.sitter.mirasky"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="cz.sitter.mirasky"
+data="android.intent.category.LAUNCHER"
+snímek 5-po-restartu
+uložení po restartu: stejné jako před ním
+
+== 09:48:10 Logcat (jen appka, chyby a konzole)
+12-19 09:48:02.563  2449  2476 D Capacitor: Handling local request: https://localhost/design-system/komponenty.css
+12-19 09:48:02.563  2449  2478 D Capacitor: Handling local request: https://localhost/hra.css
+12-19 09:48:02.668  2449  2482 D Capacitor: Handling local request: https://localhost/hra.js
+12-19 09:48:02.669  2449  2479 D Capacitor: Handling local request: https://localhost/design-system/ikony.svg#menu
+12-19 09:48:02.795  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.795  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.796  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078638, pluginId: App, methodName: addListener, methodData: {"eventName":"appStateChange"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078639, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078640, pluginId: LocalNotifications, methodName: addListener, methodData: {"eventName":"localNotificationActionPerformed"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078641, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdReward"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078642, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdDismissed"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078643, pluginId: AdMob, methodName: addListener, methodData: {"eventName":"onRewardedVideoAdFailedToShow"}
+12-19 09:48:02.797  2449  2449 V Capacitor: callback: 18078644, pluginId: AdMob, methodName: initialize, methodData: {"tagForUnderAgeOfConsent":false,"tagForChildDirectedTreatment":false,"initializeForTesting":true}
+12-19 09:48:02.873  2449  2476 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-19 09:48:03.299  2449  2449 I Capacitor/Console: File:  - Line 334 - Msg: undefined
+12-19 09:48:03.316  2449  2477 D Capacitor: Handling local request: https://localhost/texty/en.json
+12-19 09:48:03.363  2449  2478 D Capacitor: Handling local request: https://localhost/design-system/fonty/brico.woff2
+12-19 09:48:03.363  2449  2478 D Capacitor: Handling local request: https://localhost/data.json
+12-19 09:48:03.364  2449  2478 D Capacitor: Handling local request: https://localhost/parametry.json
+12-19 09:48:03.383  2449  2478 D Capacitor: Handling local request: https://localhost/hvezdy.bin
+12-19 09:48:03.383  2449  2477 D Capacitor: Handling local request: https://localhost/mlecna.bin
+12-19 09:48:03.533  2449  2449 I Capacitor/Console: File:  - Line 350 - Msg: [object Object]
+12-19 09:48:03.534  2449  2449 V Capacitor: callback: 18078645, pluginId: Preferences, methodName: get, methodData: {"key":"sit:mirasky:postup"}
+12-19 09:48:03.550  2449  2449 I Capacitor/Console: File:  - Line 334 - Msg: {"value":"{\"stav\":{\"verze\":1,\"start\":236385.79305555555,\"seed\":3423353328,\"tiery\":[[\"Cas\",\"Ari\",\"Aur\",\"Per\",\"Tau\",\"Cet\",\"And\",\"Ori\"],[\"Cnc\",\"Vir\",\"Lib\",\"Cap\",\"Aqr\",\"Leo\",\"Sco\",\"Psc\",\"Gem\",\"Sgr\"],[\"Cep\",\"Cam\",\"Lyn\",\"UMi\",\"Lac\",\"Dra\",\"UMa\"],[\"Mon\",\"Peg\"],[\"Del\",\"Lyr\",\"CrB\",\"Oph\",\"Crt\",\"Boo\",\"Cyg\",\"Aql\",\"Ser\",\"Her\"],[\"CMi\",\"CVn\",\"Com\",\"LMi\",\"Sex\",\"Vul\",\"Equ\",\"Tri\",\"Sct\",\"Sge\"],[\"CrA\",\"Dor\",\"Lep\",\"Tuc\",\"Vol\",\"Col\",\"Hor\",\"Ind\",\"Mus\",\"Phe\",\"Pup\",\"Ara\",\"Car\",\"Gru\",\"PsA\",\"Pav\",\"Vel\",\"Lup\",\"CMa\",\"Hya\",\"Cen\",\"Eri\"],[\"Cae\",\"Cir\",\"For\",\"Nor\",\"Pic\",\"Pyx\",\"Tel\",\"Ant\",\"Aps\",\"Cru\",\"Men\",\"Mic\",\"Oct\",\"Scl\",\"Hyi\",\"TrA\",\"Cha\",\"Crv\",\"Ret\"]],\"misto\":{\"sirka\":50.1,\"delka\":14},\"otevrene\":[1],\"postup\":{\"And\":0,\"Ant\":0,\"Aps\":0,\"Aql\":0,\"Aqr\":0,\"Ara\":0,\"Ari\":0,\"Aur\":0,\"Boo\":0,\"CMa\":0,\"CMi\":0,\"CVn\":0,\"Cae\":0,\"Cam\":0,\"Cap\":0,\"Car\":0,\"Cas\":5,\"Cen\":0,\"Cep\":0,\"Cet\":0,\"Cha\":0,\"Cir\":0,\"Cnc\":0,\"Col\":0,\"Com\":0,\"CrA\":0,\"CrB\":0,\"Crt\":0,\"Cru\":0,\"Crv\":0,\"Cyg\":0,\"Del\":0,\"Dor\":0,\"Dra\":0,\"Equ\":0,\"Eri\":0,\"For\":0,\"Gem\":0,\"Gru\":0,\"Her\":0,\"Hor\":0,\"Hya\":0,\"Hyi\":0,\"Ind\":0,\"LMi\":0,\"Lac\":0,\"Leo\":0,\"Lep\":0,\"Lib\":0,\"Lup\":0,\"Lyn\":0,\"Lyr\":0,\"Men\":0,\"Mic\":0,\"Mon\":0,\"Mus\":0,\"Nor\":0,\"Oct\":0,\"Oph\":0,\"Ori\":0,\"Pav\":0,\"Peg\":0,\"Per\":0,\"Phe\":0,\"Pic\":0,\"PsA\":0,\"Psc\":0,\"Pup\":0,\"Pyx\":0,\"Ret\":0,\"Scl\":0,\"Sco\":0,\"Sct\":0,\"Ser\":0,\"Sex\":0,\"Sge\":0,\"Sgr\":0,\"Tau\":0,\"Tel\":0,\"TrA\":0,\"Tri\":0,\"Tuc\":0,\"UMa\":0,\"UMi\":0,\"Vel\":0,\"Vir\":0,\"Vol\":0,\"Vul\":0},\"svetlo\":64,\"dalekohled\":0,\"montaz\":false,\"mlhovina\":null,\"posledni\":236385.79305555555,\"posledniNova\":null,\"predchoziNova\":false,\"zaverka\":null,\"posledniMlhovina\":null,\"n\":1,\"udalosti\":{\"hotovo:Cas\":{\"den\":1,\"t\":236385.79305555555}},\"roje\":{},\"santa\":null,\"zasobnik\":1,\"doplneno\":236385.79305555555,\"vybrane\":null,\"mechanika\":true},\"meta\":{\"verze\":1,\"souhlas\":false,\"odemcene\":{\"Cas\":true},\"jasna\":{\"den\":0,\"n\":0},\"videno\":[],\"polokoule\":null,\"zvukV\":1,\"instalaceH\":236385.79305555555,\"nastaveni\":{\"zvuky\":true,\"hudba\":true,\"vibrace\":true,\"pohyb\":false},\"prvniPasmo\":50,\"pasmo1\":50,\"navstevy\":1,\"retence\":{},\"hodiny\":[9.75],\"otevrenoH\":236385.79305555555,\"rekordy\":{\"Cas\":0.6886}},\"ulozeno\":1797670063926}"}
+12-19 09:48:04.641  2449  2449 I Capacitor/Console: File: https://localhost/hra.js - Line 7043 - Msg: MIRASKY-TAH {"cil":"Ari","body":[[87,1699],[210,1576],[225,1251],[761,1271],[952,1341],[995,1409]],"vyska":2213}
+
+== 09:48:10 Hotovo. Snímky a log: /Users/hub/kod/tovarna/zakazky/hvezdarna/snimky (android-20261219-0946-*). Emulátor běží dál; vypnutí: adb -s emulator-5560 emu kill

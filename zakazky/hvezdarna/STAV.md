@@ -670,3 +670,55 @@ Commit ~/kod/mirasky 09e9cdb (nepushnuto). Testy OK, kontrola hra/ K1 9×.
   - Řádek fotek v TITULKY.md (přes sestav.py) uvádí i ESA/Hubble.
 - **Beran:** přidaná fotka potw1945a (NGC 772, Constellation: Aries), kredit „ESA/Hubble & NASA, A. Seth et al.“. Popisek je ve 20 jazycích s citací ze stránky ESA/Hubble. Druhým modelem ho nikdo nekontroloval, je to jedna věta.
 - **Pro vývojáře hry:** komentář v hra/hra.js:1389 pořád říká „fotky jen ESO a ESA/Webb“. Neměnila jsem ho.
+
+## Karty dávka 4 (vývojář karet, 19. 12.)
+
+- **Rozsah:** 12 karet (Cet, Cam, Lyn, Lac, Mon, Crt, Ser, CMi, CVn, Com, LMi, Sex), celkem jich je teď 52. Mají asi 350 tvrzení s doslovnou citací.
+- **Fotky:** 20 nových z ESO, ESA/Webb a ESA/Hubble, celkem 74. Lac, Crt, CMi a Sex mají jen 1 fotku.
+- **Překlad:** AI překlad do 18 jazyků, pak kontrola Sonnetem (asi 70 oprav, včetně popisku Berana).
+- **Commity:** 1a24e38 a bf20905.
+- **Mezery:** Mon, Cam a Sex mají jen čínskou kulturu. Polynéská jména u Crt a Com jsou jen z en Wikipedie. Čínská jména hvězd v ja a zh model ověřil z paměti.
+- **Mon:** čtvrtá řeka je „Si“ (podle Ridpatha), klasický výčet 四瀆 má 濟.
+- **Pro rodilé mluvčí:** hi (jména Lac, Crt, LMi a Sex nemají štítek ve Wikidatech) a th (přepisy).
+
+## Karty dávka 5 (vývojář karet, 19. 12.)
+
+12 nových karet (Vul, Equ, Tri, Sct, Sge, CrA, Dor, Vol, Col, Hor, Ind, Mus), celkem je jich teď 64. Mají asi 350 tvrzení s citacemi a 20 nových fotek, celkem 94. Equ fotku nemá.
+
+Překlady jsou ve 20 jazycích a druhý model (Sonnet) v nich opravil 45 míst. Commity jsou 420980e a 2d92f3f.
+
+**Opraveno v datech karet:**
+- Ser má v datech karty „z_cr“ opravené na „celé“. V hranicích VI/49 je zapsaný jako Ser1/Ser2.
+
+**Ověření v prohlížeči (390 px, cs a ar):**
+- Kartu ve hře nešlo otevřít, protože od 19. 12. se karty odemykají až po dokončení souhvězdí a stav hry je uzavřený v bundlu.
+- Proto jsem texty ověřila v dočasné stránce, která skládá kartu stejně jako ukazKartu a používá CSS hry. Byly to Dor, Hor a Vul v cs i ar.
+- Všechny čtyři oddíly se zobrazily, fotky se načetly v šířce 308 px, scrollWidth je 390 a nic nepřetéká.
+
+**Mezery:**
+- Hor, Ind, Mus a Sct mají jen čínskou kulturu.
+- Arabská jména u CrA jsou jen přepisem, bez Wikidat.
+
+**Požadavek pro vývojáře hry:** ladicí přepínač, který odemkne kartu jen v náhledu, třeba `?karta=Dor`. Pak půjde ověřit i skutečná obrazovka karty.
+
+## Karty dávka 6 (vývojář karet, 19. 12.)
+
+12 nových karet (Phe, Ara, Gru, Pav, Lup, Hya, Cae, Cir, For, Nor, Pic, Pyx), celkem jich je 76. Mají asi 370 tvrzení s citacemi a 22 nových fotek, celkem 116.
+
+**Překlady:** ve 20 jazycích, druhý model (Sonnet) opravil asi 85 míst. Nejvíc v tr, kde nahradil latinská jména souhvězdí tureckými. Dál zh-Hant (tchajwanské tvary) a it (Norma je „la Squadra“, protože „Regolo“ je v it Regulus).
+
+**Commity:** fd9b433, 80e9892.
+
+**Ověření na 390 px:** stejně jako minule v dočasné stránce se styly hry. Prošly karty Hya, For a Cae v cs i ar. Žádná nepřetéká a fotky se načetly.
+
+**Mezery:**
+- Cae nemá žádnou kulturu, protože jsem nenašla ověřenou, a oddíl „Na jiných oblohách“ se u ní nezobrazí.
+- Ara, Nor a Pic mají jen jednu kulturu.
+- Nor má jedinou fotku, z ESA/Hubble.
+- U Pyx se zdroje rozcházejí: Ridpath uvádí 天廟, zh Wikipedie 天狗.
+
+## Karty dávka 7 (19. 12., 18:49–19:37)
+- 12 karet (Tel Ant Aps Men Mic Oct Scl Hyi TrA Cha Crv Ret), cs/en s ověřenými citacemi, 21 fotek (ESO, ESA/Webb, ESA/Hubble), 18 jazyků AI + kontrola Sonnetem. Commity v ~/kod/mirasky: 6da8691, 7162e10.
+- 390 px (cs, ar) Oct, Crv, Men: bez přetečení.
+- Pokrytí: kartu má všech 88 souhvězdí, 137 fotek. Bez fotky: And, Boo, Cnc, CrB, Dra, Equ, UMi. Bez kultury: Cae. Jen 1 kultura: Ant Ara Cam Cha Cir Hor Ind Lac Men Mic Mon Mus Nor Pic Ret Scl Sct Sex Tel.
+- Ke kontrole: Aps (potw2415a) a Mic (potw2350a) mají v kreditu ESA/Hubble i DECam/NOIRLab/DES data; filtr pustil (ESA/Hubble, CC BY 4.0). Rodilý mluvčí: th Mensa, hi přepisy, ko/vi Tiantian a Changsha v pinyinu, tr latinská jména jako u Hor/CrA.
