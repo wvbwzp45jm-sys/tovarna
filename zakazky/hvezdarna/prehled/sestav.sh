@@ -5,7 +5,8 @@ cd "$(dirname "$0")"
 python3 - <<'PY'
 import json
 d=json.load(open('prehled.json'))
-d['plan']=json.load(open('plan.json'))
+import os
+d['plan']=json.load(open(os.path.expanduser('~/minie/data/tovarna-plan.json')))
 s=open('sablona.html').read().replace('/*DATA*/null', json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
 open('stranka.html','w').write(s)
 PY

@@ -117,12 +117,14 @@ addEventListener("claude:export", e => e.detail.setRows("#skupiny", D.skupiny[ob
 }))));
 kresli();
 const P = D.plan;
-const stav = (f, x) => f === "Hotovo" ? st("hotovo", "aktivni") : x === "čeká" ? st("čeká na tebe", "pozor") : x ? st(x) : "";
+const kdyTxt = k => { if (!k) return ""; const d = new Date(k); return d.toLocaleDateString("cs-CZ", { weekday: "short", day: "numeric", month: "numeric" }) + " v " + d.toLocaleTimeString("cs-CZ", { hour: "2-digit", minute: "2-digit" }); };
+const stavSt = i => i.stav === "hotovo" ? st("hotovo", "aktivni") : i.stav === "ceka" ? st("čeká na tebe", "pozor") : i.stav === "bezi" ? st("běží", "aktivni") : i.kdy ? st(kdyTxt(i.kdy)) : st("podle pořadí");
+const faze = [...new Set(P.polozky.map(i => i.faze))].sort((a, b) => (a === "Hotovo") - (b === "Hotovo"));
 document.getElementById("plan").innerHTML =
-  `<p class="uvod">Co je hotové, co běží a co přijde. Termíny jsou odhad. Aktualizováno ${esc(P.aktualizace)}.</p>` +
+  `<p class="uvod">Co běží a co přijde. U naplánovaných věcí je den a hodina, kdy je Továrna začne. Čas změníš v Domově (Projekty › Plán Továrny) nebo zprávou Minie, třeba „kvíz dnes v 1:00“. Termíny bez času jsou odhad.</p>` +
   `<p class="oddil">Čeká na tebe</p><section class="karta fz">${P.vojta.map(t => `<div class="p"><div>${esc(t)}</div>${st("ty", "pozor")}</div>`).join("")}</section>` +
-  P.faze.map(f => `<p class="oddil">${esc(f.nazev)} · ${esc(f.kdy)}</p><section class="karta fz">${f.polozky.map(([t, k, x]) =>
-    `<div class="p"><div>${esc(t)}<span>${esc(k)}${f.nazev === "Hotovo" && x ? " · " + esc(x) : ""}</span></div>${stav(f.nazev, f.nazev === "Hotovo" ? "" : x)}</div>`).join("")}</section>`).join("");
+  faze.map(f => { const ii = P.polozky.filter(i => i.faze === f); return `<p class="oddil">${esc(f)} · ${esc(ii[0].obdobi)}</p><section class="karta fz">${ii.map(i =>
+    `<div class="p"><div>${esc(i.nazev)}<span>${esc(i.kdo)}${i.pozn && !/^(běží|čeká|noc|od 18:07)$/.test(i.pozn) ? " · " + esc(i.pozn) : ""}${i.zmenil === "Vojta" ? " · čas od tebe" : ""}</span></div>${stavSt(i)}</div>`).join("")}</section>`; }).join("");
 const cast = c => { document.getElementById("plan").hidden = c !== "plan"; document.getElementById("obsah").hidden = c !== "obsah";
   document.getElementById("c-plan").setAttribute("aria-pressed", c === "plan"); document.getElementById("c-obsah").setAttribute("aria-pressed", c === "obsah"); };
 document.getElementById("c-plan").onclick = () => cast("plan");
