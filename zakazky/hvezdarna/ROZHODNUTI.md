@@ -280,3 +280,6 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
 - **Příznaky** jsou v `meta.flagy`, výchozí hodnoty v `hra/parametry.json › flagy` podle sestavení. Release je obchod a web. Debug je debug build appky, `?ladeni=1` nebo `sestav_native.py` bez `MIRASKY_RELEASE=1`. Nahled je náhled v Domově.
 - **`limit`** řídí zásobník, čekání 45 min a „Obloha počká“. Do vydání je vypnutý v debug i v náhledu a v release je zapnutý. Pro build do obchodu je nutné `MIRASKY_RELEASE=1`.
 - **Výjimka z 20 jazyků:** vývojářské menu je jen anglicky (ladicí nástroj, `lang="en" dir="ltr"`). V debug ho je vidět vždy, jinak se odemkne 7 klepnutími na verzi v Titulcích. Používá jen komponenty Smaragdu (`.spinac`, `.tlacitko`, `.karta`) a nemá hlavní tlačítko.
+
+## Ikona (Vojta, 19. 12.)
+- Doslova: „B“, směr okno do vlastní oblohy (navrhy/ikona/b-*). Ikona je bez kočky. To je odchylka od README Smaragdu (Větve značky), jde do relace Design. Finální ikonu a splash dělá designérka až po jejím závěru.
