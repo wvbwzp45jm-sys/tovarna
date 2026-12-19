@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirasky · přehled obsahu</title>
+<meta name="claude:search" content="Přehled obsahu hry Mirasky: všech 88 souhvězdí rozdělených do herních skupin pro severní a jižní oblohu. U každého souhvězdí je vidět, jestli má kartu, kolik jazyků mají texty a jména, fotky, kultury a citace. Stav projektu jako tabulka pokrytí.">
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<style>
+.obrazovka.prehledova { max-width: var(--sirka-prehledu); padding-bottom: var(--m-7); }
+h1 { font-size: var(--vel-xl); line-height: 1.1; margin: var(--m-6) var(--m-1) var(--m-2); }
+.uvod { color: var(--slabe); margin: 0 var(--m-1) var(--m-4); max-width: 62ch; }
+.ovladani { display: flex; flex-wrap: wrap; gap: var(--m-3); margin: var(--m-4) 0; }
+.ovladani .prepinac { flex: 1 1 260px; }
+.sk { display: flex; align-items: baseline; gap: var(--m-2); flex-wrap: wrap; }
+.sk small { font-size: var(--vel-s); color: var(--slabe); font-weight: 400; }
+.s { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: var(--m-1) var(--m-3); align-items: center; padding: var(--m-3) 0; min-height: 52px; }
+.s + .s { border-top: var(--linka-sila) solid var(--linka); }
+.s .jm b { display: block; font-weight: var(--vaha-silna); }
+.s .jm span { font-size: var(--vel-s); color: var(--slabe); }
+.st { display: flex; flex-wrap: wrap; gap: var(--m-1); }
+.st .stitek { font-variant-numeric: tabular-nums; }
+.legenda { font-size: var(--vel-s); color: var(--slabe); margin: var(--m-2) var(--m-1); }
+.pruh .stopa > div.tlapky { background: var(--tlapky-tmave); }
+@media (max-width: 599px) { .s { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<main class="obrazovka prehledova">
+  <h1>Mirasky: 40 z 88 souhvězdí má kartu</h1>
+  <p class="uvod" id="uvod"></p>
+  <div class="cislice" id="cisla"></div>
+
+  <div class="ovladani">
+    <div class="prepinac" role="group" aria-label="Obloha">
+      <button id="o-praha" aria-pressed="true">Sever · Praha</button>
+      <button id="o-sydney" aria-pressed="false">Jih · Sydney</button>
+    </div>
+    <div class="prepinac" role="group" aria-label="Filtr">
+      <button id="f-vse" aria-pressed="true">Všechna</button>
+      <button id="f-bez" aria-pressed="false">Bez karty</button>
+      <button id="f-s" aria-pressed="false">S kartou</button>
+    </div>
+  </div>
+
+  <p class="oddil">Pokrytí skupin</p>
+  <div class="karta" id="pokryti"></div>
+
+  <div id="skupiny"></div>
+
+  <p class="legenda">Štítky: karta (texty najdi, historie, mýtus, kultury) · texty = jazyky karty z 20 · jména = jazyky názvu z 20 · fotky ESO a Webb · kultury = jména v jiných kulturách · citace = tvrzení se zdrojem · aliasy pro hledání. Skupiny podle hry pro 19. 12. 2026, Praha 50° s. š. a Sydney (pásmo 30° j. š.). Data z ~/kod/mirasky, sestaveno skriptem.</p>
+</main>
+<script>
+{
+const D = /*DATA*/null;
+const S = new Map(D.souhvezdi.map(c => [c.id, c]));
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const n = x => x.toLocaleString("cs-CZ");
+let obloha = "praha", filtr = "vse";
+try { obloha = localStorage.getItem("mirasky-prehled-obloha") || obloha; } catch (e) {}
+
+const karty = D.souhvezdi.filter(c => c.karta);
+const sum = k => karty.reduce((a, c) => a + (c[k] || 0), 0);
+document.getElementById("uvod").textContent =
+  `Každé souhvězdí ve hře podle skupin, jak je hráč otevírá. U každého je vidět, co už má hotové: karta, překlady, fotky, kultury a citace. Karty bez citací po tvrzeních: ${karty.filter(c => !c.tvrzeni).map(c => c.cs).join(", ")}.`;
+document.getElementById("cisla").innerHTML = [
+  [88, "souhvězdí"], [karty.length, "karet"], [sum("fotky"), "fotek u karet"],
+  [sum("tvrzeni"), "citací"], [D.jazyky.length, "jazyků"],
+].map(([v, t]) => `<div><b>${n(v)}</b><span>${t}</span></div>`).join("");
+
+const st = (txt, typ) => `<span class="stitek ${typ || ""}"><span class="tecka"></span>${esc(txt)}</span>`;
+function radek(c) {
+  if (!c.karta) return `<div class="s"><div class="jm"><b>${esc(c.cs)}</b><span>${esc(c.en)} · ${esc(c.id)}</span></div>
+    <div class="st">${st("bez karty", "pozor")}${st(`jména ${c.jmena}/20`, c.jmena < 20 ? "pozor" : "")}${c.aliasy ? st(`aliasy ${c.aliasy}`) : ""}</div></div>`;
+  const odd = Object.entries(c.oddily).filter(([, v]) => !v).map(([k]) => k);
+  return `<div class="s"><div class="jm"><b>${esc(c.cs)}</b><span>${esc(c.en)} · ${esc(c.id)}</span></div>
+    <div class="st">${st(odd.length ? "karta bez: " + odd.join(", ") : "karta", odd.length ? "pozor" : "aktivni")}
+    ${st(`texty ${c.jazyky}/20`, c.jazyky < 20 ? "pozor" : "")}${st(`jména ${c.jmena}/20`, c.jmena < 20 ? "pozor" : "")}
+    ${st(`fotky ${c.fotky}`, c.fotky ? "" : "pozor")}${st(`kultury ${c.kultury}`)}${st(`citace ${c.tvrzeni}`, c.tvrzeni ? "" : "chyba")}
+    ${c.aliasy ? st(`aliasy ${c.aliasy}`) : ""}</div></div>`;
+}
+function kresli() {
+  const sk = D.skupiny[obloha];
+  document.getElementById("pokryti").innerHTML = sk.tiery.map((ids, i) => {
+    const h = ids.filter(id => S.get(id).karta).length, p = ids.length ? Math.round(100 * h / ids.length) : 0;
+    return `<div class="pruh"><span>${i + 1}. ${esc(sk.nazvy[i])}</span><span class="vpravo">${h} z ${ids.length}</span><div class="stopa"><div style="width:${p}%"></div></div></div>`;
+  }).join("");
+  document.getElementById("skupiny").innerHTML = sk.tiery.map((ids, i) => {
+    const vse = ids.map(id => S.get(id));
+    const vid = vse.filter(c => filtr === "vse" || (filtr === "bez" ? !c.karta : c.karta));
+    if (!vid.length) return "";
+    const h = vse.filter(c => c.karta).length;
+    return `<p class="oddil">Skupina ${i + 1}</p><section class="karta"><h2 class="sk">${esc(sk.nazvy[i])} <small>${h} z ${vse.length} s kartou</small></h2>${vid.map(radek).join("")}</section>`;
+  }).join("") || `<div class="karta prazdne">Nic tu není.</div>`;
+  for (const [id, v] of [["o-praha", obloha === "praha"], ["o-sydney", obloha === "sydney"], ["f-vse", filtr === "vse"], ["f-bez", filtr === "bez"], ["f-s", filtr === "s"]])
+    document.getElementById(id).setAttribute("aria-pressed", v);
+}
+const nastav = (o, f) => { if (o) { obloha = o; try { localStorage.setItem("mirasky-prehled-obloha", o); } catch (e) {} } if (f) filtr = f; kresli(); };
+document.getElementById("o-praha").onclick = () => nastav("praha");
+document.getElementById("o-sydney").onclick = () => nastav("sydney");
+document.getElementById("f-vse").onclick = () => nastav(null, "vse");
+document.getElementById("f-bez").onclick = () => nastav(null, "bez");
+document.getElementById("f-s").onclick = () => nastav(null, "s");
+addEventListener("claude:export", e => e.detail.setRows("#skupiny", D.skupiny[obloha].tiery.flatMap((ids, i) => ids.map(id => {
+  const c = S.get(id); return { Skupina: `${i + 1}. ${D.skupiny[obloha].nazvy[i]}`, Souhvězdí: c.cs, Karta: c.karta ? "ano" : "ne", Texty: c.jazyky ?? "", Jména: c.jmena, Fotky: c.fotky ?? "", Kultury: c.kultury ?? "", Citace: c.tvrzeni ?? "" };
+}))));
+kresli();
+}
+</script>
+</body>
+</html>
