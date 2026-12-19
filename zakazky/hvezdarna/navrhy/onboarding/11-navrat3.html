@@ -74,6 +74,8 @@
 .hvezdicky .prazdna { opacity: 0.3; }
 .list .radek .ikona.svetlo-ik { color: var(--sodik); }
 .list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
 </style>
 </head>
 <body>
@@ -82,7 +84,7 @@
 <header class="hud"><div class="zacatek"><div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">6 z 88</p></div></div><div class="konec"><span class="svetlo">410 <small data-t="svetla">světla</small></span><a class="tlacitko ikonove" href="../smer-c/menu.html" aria-label="Menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Obloha počká</h2>
-  <p>Další kousek bude v 7:30. Celá obloha bude připravená v 9:00.</p>
+  <p>Další kousek zítra v 7:30. Celá obloha zítra v 9:00.</p>
   <label class="spinac">Dej mi vědět, až bude obloha připravená<input type="checkbox" onchange="ukazToast(this.checked ? 'Teď se zeptá systém.' : 'Vypnuto.')"></label>
   <p class="slabe">Nejvýš jednou denně, nikdy mezi 22:00 a 7:00. Víckrát se nezeptám, najdeš to v Nastavení.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="1-start.html">Dobrou noc</a></div>

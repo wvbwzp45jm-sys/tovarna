@@ -74,6 +74,8 @@
 .hvezdicky .prazdna { opacity: 0.3; }
 .list .radek .ikona.svetlo-ik { color: var(--sodik); }
 .list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
 </style>
 </head>
 <body>

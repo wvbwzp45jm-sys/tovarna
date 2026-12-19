@@ -74,6 +74,8 @@
 .hvezdicky .prazdna { opacity: 0.3; }
 .list .radek .ikona.svetlo-ik { color: var(--sodik); }
 .list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
 </style>
 </head>
 <body>
@@ -82,7 +84,7 @@
 <header class="hud"><div class="zacatek"><div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88</p></div></div><div class="konec"><span class="svetlo">212 <small data-t="svetla">světla</small></span><a class="tlacitko ikonove" href="../smer-c/menu.html" aria-label="Menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Obloha počká</h2>
-  <p>Další kousek bude ve 21:45. Celá obloha bude připravená ve 23:15.</p>
+  <p>Další kousek dnes v 21:45. Celá obloha dnes v 23:15.</p>
   <p class="slabe">Hvězdy přibývají, i když nehraješ.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="7-upozorneni.html">Dobrou noc</a></div>
 </div></div>

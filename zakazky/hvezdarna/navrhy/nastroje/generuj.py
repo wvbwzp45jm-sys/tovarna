@@ -1040,6 +1040,8 @@ STYL_OB = """
 .hvezdicky .prazdna { opacity: 0.3; }
 .list .radek .ikona.svetlo-ik { color: var(--sodik); }
 .list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
 """
 
 
@@ -1073,28 +1075,28 @@ def onboarding():
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Beran · kousek 1 ze 2</h2>
   <p><span class="hvezdicky" aria-label="2 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> Přesný tah</p>
-  <div class="radek"><svg class="ikona svetlo-ik" aria-hidden="true"><use href="{DS}/ikony.svg#svetlo"/></svg><span style="flex:1"><b>+46 světla</b><br><span class="slabe">Čím přesněji kreslíš, tím víc světla. Za světlo se nic neplatí, jen se hraje.</span></span></div>
+  <div class="radek"><svg class="ikona svetlo-ik" aria-hidden="true"><use href="{DS}/ikony.svg#svetlo"/></svg><span style="flex:1"><b>+46 světla</b><br><span class="slabe">Čím přesněji kreslíš, tím víc světla. Světlo se nekupuje za peníze.</span></span></div>
   <div class="tlacitka"><a class="tlacitko hlavni" href="5-beran.html">Další kousek</a></div>
 </div></div>""", mapa_ari)
     beran = lambda: "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }), z = 2.2, s = MIR.souhvezdi.filter(function (x) { return x.id === 'Ari'; })[0].stred, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, cerstve: 'Ari', hotovo: 'nic', popisky: true });"
     strana("5-beran.html", "5 · Beran celý, karta odemčená", hud_ob("Tvá obloha", "1 z 88", SVETLO(120)) + f"""
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <h2 id="n">Beran je celý</h2>
+  <h2 id="n">Hotovo: Beran</h2>
   <p><span class="hvezdicky" aria-label="2 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla · 1 z 88 na tvé obloze</p>
   <a class="radek" href="../smer-c/karta.html"><span style="flex:1">Karta Berana<br><span class="slabe">příběh, hvězdy a jiné kultury</span></span><span class="stitek ok"><span class="tecka"></span>Odemčená</span>{ik("dal")}</a>
   <div class="tlacitka"><a class="tlacitko hlavni" href="../smer-c/karta.html">Otevřít kartu</a><a class="tlacitko jemne" href="../smer-c/vyber.html">Vybrat další souhvězdí</a></div>
 </div></div>""", beran(), "6-navrat.html")
     strana("5b-znovu.html", "5b · Beran celý pod 1 hvězdičkou", hud_ob("Tvá obloha", "1 z 88", SVETLO(64)) + f"""
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <h2 id="n">Beran je celý</h2>
+  <h2 id="n">Hotovo: Beran</h2>
   <p><span class="hvezdicky" aria-label="0 ze 3 hvězdiček" role="img"><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +18 světla · 1 z 88 na tvé obloze</p>
-  <p class="slabe">Kartu Berana odemkne tah aspoň na jednu hvězdičku. Zkusit to můžeš kdykoli, bez čekání.</p>
+  <p class="slabe">Kartu odemkne tah aspoň na jednu hvězdičku. Zkusit to můžeš kdykoli, bez čekání.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="1-start.html">Nakreslit znovu a odemknout</a><a class="tlacitko jemne" href="../smer-c/vyber.html">Vybrat další souhvězdí</a></div>
 </div></div>""", beran())
     strana("6-navrat.html", "6 · Zásobník prázdný: návrat", hud_ob("Tvá obloha", "2 z 88", SVETLO(212)) + """
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Obloha počká</h2>
-  <p>Další kousek bude ve 21:45. Celá obloha bude připravená ve 23:15.</p>
+  <p>Další kousek dnes v 21:45. Celá obloha dnes v 23:15.</p>
   <p class="slabe">Hvězdy přibývají, i když nehraješ.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="7-upozorneni.html">Dobrou noc</a></div>
 </div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, hotovo: ['Ari'], tier: 1, popisky: true });")
@@ -1111,13 +1113,13 @@ def onboarding():
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Býk · kousek 2 ze 3</h2>
   <p><span class="hvezdicky" aria-label="3 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla</p>
-  <div class="radek"><span style="flex:1"><b>Větší dalekohled</b><br><span class="slabe">Víc nových hvězd za hodinu. Světlo se jen hraje, nic neplatíš.</span></span></div>
+  <div class="radek"><span style="flex:1"><b>Větší dalekohled</b><br><span class="slabe">Víc nových hvězd za hodinu. Světlo se nekupuje za peníze.</span></span></div>
   <div class="tlacitka"><button class="tlacitko" type="button" onclick="ukazToast('Vyměněno. Dalekohled úroveň 1.')"><svg class="ikona svetlo-ik" aria-hidden="true"><use href="{DS}/ikony.svg#svetlo"/></svg>Vyměnit za 60 světla</button><a class="tlacitko hlavni" href="10-hledani.html">Další kousek</a></div>
 </div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R, zvyraznit: 'Tau', hotovo: ['Ari'], popisky: true });")
     strana("11-navrat3.html", "11 · 3. návštěva: poslední nabídka upozornění", hud_ob("Tvá obloha", "6 z 88", SVETLO(410)) + """
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
   <h2 id="n">Obloha počká</h2>
-  <p>Další kousek bude v 7:30. Celá obloha bude připravená v 9:00.</p>
+  <p>Další kousek zítra v 7:30. Celá obloha zítra v 9:00.</p>
   <label class="spinac">Dej mi vědět, až bude obloha připravená<input type="checkbox" onchange="ukazToast(this.checked ? 'Teď se zeptá systém.' : 'Vypnuto.')"></label>
   <p class="slabe">Nejvýš jednou denně, nikdy mezi 22:00 a 7:00. Víckrát se nezeptám, najdeš to v Nastavení.</p>
   <div class="tlacitka"><a class="tlacitko hlavni" href="1-start.html">Dobrou noc</a></div>

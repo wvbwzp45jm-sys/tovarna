@@ -74,6 +74,8 @@
 .hvezdicky .prazdna { opacity: 0.3; }
 .list .radek .ikona.svetlo-ik { color: var(--sodik); }
 .list .tlacitko .ikona { margin-inline-end: var(--m-1); }
+/* 200 % písma (kritika #2): list nikdy nepřeteče nahoru, roluje; nad ním zůstane aspoň pruh HUD */
+.list-pozadi .list { max-height: calc(100dvh - 88px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
 </style>
 </head>
 <body>
@@ -81,7 +83,7 @@
 <canvas id="platno" aria-hidden="true"></canvas>
 <header class="hud"><div class="zacatek"><div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">1 z 88</p></div></div><div class="konec"><span class="svetlo">120 <small data-t="svetla">světla</small></span><a class="tlacitko ikonove" href="../smer-c/menu.html" aria-label="Menu"><svg class="ikona" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#menu"/></svg></a></div></header>
 <div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
-  <h2 id="n">Beran je celý</h2>
+  <h2 id="n">Hotovo: Beran</h2>
   <p><span class="hvezdicky" aria-label="2 ze 3 hvězdiček" role="img"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla · 1 z 88 na tvé obloze</p>
   <a class="radek" href="../smer-c/karta.html"><span style="flex:1">Karta Berana<br><span class="slabe">příběh, hvězdy a jiné kultury</span></span><span class="stitek ok"><span class="tecka"></span>Odemčená</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
   <div class="tlacitka"><a class="tlacitko hlavni" href="../smer-c/karta.html">Otevřít kartu</a><a class="tlacitko jemne" href="../smer-c/vyber.html">Vybrat další souhvězdí</a></div>
