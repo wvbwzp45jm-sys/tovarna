@@ -1,0 +1,166 @@
+{
+"aktualizace": "19. 12. 2026 odpoledne",
+"faze": [
+{
+"nazev": "Teď",
+"kdy": "19.–20. 12.",
+"polozky": [
+[
+"Oprava: spojit jde vždy všech čar, nápověda pro souhvězdí na víc tahů",
+"vývojář",
+"běží"
+],
+[
+"List zespodu jde vždy skrýt (tah, klepnutí vedle, křížek, Zpět)",
+"vývojář",
+"od 18:07"
+],
+[
+"Dalekohled: jedna věta a ukázka, co přesně udělá (varianta b)",
+"vývojář",
+"od 18:07"
+],
+[
+"Prémiové oblohy: obchod „Oblohy“, datový model, vzorky obsahu",
+"designérka, vývojář, karty",
+"noc"
+]
+]
+},
+{
+"nazev": "Další",
+"kdy": "týden 21.–27. 12. (odhad)",
+"polozky": [
+[
+"Kvíz při návratu",
+"vývojář",
+"4 dny"
+],
+[
+"Uživatelský test kolo 4: prvních 10 minut a 2. návštěva",
+"Továrna",
+""
+],
+[
+"Karty dávka 4 (zbývá 48), citace Orion, Kasiopeja, Jižní kříž, fotka Berana",
+"karty",
+""
+],
+[
+"Placený Apple Developer účet → TestFlight a nákupy v aplikaci",
+"Vojta",
+"čeká"
+],
+[
+"První 2 prémiové balíčky: Řecké mýty I (1,99), Moje noc (2,99)",
+"Továrna",
+"po účtu"
+]
+]
+},
+{
+"nazev": "Před vydáním",
+"kdy": "leden 2027 (odhad)",
+"polozky": [
+[
+"Uzavřený test Google Play (12 testerů × 14 dní)",
+"Vojta, Továrna",
+""
+],
+[
+"Právní kontrola GDPR a dětí, ochranné známky u prémiových obloh",
+"Vojta, právník",
+""
+],
+[
+"Rodilí mluvčí pro ar, hi, th, ja, ko",
+"Vojta",
+""
+],
+[
+"Ostrý build (MIRASKY_RELEASE=1), App Review a produkce Google Play",
+"Vojta, vývojář",
+""
+]
+]
+},
+{
+"nazev": "Po vydání",
+"kdy": "2027",
+"polozky": [
+[
+"Balíčky 3–6: Nebe starých kultur, Slavné noci, Vlastní svět I, Celé nebe",
+"Továrna",
+""
+],
+[
+"Atlas celé oblohy jako aktualizace, nejpozději 8 měsíců po vydání",
+"Továrna",
+""
+],
+[
+"Měření: cíl 120 organických instalací měsíčně za 3 měsíce",
+"Továrna",
+""
+]
+]
+},
+{
+"nazev": "Hotovo",
+"kdy": "18.–19. 12.",
+"polozky": [
+[
+"Data 88 souhvězdí, jádro hry, obloha podle polohy a data",
+"vývojář",
+""
+],
+[
+"Obrazovky a texty ve 20 jazycích, roje, zvuk a hudba, minimapa",
+"vývojář",
+""
+],
+[
+"Uživatelské testy kola 1–3 a jejich opravy",
+"Továrna",
+"Mia SUS 60, Jaroslav SUS 55"
+],
+[
+"Smaragd 2.2: písmo v rem, šedý text nejméně 14 px",
+"správkyně DS",
+""
+],
+[
+"Android a iOS build, balíček cz.sitter.mirasky, hra v tvém iPhonu",
+"vývojář",
+""
+],
+[
+"Karta jako odměna po dokreslení a „Nakreslit znovu a odemknout“",
+"vývojář",
+"3a9c487"
+],
+[
+"Onboarding: neutrální věty, zvýraznění, nápovědy, návštěva od 4 h, upozornění, měření kroků",
+"vývojář",
+"02c5062"
+],
+[
+"Vývojářské menu, herní limit vypnutý v testovací verzi",
+"vývojář",
+"844c4e9"
+],
+[
+"Rešerše: onboarding a prémiové oblohy A–D",
+"výzkum",
+""
+]
+]
+}
+],
+"vojta": [
+"Vyzkoušet onboarding (emulátor Androidu nebo ▶︎ v Xcode)",
+"Smaragd 2.3: dotykové plochy 48 dp, probrat v relaci Design systém?",
+"Automatické nahrávání do iPhonu přes Wi-Fi: připravit žádost?",
+"Placený Apple Developer účet (týden 2)"
+]
+}
