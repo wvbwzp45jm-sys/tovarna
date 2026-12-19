@@ -44,3 +44,6 @@ Všechny tři jsou od sebe na první pohled odlišné: A je diagonála s bodem, 
 3. **Ikona upozornění Androidu:** bílá silueta 24 dp, zjednodušená (u A jen tah a hvězda bez kroužku).
 4. **Splash:** nahradit zástupnou kočku (STAV.md) motivem ikony na `--noc`, iOS LaunchScreen a Android 12+ SplashScreen API (ikona v kruhu 240/160 dp).
 5. **Store:** Play 512 (`X-512.png`), App Store 1024 bez alfa kanálu (`X-1024.png`), zpětné hledání obrázků a A/B test.
+
+## Volba Vojty (19. 12.)
+Vojta: „B okno“. Další krok: odchylka „ikona hry bez kočky Studia“ jde do relace Design systém a ke schválení Vojtovi. Pro designérku: u B na 29 px splývá souhvězdí v okně, proto zjednodušit na 3 větší hvězdy a silnější rám.
