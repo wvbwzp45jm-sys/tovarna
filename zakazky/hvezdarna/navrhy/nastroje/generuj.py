@@ -1190,6 +1190,101 @@ def kviz():
 </div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); var s = MIR.souhvezdi.filter(function (x) { return x.id === 'Tau'; })[0].stred, z = 1.8, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, hotovo: ['Ari', 'Ori'], cerstve: 'Tau', popisky: true });")
 
 
+# ---------------------------------------------------------------- Redesign listů a výběru (19. 12., Vojta)
+STYL_RD = """
+.list .hlava-listu { display: flex; align-items: center; gap: var(--m-2); margin-bottom: var(--m-2); }
+.list .hlava-listu h2 { flex: 1; min-width: 0; margin: 0; }
+.list .hlava-listu .tlacitko.ikonove { margin-inline-end: calc(-1 * var(--m-2)); }
+.list .podnadpis { margin: 0 0 var(--m-3); }
+.volba { display: flex; align-items: center; gap: var(--m-3); width: 100%; min-height: 72px; padding: var(--m-2) var(--m-3); margin: 0 0 var(--m-2); border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: var(--plocha-2); color: var(--text); text-align: start; font: inherit; cursor: pointer; }
+.volba[aria-checked="true"] { border-color: var(--limetka); }
+.volba canvas { flex: none; width: 56px; height: 56px; border-radius: var(--zaobleni-s); }
+.volba .co { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.volba .co b { font-weight: var(--vaha-silna); }
+.volba .stitek { flex: none; }
+.legenda { display: flex; flex-wrap: wrap; gap: var(--m-2); margin: var(--m-2) 0 var(--m-3); }
+.atlas-obr { padding: calc(env(safe-area-inset-top) + var(--m-3)) var(--m-4) var(--m-6); height: 100%; overflow-y: auto; }
+.atlas-obr .prepinac { margin: var(--m-3) 0; }
+.atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
+.atlas-obr .radek .co { flex: 1; min-width: 0; }
+.atlas-obr .radek.zavrene { opacity: .62; }
+.list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
+.detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
+"""
+
+TEXTY_RD = """{
+ ar: { _titulek: "Mirasky · اختيار الكوكبة", vyberH: "ماذا ستوصل الآن؟", vyberP: "3 قطع جاهزة. اختر واحدة، والباقي ينتظر.", per: "برشاوس", perS: "8 نجوم · فوق الشمال الشرقي", ber: "الحمل", berS: "القطعة 1 من 2", and: "المرأة المسلسلة", andS: "14 نجمًا · جديدة", nove: "جديدة", rozk: "1 من 2", spojit: "صِل برشاوس", vse: "كل الكوكبات", zavrit: "إغلاق" }
+}"""
+
+
+def redesign():
+    d = "redesign/"
+    menu = f'<a class="tlacitko ikonove" href="#" aria-label="Menu">{ik("menu", True)}</a>'
+    def strana(soubor, titulek, telo, js, texty=None):
+        zapis(d + soubor, stranka("Mirasky · redesign · " + titulek, scena(telo), kresli(js), styl=STYL_C + STYL_OB + STYL_KVIZ + STYL_RD, texty=texty))
+    P = "var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); };"
+    mapa = lambda zv, hot: f"MO.pozadi(p, {{ ridke: true }}); var m = MO.oblast(p, {{ max: p.W * 0.40 }}); m.cy = Math.min(m.cy, p.H * 0.30); MO.mapa(p, {{ cx: m.cx, cy: m.cy, R: m.R * 0.86, zvyraznit: '{zv}', hotovo: {hot}, tier: 1, popisky: true }}); "
+    def volba(idc, nazev, pod, stitek, zvol=False, t=("", "", "")):
+        return (f'<button class="volba" role="radio" aria-checked="{"true" if zvol else "false"}" type="button">'
+                f'<canvas id="o-{idc}" aria-hidden="true"></canvas><span class="co"><b data-t="{t[0]}">{nazev}</b><span class="slabe" data-t="{t[1]}">{pod}</span></span>{stitek}</button>')
+    # 1 · Výběr: jediné místo, kde se vybírá
+    vyber_telo = hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">2 z 88</p></div>', SVETLO(212) + menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="n">
+  <div class="hlava-listu"><h2 id="n" data-t="vyberH">Co spojíš teď?</h2></div>
+  <p class="slabe podnadpis" data-t="vyberP">3 kousky jsou připravené. Vyber jedno, zbytek počká.</p>
+  <div role="radiogroup" aria-labelledby="n">
+  {volba("Per", "Perseus", "8 hvězd · nad severovýchodem", '<span class="stitek" data-t="nove">nové</span>', True, ("per", "perS", ""))}
+  {volba("Ari", "Beran", "kousek 1 ze 2", '<span class="stitek aktivni" data-t="rozk">1 ze 2</span>', False, ("ber", "berS", ""))}
+  {volba("And", "Andromeda", "14 hvězd · nad severovýchodem", '<span class="stitek" data-t="nove">nové</span>', False, ("and", "andS", ""))}
+  </div>
+  <a class="radek" href="3-atlas.html"><span style="flex:1" data-t="vse">Všechna souhvězdí</span>{ik("dal")}</a>
+  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="2-vysledek.html" data-t="spojit">Spojit Perseus</a></div>
+</div></div>"""
+    vyber_js = mapa("Per", "['Cas', 'Ari']") + P + " P('Per', 0); P('Ari', 1); P('And', 0);"
+    strana("1-vyber.html", "1 · Výběr: Co spojíš teď?", vyber_telo, vyber_js, texty=TEXTY_RD)
+    # 2 · Výsledek: sbalený detent, jedno hlavní tlačítko
+    strana("2-vysledek.html", "2 · Výsledek (sbalený detent)", hud('<div><h1 class="na-radek">Tvá obloha</h1><p class="slabe na-radek">3 z 88</p></div>', SVETLO(286) + menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list nizky" role="region" aria-labelledby="n">
+  <div class="hlava-listu"><h2 id="n">Hotovo: Perseus</h2><span class="stitek ok"><span class="tecka"></span>Karta odemčená</span></div>
+  <p class="podnadpis"><span class="hvezdicky" role="img" aria-label="2 ze 3 hvězdiček"><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="plna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg><svg class="prazdna" aria-hidden="true"><use href="../spolecne/ikony-navrh.svg#hvezda"/></svg></span> +74 světla · 3 z 88</p>
+  <div class="tlacitka"><a class="tlacitko hlavni" href="4-karta.html">Otevřít kartu</a></div>
+  <p class="slabe" style="text-align:center;margin:var(--m-2) 0 0">Tažením nahoru: podrobnosti, sdílení, Dobrou noc</p>
+</div></div>""", "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }), z = 2.0, s = MIR.souhvezdi.filter(function (x) { return x.id === 'Per'; })[0].stred, R = m.R * z; MO.mapa(p, { cx: m.cx - s[0] * R, cy: m.cy - s[1] * R, R: R, cerstve: 'Per', hotovo: ['Cas', 'Ari'], popisky: true });")
+    # 3 · Atlas jako celá obrazovka (šablona Seznam), stavy jednou legendou
+    def r(idc, nazev, pod, stitek, cls=""):
+        return f'<a class="radek {cls}" href="4-karta.html"><canvas id="o-{idc}" aria-hidden="true"></canvas><span class="co">{nazev}<br><span class="slabe">{pod}</span></span>{stitek}{ik("dal")}</a>'
+    zapis(d + "3-atlas.html", stranka("Mirasky · redesign · 3 · Souhvězdí (celá obrazovka)", f"""
+<main class="obrazovka cela" data-sablona="seznam"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-vyber.html" aria-label="Zpět na oblohu">{ik("zpet")}</a><h1 style="margin:0">Souhvězdí · 3 z 88</h1></header>
+  <label class="pole"><span>Najít souhvězdí</span><input type="search" placeholder="Třeba Velký vůz" autocomplete="off"></label>
+  <div class="prepinac" role="group" aria-label="Zobrazit"><button type="button" aria-pressed="true">Vše</button><button type="button" aria-pressed="false">Rozkreslená</button><button type="button" aria-pressed="false">Hotová</button></div>
+  <h2 class="oddil">Dnes nad tebou · 3 z 8</h2>
+  <section class="karta">
+    {r("Per", "Perseus", "hotovo · 2 hvězdičky", '<span class="stitek ok"><span class="tecka"></span>Karta</span>')}
+    {r("Cas", "Kasiopeja", "hotovo · karta zamčená", '<span class="stitek pozor">Nakreslit znovu</span>')}
+    {r("Ari", "Beran", "kousek 1 ze 2", '<span class="stitek aktivni">1 ze 2</span>')}
+    {r("Tau", "Býk", "3 kousky · nad jihovýchodem", "")}
+  </section>
+  <h2 class="oddil">Zvěrokruh · zavřená skupina</h2>
+  <section class="karta">
+    <p style="margin-top:0">Otevře se za 50 světla po 3 souhvězdích z Dnes nad tebou. Zbývá 1.</p>
+    {r("Gem", "Blíženci", "zavřená skupina", "", "zavrene")}
+  </section>
+</div></main>""", "<script>addEventListener('load', function () { " + P + " ['Cas','Per','Ari','Tau','Gem'].forEach(function (i, k) { P(i, [3,3,1,0,0][k]); }); });</script>", styl=STYL_RD + STYL_KARTA, scena=True))
+    # 4 · Karta: detail s jednou hlavní akcí
+    zapis(d + "4-karta.html", stranka("Mirasky · redesign · 4 · Karta (detail)", f"""
+<main class="obrazovka cela karta-souhvezdi" data-sablona="detail"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-vyber.html" aria-label="Zpět">{ik("zpet")}</a><h1 style="margin:0">Perseus</h1><span class="stitek ok" style="margin-inline-start:auto"><span class="tecka"></span>Odemčená</span></header>
+  <section class="karta">
+    <canvas class="portret" id="o-Per" aria-label="Perseus, celé spojené"></canvas>
+    <p style="margin:0">Dnes vidět celou noc, nejvýš ve 21:30 nad severovýchodem.</p>
+    <div class="tlacitka"><a class="tlacitko hlavni" href="1-vyber.html">Spojit další souhvězdí</a><a class="tlacitko jemne" href="#">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil">Příběh</h2>
+  <section class="karta"><p style="margin:0">Hrdina, který přinesl hlavu Medúsy. Na obloze stojí vedle Andromedy, kterou zachránil.</p></section>
+</div></main>""", "<script>addEventListener('load', function () { " + P + " P('Per', 3); });</script>", styl=STYL_RD + STYL_KARTA, scena=True))
+
+
 # ---------------------------------------------------------------- Rozcestník náčrtů
 def index():
     def radek(href, text, vpravo=""):
@@ -1252,6 +1347,9 @@ def index():
     K = lambda h, t: radek("kviz/" + h, t, "")
     c += karta("Kvíz při návratu (19. 12.)", "Tři otázky z hotových souhvězdí. Popis v KVIZ.md.", [
         K("1-obrys.html", "1 · Obrys → jméno"), K("2-jmeno.html", "2 · Jméno → obrys, po chybě"), K("3-mapa.html", "3 · Kde je na obloze"), K("4-hotovo.html", "4 · Hotovo a odměna")])
+    RD = lambda h, t: radek("redesign/" + h, t, "")
+    c += karta("Redesign listů (19. 12.)", "Jedno místo výběru, jeden list, jedno hlavní tlačítko. Popis v REDESIGN-LISTY.md.", [
+        RD("1-vyber.html", "1 · Co spojíš teď? (výběr)"), RD("1-vyber.html?lang=ar", "1 · totéž arabsky (RTL)"), RD("2-vysledek.html", "2 · Výsledek, sbalený"), RD("3-atlas.html", "3 · Souhvězdí (celá obrazovka)"), RD("4-karta.html", "4 · Karta s jednou hlavní akcí")])
     s = karta("Společné · slupka sítě", "Stejná ve všech variantách, liší se jen vstup (A a C z menu, B z rohů úvodu). Další hry jsou skryté, dokud je v síti jen jedna appka.", [
         radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")])
     zapis("index.html", f"""<!DOCTYPE html>
@@ -1273,5 +1371,5 @@ def index():
 
 
 if __name__ == "__main__":
-    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); kviz(); slupka(); index()
+    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); kviz(); redesign(); slupka(); index()
     print("hotovo:", KOREN)

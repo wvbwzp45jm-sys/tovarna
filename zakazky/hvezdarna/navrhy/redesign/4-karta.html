@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · redesign · 4 · Karta (detail)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.list .hlava-listu { display: flex; align-items: center; gap: var(--m-2); margin-bottom: var(--m-2); }
+.list .hlava-listu h2 { flex: 1; min-width: 0; margin: 0; }
+.list .hlava-listu .tlacitko.ikonove { margin-inline-end: calc(-1 * var(--m-2)); }
+.list .podnadpis { margin: 0 0 var(--m-3); }
+.volba { display: flex; align-items: center; gap: var(--m-3); width: 100%; min-height: 72px; padding: var(--m-2) var(--m-3); margin: 0 0 var(--m-2); border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: var(--plocha-2); color: var(--text); text-align: start; font: inherit; cursor: pointer; }
+.volba[aria-checked="true"] { border-color: var(--limetka); }
+.volba canvas { flex: none; width: 56px; height: 56px; border-radius: var(--zaobleni-s); }
+.volba .co { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.volba .co b { font-weight: var(--vaha-silna); }
+.volba .stitek { flex: none; }
+.legenda { display: flex; flex-wrap: wrap; gap: var(--m-2); margin: var(--m-2) 0 var(--m-3); }
+.atlas-obr { padding: calc(env(safe-area-inset-top) + var(--m-3)) var(--m-4) var(--m-6); height: 100%; overflow-y: auto; }
+.atlas-obr .prepinac { margin: var(--m-3) 0; }
+.atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
+.atlas-obr .radek .co { flex: 1; min-width: 0; }
+.atlas-obr .radek.zavrene { opacity: .62; }
+.list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
+.detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+
+<main class="obrazovka cela karta-souhvezdi" data-sablona="detail"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-vyber.html" aria-label="Zpět"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 style="margin:0">Perseus</h1><span class="stitek ok" style="margin-inline-start:auto"><span class="tecka"></span>Odemčená</span></header>
+  <section class="karta">
+    <canvas class="portret" id="o-Per" aria-label="Perseus, celé spojené"></canvas>
+    <p style="margin:0">Dnes vidět celou noc, nejvýš ve 21:30 nad severovýchodem.</p>
+    <div class="tlacitka"><a class="tlacitko hlavni" href="1-vyber.html">Spojit další souhvězdí</a><a class="tlacitko jemne" href="#">Ukázat na obloze</a></div>
+  </section>
+  <h2 class="oddil">Příběh</h2>
+  <section class="karta"><p style="margin:0">Hrdina, který přinesl hlavu Medúsy. Na obloze stojí vedle Andromedy, kterou zachránil.</p></section>
+</div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>addEventListener('load', function () { var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; P('Per', 3); });</script>
+</body>
+</html>

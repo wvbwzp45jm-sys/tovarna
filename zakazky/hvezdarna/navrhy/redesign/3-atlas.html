@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · redesign · 3 · Souhvězdí (celá obrazovka)</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.list .hlava-listu { display: flex; align-items: center; gap: var(--m-2); margin-bottom: var(--m-2); }
+.list .hlava-listu h2 { flex: 1; min-width: 0; margin: 0; }
+.list .hlava-listu .tlacitko.ikonove { margin-inline-end: calc(-1 * var(--m-2)); }
+.list .podnadpis { margin: 0 0 var(--m-3); }
+.volba { display: flex; align-items: center; gap: var(--m-3); width: 100%; min-height: 72px; padding: var(--m-2) var(--m-3); margin: 0 0 var(--m-2); border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: var(--plocha-2); color: var(--text); text-align: start; font: inherit; cursor: pointer; }
+.volba[aria-checked="true"] { border-color: var(--limetka); }
+.volba canvas { flex: none; width: 56px; height: 56px; border-radius: var(--zaobleni-s); }
+.volba .co { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.volba .co b { font-weight: var(--vaha-silna); }
+.volba .stitek { flex: none; }
+.legenda { display: flex; flex-wrap: wrap; gap: var(--m-2); margin: var(--m-2) 0 var(--m-3); }
+.atlas-obr { padding: calc(env(safe-area-inset-top) + var(--m-3)) var(--m-4) var(--m-6); height: 100%; overflow-y: auto; }
+.atlas-obr .prepinac { margin: var(--m-3) 0; }
+.atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
+.atlas-obr .radek .co { flex: 1; min-width: 0; }
+.atlas-obr .radek.zavrene { opacity: .62; }
+.list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
+.detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+
+<main class="obrazovka cela" data-sablona="seznam"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-vyber.html" aria-label="Zpět na oblohu"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 style="margin:0">Souhvězdí · 3 z 88</h1></header>
+  <label class="pole"><span>Najít souhvězdí</span><input type="search" placeholder="Třeba Velký vůz" autocomplete="off"></label>
+  <div class="prepinac" role="group" aria-label="Zobrazit"><button type="button" aria-pressed="true">Vše</button><button type="button" aria-pressed="false">Rozkreslená</button><button type="button" aria-pressed="false">Hotová</button></div>
+  <h2 class="oddil">Dnes nad tebou · 3 z 8</h2>
+  <section class="karta">
+    <a class="radek " href="4-karta.html"><canvas id="o-Per" aria-hidden="true"></canvas><span class="co">Perseus<br><span class="slabe">hotovo · 2 hvězdičky</span></span><span class="stitek ok"><span class="tecka"></span>Karta</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek " href="4-karta.html"><canvas id="o-Cas" aria-hidden="true"></canvas><span class="co">Kasiopeja<br><span class="slabe">hotovo · karta zamčená</span></span><span class="stitek pozor">Nakreslit znovu</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek " href="4-karta.html"><canvas id="o-Ari" aria-hidden="true"></canvas><span class="co">Beran<br><span class="slabe">kousek 1 ze 2</span></span><span class="stitek aktivni">1 ze 2</span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek " href="4-karta.html"><canvas id="o-Tau" aria-hidden="true"></canvas><span class="co">Býk<br><span class="slabe">3 kousky · nad jihovýchodem</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section>
+  <h2 class="oddil">Zvěrokruh · zavřená skupina</h2>
+  <section class="karta">
+    <p style="margin-top:0">Otevře se za 50 světla po 3 souhvězdích z Dnes nad tebou. Zbývá 1.</p>
+    <a class="radek zavrene" href="4-karta.html"><canvas id="o-Gem" aria-hidden="true"></canvas><span class="co">Blíženci<br><span class="slabe">zavřená skupina</span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section>
+</div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>addEventListener('load', function () { var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; ['Cas','Per','Ari','Tau','Gem'].forEach(function (i, k) { P(i, [3,3,1,0,0][k]); }); });</script>
+</body>
+</html>

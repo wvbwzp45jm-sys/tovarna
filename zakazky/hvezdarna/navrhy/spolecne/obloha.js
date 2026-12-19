@@ -343,9 +343,9 @@
     var body = []; s.cary.forEach(function (ca) { body = body.concat(ca); });
     var x0 = Math.min.apply(null, body.map(function (b) { return b[0]; })), x1 = Math.max.apply(null, body.map(function (b) { return b[0]; }));
     var y0 = Math.min.apply(null, body.map(function (b) { return b[1]; })), y1 = Math.max.apply(null, body.map(function (b) { return b[1]; }));
-    var k = Math.min((W - 48) / (x1 - x0 || 1), (H - 48) / (y1 - y0 || 1)), ox = W / 2 - (x0 + x1) / 2 * k, oy = H / 2 - (y0 + y1) / 2 * k;
+    var okr = o.okraj != null ? o.okraj : 48, k = Math.min((W - okr) / (x1 - x0 || 1), (H - okr) / (y1 - y0 || 1)), ox = W / 2 - (x0 + x1) / 2 * k, oy = H / 2 - (y0 + y1) / 2 * k;
     var f = function (b) { return [ox + b[0] * k, oy + b[1] * k]; };
-    M.pozadi.forEach(function (h) { var q = f(h); if (q[0] < 0 || q[0] > W || q[1] < 0 || q[1] > H || h[2] > 5.2) return; hvezda(c, q[0], q[1], h[2], h[3], { r: Math.max(0.6, velikost(h[2]) * 0.8) }); });
+    if (!o.bezPozadi) M.pozadi.forEach(function (h) { var q = f(h); if (q[0] < 0 || q[0] > W || q[1] < 0 || q[1] > H || h[2] > 5.2) return; hvezda(c, q[0], q[1], h[2], h[3], { r: Math.max(0.6, velikost(h[2]) * 0.8) }); });
     var hot = o.hotovo || 0, vse = s.cary[0].length;
     s.cary.forEach(function (ca) { var b = ca.map(f), n = Math.round(b.length * hot / 3);
       if (n > 1) cara(c, b.slice(0, n), B.limetka, 2, true);
