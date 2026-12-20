@@ -23,3 +23,4 @@ D-n1 a D-n2 čekají na Vojtu, zůstávají jen v CSS hry.
 - **B.** Po návratu z karty souhvězdí vrátit fokus na kartu alba, ze které hráč přišel (`focus({preventScroll:true})`).
 - Filtr neměnit: useknutá slova řeší Smaragd v `.prepinac`, čeká na Vojtovo OK. Nepřepisovat v hra.css ani neměnit slova.
 - Jeden sloupec na 320 px i třetí číslo statistik na druhém řádku nechat.
+- **Filtr vyřešen ve Smaragdu 2.4.4 (Vojta, 20. 12.):** `.prepinac` slova neusekává, ve hře nic neměnit. Nedávat ho do obalu s pevnou výškou. Známé omezení: při písmu 200 % může změna výběru přidat nebo ubrat řádek. Na iPhonu zkontrolovat filtr alba.
