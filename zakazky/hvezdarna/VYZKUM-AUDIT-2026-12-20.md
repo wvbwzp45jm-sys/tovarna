@@ -73,6 +73,10 @@ Shodně je potěšilo: hra začíná hned tahem, bez návodu a bez reklamy. Rekl
 1. **Výzva (D10):** a) hvězdičky podle přesnosti pro všechny a Zen režim jako volba *(doporučuji)*, b) jen volitelný „Přesný režim“, výchozí zůstane bez hodnocení, c) nechat beze změny.
 2. **Série (C9):** a) série bez trestu *(doporučuji: drží klid hry)*, b) bez série, jen denní souhvězdí.
 
+**Odpovědi Vojty (20. 12., doslova „1 a, 2 a“):**
+- **D10 = a:** hvězdičky podle přesnosti pro všechny, Zen režim bez čísel jako volba. Nic se neodečítá.
+- **C9 = a:** denní souhvězdí se sérií bez trestu, vynechaný den sérii nesmaže.
+
 ## 6. Kalibrace
 Až Vojta nebo Anička projdou stejné úkoly, zapsat sem, co persony trefily a co minuly. Signály v uzavřeném testu:
 - podíl hráčů, kteří dokončí 2. souhvězdí,
