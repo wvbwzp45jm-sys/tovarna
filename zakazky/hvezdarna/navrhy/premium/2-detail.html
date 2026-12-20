@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Oblohy · 2 · Detail</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.list .hlava-listu { display: flex; align-items: center; gap: var(--m-2); margin-bottom: var(--m-2); }
+.list .hlava-listu h2 { flex: 1; min-width: 0; margin: 0; }
+.list .hlava-listu .tlacitko.ikonove { margin-inline-end: calc(-1 * var(--m-2)); }
+.list .podnadpis { margin: 0 0 var(--m-3); }
+.volba { display: flex; align-items: center; gap: var(--m-3); width: 100%; min-height: 72px; padding: var(--m-2) var(--m-3); margin: 0 0 var(--m-2); border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: var(--plocha-2); color: var(--text); text-align: start; font: inherit; cursor: pointer; }
+.volba[aria-checked="true"] { border-color: var(--limetka); }
+.volba canvas { flex: none; width: 56px; height: 56px; border-radius: var(--zaobleni-s); }
+.volba .co { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.volba .co b { font-weight: var(--vaha-silna); }
+.volba .stitek { flex: none; }
+.legenda { display: flex; flex-wrap: wrap; gap: var(--m-2); margin: var(--m-2) 0 var(--m-3); }
+.atlas-obr { padding: calc(env(safe-area-inset-top) + var(--m-3)) var(--m-4) var(--m-6); height: 100%; overflow-y: auto; }
+.atlas-obr .prepinac { margin: var(--m-3) 0; }
+.atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
+.atlas-obr .radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
+.atlas-obr .radek.zavrene { opacity: .62; }
+.list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
+.detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+
+.radek canvas { width: 56px; height: 56px; flex: none; border-radius: var(--zaobleni-m); background: var(--noc); }
+.radek .cena { font-weight: 700; white-space: nowrap; color: var(--text); }
+.radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
+.nahled-oblohy { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-l); background: var(--noc); }
+.pozn { font-size: var(--vel-s); margin: var(--m-2) 0 0; }
+.obsah-balicku { columns: 2; column-gap: var(--m-4); margin: 0; padding-inline-start: 1.1em; }
+.atlas-obr { padding-bottom: calc(var(--m-6) + 72px); }
+</style>
+</head>
+<body>
+
+<main class="obrazovka cela" data-sablona="detail"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-oblohy.html" aria-label="Zpět na Oblohy"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 style="margin:0">Řecké mýty I</h1></header>
+  <section class="karta">
+    <canvas class="nahled-oblohy" id="o-Per" aria-label="Náhled: Perseus z balíčku Řecké mýty"></canvas>
+    <p style="margin:0">Jiné obrazce než v Základním nebi: celé postavy, jak je kreslil Aratos, třeba Perseus s mečem a hlavou Medúsy. 12 nových karet s delším příběhem podle Ovidia a Hygina a s prameny.</p>
+    <div class="tlacitka"><button class="tlacitko hlavni" type="button">Koupit za 59 Kč</button><a class="tlacitko jemne" href="3-hra.html">Ukázka: Perseus podle Arata</a></div>
+    <p class="slabe pozn">Jednorázový nákup přes App Store. Na dalším telefonu stačí Obnovit nákupy.</p>
+  </section>
+  <h2 class="oddil">Co je uvnitř</h2>
+  <section class="karta"><ul class="obsah-balicku"><li>Perseus</li><li>Andromeda</li><li>Kasiopeja</li><li>Kefeus</li><li>Orion</li><li>Herkules</li><li>Lyra</li><li>Labuť</li><li>Drak</li><li>Pegas</li><li>Býk</li><li>Blíženci</li></ul></section>
+  <h2 class="oddil">Prameny</h2>
+  <section class="karta"><p style="margin:0" class="slabe">Ovidius, Fasti; Hyginus, Astronomica; Aratos, Phainomena. Anglické překlady z volných děl, české texty vlastní.</p></section>
+</div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>addEventListener('load', function () { var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; P('Per', 3); });</script>
+</body>
+</html>

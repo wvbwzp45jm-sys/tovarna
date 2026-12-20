@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr" data-vetev="studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirasky · Oblohy · 1 · Seznam</title>
+<link rel="stylesheet" href="/design-system/tokeny.css">
+<link rel="stylesheet" href="/design-system/komponenty.css">
+<link rel="stylesheet" href="../spolecne/ram.css">
+<style>
+.list .hlava-listu { display: flex; align-items: center; gap: var(--m-2); margin-bottom: var(--m-2); }
+.list .hlava-listu h2 { flex: 1; min-width: 0; margin: 0; }
+.list .hlava-listu .tlacitko.ikonove { margin-inline-end: calc(-1 * var(--m-2)); }
+.list .podnadpis { margin: 0 0 var(--m-3); }
+.volba { display: flex; align-items: center; gap: var(--m-3); width: 100%; min-height: 72px; padding: var(--m-2) var(--m-3); margin: 0 0 var(--m-2); border: 2px solid var(--plocha-2); border-radius: var(--zaobleni-m); background: var(--plocha-2); color: var(--text); text-align: start; font: inherit; cursor: pointer; }
+.volba[aria-checked="true"] { border-color: var(--limetka); }
+.volba canvas { flex: none; width: 56px; height: 56px; border-radius: var(--zaobleni-s); }
+.volba .co { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.volba .co b { font-weight: var(--vaha-silna); }
+.volba .stitek { flex: none; }
+.legenda { display: flex; flex-wrap: wrap; gap: var(--m-2); margin: var(--m-2) 0 var(--m-3); }
+.atlas-obr { padding: calc(env(safe-area-inset-top) + var(--m-3)) var(--m-4) var(--m-6); height: 100%; overflow-y: auto; }
+.atlas-obr .prepinac { margin: var(--m-3) 0; }
+.atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
+.atlas-obr .radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
+.atlas-obr .radek.zavrene { opacity: .62; }
+.list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
+.detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
+
+.obrazovka.karta-souhvezdi { height: 100%; overflow: auto; }
+.portret { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); margin-bottom: var(--m-3); }
+.foto { margin: 0 0 var(--m-4); }
+.foto canvas { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-m); background: var(--plocha-2); }
+.foto figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: var(--m-2); }
+.foto small { font-size: var(--vel-s); }
+.karta .radek > span:first-child { flex: 1; min-width: 0; }
+
+.radek canvas { width: 56px; height: 56px; flex: none; border-radius: var(--zaobleni-m); background: var(--noc); }
+.radek .cena { font-weight: 700; white-space: nowrap; color: var(--text); }
+.radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
+.nahled-oblohy { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-l); background: var(--noc); }
+.pozn { font-size: var(--vel-s); margin: var(--m-2) 0 0; }
+.obsah-balicku { columns: 2; column-gap: var(--m-4); margin: 0; padding-inline-start: 1.1em; }
+.atlas-obr { padding-bottom: calc(var(--m-6) + 72px); }
+</style>
+</head>
+<body>
+
+<main class="obrazovka cela" data-sablona="seznam"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="3-hra.html" aria-label="Zpět na oblohu"><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#zpet"/></svg></a><h1 style="margin:0">Oblohy</h1></header>
+  <p class="slabe" style="margin:0">Jiné nebe ke stejné hře. Každá obloha se platí jednou, bez předplatného.</p>
+  <h2 class="oddil">Tvoje</h2>
+  <section class="karta">
+    <a class="radek" href="3-hra.html"><canvas id="o-Cas" aria-hidden="true"></canvas><span class="co">Základní nebe<br><span class="slabe">88 souhvězdí · zdarma</span><span class="stav"><span class="stitek ok"><span class="tecka"></span>Hraješ</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="4-moje-noc.html"><canvas id="o-Lyr" aria-hidden="true"></canvas><span class="co">Moje noc<br><span class="slabe">nebe k datu a místu, s planetami</span><span class="stav"><span class="stitek">Koupeno</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section>
+  <h2 class="oddil">Další oblohy</h2>
+  <section class="karta">
+    <a class="radek" href="2-detail.html"><canvas id="o-Per" aria-hidden="true"></canvas><span class="co">Řecké mýty I<br><span class="slabe">12 souhvězdí s příběhy</span><span class="stav"><span class="cena">59 Kč</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="2-detail.html"><canvas id="o-Dra" aria-hidden="true"></canvas><span class="co">Nebe starých kultur<br><span class="slabe">čínská obloha a Ptolemaios</span><span class="stav"><span class="cena">119 Kč</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="2-detail.html"><canvas id="o-Cyg" aria-hidden="true"></canvas><span class="co">Slavné noci<br><span class="slabe">4 noci z historie</span><span class="stav"><span class="cena">59 Kč</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <a class="radek" href="2-detail.html"><canvas id="o-Peg" aria-hidden="true"></canvas><span class="co">Hvězdy Vlastního světa I<br><span class="slabe">12 nových souhvězdí</span><span class="stav"><span class="cena">89 Kč</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+  </section>
+  <section class="karta">
+    <a class="radek" href="2-detail.html"><canvas id="o-Ori" aria-hidden="true"></canvas><span class="co">Celé nebe<br><span class="slabe">všechny oblohy vydané v Mirasky</span><span class="stav"><span class="cena">299 Kč</span></span></span><svg class="ikona" aria-hidden="true"><use href="/design-system/ikony.svg#dal"/></svg></a>
+    <p class="slabe pozn">Platí se celá cena, i když už nějakou oblohu máš.</p>
+  </section>
+  <div class="tlacitka"><button class="tlacitko jemne" type="button">Obnovit nákupy</button></div>
+  <p class="slabe pozn">Cenu v tvé měně ukazuje App Store nebo Google Play. Světlo se za peníze koupit nedá.</p>
+</div></main>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script src="../spolecne/jazyk.js"></script>
+<script src="../spolecne/data.js"></script>
+<script src="../spolecne/obloha.js"></script>
+<script>addEventListener('load', function () { var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); }; ['Cas','Lyr','Per','Dra','Cyg','Peg','Ori'].forEach(function (i) { P(i, 3); }); });</script>
+</body>
+</html>

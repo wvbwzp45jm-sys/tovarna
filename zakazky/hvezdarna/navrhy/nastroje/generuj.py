@@ -1207,6 +1207,7 @@ STYL_RD = """
 .atlas-obr .prepinac { margin: var(--m-3) 0; }
 .atlas-obr .radek canvas { flex: none; width: 44px; height: 44px; border-radius: var(--zaobleni-s); }
 .atlas-obr .radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
 .atlas-obr .radek.zavrene { opacity: .62; }
 .list .akce-dole { margin: 0 calc(-1 * var(--m-4)); padding: var(--m-2) var(--m-4) 0; }
 .detent { position: absolute; inset-inline-end: var(--m-4); top: calc(env(safe-area-inset-top) + 72px); }
@@ -1285,6 +1286,95 @@ def redesign():
 </div></main>""", "<script>addEventListener('load', function () { " + P + " P('Per', 3); });</script>", styl=STYL_RD + STYL_KARTA, scena=True))
 
 
+# ---------------------------------------------------------------- Prémiové oblohy (20. 12.)
+STYL_PR = """
+.radek canvas { width: 56px; height: 56px; flex: none; border-radius: var(--zaobleni-m); background: var(--noc); }
+.radek .cena { font-weight: 700; white-space: nowrap; color: var(--text); }
+.radek .co { flex: 1; min-width: 0; }
+.radek .stav { display: block; margin-top: var(--m-1); }
+.nahled-oblohy { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--zaobleni-l); background: var(--noc); }
+.pozn { font-size: var(--vel-s); margin: var(--m-2) 0 0; }
+.obsah-balicku { columns: 2; column-gap: var(--m-4); margin: 0; padding-inline-start: 1.1em; }
+.atlas-obr { padding-bottom: calc(var(--m-6) + 72px); }
+"""
+
+def premium():
+    d = "premium/"
+    P = "var P = function (id, hot) { var c = document.getElementById('o-' + id); if (c) MO.portret(MO.platno(c), { id: id, hotovo: hot, bezPozadi: c.clientWidth < 100, okraj: c.clientWidth < 100 ? 14 : 48 }); };"
+    def r(cid, nazev, pod, vpravo, href="2-detail.html"):
+        return (f'<a class="radek" href="{href}"><canvas id="o-{cid}" aria-hidden="true"></canvas>'
+                f'<span class="co">{nazev}<br><span class="slabe">{pod}</span><span class="stav">{vpravo}</span></span>{ik("dal")}</a>')
+    cena = lambda c: f'<span class="cena">{c}</span>'
+    # 1 · Oblohy: šablona Seznam
+    zapis(d + "1-oblohy.html", stranka("Mirasky · Oblohy · 1 · Seznam", f"""
+<main class="obrazovka cela" data-sablona="seznam"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="3-hra.html" aria-label="Zpět na oblohu">{ik("zpet")}</a><h1 style="margin:0">Oblohy</h1></header>
+  <p class="slabe" style="margin:0">Jiné nebe ke stejné hře. Každá obloha se platí jednou, bez předplatného.</p>
+  <h2 class="oddil">Tvoje</h2>
+  <section class="karta">
+    {r("Cas", "Základní nebe", "88 souhvězdí · zdarma", '<span class="stitek ok"><span class="tecka"></span>Hraješ</span>', "3-hra.html")}
+    {r("Lyr", "Moje noc", "nebe k datu a místu, s planetami", '<span class="stitek">Koupeno</span>', "4-moje-noc.html")}
+  </section>
+  <h2 class="oddil">Další oblohy</h2>
+  <section class="karta">
+    {r("Per", "Řecké mýty I", "12 souhvězdí s příběhy", cena("59 Kč"))}
+    {r("Dra", "Nebe starých kultur", "čínská obloha a Ptolemaios", cena("119 Kč"))}
+    {r("Cyg", "Slavné noci", "4 noci z historie", cena("59 Kč"))}
+    {r("Peg", "Hvězdy Vlastního světa I", "12 nových souhvězdí", cena("89 Kč"))}
+  </section>
+  <section class="karta">
+    {r("Ori", "Celé nebe", "všechny oblohy vydané v Mirasky", cena("299 Kč"))}
+    <p class="slabe pozn">Platí se celá cena, i když už nějakou oblohu máš.</p>
+  </section>
+  <div class="tlacitka"><button class="tlacitko jemne" type="button">Obnovit nákupy</button></div>
+  <p class="slabe pozn">Cenu v tvé měně ukazuje App Store nebo Google Play. Světlo se za peníze koupit nedá.</p>
+</div></main>""", "<script>addEventListener('load', function () { " + P + " ['Cas','Lyr','Per','Dra','Cyg','Peg','Ori'].forEach(function (i) { P(i, 3); }); });</script>", styl=STYL_RD + STYL_KARTA + STYL_PR, scena=True))
+    # 2 · Detail balíčku: šablona Detail, jedna hlavní akce s cenou
+    jmena = ["Perseus", "Andromeda", "Kasiopeja", "Kefeus", "Orion", "Herkules", "Lyra", "Labuť", "Drak", "Pegas", "Býk", "Blíženci"]
+    zapis(d + "2-detail.html", stranka("Mirasky · Oblohy · 2 · Detail", f"""
+<main class="obrazovka cela" data-sablona="detail"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-oblohy.html" aria-label="Zpět na Oblohy">{ik("zpet")}</a><h1 style="margin:0">Řecké mýty I</h1></header>
+  <section class="karta">
+    <canvas class="nahled-oblohy" id="o-Per" aria-label="Náhled: Perseus z balíčku Řecké mýty"></canvas>
+    <p style="margin:0">Jiné obrazce než v Základním nebi: celé postavy, jak je kreslil Aratos, třeba Perseus s mečem a hlavou Medúsy. 12 nových karet s delším příběhem podle Ovidia a Hygina a s prameny.</p>
+    <div class="tlacitka"><button class="tlacitko hlavni" type="button">Koupit za 59 Kč</button><a class="tlacitko jemne" href="3-hra.html">Ukázka: Perseus podle Arata</a></div>
+    <p class="slabe pozn">Jednorázový nákup přes App Store. Na dalším telefonu stačí Obnovit nákupy.</p>
+  </section>
+  <h2 class="oddil">Co je uvnitř</h2>
+  <section class="karta"><ul class="obsah-balicku">{"".join(f"<li>{j}</li>" for j in jmena)}</ul></section>
+  <h2 class="oddil">Prameny</h2>
+  <section class="karta"><p style="margin:0" class="slabe">Ovidius, Fasti; Hyginus, Astronomica; Aratos, Phainomena. Anglické překlady z volných děl, české texty vlastní.</p></section>
+</div></main>""", "<script>addEventListener('load', function () { " + P + " P('Per', 3); });</script>", styl=STYL_RD + STYL_KARTA + STYL_PR, scena=True))
+    # 3 · Hra na prémiové obloze: stejný výběr, přepnutí oblohy jedním řádkem
+    menu = f'<a class="tlacitko ikonove" href="#" aria-label="Menu">{ik("menu", True)}</a>'
+    def volba(idc, nazev, pod, stitek, zvol=False):
+        return (f'<button class="volba" role="radio" aria-checked="{"true" if zvol else "false"}" type="button">'
+                f'<canvas id="o-{idc}" aria-hidden="true"></canvas><span class="co"><b>{nazev}</b><span class="slabe">{pod}</span></span>{stitek}</button>')
+    telo = hud('<div><h1 class="na-radek">Řecké mýty</h1><p class="slabe na-radek">2 z 12 · 3 kousky připravené</p></div>', SVETLO(212) + menu) + f"""
+<div class="list-pozadi nad-scenou"><div class="list" role="dialog" aria-labelledby="n">
+  <div class="hlava-listu"><h2 id="n">Co spojíš teď?</h2></div>
+  <a class="radek" href="1-oblohy.html"><span style="flex:1">Obloha: Řecké mýty</span><span class="slabe">změnit</span>{ik("dal")}</a>
+  <div role="radiogroup" aria-labelledby="n">
+  {volba("Per", "Perseus", "rozkreslené · zbývá 1 kousek", '<span class="stitek aktivni">1 ze 2</span>', True)}
+  {volba("Her", "Herkules", "příběh: dvanáct prací", "")}
+  {volba("Lyr", "Lyra", "příběh: Orfeus", "")}
+  </div>
+  <div class="tlacitka akce-dole"><a class="tlacitko hlavni" href="#">Spojit: Perseus</a></div>
+</div></div>"""
+    js = "MO.pozadi(p, { ridke: true }); var m = MO.oblast(p, { max: p.W * 0.40 }); m.cy = Math.min(m.cy, p.H * 0.30); MO.mapa(p, { cx: m.cx, cy: m.cy, R: m.R * 0.86, zvyraznit: 'Per', hotovo: ['And', 'Cas'], tier: 1, popisky: true }); " + P + " P('Per', 1); P('Her', 0); P('Lyr', 0);"
+    zapis(d + "3-hra.html", stranka("Mirasky · Oblohy · 3 · Hra na prémiové obloze", scena(telo), kresli(js), styl=STYL_C + STYL_OB + STYL_KVIZ + STYL_RD))
+    # 4 · Moje noc: šablona Formulář, data zůstávají v telefonu
+    zapis(d + "4-moje-noc.html", stranka("Mirasky · Oblohy · 4 · Moje noc", f"""
+<main class="obrazovka cela" data-sablona="formular"><div class="atlas-obr">
+  <header class="hlavicka-pod" style="padding:0"><a class="tlacitko ikonove" href="1-oblohy.html" aria-label="Zpět na Oblohy">{ik("zpet")}</a><h1 style="margin:0">Moje noc</h1></header>
+  <p class="slabe" style="margin:0">Nebe přesně tak, jak bylo nad místem v danou noc. Datum a místo zůstávají v telefonu.</p>
+  <label class="pole"><span>Datum</span><input type="date" value="2019-06-21"></label>
+  <label class="pole"><span>Čas</span><input type="time" value="22:30"></label>
+  <label class="pole"><span>Místo</span><input type="search" placeholder="Město nebo obec" value="Brno"></label>
+  <p class="slabe pozn">Roky 1550 až 2650.</p>
+  <div class="tlacitka"><button class="tlacitko hlavni" type="button">Ukázat moji noc</button></div>
+</div></main>""", "", styl=STYL_RD + STYL_KARTA + STYL_PR, scena=True))
+
 # ---------------------------------------------------------------- Rozcestník náčrtů
 def index():
     def radek(href, text, vpravo=""):
@@ -1350,6 +1440,9 @@ def index():
     RD = lambda h, t: radek("redesign/" + h, t, "")
     c += karta("Redesign listů (19. 12.)", "Jedno místo výběru, jeden list, jedno hlavní tlačítko. Popis v REDESIGN-LISTY.md.", [
         RD("1-vyber.html", "1 · Co spojíš teď? (výběr)"), RD("1-vyber.html?lang=ar", "1 · totéž arabsky (RTL)"), RD("2-vysledek.html", "2 · Výsledek, sbalený"), RD("3-atlas.html", "3 · Souhvězdí (celá obrazovka)"), RD("4-karta.html", "4 · Karta s jednou hlavní akcí")])
+    PR = lambda h, t: radek("premium/" + h, t, "")
+    c += karta("Prémiové oblohy (20. 12.)", "Obchod Oblohy, detail balíčku, hra na jiné obloze a Moje noc. Popis v PREMIUM.md.", [
+        PR("1-oblohy.html", "1 · Oblohy (seznam)"), PR("2-detail.html", "2 · Řecké mýty I (detail)"), PR("3-hra.html", "3 · Hra na prémiové obloze"), PR("4-moje-noc.html", "4 · Moje noc (formulář)")])
     s = karta("Společné · slupka sítě", "Stejná ve všech variantách, liší se jen vstup (A a C z menu, B z rohů úvodu). Další hry jsou skryté, dokud je v síti jen jedna appka.", [
         radek("spolecne/nastaveni.html", "Nastavení"), radek("spolecne/jazyk.html", "Jazyk (20)"), radek("spolecne/profil.html", "Profil a přenos")])
     zapis("index.html", f"""<!DOCTYPE html>
@@ -1371,5 +1464,5 @@ def index():
 
 
 if __name__ == "__main__":
-    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); kviz(); redesign(); slupka(); index()
+    smer_a(); smer_b(); smer_c(); smer_c_detail(); smer_c_prani(); onboarding(); kviz(); redesign(); premium(); slupka(); index()
     print("hotovo:", KOREN)
