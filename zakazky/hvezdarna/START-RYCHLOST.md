@@ -24,3 +24,10 @@
 - první návštěva, vzhled ani pravidla se nezměnily, uložená hra se načte, offline start funguje;
 - test hlídá velikost a počet souborů potřebných ke startu, aby se to nezhoršilo.
 - PB14: simulátor, xcodebuild a gradle jen po jednom, v noci nebo když Mac nikdo nepoužívá.
+
+## Doplněno: server Domova (8765, změřeno curl 20. 12.)
+Posílá HTTP/1.0, bez komprese, `Cache-Control: no-cache` a bez ETag i Last-Modified v odpovědi na hra.js, data.json a texty. Web se proto pokaždé stahuje celý (~860 kB). Nejlevnější zrychlení webu: gzip nebo brotli a ETag (odpověď 304). Server patří relaci Domov, změnu domluvit tam. Na appku v telefonu to vliv nemá.
+
+## Komprese na serveru Domova (Domov 4a5c0f1, 20. 12. večer)
+Domov zapnul gzip a ETag. Změřeno GET na 127.0.0.1:8765: soubory pro start 657 → 267 kB. K tomu písmo 90 kB (komprimované už je) a cs.json 8 kB, celkem asi 365 kB místo 689 kB. Opakované otevření vrátí 304 s 0 B.
+Odhad pro stejné pomalé 4G (1,6 Mbit/s): přenos 3,4 → 1,8 s, první tah při prvním otevření asi 4,0 → 2,4 s. **Je to výpočet, ne měření.** `mereni_startu.py` napodobuje starý server bez komprese, takže ho zachytit neumí. Přes Tailscale ani na telefonu neověřeno.
