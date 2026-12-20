@@ -290,3 +290,40 @@ Doplněk: toast zmizel po tahu přes nebe, Dobrou noc (klepnutí) ukáže domov 
 - Avatar → Profil (celá obrazovka), klepnutí na světlo → toast, řádek Profil z Nastavení pryč. Kapsle mapy se pod 200 px oblohy schová.
 - Snímky návrh/hra: snimky/navigace-v1-1912/. Testy 89 OK, kontrola_native OK (241 souborů).
 - Podtitul „Chart Your Sky Before Sleep“: v repu žádná metadata obchodu nejsou; doplněn do manifest.webmanifest a meta description.
+
+## 20. 12. Prémiové oblohy v1 (17b0d31)
+- Prohlížeč (ulozit=1): IAU (Beran hotový, 98 světla) → atrapa koupě vzor-test → přepnutí: postup 0, světlo 98 zůstalo; Velký vůz zmapován (212 světla), karta s textem oblohy, atlas „1 z 3“-ne 88; zpět na IAU: Beran hotový, světlo 212, postup vzor-test uložený. Aratos (vzorek obsahu, necommitnutý) se načetl, zmapoval, karta s textem, bez chyb v konzoli.
+- test_oblohy: geometrie všech 88 IAU přes model = data.json; kontrola formátu (NC/ND, ID produktu, HR mimo tabulku, HIP bez polohy, skupiny, 9 skupin); oba tvary zdroje; přepínání a společná ekonomika v node; žádné StoreKit/Billing v hra, android, ios.
+- Parita: nabidka bere počet skupin ze stavu (JS i Python), test_parita OK. 95 testů OK, kontrola_native OK (244 souborů).
+- Známé mezery: u jiné oblohy kvíz a mlhoviny dál odkazují na souhvězdí IAU (jména se dohledají), Dalekohled (slabé hvězdy sx) jen u IAU, Moje noc (událost) zatím jen formát a kontrola, výpočet data a místa ne.
+
+- 20. 12. 9:55: podle PB14 jsem zkusila vypnout simulátory (`xcrun simctl shutdown all`), ze sandboxu to nejde, protože není spojení s CoreSimulatorService. Vojta je musí vypnout sám.
+
+## 20. 12. Mechaniky v náhledu a audit D (b91d81b, 7dec339)
+- Mlhovina i Expozice z vývojářského menu dohrané v prohlížeči (ukazatelem), stav hráče beze změny, potom běžný kousek. Webové release sestavení: karta skrytá, klik na tlačítka nic nespustí.
+- Odchylka a přesnost (vlnitá čára): 3 → 0,96, 10 → 0,84, 18 → 0,70, 26 → 0,59, tedy ★★★ až ★.
+- Zen na 375×700 v iframe: výsledek bez hvězdiček a čísel, rekord na kartě skrytý, světlo a rekord se uložily. 113 testů OK, kontrola_native OK (248 souborů).
+- Neověřeno: telefon, MIRASKY_RELEASE=1 v nativním sestavení, zamčená karta v Zenu a řádek Atlasu v prohlížeči, překlady rodilým mluvčím.
+
+## 20. 12. Mlhovina v záběru a denní souhvězdí (2405a60, 6fde401)
+- Mlhovina 320×568, 375×700, 390×844 v iframe: 6 jazyků z menu a běžná Mlhovina s minimapou, plocha i skryté hvězdy celé mezi HUD a nápovědou. Stírání ukazatelem našlo všechny hvězdy ve všech třech velikostech.
+- Denní souhvězdí v prohlížeči: 1. návštěva bez řádku, série 1 → 2 → po vynechaných dnech 3, postup, světlo, rekordy a karty beze změny. Výsledek 375×700 cs, 320×568 de a Zen.
+- Posun hodin, pásmo, letní čas, poškozené a staré uložení: test_denni (node). Celá sada OK, kontrola_native OK (249 souborů).
+- Neověřeno: telefon, skutečná změna pásma v zařízení, jiná obloha než IAU, RTL vzhled řádku, překlady rodilým mluvčím.
+
+## 20. 12. Audit B (e43eeac)
+- První spuštění bez uložených dat: řádek jazyka ar 375×700, de a en 320×568, záběr souhvězdí stejný jako bez něj. Výběr arabštiny během 1. kousku: stejný tah, nápověda přeložená, řádek pryč. Začátek tahu řádek skryje.
+- Karta Orion a Jižní kříž arabsky (Tokio) a německy (Berlín), bez přesahu, v úložišti nic.
+- test_misto: jazyk se skutečným i18n ze sit-sdk, výpočet pro 50° proti faktům z_cr všech 88 karet, Ósaka, Sydney, rovník. 125 testů ve 3 skupinách souběžně.
+- Neověřeno: telefon, systémový jazyk v nativní appce, překlady rodilým mluvčím.
+
+## Audit C bez série (20. 12. 2026)
+- 135 testů ve 3 skupinách OK; kontrola_native shoda 253 souborů. Nové: test_hledani, test_album, test_noc (fáze Měsíce proti mesic.py do 0,1°, zatmění proti NASA).
+- Prohlížeč, test=1: 390 a 320 px česky a arabsky, písmo 200 %, prázdné, částečné i plné album, návraty, Zen, 1. návštěva. Neověřeno: telefon, rodilí mluvčí.
+
+## Skutečná tma (20. 12. 2026)
+- test_tma: Praha 12 a 7, Sydney 12, Tromsø 6 a 12, Svalbard 12, Antarktida 12, rovník, půlnoc, letní čas, rychlost. Prohlížeč s test=1: Praha 7, Tromsø 6, Svalbard 12.
+
+## Rychlejší start (20. 12. 2026)
+- 148 testů ve 4 skupinách OK; nový test_start hlídá preload všech souborů ze start() a rozpočet startu (11 souborů, 702 kB, hra.js nejvýš 280 kB).
+- Prohlížeč: uložená hra se po obnovení načte, náhled na 8765 s test=1 naběhne bez chyby.

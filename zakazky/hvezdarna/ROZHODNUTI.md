@@ -305,3 +305,18 @@ Převzato z `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/PREDAVKA-HVEZDARNA
   - list výběru „Kam teď?“ a živý pohled se jmenuje „obloha“;
   - podtitul v obchodech „Chart Your Sky Before Sleep“ (nahrazuje „Connect the Stars Before Sleep“).
 - Body D-n1 až D-n4 (značka v HUD, sklo HUD, avatar, mapa dole) jdou přes relaci Design. Do jejího OK jsou jen v CSS hry.
+
+## Audit 20. 12.: hodnocení a série (Vojta, 20. 12., „1 a, 2 a“)
+- **Hvězdičky podle přesnosti** pro všechny, režim Zen bez čísel jako volba. Nic se neodečítá.
+- **Denní souhvězdí se sérií bez trestu:** vynechaný den sérii nesmaže, jen ji neprodlouží.
+- Ostatní části auditu (B, hledání, album, „Dnešní noc“, E, F) tím schválené nejsou.
+- **Zbytek auditu schválen (Vojta, 20. 12., „A ano zařaď“):** jazyk podle telefonu, hledání, album a „Dnešní noc“, velikost písma, drobnosti. Pořadí: audit-d, c9, b, c, e, f. 48 dp a nové komponenty alba jdou napřed přes relaci Design.
+- **Odkazy ve zdrojích jsou klikací (Vojta, 20. 12.).** Na herním portálu zůstává jen text.
+
+## Prémiové balíčky a Celé nebe (Vojta, 20. 12., předala hlavní Minie, zapsáno v ~/minie/data/ukoly-vojta.md)
+- **„ok 1 2“:** Řecké mýty I (59 Kč) = 12 celých postav podle Arata a nové karty podle Ovidia a Hygina. Moje noc (89 Kč) = planety a Měsíc ve správné fázi pro datum, čas a místo.
+- **Čínská obloha bude zdarma.** Před vydáním zůstává kontrola licence CC BY-SA právníkem.
+- **„Celé nebe“ zúžit:** Vojta řekl „jsem s tím v pohodě“, je to výklad, ne výslovné ano. Návrh textu níž, do hry zatím nedávat.
+  - Dnes: „všechny oblohy vydané v Mirasky“ (slibuje i budoucí).
+  - Návrh: „Všech 5 placených obloh z této nabídky. Pozdější oblohy v ceně nejsou.“ Seznam obloh vypsat přímo pod cenou.
+- Není to souhlas s vydáním, platbami ani zakládáním účtů. Nákup zůstává atrapa jen ve vývojové verzi.

@@ -130,3 +130,11 @@ INFO         | Created VkInstance:0x7606f1b000 for application:'' engine:'Dawn'.
 ../../third_party/SwiftShader/src/Vulkan/VkPhysicalDevice.cpp:649 WARNING: UNSUPPORTED: curExtension->sType: 1000338000
 ../../third_party/SwiftShader/src/Vulkan/VkPhysicalDevice.cpp:649 WARNING: UNSUPPORTED: curExtension->sType: 1000437000
 INFO         | Destroyed VkInstance:0x7606f1b000 for application:'' engine:'Dawn'.
+USER_INFO    | Snapshots have been disabled by the user, save request is ignored.
+INFO         | Wait for emulator (pid 34231) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+INFO         | Saving snapshot 'default_boot' took 2 ms
+WARNING      | Emulator client has not yet been configured.. Call configure me first!
+INFO         | removeAll
+WARNING      | Netsim Wifi dns:///localhost:53731 is gone due to Stream removed (CANCELLED)
+INFO         | ipv6:%5B::1%5D:53731: Got goaway [2] err=UNAVAILABLE:GOAWAY received; Error code: 2; Debug Text: Cancelling all calls {http2_error:2}

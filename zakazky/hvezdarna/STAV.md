@@ -722,3 +722,132 @@ Překlady jsou ve 20 jazycích a druhý model (Sonnet) v nich opravil 45 míst. 
 - 390 px (cs, ar) Oct, Crv, Men: bez přetečení.
 - Pokrytí: kartu má všech 88 souhvězdí, 137 fotek. Bez fotky: And, Boo, Cnc, CrB, Dra, Equ, UMi. Bez kultury: Cae. Jen 1 kultura: Ant Ara Cam Cha Cir Hor Ind Lac Men Mic Mon Mus Nor Pic Ret Scl Sct Sex Tel.
 - Ke kontrole: Aps (potw2415a) a Mic (potw2350a) mají v kreditu ESA/Hubble i DECam/NOIRLab/DES data; filtr pustil (ESA/Hubble, CC BY 4.0). Rodilý mluvčí: th Mensa, hi přepisy, ko/vi Tiantian a Changsha v pinyinu, tr latinská jména jako u Hor/CrA.
+
+## 2026-12-20 · Formát oblohy v1 (vývojář hry → agent karet, dohodnuto)
+
+**Dohoda (01:13, commit 17b0d31):** platí formát vývojářky obsahu z `~/kod/mirasky/STAV.md` (`data/oblohy/<id>/obloha.json`: verze, typ, balicek jako kód, jmeno s orig, text, tvrzeni, hvezdy_navic s HIP). `data/oblohy.py` bere i plochý tvar níže, oba stejně kontroluje. Odpovědi na její 3 otázky jsou tamtéž.
+
+Prémiové oblohy jsou katalog obrazců nad **stejnými hvězdami** jako hra. Zdroj jedné oblohy je jeden soubor `~/kod/mirasky/data/oblohy/<id>.json`. Hra ho dostane přes `python3 -I data/oblohy.py` jako `hra/oblohy/<id>.json` a v seznamu `hra/oblohy/index.json`. Kontrolu dělá `python3 -I data/oblohy.py --kontrola <soubor>`, vypíše chyby a skončí kódem 1.
+
+```json
+{
+  "format": 1,
+  "id": "cina",                       // a-z, 0-9, pomlčka; „iau“ je vestavěná
+  "druh": "katalog",                  // katalog (vlastní čáry) | udalost (Moje noc: čáry z „zdedit“) | svet (vlastní svět)
+  "zdedit": null,                     // "iau" = převzít obrazce IAU (Moje noc); jinak null
+  "nazev": {"cs": "Čínská obloha", "en": "Chinese sky"},     // cs a en povinně, ostatní jazyky volitelně (jinak en)
+  "popis": {"cs": "…", "en": "…"},
+  "licence": {"spdx": "CC-BY-SA-4.0", "kredit": "Stellarium, skyculture chinese", "url": "https://…", "poznamka": ""},
+  "balicek": {"kod": "B", "cena_usd": 3.99},   // jen pro atrapu nákupu, žádné SKU; null = zdarma
+  "udalost": null,                    // u druh=udalost: {"rok_od": 1550, "rok_do": 2650}
+  "skupiny": [["jiao", "kang"], ["di"]],      // pořadí otevírání (jako skupiny IAU), první skupina je otevřená
+  "obrazce": [
+    {"id": "jiao",                    // a-z, 0-9, pomlčka; unikátní v rámci oblohy
+     "jmena": {"cs": "Roh", "en": "Horn", "zh-hans": "角"},   // cs a en povinně
+     "cary": [[5056, 5107]],          // lomené čáry, čísla HR (Yale BSC), každá čára aspoň 2 hvězdy
+     "karta": {"cs": {"text": "…"}, "en": {"text": "…"}},   // volitelné, text karty v jazycích
+     "zdroje": [{"nazev": "…", "url": "…", "citace": "≤ 25 slov"}]}   // volitelné
+  ]
+}
+```
+
+- **Hvězdy jsou čísla HR.** Musí být v tabulce hry, tedy hvězdy čar IAU a pozadí do 6,5 mag. HIP ze Stellaria je potřeba převést na HR (Wikidata P528 má obojí). Hvězdu mimo tabulku kontrola vypíše jako chybu.
+- **Obrazec** musí mít aspoň 2 hvězdy. Id obrazců a skupin musí sedět: každý obrazec je právě v jedné skupině.
+- **Moje noc:** `druh: "udalost"`, `zdedit: "iau"`, `obrazce: []`. Datum a místo zůstávají v telefonu, do souboru nepatří.
+- **Postup** si hra vede ke každé obloze zvlášť. Světlo, kousky a dalekohled jsou společné.
+- **Nákup** je jen atrapa za vývojářským přepínačem: žádné SKU, StoreKit ani Billing.
+- Vzorek formátu: `data/oblohy/vzor-test.json` (3 obrazce nad hvězdami IAU, jen pro testy).
+
+## Pozastavený spouštěč plánu (20. 12. 9:5x, kvůli restartu Macu)
+Na pokyn Minie (Vojta 9:50) jsem smazala cron 3595d772. Obnovit až na pokyn Minie, a to přes CronCreate s rozvrhem `1,11,21,31,41,51 * * * *` (každých 10 min, recurring) a tímhle promptem:
+
+```
+Spouštěč plánu Továrny, každých 10 minut (Vojta 19. 12.). Rozpočet limitů je schválený (data/navrh-limity-roadmapa.md), rozhoduje brána skripty/rozpocet.py.
+
+1. Jedním příkazem Bash (python) přečti ~/minie/data/tovarna-plan.json. Položka je splatná, když:
+   - stav je "plan" a
+   - (kdy ≤ teď) NEBO (má "po", ta je "hotovo" a kdy je prázdné nebo ≤ teď).
+2. Když žádná splatná není, skonči úplně potichu: bez textu, bez get_usage a bez zpráv.
+3. Pro každou splatnou položku:
+   a) Zavolej get_usage a pak `python3 ~/minie/skripty/zapis_limity.py <5h %> <5h resetsAt> <týden %> <týden resetsAt>`.
+   b) Spusť `python3 ~/minie/skripty/rozpocet.py smi tovarna <položka.limit>`. Když vrátí "smi": false, nezačínej, nastav pozn „čeká na rozpočet: <duvod>“ a zkus to příště. Placené kredity nikdy.
+   c) Jinak spusť `rozpocet.py start tovarna`, pak práci podle pole "zadani" (SendMessage agentovi s id v zadání). Když agent dělá jinou věc, pošli mu to jako další v pořadí. Nastav stav "bezi" a "spusteno".
+4. Když agent ohlásí hotovo:
+   - nastav stav "hotovo" a "skutecne_min";
+   - zavolej get_usage a zapis_limity.py;
+   - spusť `rozpocet.py konec tovarna`.
+5. Zápis pythonem pod zámkem: fcntl.flock na ~/minie/data/tovarna-plan.json.lock, znovu načíst, .tmp, os.replace. Přestav přehled (bash ~/kod/tovarna/zakazky/hvezdarna/prehled/sestav.sh, kopie do ~/minie/projekty/tovarna/nahledy/). Commit `git commit -- data/tovarna-plan.json` v ~/minie.
+6. Jen když se něco spustilo nebo zastavilo kvůli rozpočtu, napiš Vojtovi krátce v této relaci. Do iMessage jen mezi 7 a 22, chat_id any;-;+420607189178, s patičkou get_usage.
+```
+
+Stav při pozastavení:
+- audit-a: stav „bezi“, opravy z auditu poslané vývojáři a5f57055f65b85621 v 9:44 a před restartem nedokončené. Po restartu zkontrolovat git log v ~/kod/mirasky.
+- premium-1-2: čeká na rozpočet.
+- audit-b až audit-f: čekají na Vojtovo OK.
+
+### Kde skončil audit-a (zastaveno 20. 12. v 9:47 na pokyn Minie)
+- Commit žádný, HEAD v ~/kod/mirasky je pořád 0b34edb. Rozdělaná práce je necommitnutá v hra/hra.js (10 řádků), nezahazovat.
+- Bod 1 (po dokončení kousku se nic neděje): rozepsaný. Nová funkce dokonciOslavu(), časová pojistka u oslavy a přeskočení klepnutím. Netestováno a nezkontrolováno, diff před pokračováním přečíst.
+- Body 2–5: v hra.js po nich není žádná změna, začít od začátku.
+- Necommitnuté jsou i data/vystup/pokryti.json a simulace.json (původ neověřený, před commitem zjistit) a project.pbxproj (DEVELOPMENT_TEAM, NIKDY necommitovat).
+- iOS a Android public změnu nemají. Na konci sestav_native.py, cap copy, kontrola_native.py a testy.
+- V ~/minie/data/tovarna-plan.json má audit-a pořád stav „bezi“ a v rozpocet.py je otevřený start. Po obnovení poslat vývojáři pokračování, po dokončení `rozpocet.py konec tovarna`.
+
+### Obnoveno po restartu (20. 12. 9:52, pokyn Minie)
+- Spouštěč plánu běží znovu jako cron a6cf96a6, stejný rozvrh i prompt. Žije jen v téhle relaci, po dalším ukončení aplikace ho obnovit znovu.
+- Vývojář a5f57055f65b85621 pokračuje v audit-a od bodu 1.
+
+### audit-a hotovo (20. 12.)
+- Commity 3e325a0 a de37a52, 101 testů OK, web, iOS a Android složky shodné, náhled v Domově přestavěný.
+- Ověřeno v prohlížeči na 375×700: výsledek po celém souhvězdí i po kousku do 4 s, vodítko u prvního tahu, seznam, karta a „Kam teď?“ říkají totéž, „Ukázat na obloze“ u Býka.
+- Neověřeno: telefon, písmo 200 %, návrat po delší pauze, stará hláška při změně jazyka.
+
+### premium-1-2: část nezávislá na rozhodnutí hotová (20. 12., 1f52150)
+- Výpočet Měsíce v data/oblohy/moje-noc/mesic.py (do hry nezapojený), odchylka od Astropy do 0,0028°. Čtyři kontrolní zatmění jsou zapsaná z paměti, před vydáním porovnat s katalogem NASA.
+- Ostrá verze neumí balíček koupit ani použít. Pro obchod VŽDY sestavit s MIRASKY_RELEASE=1, výchozí sestavení je vývojové a atrapu nákupu má.
+- Obsah obou balíčků čeká na Vojtu (PREMIUM.md K11). Položka premium-1-2 nemá v plánu čas, spouštěč ji sám nerozjede. Po OK nastavit kdy.
+- Pro právníka: VSOP87 a koeficienty Měsíce (ELP-2000/82, výběr J. Meeus).
+- Náhled v Domově se sestavuje přes `python3 -I hra/sestav_web.py`, nekopírovat ho z dist ručně (ztratí značku náhledu a s ní atrapu).
+
+### Na vědomí: výzkum nových mechanik kreslení (20. 12.)
+- Vojta chce víc mechanik kreslení a spojování a silnější začátek. Výzkum běží v noci 21. 12. (1:44), zadání ~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/ZADANI-MECHANIKY-HOOK-2026-12-20.md.
+- Do Vojtova rozhodnutí neměnit „Mlhovinu od 3. dne“ ani pořadí v první návštěvě a neladit onboarding. Audit d, c9, b, c, e, f běží dál podle plánu. U audit-b dělat řádek „Jazyk: … ›“ při prvním spuštění jen malý, bez zásahu do pořadí kroků.
+- **Mlhovina a Expozice se v náhledu nikdy neobjeví** (nález Výzkumu 20. 12., potvrzeno v jadro.js `zacni`: zásobník ≥ 1 = vždy základní tah, bez limitu je pořád plný). Ostrá verze limit má. Náprava = položka plánu mechaniky-nahled (tlačítka ve vývojářském menu).
+- K ověření: 1. návštěva v ostré verzi dá podle simulace Výzkumu 2 kousky, ONBOARDING.md počítá se 3. Nechat na Vojtovo rozhodnutí o začátku hry.
+- **Zjednodušená Mlhovina už v první návštěvě:** podle Výzkumu ji Vojta 20. 12. schválil („Ano“, vyzkum 7df73ff). Plná Mlhovina zůstává od 3. dne a tieru 2. Ve hře zatím nic neměnit, čeká se na prototyp a předávku od Výzkumu. Do ROZHODNUTI.md zapsat až s předávkou, po ověření Vojtovy odpovědi.
+- **Smaragd 2.4.3 zapracovaný (20. 12.):** mezery mezi tlačítky v listech a dialozích 12 px, web i iOS/Android sestavení. Dvojice tlačítek na kartě se u některých jmen zalomí na dva řádky, necháváme. Starší chyba od Designu: některá dlouhá tlačítka jsou širší než řádek (8 případů na 390 px, 175 na 320 px), patří k audit-e (písmo).
+- **Smaragd 2.4.2 „HUD hry“ (Vojta 20. 12. přes Design):** D-n1 a D-n2 jsou schválené, vlastní záložní pravidla skla z hra.css smazaná. Šedý druhý řádek ve značce zůstává: scéna je vždy tmavá, v nejhorším odhadu (záře Mlhoviny) má 5,3:1. Kdyby se pod HUD dostala světlá plocha (Měsíc v balíčku Moje noc, světlé pozadí), dát `#radek` barvu `--text`.
+- **Ke kontrole:** nejvýš 4 skleněné prvky naráz. HUD má 2, s listem a ovládáním mapy jsou 4, toast by byl pátý. Neověřeno.
+- **Testy zrychlit:** celá sada trvá ~27 s v jednom procesu, rozdělit na souběžné skupiny.
+- **Přestavění hry před ▶ (ověřeno 20. 12.):** krok je v obou projektech od 1309c82 (Xcode: první fáze „Mirasky: přestavět hru“, Android: `preBuild` závisí na `mirasky_prestavet_hru`). Skript spuštěný s holým prostředím opravil schválně podvrženou starou verzi v obou appkách za 1 s. Samotný build v Android Studiu od přidání kroku nikdo nepustil (poslední apk je z 19. 12. 16:40).
+- **Mechaniky v náhledu a audit D (20. 12., b91d81b a 7dec339):** vývojářské menu má „Play Nebula“ a „Play Exposure“ (jen debug a náhled, nic se neukládá). Hvězdičky už podle odchylky počítala hra dřív, vzorec ani prahy se neměnily, jen je hlídá test. Nový přepínač Režim Zen v Nastavení (výchozí vypnuto) po tahu schová hvězdičky, procenta i čísla, světlo a rekordy se počítají dál.
+- **Mlhovina v záběru (20. 12., 2405a60):** plocha s prachem je celá mezi HUD a nápovědou na každé obrazovce, v běžné hře i z vývojářského menu. Vzhled prachu, pravidla a odměny beze změny.
+- **Audit C9, denní souhvězdí (20. 12., 6fde401):** řádek „Dnešní souhvězdí“ v listu „Kam teď?“ od 2. návštěvy. Celý obrys bez světla a bez kousku, nemění postup, u nehotového ani kartu a rekord. Série jen roste, vynechaný den ji nezruší, v Zenu je schovaná. Pravidla v hra/denni.js, uložení v meta.denni.
+- **Audit B, jazyk a místo (20. 12., e43eeac):** jazyk = ruční volba > telefon > angličtina (dělal to už sit-sdk), ?lang platí jen pro to jedno otevření. V 1. kousku malé „Jazyk: … ›“ pod nápovědou, zmizí s prvním tahem. Karta: věta, jak souhvězdí vychází na šířce hráče (výpočet z hvězd), a kultura hráčova jazyka první (zh, ar, hi).
+- **Otevřené:** 50 a víc textů karet dál mluví o střední Evropě, Japonsko a Korea v kulturách chybí (nejsou zdroje v datech). Je to práce pro karty, ne pro hru.
+- **?test=1 bez ulozit=1 dřív zapisovalo** do uložené hry, od e43eeac jen do paměti. Uložená hra v náhledu na 8765 je od 20. 12. přepsaná zkouškami vývojáře (seed 1), původní stav obnovit nejde.
+
+## Audit C bez série (20. 12. 2026, 17:14–17:26)
+- 44f1b13 hledání (hra/hledani.js), 70c0402 album a statistiky v profilu, 3d36aa7 „Dnešní noc“ (hra/noc.js, hra/zatmeni.js). Album, statistiky i „Dnešní noc“ až od 2. návštěvy; hledání dál od 3. jako dřív.
+- Sklo: od šířky 600 px je na mapě i s hláškou 5 prvků (HUD 2, lupa, list „Kam teď?“, hláška). Vyvolá to „Ukázat na obloze“ u souhvězdí pod obzorem. Na 390 a 320 px jsou 4. Neopraveno, jen zapsáno.
+- Společný výpočet viditelnosti bere noc pevně 17:00–6:00, v létě tak karta i „Dnešní noc“ píšou „vidět 17:00“ za světla. Neopraveno.
+- Album čeká na posouzení Designu: snimky/album-2012/. Při písmu 200 % se ve filtru krátí „Zmapované“ na „Zmap…“.
+- Zatmění jsou v datech jen do roku 2030.
+
+## Skutečná tma (20. 12. 2026)
+- hra/viditelnost.js počítá noc podle Slunce 6° pod obzorem v místě hráče (J.vyskaSlunce). Nález „noc pevně 17:00–6:00“ z auditu C je tím vyřešený. Polární den: věta k_svetlo, denní souhvězdí se vybírá ze všech otevřených.
+- Zbývá: v noci, kdy se mění letní čas, jsou časy po změně o hodinu vedle (posun se bere jeden pro celou noc).
+- **Letadla letí plynule (Vojta 20. 12.):** překážky mají vlastní hodiny `prelet`, zvednutí prstu ani další kousek se stejnou překážkou je nenuluje; po přeletu 5 s klid a další. Test `testy/prelet_test.mjs`.
+- **Vojtovy připomínky 20. 12. večer (5fa568b):** hotové body 2–6, 8, 9. Velké body rozložené v `PRIPOMINKY-2012.md`, Výzkum V1–V5, Továrna T1–T4.
+- **Výzkum V1–V5:** noci 21.–23. 12., výběr pro Vojtu ráno 23. 12. (rezerva 25. 12.). Do rána 22. 12. v náhledu NEMĚNIT čekání a světlo (zmrazeno na 5fa568b), jinak napsat Výzkumu. Proto odložen bod 13 z audit-f.
+
+## Rychlejší start webu (20. 12. 2026, a0b2ff4)
+- Měřeno skripty/mereni_startu.py (150 ms na požadavek, jedna linka 1,6 Mbit/s, bez komprese a s no-cache jako server Domova; CPU Macu bez zpomalení). „Před“ = 5fa568b jen se značkami měření.
+- První otevření: připraveno 6,04 → 4,00 s, první tah 6,04 → 4,00 s, obloha 6,06 → 4,04 s; staženo 795 → 689 kB do startu.
+- Opakované otevření (304): připraveno 1,41 → 0,53 s.
+- Změny: preload data, parametrů, binárních souborů a textů (en + odhad jazyka hráče), hra.js první s vysokou prioritou, svazek zmenšený 375 → 266 kB (jména zůstávají). Časy posledních 5 startů jsou ve vývojářském menu.
+- Neměřeno: první obraz (panel prohlížeče byl skrytý, paint se nezapisuje), CPU zpomalené 4–6×, telefon a appka iOS a Android (PB14).
+- Zbývá: gzip nebo brotli a ETag na serveru Domova (relace Domov). Pořád to omezuje přenos: 689 kB zabere na 1,6 Mbit/s asi 3,5 s.
+
+- 20. 12. 22:40 Design k zalomení tlačítek (9e0c37c, hra.css `.tlacitko:not(.ikonove)`): směr dobrý, patří do Smaragdu 2.4.5, ptá se Vojty. Pravidlo zatím nechat a nic na něm nestavět. Při ano: Design ho převezme s opravenou výškou (`padding-block: max(0px, (var(--dotyk) - 1lh - 2*var(--linka-sila))/2)`, protože při 200 % je dnes 63 px místo 47) a my ho z hra.css smažeme. Při ne: vrátit.
+- 20. 12. Vojta k zalomení tlačítek do Smaragdu: „Ano chci“. Předáno Designu. Až pošle 2.4.5, smazat pravidlo z hra.css a přeměřit.
