@@ -1,3 +1,13 @@
+# ZASTAVENO (Vojta 20. 12. 2026): Catlight se teď nedělá, možná se k němu vrátíme
+
+- **Nic se nemaže.** Repo `~/kod/catlight` je uložené, bez rozdělaných změn a shodné s náhledem v Domově (hratelný zůstává).
+- **Kde navázat:** tři úrovně, úvod, pauza, výsledek a konec kapitoly jsou hotové. Chybí zvuk a ověření na skutečném telefonu (viz „Co neověřené nebo chybí“).
+- **Poslední změny 20. 12.:** Smaragd 2.4.3 (mezera tlačítek 12 px), úvod na nízkém displeji se vejde bez očí, přiblížení prsty povolené.
+- **Odložené drobnosti:** šedý stav kočky 12 px. HUD podle pravidla „HUD hry“ (Smaragd 2.4.2) převést, až se na něm bude znovu pracovat.
+- Nové úkoly sem nikdo nezařazuje bez Vojtova pokynu.
+
+---
+
 # Catlight: Blues Run Home · stav po opravách B5 (17. 12., cache catlight-8)
 
 **Opravy 17. 12. (vývojář, commity 7a63302 až 534833c v ~/kod/catlight):**
