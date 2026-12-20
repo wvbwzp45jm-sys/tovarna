@@ -3,6 +3,8 @@
 Album se skládá ze stávajících komponent Smaragdu, nic nového se nezavádí.
 
 - **Statistiky v profilu:** `.cislice` se 3 údaji (dny, zmapováno, světlo).
+- **Součet hvězdiček:** jeden řádek textu pod `.cislice`, ne čtvrté číslo. Slovem („Hvězdičky za přesnost: 42“), ne jen znakem ★, číslo v `.cislo` (arabština). V režimu Zen řádek úplně vynechat, bez prázdného místa a vysvětlení.
+- **Hvězdičky na kartách v albu** jsou další prvek: jen když je chceme, a pak je poslat Designu spolu s albem.
 - **Milníky:** jeden `.pruh` k nejbližšímu milníku, text „Další milník: 25“ a `.vpravo` „18 z 25“, stopa `aria-hidden`. Dosažené jako `.stitek.aktivni`, budoucí jako `.stitek`, stav i textem pro čtečku (`.skryte` „dosaženo“). Ne `.stitek.ok`.
 - **Filtr:** `.prepinac` Vše / Zmapované / Chybí.
 - **Karty:** `.dlazdice` s odkazy `<a>`: kresba souhvězdí ze hry, název, `<span>` se stavem. Chybějící má kresbu v `--slabe` a stav „Chybí“, název zůstává v `--text`. Opacity celé karty nesnižovat (kontrast). Barva kresby smí být v CSS hry.
