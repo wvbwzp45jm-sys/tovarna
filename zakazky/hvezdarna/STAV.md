@@ -980,3 +980,10 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Snímky: snimky/cele-nebe-5/ (cs a de, 390 a 320 px, release bez karty).
 - Otevřené: jména obloh jsou jen cs a en, takže v němčině a dalších jazycích je „The Whole Sky“ a anglický výčet. Náčrt navrhy/premium/1-oblohy.html a ROZHODNUTI.md (20. 12.) mají ještě starý stav.
 - **Náhled Domova přestavuje jen `python3 -I hra/sestav_web.py` (bez `--bez-nahledu`).** `sestav_native.py` ho nepřepisuje. Po každé změně hry pustit obojí a ověřit čas `nahledy/mirasky-hra/hra.js` (21. 12.: oprava 5914e78 se do Domova napoprvé nedostala).
+
+## 2026-12-21 23:35 · Messier ve 20 jazycích, opravy ze soupisu
+- Karty Messieru: překlady v data/karty/messier/preklady/<kód>.json (commitnout dřív, než se pustí data/messier.py, čte z gitu). Kontroly v overeni/preklady-messier-2-*.md, tam jsou i seznamy pro rodilé mluvčí.
+- Sestavení 23:30 z 35d588b (web, iOS, Android, náhled Domova), kontrola_native OK. V sestavené webové verzi otevřená karta M12 ve všech 20 jazycích, texty sedí s daty. Na telefonu nezkoušeno.
+- Testy: 262 z 262. Souběžně: `ls testy/test_*.py | xargs -n1 basename | xargs -P4 -I{} python3 -I -m unittest discover -s testy -p {}`.
+- hra.js 279,7 kB z 280: další změna musí jít do líně načítaného modulu.
+- Průchod ut12: pevné kopie release a atrapa podle SOUPIS.md „Jak testovat“, každý hráč vlastní port na localhost.
