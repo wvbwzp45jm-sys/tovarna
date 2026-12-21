@@ -987,3 +987,9 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Testy: 262 z 262. Souběžně: `ls testy/test_*.py | xargs -n1 basename | xargs -P4 -I{} python3 -I -m unittest discover -s testy -p {}`.
 - hra.js 279,7 kB z 280: další změna musí jít do líně načítaného modulu.
 - Průchod ut12: pevné kopie release a atrapa podle SOUPIS.md „Jak testovat“, každý hráč vlastní port na localhost.
+
+## 2026-12-21 23:57 · Fotky Messieru ve hře, WebP, strop 50 MB
+- fac1611, 65f6795, a7b5ca4: 109 náhledů (720 px) a 137 fotek karet ve WebP (data/fotky_webp.py, kvalita po fotkách), zvětšení po klepnutí, text soukromí ve 20 jazycích, 272 testů. Karta nejde na cizí server, observatoř se kontaktuje až při zvětšení.
+- Odhad stažení 42,4 MB z 50. Z toho 18 MB na kód appky je z debug APK, zpřesnit podle AAB (NATIVNI_CAST ve skripty/sestav_native.py).
+- Archiv iOS ze sandboxu relace NEJDE (CoreSimulatorService, SwiftPM permissionDenied). TestFlight proto přes schválenou rutinu nebo Terminál.
+- Nové texty v 19 jazycích ještě nečetl druhý model (jmena-jazyky).
