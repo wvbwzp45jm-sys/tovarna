@@ -62,7 +62,7 @@ Jméno a věk, země a jazyk, zařízení a velikost, kde a kdy (situace, světl
 ## Technika (poučení z kola 1, Mirasky 18. 12.)
 - **Každá persona má vlastní původ:**
   - Zakázané: `127.0.0.1:8765`, sdílí localStorage s Domovem.
-  - Použij: `localhost:8765`, `minie.localhost:8765`, `<cokoli>.localhost:8765`.
+  - Použij vlastní port na `localhost` pro každou personu. `<cokoli>.localhost` u her se sit-sdk ne: zapne režim neznámého portálu (zmizí reklama, přenos i přezdívka) a persona hlásí falešné chyby (zjištěno 21. 12.).
   - Mazat a obnovovat smí jen klíče produktu, nikdy celý localStorage.
 - **Výška okna je jen 768 px.** Iframe vyšší než 768 se musí posouvat. Rozměry a innerWidth ověřit uvnitř.
 - **Jazyk přepni před začátkem.** Iframe má `navigator.language` en-US, takže start v angličtině je artefakt testu. Vedoucí dá personě jazyk předem, např. parametrem nebo přepnutím, a nehodnotí to jako nález.
