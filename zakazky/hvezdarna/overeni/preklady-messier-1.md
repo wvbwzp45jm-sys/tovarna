@@ -53,3 +53,47 @@ Pokrytí: cs, en, ru, id, vi 22/22, es, pt-br, ko, nl 21, tr, pl 20, it, ar 19, 
 ## Souhrn
 
 Vysoká 2, střední 15, nízká 13 (celkem 30 nálezů; dva řádky „bez změny“ jsou jen potvrzení terminologie).
+
+## Kolo 2 (commit 1ab3e05)
+
+### 1. Převod zh-Hans a zh-Hant (oddíl messier v data/preklady, výstup jm v messier.json)
+
+Strojově: všech 22 jmen mají obě písma, shodnou délku, a každý znak se převádí jednoznačně (状狀 云雲 团團 鸭鴨 鹰鷹 欧歐 叶葉 马馬 恒恆 哑啞 铃鈴 猎獵 户戶 涡渦 环環 猫貓 头頭 风風 车車 阔闊 边邊). Žádný zbylý zjednodušený znak v zh-Hant, žádný tradiční v zh-Hans. 恒/恆 je u Tchaj-wanu správně (恆星雲). Titulek „梅西爾星表“ v zh-Hant je opraven správně.
+
+| Závažnost | Jazyk | Objekt | Problém | Návrh |
+|---|---|---|---|---|
+| N | zh-Hans, zh-Hant | M17 | „欧米加/歐米加星雲“ je nestandardní přepis; zhwiki používá „欧米茄星云“ / „ω星云“ a běžné jméno je „天鹅星云“ / Tchaj-wan „天鵝星雲“ nebo „馬蹄星雲“. | 天鹅星云 / 天鵝星雲 (nebo 欧米茄星云 / 歐米茄星雲) |
+| N | zh-Hans, zh-Hant | M104 | „阔边帽/闊邊帽星系“ je doslovný překlad, běžné je „草帽星系“ (ověřit). | 草帽星系 |
+| N | zh-Hant | M20 | „三葉星雲“ je v pořádku, na Tchaj-wanu se používá i „三裂星雲“. | bez změny |
+
+### 2. Nový klíč ms_typ_oblak (20 jazyků)
+
+Klíč existuje ve všech 20 jazycích, bez zástupných symbolů, délka do 15 znaků. Význam „hvězdný oblak“ sedí ve všech. Žádná vada.
+
+| Závažnost | Jazyk | Klíč | Problém | Návrh |
+|---|---|---|---|---|
+| N | ko | ms_typ_oblak | „별구름“ je doslovné a zní neodborně; astronomický termín je „항성운“. | 항성운 |
+| N | ar | ms_typ_oblak | „سحابة نجمية“ je správně, ale vedle „سديم“ (mlhovina) se v běžné řeči zaměňuje; přijatelné. | bez změny |
+| N | hi | ms_typ_oblak | „तारा मेघ“ je srozumitelné; odborněji „तारकीय मेघ“. | volitelně तारकीय मेघ |
+| N | pl | ms_typ_oblak | „obłok gwiazd“ je správně, v polské astronomii i „gwiazdowy obłok“ / „obłok gwiazdowy“. | bez změny |
+
+Ostatní (cs hvězdný oblak, de Sternwolke, en star cloud, es nube estelar, fr nuage d'étoiles, id awan bintang, it nube stellare, ja 恒星雲, nl sterrenwolk, pt-BR nuvem estelar, ru звёздное облако, th เมฆดาว, tr yıldız bulutu, vi đám mây sao, zh 恒星云 / 恆星雲) jsou v pořádku.
+
+### 3. Kontrola oprav z první tabulky
+
+Opraveno správně (ověřeno v hra/texty a v data/vystup/messier.json): th ms_radek a novy_cil_m (bez zdvojeného „กลุ่มดาว“), ja ms_pristi, ar ms_veta (rozpor odstraněn), hi ms_pristi a ms_veta (neutrální tvar, tečka „.“), en brushing, es acariciando, pt-BR passando o dedo, fr caressant a „constellation :“, ru ms_veta, nl „in het sterrenbeeld“, ko ms_pristi, zh ms_pristi, th ms_veta, zh-Hant 梅西爾. Jména: es M42 Nebulosa de Orión, ar M31 مجرة المرأة المسلسلة, nl M31 Andromedastelsel a M33 Driehoeksstelsel, vi M27 Tinh vân Quả Tạ a M97 Tinh vân Con Cú, ko M76 작은 아령 성운, it M6 Ammasso della Farfalla, tr M6 / M11 / M51 / M57 s rodovým slovem a velkým písmenem, ru M6 Скопление Бабочка, M24 má vlastní typ „oblak“, zh jména doplněna na 22 z 22 (zh-Hans i zh-Hant).
+
+Nové drobnosti po opravách:
+
+| Závažnost | Jazyk | Klíč / objekt | Problém | Návrh |
+|---|---|---|---|---|
+| S | fr | ms_radek | „{typ} · constellation : Taureau“ je v pořádku, ale mezi „:“ a hodnotou je v řádku HUD zbytečně dlouhé; ověřit zalomení na 375 px. | vizuální kontrola |
+| N | nl | ms_radek | Po opravě delší („in het sterrenbeeld {souhvezdi}“), do ~45 znaků. | vizuální kontrola na 375 px |
+| N | ru | M8, M11, M16, M17, M33, M63 | Nesjednocená velká písmena u rodového slova (туманность Лагуна vs Туманность Гантель, галактика Подсолнух vs Галактика Водоворот). Nepřevzato. | sjednotit velké písmeno |
+| N | es, fr, it | M27, M31, M64, M104 | Nesjednocená velká písmena (nebulosa Dumbbell, galaxia de Andrómeda). Záměrně nepřevzato. | sjednotit |
+| N | de | M33 | „Dreiecksnebel“ nazývá galaxii „Nebel“ (jako nl před opravou). | Dreiecksgalaxie / Triangulum-Galaxie |
+| N | vi, tr | M8 | Lagoon / „Deniz Kulağı“ zůstalo bez ověření (záměrně nepřevzato). | ověřit rodilým mluvčím |
+| N | hi, cs | M31, M33, M42; M11 | hi míchá angličtinu a nīhārikā, cs M11 „Divoká kachna“ bez rodového slova. Nepřevzato (v poznámce je důvod). | rodilý mluvčí; cs: Hvězdokupa Divoká kachna |
+| N | cs, pl | ms_radek | Pád souhvězdí (1. místo 2. pádu) zůstává jako systémová chyba dat. | viz kolo 1 |
+
+Souhrn kola 2: 0 vysokých, 1 střední (ověření délky), 12 nízkých (z toho 3 řádky „bez změny“).
