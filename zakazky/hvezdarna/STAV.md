@@ -979,3 +979,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 244 testů ve 4 skupinách, padá jen test_jasy_a_karty_v_datech (rozpracované překlady karet Messier). hra.js 279,8 kB z 280, skoro bez rezervy.
 - Snímky: snimky/cele-nebe-5/ (cs a de, 390 a 320 px, release bez karty).
 - Otevřené: jména obloh jsou jen cs a en, takže v němčině a dalších jazycích je „The Whole Sky“ a anglický výčet. Náčrt navrhy/premium/1-oblohy.html a ROZHODNUTI.md (20. 12.) mají ještě starý stav.
+- **Náhled Domova přestavuje jen `python3 -I hra/sestav_web.py` (bez `--bez-nahledu`).** `sestav_native.py` ho nepřepisuje. Po každé změně hry pustit obojí a ověřit čas `nahledy/mirasky-hra/hra.js` (21. 12.: oprava 5914e78 se do Domova napoprvé nedostala).
