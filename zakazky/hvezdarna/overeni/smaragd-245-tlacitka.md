@@ -145,3 +145,6 @@ V ja a zh se řádek láme mezi znaky i bez `anywhere`, to je běžné chování
 - **Vývojářské menu** se neměřilo, je jen anglicky a v ostré verzi není.
 - **iPhone a Android:** měřeno jen v Chromiu na Macu. WebKit může dělit slova a vyvažovat řádky jinak a na telefonu se liší systémová písma pro ja, ko, zh, ar, hi a th.
 - **Hra se během měření měnila:** od 1bbed60 přibyly v repu další commity (na konci 5c04e51). `hra.css` se nezměnil, ale části měření běžely nad různými verzemi hra.js a textů.
+
+## Dodatek 21. 12.: tlačítka v kartách .stred
+`.stred .tlacitko { hyphens: manual; }` podle Designu. Přeměřeno na 320 px při 160 
