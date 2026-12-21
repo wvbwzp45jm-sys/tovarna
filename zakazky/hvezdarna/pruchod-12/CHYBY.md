@@ -1,13 +1,23 @@
 # Chyby z průchodu 12 hráčů
 
-Řazení: závažnost × počet hráčů. Stav: ověřit / opravit / otázka / hotovo (commit).
+Řazení: závažnost × počet hráčů. Sloupec Stav: opravit / otázka / soupis / jazyky / hotovo (commit). Podrobný postup opakování je v zaznamy/<hrac>.md.
 
-| # | Závažnost | Hráči | Co | Rozhodnutí vedoucí |
-|---|---|---|---|---|
-| 1 | blokuje | Fatma B | „Stačí“ na větveném obrazci: hláška „4 z 7 hvězd · zbytek počká“, ale uloží se 0 a příště se kreslí od začátku. | V kódu potvrzeno (jadro.js dokonci). Pravidlo Vojta 19. 12.: kousek platí až se všemi hranami, jinak nic nepřidá a **počká**. Pravidlo zůstává, oprava: zapamatovat spojené hrany rozdělaného kousku a pokračovat od nich; hláška musí říkat pravdu. |
-| 2 | blokuje | Fatma B | Návrat po 15+ min uprostřed tahu větveného obrazce: spojené čáry zmizí beze slova. | Stejná oprava jako 1 (uložit rozdělané hrany při skrytí appky). |
-| 3 | vážná | Fatma B | Nečitelný JSON v uložení: nová hra bez hlášky, záloha se nepoužije. | Opravit: zkusit zálohu a říct to. |
-| 4 | vážná | Fatma B | Bez sítě karta tvrdí „ještě píšu a přijde v další verzi“. | Ověřit po b9c0ebb a v appce (texty jsou uvnitř); text nesmí lhát. |
-| 5 | vážná | Fatma B | Zdroje a licence česky v turecké hře; obchod a názvy oblohy anglicky; souhvězdí latinsky. | Jména řeší jmena-jazyky; nadpisy a věty ve Zdrojích přeložit. |
+## D1 (Tereza B, Jaroslav B, Fatma B), sestavení 35d588b
 
-Další nálezy jsou v zaznamy/*.md, doplní se po dávce.
+| # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
+|---|---|---|---|---|---|
+| 1 | blokuje | 3 | „Stačí“ nebo přerušení nad 15 min v rozdělaném kousku: „zbytek počká“, ale neuloží se nic. | Pravidlo Vojta 19. 12. zůstává (kousek platí až se všemi hranami, jinak nic nepřidá a **počká**). Uložit spojené hrany rozdělaného kousku a příště od nich pokračovat; světlo a postup až po dokončení. | opravit |
+| 2 | blokuje | 1 | Změna zeměpisné šířky smaže hotové souhvězdí (hra.js prepocitejOblohu, odZacatku). | Hotová zůstávají hotová vždy, jak slibuje text; nulovat smí jen nedokončená mimo novou 1. skupinu. Platí i pro polohu z telefonu. | opravit |
+| 3 | blokuje | 1 | Písmo 200 %: hvězdy po prvním doteku uskočí o 144 px (resize scény), tah selže. | Rozvržení se během tahu nesmí posunout. | opravit |
+| 4 | vážná | 3 | Nečitelné uložení: tiše nová hra, záloha se nepoužije. | Zkusit zálohu a říct to; poškozený soubor nepřepsat, dokud není jasno. | opravit |
+| 5 | vážná | 3 | Bez sítě: karta „ještě píšu“, Oblohy prázdné, odkaz na Oblohy zmizí, přenos nic nedělá. | Říct pravdu „teď se nenačetlo, zkus to znovu“. V appce jsou soubory uvnitř, týká se hlavně webu. | opravit |
+| 6 | vážná | 1 | Ukázka zdarma nemá cestu zpět, dá se dostat na mapu nekoupené oblohy a výsledek hlásí jiné souhvězdí. | Odchod z ukázky vždy vrátí na výchozí oblohu. | opravit |
+| 7 | vážná | 1 | 200 %: „Možnosti reklam“ nejdou posunout, Odmítnout vše nedosažitelné. | List musí jít posouvat. Souhlas je sice jen zástupce, ale Odmítnout musí být dosažitelné. | opravit |
+| 8 | vážná | 1 | 200 %: useknutý název v záhlaví, nápovědy přes hvězdy a tlačítka, „Karta odemčená“ přes nadpis, sbalená mapa „Kam“. | Opravit v rámci Smaragdu, bez změny vzhledu při 100 %. | opravit |
+| 9 | vážná | 1 | Na šířku je hlavní tlačítko mimo obraz a list překrývá menu. | Opravit. | opravit |
+| 10 | vážná | 1 | Na webu text pro vývojáře v souhlasu s reklamou a ve zdrojích (overeni.py). | Do release nepatří. | opravit |
+| 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | jazyky |
+| 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | opravit |
+| 13 | drobná | 2 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
+| 14 | drobná | 1 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba je v soupisu S08. | soupis |
+| 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
