@@ -777,7 +777,7 @@ Spouštěč plánu Továrny, každých 10 minut (Vojta 19. 12.). Rozpočet limit
    - zavolej get_usage a zapis_limity.py;
    - spusť `rozpocet.py konec tovarna`.
 5. Zápis pythonem pod zámkem: fcntl.flock na ~/minie/data/tovarna-plan.json.lock, znovu načíst, .tmp, os.replace. Přestav přehled (bash ~/kod/tovarna/zakazky/hvezdarna/prehled/sestav.sh, kopie do ~/minie/projekty/tovarna/nahledy/). Commit `git commit -- data/tovarna-plan.json` v ~/minie.
-6. Jen když se něco spustilo nebo zastavilo kvůli rozpočtu, napiš Vojtovi krátce v této relaci. Do iMessage jen mezi 7 a 22, chat_id any;-;+420607189178, s patičkou get_usage.
+6. Vojtovi sama nepiš, ani na iMessage (~/minie/CLAUDE.md bod 13, 21. 12.). Otázku, žádost o schválení nebo důležitý výsledek (třeba zastavení kvůli rozpočtu) pošli přes SendMessage hlavní Minie: co potřebuješ, možnosti, doporučení, do kdy. Otázku zapiš i do ~/minie/data/ukoly-vojta.md, sekce 0.
 ```
 
 Stav při pozastavení:
