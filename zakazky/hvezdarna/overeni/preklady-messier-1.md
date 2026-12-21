@@ -1,0 +1,55 @@
+# Kontrola překladů: Messierův katalog (commit 5c18f08)
+
+Zdroj: hra/texty/*.json (20 jazyků × 11 klíčů), data/vystup/messier.json (22 pojmenovaných objektů ze 110, jména v poli jm).
+Ověřeno strojově: všechny zástupné symboly {n} {z} {objekt} {souhvezdi} {typ} sedí ve všech 20 jazycích, počet klíčů je ve všech 507. Typy v datech (galaxie 40, kulova 29, otevrena 29, mlhovina 12) mají všechny odpovídající klíč ms_typ_*.
+Závažnost: V = vysoká (chyba, kterou hráč uvidí jako chybu), S = střední, N = nízká (styl, konzistence).
+Poznámka k délce: nejdelší věty jsou ms_veta v nl (161), de (156), id (149), fr (144) a novy_cil_m v de (114), fr (113). Jde o odstavec a víceřádkový text, na 375 px se zalomí, nálezy to nejsou. Nejdelší ms_radek je pl (36) a tr (35) a bude se lámat, pokud je seznam úzký. Doporučuji vizuálně ověřit.
+Poznámka k pádům: {souhvezdi} je jméno v 1. pádu (stejně jako ve stávajícím mlhovina_radek). V cs, pl by pád chyběl, viz nález "cs, pl".
+
+## Překlady textů
+
+| Závažnost | Jazyk | Klíč | Problém | Návrh |
+|---|---|---|---|---|
+| V | th | ms_radek, novy_cil_m | Jména souhvězdí už začínají „กลุ่มดาว“ (např. กลุ่มดาวนายพราน), takže vznikne „ในกลุ่มดาวกลุ่มดาวนายพราน“. Stávající mlhovina_radek proto dává jen {souhvezdi}. | ms_radek: „{typ} · {souhvezdi}“; novy_cil_m: „… ถัดไป: {objekt} ใน{souhvezdi}“ |
+| V | ja | ms_pristi | „{objekt}を遊ぶ“ je gramaticky špatně (遊ぶ je nepřechodné); navíc tykací „よ“, zatímco ms_veta je v です/ます. | 次は{objekt}をプレイします。 (nebo 次は{objekt}で遊びます。) |
+| S | ar | ms_veta | „بخطّ واحد بلا خطوط“ = „jednou čárou bez čar“, rozpor a nesrozumitelné. | „…والعناقيد بضربة واحدة دون رسم خطوط“ |
+| S | hi | ms_pristi, ms_veta | „खेलोगे“ je mužský rod, hra oslovuje i dívky (Anička). Stávající texty používají neutrální rozkazy. | ms_pristi: „अगली बार {objekt} खेला जाएगा।“; ms_veta konec: „…टैप करो, वह अगली बार खेलने के लिए चुन लिया जाएगा।“ |
+| S | hi | ms_veta | Nový text končí „।“, stávající hindské texty používají „.“ | sjednotit na „.“ |
+| S | en | ms_veta | „smoothing the sky“ se rozchází s ustáleným „Brush the dust“ (mlhovina_napoveda); „smoothing“ zní jako uhlazování. | Find nebulae and galaxies by brushing the sky, and clusters with a stroke that draws no lines. Tap an object to play it next. |
+| S | es, pt-BR, fr | ms_veta | „alisando / alisando / lissant“ znamená uhlazovat, jinde je „Acaricia / Passe o dedo / Caresse“. | es: acariciando el cielo; pt-BR: passando o dedo no céu; fr: en caressant le ciel |
+| S | fr | ms_radek, novy_cil_m | Jména souhvezdí bez členu: „dans Taureau“, „dans Orion“ (fr jména jsou „Taureau“, „Orion“). | „constellation : {souhvezdi}“ (ms_radek), „Prochain : {objekt}, constellation {souhvezdi}.“ |
+| S | ru | ms_veta | „находятся поглаживанием“ je nepřirozené pasivum. Jinde se používá „Коснись“, tady „Нажми“. | Туманности и галактики ищи, поглаживая небо, скопления — штрихом без линий. Коснись объекта, и сыграешь его в следующий раз. |
+| S | zh-Hant | messier, novy_cil_m, novy_cil_m_hotovo, ms_veta | „梅西耶星表“ je pevninská forma; v Tchaj-wanu běžně „梅西爾星表“ / „梅西爾天體表“. Zbytek zh-Hant je tchajwanský. | 梅西爾星表 |
+| N | cs, pl | ms_radek, novy_cil_m | Systémové: „v souhvězdí Labuť“, „w gwiazdozbiorze Łabędź“ vyžaduje 2. pád (Labutě / Łabędzia). Stejný problém je ve stávajících klíčích (mlhovina_radek, roj_napoveda), takže jde o chybu dat, ne nových textů. | Přidat do dat souhvězdí pole s 2. pádem, nebo formulovat „souhvězdí: {souhvezdi}“ |
+| N | nl | ms_radek, novy_cil_m | „in Stier“ bez slova sterrenbeeld. | „in het sterrenbeeld {souhvezdi}“ |
+| N | ko | ms_pristi | „{objekt}을(를)“, hybrid zbytečný (objekt končí na jméno nebo číslici). | 다음에 플레이할 천체: {objekt} |
+| N | zh-Hans, zh-Hant | ms_pristi | „你将玩“ je strojově strnulé. | 下次玩{objekt}。 |
+| N | th | ms_veta | „ลากเส้นเดียวโดยไม่มีเส้นเชื่อม“ (jedna čára bez čar) má stejný rozpor jako ar, ale méně rušivě. | หากระจุกดาวด้วยการลากครั้งเดียวโดยไม่ต้องมีเส้นต่อ |
+| N | ru | ms_typ_* | Ověřeno: туманность, галактика, шаровое / рассеянное скопление jsou správně. | bez změny |
+| N | vše ostatní | ms_typ_*, messier | Termíny ověřeny jako správné: de Kugelsternhaufen / offener Sternhaufen, es/pt cúmulo / aglomerado, fr amas, it ammasso, nl bolhoop / open sterrenhoop, pl gromada kulista / otwarta, tr küresel / açık küme, id gugus bola / terbuka, vi cụm sao cầu / mở, ko 구상 / 산개 성단, ja 球状 / 散開星団, zh 球状 / 疏散星团, hi गोलाकार / खुला तारागुच्छ, ar عنقود كروي / مفتوح, th กระจุกดาวทรงกลม / เปิด. | bez změny |
+
+## Vlastní jména objektů (data/vystup/messier.json)
+
+Pokrytí: cs, en, ru, id, vi 22/22, es, pt-br, ko, nl 21, tr, pl 20, it, ar 19, th 17, fr, ja 16, de 15, hi 12, zh-hans 3, zh-hant 2. Chybějící jméno se zobrazí jen jako „M 31“ (bez záložní angličtiny).
+
+| Závažnost | Jazyk | Objekt | Problém | Návrh |
+|---|---|---|---|---|
+| S | es | M42 | „Orión nebulosa“ je špatný slovosled. | Nebulosa de Orión |
+| S | ar | M31 | „المرأة المسلسلة“ je název souhvězdí, ne galaxie. | مجرة المرأة المسلسلة |
+| S | hi | M31, M33, M42, M101 | Míchá anglický přepis (गैलेक्सी, नेबुला) a indické termíny (नीहारिका); typ v ms_typ_galaxie je आकाशगंगा. „ट्राऐन्गुलम“ je těžko čitelné. | M31 देवयानी मंदाकिनी, M33 त्रिभुज मंदाकिनी, M42 ओरियन नीहारिका, M101 पिनव्हील मंदाकिनी (ověřit rodilým mluvčím) |
+| S | zh-hans, zh-hant | všechny | Jen 3 resp. 2 jména z 22, ostatní zůstanou „M 1“. Přitom jsou běžná: M1 蟹状星云/蟹狀星雲, M42 猎户座大星云/獵戶座大星雲, M45 昴星团/昴宿星團, M27 哑铃星云/啞鈴星雲, M57 环状星云/環狀星雲, M31 chybí v zh-hant. | doplnit z čínské Wikipedie |
+| S | nl | M31, M33 (ale M63, M64, M101 jsou „-stelsel“) | „Andromedanevel“, „Driehoeknevel“ nazývají galaxie „nevel“ (mlhovina), ve hře, která učí rozdíl mezi mlhovinou a galaxií. Nesoulad s „Zonnebloemstelsel“. Také „Driehoeknevel“ má správně „Driehoeksnevel“. | Andromedastelsel, Driehoeksstelsel, ostatní ponechat |
+| S | tr | M8 | „Deniz Kulağı Bulutsusu“ nepoznávám jako běžné jméno Lagunové mlhoviny, ověřit. | Lagün Bulutsusu (ověřit) |
+| S | vi | M27, M8 | „Tinh vân Dumbbell“ a „Lagoon“ nepřeloženo, ale M76 je „Quả Tạ Nhỏ“. | M27 Tinh vân Quả Tạ; M8 Tinh vân Đầm Phá (ověřit) |
+| N | ru | M6, M11, M63, M33, M8, M16 | M6 „Бабочка“ bez rodového slova; velká/malá písmena nejednotně (туманность Лагуна, Туманность Гантель, галактика Подсолнух, Галактика Водоворот). | Скопление Бабочка; sjednotit velké písmeno u rodového slova |
+| N | tr | M6, M11, M51, M57 | M6 „Kelebek“ a M11 „Yaban Ördeği“ bez „Kümesi“; M51 „Girdap gökadası“ a M57 „Halka bulutsusu“ malým písmenem. | Kelebek Kümesi, Yaban Ördeği Kümesi, Girdap Gökadası, Halka Bulutsusu |
+| N | es, fr, it | M27, M31, M64, M104 | Nejednotná velikost písmen (nebulosa Dumbbell, galaxia de Andrómeda, Galaxia del Ojo negro; fr Galaxie du Sombrero vs galaxie du Tourbillon). | sjednotit na malé písmeno po rodovém slově (es, fr, it) nebo na velké (pt-BR) |
+| N | ko | M76 | „작은아령성운“ bez mezery, ostatní „아령 성운“. | 작은 아령 성운 |
+| N | it | M6 | „Ammasso Farfalla“, běžněji „Ammasso della Farfalla“. | Ammasso della Farfalla |
+| N | cs | M11 | „Divoká kachna“ bez rodového slova. | Hvězdokupa Divoká kachna |
+| N | vi | M97 | „Tinh vân Con cú“, malé c. | Tinh vân Con Cú |
+| N | data | M24 | Hvězdný oblak ve Střelci má typ „otevřená hvězdokupa“, hráč tak uvidí nepřesný typ. | zvážit vlastní typ „hvězdný oblak“ nebo ponechat |
+
+## Souhrn
+
+Vysoká 2, střední 15, nízká 13 (celkem 30 nálezů; dva řádky „bez změny“ jsou jen potvrzení terminologie).
