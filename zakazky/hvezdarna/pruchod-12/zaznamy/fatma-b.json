@@ -1,0 +1,1298 @@
+{
+ "hrac": "fatma-b",
+ "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
+ "zacatek": "2026-12-21T23:47",
+ "konec": "2026-12-22T00:10",
+ "polozky": {
+  "O01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po načtení data-spusteno=1, hra naběhla"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "první tah Cassiopeia, Aries, Auriga, Perseus"
+  },
+  "O03": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O04": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O05": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O06": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po tahu oslava a list výsledku"
+  },
+  "O08": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Tamam: Cassiopeia', tažením rozbalené detaily"
+  },
+  "O10": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'İlerleme yüklenemiyor' (platný JSON se špatnou strukturou) (až podle soupisu)"
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Şimdi nereye?' po İyi geceler"
+  },
+  "O13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Takımyıldızlar · 88’de 3'"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Cassiopeia a Aries"
+  },
+  "O15": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Northern Dipper na čínské obloze, příběh anglicky"
+  },
+  "O16": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O17": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Bu gece 88 takımyıldızdan 49 tanesi görünüyor'"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Hızlı test' v návštěvě 3"
+  },
+  "O19": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O20": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Profil, přezdívka, avatary"
+  },
+  "O21": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Gökyüzü haritan' 3/88"
+  },
+  "O22": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O23": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obchod Gökyüzleri, obsah anglicky"
+  },
+  "O24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Greek Myths I"
+  },
+  "O25": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail My Night, pochopeno: datum, čas, obec, planety a Měsíc"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "Famous nights viděn v obchodě (až podle soupisu)"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "svet-1 v seznamu 'İsim kontrolü bekleniyor'; po koupi Celého nebe šlo hrát (až podle soupisu)"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail The Whole Sky (atrapa) (až podle soupisu)"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "seznam Slavné noci se 4 nocemi po koupi atrapou (až podle soupisu)"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "formulář Benim gecem, obec Istanbul (až podle soupisu)"
+  },
+  "O32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "menu se 4 položkami"
+  },
+  "O33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Nasıl oynanır'"
+  },
+  "O34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Ayarlar' se všemi přepínači (až podle soupisu)"
+  },
+  "O35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Dil' 20 jazyků (až podle soupisu)"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Gizlilik ve reklamlar' s webovou větou (až podle soupisu)"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zdroje se zobrazí online, celé česky; offline jen verze (až podle soupisu)"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vzkaz 'deneme' uložen, 'Teşekkürler!' (až podle soupisu)"
+  },
+  "O39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "náhled sdílení, obrázek šířky 1080 (až podle soupisu)"
+  },
+  "O40": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O41": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Reklam onayı' po Sonraki parça, zástupný text i na webu"
+  },
+  "O42": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O43": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "hláška 'Sen oynamasan da yıldızlar çoğalır.'"
+  },
+  "O45": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "tlačítka + − na mapě viděna, neklepnuto"
+  },
+  "O46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "minimapa od návštěvy 2"
+  },
+  "O47": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O48": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "O49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Yıldızdan yıldıza çiz', uložený postup po tahu"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čáry a výsledek +100 ışık"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po prvním úseku 'Ruchbah yıldızından devam et'"
+  },
+  "F04": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "Yeter na větvených obrazcích: hláška '4 z 7', ale postup a světlo se neuloží: NEsplněno (až podle soupisu)"
+  },
+  "F06": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F08": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F09": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F10": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F11": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3 hvězdičky, rekord %100"
+  },
+  "F13": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F14": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F15": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F16": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F17": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F18": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F19": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F20": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F21": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F22": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F23": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F24": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "neověřeno klávesnicí (až podle soupisu)"
+  },
+  "F26": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F27": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "list výsledku rozbalen tažením (syntetickým; tažení nástrojem a klepnutí na úchyt nerozbalilo, jednou)"
+  },
+  "F28": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Sonraki parça' spustila nový tah"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'İyi geceler' vedlo na mapu s hláškou"
+  },
+  "F31": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'3 parça geldi' po +5 h"
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Tamam: Auriga'"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Kart açıldı' a 'Kartı aç'"
+  },
+  "F34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F35": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F36": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F37": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "světlo 0→100→219→298"
+  },
+  "F40": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F41": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F42": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F43": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F44": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F45": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F46": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F47": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "správná odpověď 'Doğru.' (+5 světla neověřeno)"
+  },
+  "F49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F51": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "seznam s časy viděn; shoda s kartou neporovnána"
+  },
+  "F52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F55": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Cassiopeia: příběh, jiné oblohy, fotka (online)"
+  },
+  "F56": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F57": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "po 88/88 (připravený stav) 'MESSİER KATALOĞU · 0 / 110', objekt nevybírán (až podle soupisu)"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "začal tah M 45 'parça 1 / 2 · Ülker', nedohráno (připravený stav) (až podle soupisu)"
+  },
+  "F60": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F61": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F62": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klepnutí na Chinese sky (zdarma) přepnulo oblohu"
+  },
+  "F63": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F64": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Satın alındı: My Night' (atrapa) (až podle soupisu)"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Bu gökyüzünde oyna' přepnulo oblohu (až podle soupisu)"
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vlastnene obsahuje cele-nebe (až podle soupisu)"
+  },
+  "F68": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obec Istanbul, datum 15.06.1985 22:00 v HUD i na mapě (až podle soupisu)"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Halley 1910: HUD '24.05.1910 21:00' (až podle soupisu)"
+  },
+  "F71": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F72": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "přezdívka Fatma uložena v sit:_sit:profil; obnovení neověřeno (až podle soupisu)"
+  },
+  "F73": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F74": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "náhled obrázku vznikl, stažení PNG neověřeno (až podle soupisu)"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "kód 'SIT1.…' vznikl online, hláška o schránce se neukázala; offline tlačítko mlčí (až podle soupisu)"
+  },
+  "F76": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F77": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.nastaveni: zvuky false (až podle soupisu)"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.nastaveni: hudba true (až podle soupisu)"
+  },
+  "F80": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.nastaveni: vibrace false (až podle soupisu)"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "meta.nastaveni: pohyb true (až podle soupisu)"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "160 % drží po obnovení (až podle soupisu)"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "meta.nastaveni: tlacitka true (až podle soupisu)"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "meta.nastaveni: kviz false (příchod kvízu neověřen) (až podle soupisu)"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "meta.nastaveni: zen true (účinek na výsledek neověřen) (až podle soupisu)"
+  },
+  "F86": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F87": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Elle seçilen enlem: 35° güney enlemi.' (až podle soupisu)"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Gruplar artık gökyüzün için: 35° güney enlemi.' (až podle soupisu)"
+  },
+  "F90": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F91": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F92": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "ar (rtl) a zpět tr, hned (až podle soupisu)"
+  },
+  "F94": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F95": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F96": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.vzkazy s textem deneme (až podle soupisu)"
+  },
+  "F98": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F99": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klíče postup a zaloha existují (až podle soupisu)"
+  },
+  "F100": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "F101": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čisté úložiště: rovnou tah, řádek 'Dil: Türkçe', bez souhlasu"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "minimapa a obchod od návštěvy 2"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "kvíz v návštěvě 3"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "skrýt a vrátit hned: tah pokračoval (až podle soupisu)"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "15+ min pryč uprostřed tahu (větvený kousek): spojené čáry zmizí, nic neuloženo: NEsplněno (2x, posunutý Date) (až podle soupisu)"
+  },
+  "S06": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "reload po prvním úseku prvního tahu: kousek začal znovu (dle soupisu správně)"
+  },
+  "S07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Haritala: Perseus', štítek počtu"
+  },
+  "S10": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S11": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S12": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "Yeter po části: výsledek bez hvězd, ale postup 0: NEsplněno (Orion, Three Stars) (až podle soupisu)"
+  },
+  "S13": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S14": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S15": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "'Takımyıldızlar · 88’de 88' (připravený stav) (až podle soupisu)"
+  },
+  "S17": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "odemčená karta s příběhem (online)"
+  },
+  "S19": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S20": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S21": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S22": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S23": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Fiyat şu anda yüklenemiyor', tlačítko '– karşılığında satın al' neaktivní"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "'İsim kontrolü bekleniyor' v řádku oblohy; zamčenou koupi jsem neotevřel (až podle soupisu)"
+  },
+  "S26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "štítky Oynuyorsun, Ücretsiz, Satın alındı (až podle soupisu)"
+  },
+  "S27": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S28": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S29": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Reddet', hra pokračovala, světlo zůstalo"
+  },
+  "S31": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S32": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S33": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "offline tah i výsledek šly; Jasná noc se ve výsledku neobjevila"
+  },
+  "S36": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "offline: karta napíše 'ayrıntıları hâlâ yazıyorum', nenačtená fotka jako rozbitý obrázek: NEsplněno"
+  },
+  "S37": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "offline: Gizlilik věta v pořádku, ale odkaz na Oblohy zmizí bez věty: NEsplněno"
+  },
+  "S38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "nečitelný JSON v postup se zálohou: začne nová hra bez hlášky, záloha nepoužita: NEsplněno (až podle soupisu)"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "postup={x:1} bez zálohy: 'İlerleme yüklenemiyor' (nečitelný JSON ale bez hlášky) (až podle soupisu)"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "'Kod okunamıyor. Eksiksiz olduğunu kontrol et ve tekrar dene.' (až podle soupisu)"
+  },
+  "S42": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S43": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S44": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S45": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "dir=rtl v Nastavení, rozložení dál neprohlíženo (až podle soupisu)"
+  },
+  "S47": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "názvy a popisy obloh anglicky v turečtině"
+  },
+  "S49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  },
+  "S54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nestihl/nezkoušeno"
+  }
+ }
+}

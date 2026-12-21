@@ -1,0 +1,287 @@
+{
+ "id": "delfin",
+ "iau": "Del",
+ "jmeno": {
+  "orig": "Δελφίς",
+  "prepis": "Delfis",
+  "cs": "Delfín",
+  "en": "The Dolphin"
+ },
+ "cary": [
+  [
+   8011,
+   7948,
+   7928,
+   7882,
+   7906,
+   7948
+  ],
+  [
+   7882,
+   7871,
+   7858,
+   7852,
+   7896
+  ]
+ ],
+ "rozdil": "Delfín z devíti hvězd: čtyři „oči“ kosočtverce, čenich k Pegasovi (17 Del) a prohnutý ocas přes ζ a η až ke dvěma hvězdám ploutve (ε, κ); ve hře je jen kosočtverec s jednou hvězdou ocasu.",
+ "nejiste": "Hyginus III.16 i Ovidius (Fasti II.118) mají devět hvězd, ale neříkají které. Výběr 17 Del jako čenichu a ζ, η, κ na ocas je můj odhad; η Del (5,4 mag) a 17 Del (5,2 mag) jsou slabší než 5 mag. Hyginův rozpis (2+2+3+1+2) dává deset, ne devět, jak sám uvádí.",
+ "karta": {
+  "cs": {
+   "najdi": "Malý delfín pluje nad Kozorožcem, kousek od Orla. Uprostřed je tmavý, ale má čtyři jasné „oči“, dvě a dvě vedle sebe, hlavou míří k Pegasovi a ocasem se prohýbá k jihu.",
+   "historie": "Aratos o něm píše jen pár veršů: je drobný, uprostřed tmavý a má čtyři hvězdy, dvě rovnoběžné se dvěma. Hyginus mu dává devět hvězd a hlavu klade skoro k čenichu Pegasa. Devět hvězd mu podle Ovidia přidělil sám Jupiter.",
+   "mytus": "Ovidius vypráví, že pěvec Arión zpěvem zastavoval tekoucí vody a vlk kvůli němu nechal jehně být. Když se z Sicílie vracel lodí s penězi, kormidelník a posádka na něj vytáhli meč. Arión prosil jen o pár písní, vzal si věnec a purpurový plášť a zahrál jako labuť před smrtí. Pak skočil do moře a delfín si ho vzal na prohnutý hřbet. Arión na něm seděl s lyrou a zpěvem platil za cestu. Hyginus dodává, že zloději byli jeho vlastní otroci a že je bouře zahnala do Tainara, kde je Arión dal potrestat."
+  },
+  "en": {
+   "najdi": "The small Dolphin swims above Capricorn, just beside the Eagle. Its middle is dark, but it has four bright “eyes”, two side by side with two, its head turns towards Pegasus and its tail curves to the south.",
+   "historie": "Aratus gives it only a few lines: it is tiny, dark in the middle and has four stars, two parallel to two. Hyginus gives it nine stars and places its head almost at Pegasus's muzzle. According to Ovid, Jupiter himself granted it nine stars.",
+   "mytus": "Ovid tells how the singer Arion could halt flowing waters with his songs, and how a wolf let a lamb go to listen. As he sailed home from Sicily with his earnings, the helmsman and the crew drew their swords on him. Arion asked only for a few songs, put on a wreath and a purple robe, and played like a swan before its death. Then he leapt into the sea, and a dolphin took him on its curved back. Arion sat on it holding his lyre and paid for the ride with song. Hyginus adds that the robbers were his own slaves, and that a storm drove them to Taenarum, where Arion had them punished."
+  }
+ },
+ "odlisnost_od_zdarma": "Karta zdarma má hlavně Amfitrítu a Poseidóna, Arióna jen jednou větou (zachránil ho delfín). Tahle vypráví Ariónův příběh v Ovidiových detailech: moc jeho zpěvu, poslední píseň ve věnci a plášti, jízda na hřbetě se zpěvem jako jízdné, devět hvězd od Jupitera a Hyginova otroci potrestaní v Tainaru.",
+ "tvrzeni": [
+  {
+   "pole": "najdi",
+   "tvrzeni": "Malý delfín pluje nad Kozorožcem.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 315",
+   "citace": "The tiny Dolphin floats o'er Capricorn",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Uprostřed je tmavý, ale má čtyři oči, dvě rovnoběžně se dvěma.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 316–317",
+   "citace": "but he has four eyes Two parallel to two",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Leží kousek od Orla.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.16",
+   "citace": "non longe ab Aquilae signo figuratus",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Hlavou míří k Pegasovi.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.16",
+   "citace": "capite prope coniungens equi Pegasi rostrum",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Ocasem se prohýbá až k rovníku (na jih).",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.16",
+   "citace": "incurvatione caudae novissimae tangit aequinoctialis circuli circumductionem",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Je drobný a uprostřed tmavý (Brown: ‚dim in the mist‘) se čtyřmi hvězdami okolo.",
+   "zdroj": "aratos_brown",
+   "misto": "Phainomena 316–317",
+   "citace": "Dim in the mist ; and round it lie four stars",
+   "vydani": {
+    "prekladatel": "Robert Brown jr.",
+    "rok": 1885,
+    "umrti": 1912,
+    "url": "https://archive.org/details/phainomenaorhea00aratgoog"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Hyginus mu dává devět hvězd.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.16",
+   "citace": "Omnino est stellarum VIIII",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Jupiter ho přijal mezi hvězdy a dal mu jich devět.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.117–118",
+   "citace": "astris delphina recepit Iuppiter et stellas iussit habere novem",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Arión zpěvem zastavoval tekoucí vody.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.84",
+   "citace": "carmine currentes ille tenebat aquas",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Vlk kvůli jeho hlasu nechal jehně být.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.85",
+   "citace": "saepe sequens agnam lupus est a voce retentus",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Vracel se ze Sicílie s vydělaným bohatstvím.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.93–96",
+   "citace": "inde domum repetens puppem conscendit Arion, atque ita quaesitas arte ferebat opes",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Kormidelník vytasil meč a posádka se ozbrojila.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.99–100",
+   "citace": "namque gubernator destricto constitit ense ceteraque armata conscia turba manu",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Prosil, ať smí zahrát pár písní.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.104",
+   "citace": "sed liceat sumpta pauca referre lyra",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Vzal si věnec a dvakrát barvený tyrský (purpurový) plášť.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.105–107",
+   "citace": "capit ille coronam",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Plášť z tyrské purpury.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.107",
+   "citace": "induerat Tyrio bis tinctam murice pallam",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Hrál jako labuť před smrtí.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.109–110",
+   "citace": "traiectus penna tempora cantat olor",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Skočil do moře.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.111",
+   "citace": "protinus in medias ornatus desilit undas",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Delfín ho vzal na prohnutý hřbet.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.113–114",
+   "citace": "tergo delphina recurvo se memorant oneri subposuisse novo",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Seděl s lyrou a zpěvem platil jízdné.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti II.115–116",
+   "citace": "ille, sedens citharamque tenens, pretiumque vehendi cantat",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Zloději byli jeho otroci.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. II.17",
+   "citace": "servuli eius arbitrati plus in perfidiosa libertate commodi, quam in placida servitute esse",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Bouře je zahnala do Tainara a pán je potrestal.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. II.17",
+   "citace": "tempestate Taenarum perducti, a domino conprehensi, non mediocri supplicio sunt affecti",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II"
+   }
+  }
+ ],
+ "zdroje": {
+  "aratos_poste": "Aratos, Phainomena, přel. E. Poste: The Skies and Weather-Forecasts of Aratus, London 1880. https://archive.org/details/skiesandweather01aratgoog",
+  "aratos_brown": "Aratos, Phainomena, přel. R. Brown jr.: The Phainomena or 'Heavenly Display' of Aratos, London 1885. https://archive.org/details/phainomenaorhea00aratgoog",
+  "hyginus_astr": "Hyginus, De astronomia II a III, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II ; https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III",
+  "ovidius_fasti": "Ovidius, Fasti, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=Fasti/Liber_II ; https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+ }
+}

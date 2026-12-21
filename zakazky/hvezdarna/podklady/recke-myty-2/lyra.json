@@ -1,0 +1,240 @@
+{
+ "id": "lyra",
+ "iau": "Lyr",
+ "jmeno": {
+  "orig": "Λύρα",
+  "prepis": "Lyra",
+  "cs": "Lyra",
+  "en": "The Lyre"
+ },
+ "cary": [
+  [
+   7157,
+   7051,
+   7001,
+   7056,
+   7139,
+   7157
+  ],
+  [
+   7056,
+   7106
+  ],
+  [
+   7139,
+   7178
+  ],
+  [
+   7106,
+   7178,
+   7192
+  ]
+ ],
+ "rozdil": "Lyra jako nástroj: uzavřená želví skořápka na severu (R Lyr, ε, Vega, ζ, δ), z ní dvě ramena k jihu (β, γ) a příčka prodloužená o λ; ve hře je jen kosodélník s Vegou.",
+ "nejiste": "Hyginus III.6 dává hvězdy na boky skořápky, na konce a do půlky ramen, jednu na lopatky skořápky a jednu na základnu, ale neříká které. Vega jako lopatky, R Lyr jako základna a ε, ζ jako boky jsou můj odhad; R Lyr je proměnná (asi 4,0 až 5,0 mag). Hyginus obrací skořápku k severu a vršek ramen k jihu, podle toho je kresba otočená.",
+ "karta": {
+  "cs": {
+   "najdi": "Je to malá želví skořápka zavěšená přímo před Klečícím, mezi jeho levým kolenem a hlavou Ptáka (Labutě). Klečící se k ní sklání tak nízko, že se jí kolenem skoro dotýká.",
+   "historie": "Aratos píše, že skořápku provrtal Hermés ještě v kolébce a dal jí jméno lyra. Hyginus popisuje, kde má hvězdy: na bocích skořápky, na koncích a v půlce obou ramen a jednu dole u základny. Skořápka podle něj míří k severu a vršky ramen k jihu.",
+   "mytus": "Když Orfeovi zemřela žena Eurydika, sestoupil branou u Tainara do podsvětí a před vládci stínů hrál na struny. Bezkrevné duše plakaly a bohové mu ji vrátili, jen se nesměl ohlédnout, dokud nevyjdou z údolí Avernu. Kousek před koncem se ohlédl a ona sklouzla zpátky. Hyginus dodává, že v podsvětí opěval všechny bohy kromě Dionýsa, na kterého zapomněl. Po Orfeově smrti nesla řeka Hebros jeho hlavu i lyru a lyra po proudu cosi žalostně naříkala. Teprve jako stín našel Eurydiku znovu a teď se na ni smí ohlížet bez obav."
+  },
+  "en": {
+   "najdi": "It is a small tortoise shell hung right in front of the Kneeler, between his left knee and the head of the Bird (the Swan). The Kneeler stoops so low that his knee nearly touches it.",
+   "historie": "Aratus writes that Hermes pierced the shell while still in his cradle and named it the lyre. Hyginus describes where its stars are: on the sides of the shell, at the tips and middles of both arms, and one down at the base. In his account the shell faces north and the tips of the arms point south.",
+   "mytus": "When Orpheus lost his wife Eurydice, he went down into the underworld through the gate at Taenarum and played his strings before the rulers of the shades. The bloodless souls wept, and the gods gave her back, but he was not to look behind him until they had left the valleys of Avernus. Just short of the end he looked back, and she slipped away again. Hyginus adds that down there he praised every god except Dionysus, whom he forgot. After Orpheus died, the river Hebrus carried his head and his lyre, and the lyre sang a mournful lament as it floated. Only as a shade did he find Eurydice again, and now he may look back at her without fear."
+  }
+ },
+ "odlisnost_od_zdarma": "Karta zdarma: Hermés z krunýře, Apollón, Orfeus okouzluje kameny, bakchantky ho trhají a Múzy dávají lyru na nebe. Tahle: sestup pro Eurydiku a osudné ohlédnutí, zapomenutý Dionýsos, lyra naříkající na řece Hebru a shledání ve stínech; umístění na nebe nezmiňuje.",
+ "tvrzeni": [
+  {
+   "pole": "najdi",
+   "tvrzeni": "Lyra je zavěšená před Klečícím (neznámou postavou).",
+   "zdroj": "aratos_brown",
+   "misto": "Phainomena 270",
+   "citace": "Fronting the unknown form he set it down",
+   "vydani": {
+    "prekladatel": "Robert Brown jr.",
+    "rok": 1885,
+    "umrti": 1912,
+    "url": "https://archive.org/details/phainomenaorhea00aratgoog"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Visí mezi hlavou Ptáka a kolenem Klečícího.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 272–273",
+   "citace": "Hangs just betwixt the Bird's beak and his knee",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Klečící se jí skoro dotýká levým kolenem.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 270–271",
+   "citace": "He nearly grazes it with his left knee",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Hermés skořápku provrtal ještě v kolébce a pojmenoval ji lyrou.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 268–269",
+   "citace": "yon tortoise-shell, that in his cradle Hermes pierced and bade be called the Lyre",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Hvězdy má na bocích skořápky.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.6",
+   "citace": "Habet autem in ipsis testudinis lateribus singulas stellas",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Na koncích a v půlce ramen nástroje.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.6",
+   "citace": "in summis cacuminibus eorum, quae in testudine ut brachia sunt collocata, singulas; in mediis isdem",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "A jednu dole na základně.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.6",
+   "citace": "in imo Lyrae, quae ut basis totius videtur, unam",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Skořápka míří k severu, vršek k jihu.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.6",
+   "citace": "Cuius ipsa testudo spectat ad arcticum circulum; summum autem cacumen ad polum notium contendere videtur",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Orfeus sestoupil do podsvětí branou u Tainara.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. X.13",
+   "citace": "ad Styga Taenaria est ausus descendere porta",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_X"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Jeho hře plakaly bezkrevné duše.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. X.40–41",
+   "citace": "Talia dicentem nervosque ad verba moventem exsangues flebant animae",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_X"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Nesměl se ohlédnout, dokud nevyjdou z údolí Avernu.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. X.51–52",
+   "citace": "ne flectat retro sua lumina, donec Avernas exierit valles",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_X"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Ohlédl se a ona sklouzla zpět.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. X.57",
+   "citace": "flexit amans oculos, et protinus illa relapsa est",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_X"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "V podsvětí opěval bohy kromě Dionýsa (Libera), na kterého zapomněl.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. II.7",
+   "citace": "praeter Liberum patrem; hunc enim oblivione ductus praetermisit",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Řeka Hebros nesla jeho hlavu i lyru.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. XI.50–51",
+   "citace": "caput, Hebre, lyramque excipis",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_XI"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Lyra po proudu cosi žalostně naříkala.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. XI.52",
+   "citace": "flebile nescio quid queritur lyra",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_XI"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Jako stín Eurydiku našel a teď se na ni smí bezpečně ohlížet.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. XI.63–66",
+   "citace": "Eurydicenque suam iam tuto respicit Orpheus",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_XI"
+   }
+  }
+ ],
+ "zdroje": {
+  "aratos_poste": "Aratos, Phainomena, přel. E. Poste: The Skies and Weather-Forecasts of Aratus, London 1880. https://archive.org/details/skiesandweather01aratgoog",
+  "aratos_brown": "Aratos, Phainomena, přel. R. Brown jr.: The Phainomena or 'Heavenly Display' of Aratos, London 1885. https://archive.org/details/phainomenaorhea00aratgoog",
+  "hyginus_astr": "Hyginus, De astronomia II a III, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II ; https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III",
+  "ovidius_met": "Ovidius, Metamorphoses, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII (X, XI)"
+ }
+}

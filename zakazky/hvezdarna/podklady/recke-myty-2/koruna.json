@@ -1,0 +1,241 @@
+{
+ "id": "koruna",
+ "iau": "CrB",
+ "jmeno": {
+  "orig": "Στέφανος",
+  "prepis": "Stefanos",
+  "cs": "Koruna",
+  "en": "The Crown"
+ },
+ "cary": [
+  [
+   5778,
+   5747,
+   5793,
+   5849,
+   5889,
+   5947,
+   5971,
+   5901,
+   5834,
+   5778
+  ]
+ ],
+ "rozdil": "Uzavřený věnec z devíti hvězd (přidané κ a ζ² CrB na severu), jak ho popisuje Hyginus i Ovidius; ve hře je jen otevřený půlkruh ze sedmi.",
+ "nejiste": "Hyginus III.4 i Ovidius (Fasti III.516) mají devět hvězd do kruhu, ale neříkají které. Sedm hvězd půlkruhu je jisté, κ a ζ² CrB, které věnec uzavírají, jsou můj odhad. Ptolemaios počítal osm hvězd a severní část věnce u něj není jasná.",
+ "karta": {
+  "cs": {
+   "najdi": "Hledej malý věnec hvězd za zády Klečícího, podle Ovidia mezi ním a Hadonošem. Pastýř se ho skoro dotýká levým ramenem a Klečící patou pravé nohy.",
+   "historie": "Aratos ji nazývá památkou na mrtvou Ariadnu, kterou na nebe dal Dionýsos. Hyginus v ní počítá devět hvězd do kruhu, z nichž tři svítí jasněji než ostatní. Ovidius jí říká Knóská koruna, podle Ariadnina rodného Knóssu.",
+   "mytus": "Théseus odvezl Ariadnu na ostrov Dia a krutě ji tam nechal samotnou. Bakchus ji utěšil, sňal jí korunu z čela a vrhl ji k nebi. Jak letěla vzduchem, drahokamy se měnily v zářivé ohně. Ve Fastech ji Bakchus opustí podruhé: z Indie si přiveze krásnou královskou dceru a Ariadna znovu naříká na břehu. Bakchus ji slyší, obejme ji a slíbí jí nebe i nové jméno Libera. Korunu, kterou kdysi Vulkán dal Venuši a Venuše Ariadně, promění v devět hvězd."
+  },
+  "en": {
+   "najdi": "Look for a small wreath of stars behind the Kneeler's back, between him and the Serpent-holder, as Ovid puts it. The Herdsman almost touches it with his left shoulder, and the Kneeler with the heel of his right foot.",
+   "historie": "Aratus calls it a memorial to dead Ariadne, set in the sky by Dionysus. Hyginus counts nine stars in a ring, three of them brighter than the rest. Ovid calls it the Cnossian Crown, after Ariadne's home city of Knossos.",
+   "mytus": "Theseus took Ariadne to the island of Dia and cruelly left her there alone. Bacchus comforted her, lifted the crown from her brow and flung it into the sky. As it flew through the air, its jewels turned into shining fires. In the Fasti Bacchus deserts her a second time: he brings back a beautiful king's daughter from India, and Ariadne laments on the shore once more. Bacchus hears her, takes her in his arms and promises her the sky and a new name, Libera. The crown, which Vulcan once gave to Venus and Venus to Ariadne, he turns into nine stars."
+  }
+ },
+ "odlisnost_od_zdarma": "Karta zdarma: Dionýsos dává korunu ke svatbě, nebo drahokamy svítí Théseovi v labyrintu. Tahle: Ariadna opuštěná na Dii, koruna sňatá z čela a vržená k nebi, druhá nevěra Bakcha s indickou princeznou, Ariadnin nářek, jméno Libera a koruna od Vulkána přes Venuši.",
+ "tvrzeni": [
+  {
+   "pole": "najdi",
+   "tvrzeni": "Koruna je za zády Klečícího.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 73–74",
+   "citace": "Behind his back the Crown",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Leží mezi Klečícím a Hadonošem.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. VIII.181",
+   "citace": "qui medius Nixique genu est Anguemque tenentis",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII"
+   }
+  },
+  {
+   "pole": "najdi",
+   "tvrzeni": "Pastýř se jí skoro dotýká levým ramenem, Klečící patou pravé nohy.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.4",
+   "citace": "humero sinistro prope contingere Arctophylax videtur; qui autem Engonasin dicitur, dextri pedis calce coniungitur",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Je to památka na mrtvou Ariadnu.",
+   "zdroj": "aratos_poste",
+   "misto": "Phainomena 72",
+   "citace": "Monument of dead Ariadne",
+   "vydani": {
+    "prekladatel": "Edward Poste",
+    "rok": 1880,
+    "umrti": 1902,
+    "url": "https://archive.org/details/skiesandweather01aratgoog"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Na nebe ji dal Dionýsos.",
+   "zdroj": "aratos_brown",
+   "misto": "Phainomena 71",
+   "citace": "which Dionysos placed",
+   "vydani": {
+    "prekladatel": "Robert Brown jr.",
+    "rok": 1885,
+    "umrti": 1912,
+    "url": "https://archive.org/details/phainomenaorhea00aratgoog"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Devět hvězd do kruhu, tři jasnější.",
+   "zdroj": "hyginus_astr",
+   "misto": "De astr. III.4",
+   "citace": "Habent autem stellas VIIII in rotundo dispositas, sed ex his tres clarius ceteris lucentes",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III"
+   }
+  },
+  {
+   "pole": "historie",
+   "tvrzeni": "Ovidius jí říká Knóská koruna.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.459–460",
+   "citace": "Protinus aspicies venienti nocte Coronam Cnosida",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Théseus odvezl Ariadnu na Diu a krutě ji tam opustil.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. VIII.173–175",
+   "citace": "Diam vela dedit comitemque suam crudelis in illo litore destituit",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Bakchus ji objal a pomohl jí.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. VIII.175–176",
+   "citace": "desertae et multa querenti amplexus et opem Liber tulit",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Sňal jí korunu z čela a vrhl ji k nebi.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. VIII.177–178",
+   "citace": "sumptam de fronte coronam inmisit caelo",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "V letu se drahokamy měnily v ohně.",
+   "zdroj": "ovidius_met",
+   "misto": "Met. VIII.179",
+   "citace": "dumque volat, gemmae nitidos vertuntur in ignes",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Bakchus se vrátil z Indie a zalíbila se mu zajatá královská dcera.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.467–468",
+   "citace": "inter captivas facie praestante puellas grata nimis Baccho filia regis erat",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Ariadna znovu naříká na břehu.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.471",
+   "citace": "en iterum, fluctus, similes audite querellas",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Bakchus ji obejme a slíbí společné nebe.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.509–510",
+   "citace": "occupat amplexu lacrimasque per oscula siccat, et 'pariter caeli summa petamus' ait",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Dostane jméno Libera.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.512",
+   "citace": "nam tibi mutatae Libera nomen erit",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Korunu dal Vulkán Venuši a ta Ariadně.",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.514",
+   "citace": "Volcanus Veneri quam dedit, illa tibi",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  },
+  {
+   "pole": "mytus",
+   "tvrzeni": "Devět drahokamů promění v ohně (hvězdy).",
+   "zdroj": "ovidius_fasti",
+   "misto": "Fasti III.515",
+   "citace": "gemmasque novem transformat in ignes",
+   "vydani": {
+    "latinsky_original": true,
+    "url": "https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+   }
+  }
+ ],
+ "zdroje": {
+  "aratos_poste": "Aratos, Phainomena, přel. E. Poste: The Skies and Weather-Forecasts of Aratus, London 1880. https://archive.org/details/skiesandweather01aratgoog",
+  "aratos_brown": "Aratos, Phainomena, přel. R. Brown jr.: The Phainomena or 'Heavenly Display' of Aratos, London 1885. https://archive.org/details/phainomenaorhea00aratgoog",
+  "hyginus_astr": "Hyginus, De astronomia II a III, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_II ; https://la.wikisource.org/w/index.php?title=De_Astronomia/Liber_III",
+  "ovidius_met": "Ovidius, Metamorphoses, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=Metamorphoses_(Ovidius)/Liber_VIII (X, XI)",
+  "ovidius_fasti": "Ovidius, Fasti, latinský text, la.wikisource. https://la.wikisource.org/w/index.php?title=Fasti/Liber_II ; https://la.wikisource.org/w/index.php?title=Fasti/Liber_III"
+ }
+}
