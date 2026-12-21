@@ -147,4 +147,4 @@ V ja a zh se řádek láme mezi znaky i bez `anywhere`, to je běžné chování
 - **Hra se během měření měnila:** od 1bbed60 přibyly v repu další commity (na konci 5c04e51). `hra.css` se nezměnil, ale části měření běžely nad různými verzemi hra.js a textů.
 
 ## Dodatek 21. 12.: tlačítka v kartách .stred
-`.stred .tlacitko { hyphens: manual; }` podle Designu. Přeměřeno na 320 px při 160 
+`.stred .tlacitko { hyphens: manual; }` podle Designu (mirasky 1dca365). Přeměřeno na 320 px při 160 %: 20 jazyků, 360 měření (souhlas ve třech podobách, vyvolání, chyba), nic nepřetéká a žádné slovo se nedělí (v ja, ko, th a zh se zalomení uvnitř slova nehodnotí). Chromium na Macu. Zlomy při 200 % zůstávají, Design je zapíše jako známé omezení 2.4.5.
