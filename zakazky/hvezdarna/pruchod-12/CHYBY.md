@@ -21,3 +21,7 @@
 | 13 | drobná | 2 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
 | 14 | drobná | 1 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba je v soupisu S08. | soupis |
 | 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
+| 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | opravit |
+| 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | jazyky |
+| 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | opravit |
+| 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | otázka |

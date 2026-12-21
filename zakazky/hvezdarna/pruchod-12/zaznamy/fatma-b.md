@@ -35,6 +35,16 @@
 | O24, S49 | Detail Greek Myths se posouvá do stran (scrollWidth 408 při 360), dlouhé odkazy se nezalomí | release, 360 | drobná | změřeno jednou |
 | O02 | Useknutý HUD: "Northern Di…", "Chinese sk…", "Benim ge… 15.06.1985…", "Halley's C…" | 360 px | drobná | northern-di-useknute.jpg, moje-noc-useknuty-hud.jpg |
 | S47 | Jména souhvězdí latinsky (Aries, Taurus, Cassiopeia), jen "Küçük Aslan" a "Kanatlı At" turecky; text karty říká "Koç", "Boğa", "Kassiopeia" pod titulkem "Aries"/"Cassiopeia" | atlas, karta v tr | vážná pro tr | data.json jm.tr, text karet |
+| S50 | Na 840 a 1024 px boční list překryje světlo, profil i menu: na mapě a ve výsledku se nedá otevřít Nastavení, Profil ani obchod (během tahu ano) | 18903, 840×700 nebo 1024×700, dokončit kousek nebo jít na mapu, klepnout vpravo nahoře | vážná | tablet-840-vysledek-bez-menu.jpg, tablet-1024-mapa-bez-menu.jpg |
+| F52 | Turecké hledání 'Koç' vrátí Coma Berenices (shoda s polským 'Warkocz'), Beran chybí; 'Vega', 'Sirius', 'Polaris', 'Betelgeuse' nenajdou nic, soupis čeká i jména hvězd | atlas od 3. návštěvy, psát do hledání | vážná | text z obrazovky |
+| O10 | Když se nenačte data.json, 15-20 s visí 'Gökyüzü yükleniyor' a pak technický blok česky 'Hra se nespustila. Pošli snímek obrazovky.' | data.json vrací 404, spustit v tr | drobná | nacitani-visi-bez-data.jpg |
+| S23 | Věta 'Testi Ayarlar’dan kapatabilirsin' je jen ve výsledku kvízu, ale příznak radekVypnout se uloží už při nabídce: kdo kvíz přeskočí, neuvidí ji nikdy | kvizStav {preskoceno:3, odPreskoceni:2}, nová návštěva, 'Hemen oyna' | drobná | radekVypnout=true v uložení bez zobrazené věty |
+| S44, S45 | %160 na 360×640 uřízne HUD 'parç…'; 200 % na 320 px nechá z názvu 'A', v menu uřízne '1 / 88', atlas 327/320 | Nastavení %160; kořenové písmo 200 % | drobná | pismo-160-hud.jpg, pismo-200-320.jpg |
+| O27, O25 | Detail Slavných nocí se posouvá do stran (485 px při 360) a tlačítko zpět odjede; Ptolemaios a Řecké mýty 408 | 360 px, Oblohy → detail | drobná | slavne-noci-posun-do-strany.jpg |
+| O02 | Useknuté i '22/12 · bonus …', 'Kutup Yıldızı ç…', 'Gecenin fot…', 'Great Bear (… / Tüm şekil · ışı…', 'parça 1 / 1 · B…' | 360 px | drobná (k řádku O02 výše) | text a snímky |
+| O06 | Rok ve výsledku roje s oddělovačem tisíců: 'Ursidler 2.026 · 4 / 8 · +40' | roj v době Ursid, rozbalit výsledek | drobná, jednou | text z obrazovky |
+| O08 | Na vyvolaném snímku '8 h' místo '8 sa' | Expozice, posun času +8 h | drobná, jednou | text z obrazovky |
+| O06 | Po přeskočení roje zůstane tlačítko 'Atla' a HUD 'Ursidler' i během další oslavy | roj, 'Atla' | drobná, jednou | obrazovka |
 
 ## Záměr nebo vzhled (názor persony)
 - "13 %", "25 %" ve výsledku, jinde "%100": turecky patří "%13".
@@ -43,6 +53,23 @@
 - Souhlas s reklamou na webu ukazuje "Sistem iletişim kutusunun yer tutucusu (uygulamada onu sistem çizer)".
 - Ve Famous nights štítek "Oynuyorsun" zmáčkne text do úzkého sloupce.
 - Kvíz po obnovení zmizí; rozdělaný první tah po obnovení začne znovu.
+- Série denních souhvězdí po vynechaném dni pokračuje (v kódu "Série jen roste"), soupis S08 čeká začátek znovu.
+- Kalendář rojů (F54) ukazuje jen chycené roje, žádná data; soupis čeká seznam s daty.
+- Dlaždice 'doğruluk' má hvězdičky šedé, řádek pod ní oranžové; mraky (F15) vypadají jako oranžové skvrny; prach v Mlhovině jako plochý obdélník.
+- Vývojářské menu jde v release otevřít 7 klepnutími na verzi (záměr dle soupisu), je anglicky.
+
+## Druhý průchod (zbytek soupisu)
+Prošla jsem všechny dřívější "nezkoušeno" kromě T na připravených stavech a s posunem času (atrapa 18903, vývojářské menu na release 18803). Nově viděno v pořádku: roj, Expozice a vyvolání, Mlhovina, překážky, dalekohled, gesta (syntetické dotyky), nákupy za světlo, atrapa reklam a nákupů, denní souhvězdí, kvíz, přenos kódem, sdílení, upozornění, statistiky, Santa, polohy a polokoule, úplněk a nov, nesetmí se, 20 jazyků (všechny klíče), arabština, 600 px, nízký displej.
+Omezení: omezený pohyb v systému jen emulací; gesta a klávesy syntetické; zkrácení oslavy při omezeném pohybu jen z kódu; stažení obrázku z Profilu (F74) jsem nezachytila, náhled vznikl. Volby z připraveného stavu mohou mít artefakty; dvě chyby z vlastní přípravy (pád kvízu s poškozeným meta.kviz, prázdná obloha po ručním přepsání meta.obloha) jsem vyřadila.
+
+## Součty
+| | nalezeno persona | až podle soupisu | neověřeno (T) | dokončeno ano | dokončeno ne |
+|---|---|---|---|---|---|
+| O (54) | 21 | 27 | 6 | 48 | 0 |
+| F (107) | 15 | 83 | 9 | 95 | 3 |
+| S (54) | 12 | 39 | 3 | 41 | 10 |
+
+Chyby: blokuje 2, vážná 8, drobná 12.
 
 ## Neověřeno
-Roj, Expozice, Mlhovina, vyvolání, překážky, dalekohled a nákupy za světlo, denní série, ukázka zdarma, upozornění, zoom a gesta, většina šířek a velkých písem, Santa, reklamy, vývojářské menu (O43), všechny položky T. U souhrnů v JSON je u nich důvod jen obecný.
+Jen 18 položek T, každá s důvodem v JSON: O49–O54, F71, F77, F101–F107, S07, S34, S38.

@@ -1,0 +1,1298 @@
+{
+ "hrac": "jaroslav-b",
+ "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
+ "zacatek": "2026-12-21T23:47",
+ "konec": "2026-12-22T00:20",
+ "polozky": {
+  "O01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "data-spusteno=1"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "první tah Kasiopeja"
+  },
+  "O03": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; ukázka, Zmapovat znovu, denní"
+  },
+  "O04": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "vyžaduje čekání na kousek a 3. den; nepřipraveno"
+  },
+  "O05": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "montáž koupena, Expozice se nenabídla/nedostal jsem se k ní"
+  },
+  "O06": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "mimo maximum roje"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "oslava \"Hotovo:\""
+  },
+  "O08": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "vyžaduje Expozici a 4-12 h"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; blok \"Hra se nespustila\" při blokaci data.json (až po cca 20 s)"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Postup nejde načíst\" / \"Poslední návštěva se neuložila\""
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ne",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; karta Severní naběračka"
+  },
+  "O16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; karta M 1 s fotkou (připravený stav 88/88)"
+  },
+  "O17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "otázky kvízu"
+  },
+  "O19": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "\"Kvíz: 3 ze 3 +20 světla\""
+  },
+  "O20": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O23": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; detail Solné mělčiny, Koupit neaktivní, \"Čeká na kontrolu jmen\" (atrapa)"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; detail Celé nebe (atrapa)"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; seznam 4 nocí (atrapa)"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; formulář Moje noc (atrapa)"
+  },
+  "O32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Mám ti dát vědět?\" (?sit-upoz=1)"
+  },
+  "O41": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O42": {
+   "nasel": "ano",
+   "pochopil": "ne",
+   "dokoncil": "ne",
+   "dukaz": "dialog 893 px na výšce 768, nejde posouvat; Uložit na hraně, Odmítnout vše mimo (snímek 17)"
+  },
+  "O43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 7 klepnutí na verzi otevřelo Developer"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "O47": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "Santu jsem nezastihl/nezkoušel"
+  },
+  "O48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Ad 320×50\" na kartě (atrapa)"
+  },
+  "O49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F04": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Perseus · 2 z 4 hvězd · zbytek počká\" (viz chyba u S12)"
+  },
+  "F06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; podržení 2 s spojilo kousek, 0 hvězdiček"
+  },
+  "F07": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F08": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F09": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "tlačítko Kde jsou? je (132×92), účinek po klepnutí jsem nepozoroval"
+  },
+  "F10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F11": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "Dalekohled se přepne (aria-pressed), kruh za prstem jsem neviděl"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F13": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "náhodná překážka, nezastižena"
+  },
+  "F14": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezastiženo"
+  },
+  "F15": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezastiženo"
+  },
+  "F16": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezastiženo"
+  },
+  "F17": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "Mlhovina nepřipravena"
+  },
+  "F18": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "Mlhovina/Expozice nepřipravena"
+  },
+  "F19": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "Expozice nepřipravena"
+  },
+  "F20": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "mimo maximum roje"
+  },
+  "F21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F26": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  },
+  "F27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav zásobník 0; \"další kousek za 43 min\""
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F36": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "součet v Profilu jsem nezapsal"
+  },
+  "F37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F38": {
+   "nasel": "ano",
+   "pochopil": "ne",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; světlo 441 na 191, montaz=true (připravený stav)"
+  },
+  "F43": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nabídka výměny se v mém průchodu neukázala"
+  },
+  "F44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F47": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "série přes dva dny nezkoušena"
+  },
+  "F48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F49": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "tlačítko viděno, výsledek zvlášť neověřen"
+  },
+  "F51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; jména souhvězdí ano, hvězdy Vega/Schedar nic nenajdou"
+  },
+  "F53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; jen \"Roj ještě nepřišel…\", žádný seznam s daty"
+  },
+  "F55": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F56": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F57": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; M 1 zahrán hlazením, +140 světla"
+  },
+  "F60": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "značky na mapě jsem nerozpoznal"
+  },
+  "F61": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; fotka NASA/ESA s kreditem"
+  },
+  "F62": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F63": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F64": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; koupeno Moje noc, Slavné noci (atrapa)"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Hrát na této obloze\""
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vlastnene obsahuje cele-nebe (atrapa)"
+  },
+  "F68": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; release: \"Obchod teď nejde zastihnout. Zkus to později.\""
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Olomouc, 12. 5. 1985 22:00 (atrapa)"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Zatmění Slunce 1999 (atrapa)"
+  },
+  "F71": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F72": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F73": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F74": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F76": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; kód z portu 18802 načten na 18902: Jarda, Ari 6, Cas 5"
+  },
+  "F77": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F80": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F86": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 67° s. š. (nahrazená geolokace)"
+  },
+  "F87": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Skupiny jsou teď pro tvou oblohu: 65° severní šířky.\""
+  },
+  "F90": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; ?sit-upoz=1"
+  },
+  "F91": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F92": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen text na výsledku, průběh nezkoušen"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F94": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F95": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F96": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F98": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; hláška \"Store review page (after release)\" (atrapa, anglická náhrada)"
+  },
+  "F99": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "F100": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "plán upozornění v prohlížeči neověřen"
+  },
+  "F101": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; po 15+ min spojená čára zmizela, postup 0"
+  },
+  "S06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  },
+  "S09": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Další kousek dnes v 11:01.\" a \"za 43 min\" (rozdíl je z posunutého času testu)"
+  },
+  "S11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Vybráno · další kousek za 43 min\""
+  },
+  "S12": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; po Stačí se částečný kousek neuložil, další kousek má znovu všechny hvězdy"
+  },
+  "S13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S15": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; atlas 88 z 88 (připravený stav)"
+  },
+  "S17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S18": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S19": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jazyk bez překladu nezkoušen (jen čínská karta)"
+  },
+  "S20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Zatím je prázdná. Zmapuj první souhvězdí\" (připravený stav)"
+  },
+  "S21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S23": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  },
+  "S24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; blokace oblohy/cina-ukazka: hra naběhla na základní obloze, postup zůstal"
+  },
+  "S29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S31": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "po kousku podržením se Jasná noc nenabídla"
+  },
+  "S32": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  },
+  "S33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Teď ne\", zap=false, odmitnuto"
+  },
+  "S34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "offline skrytí Jasné noci neověřeno"
+  },
+  "S36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Podrobnosti k tomuto souhvězdí ještě píšu...\" (offline zavádějící text)"
+  },
+  "S37": {
+   "nasel": "ne",
+   "pochopil": "ne",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; offline Oblohy: prázdný seznam bez vysvětlení"
+  },
+  "S38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ne",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; platný JSON se špatnou strukturou: hlášení a záloha OK; useknutý JSON: tiše nová hra od nuly, záloha se nepoužije (snímek 25)"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; \"Postup nejde načíst\" (připravený stav)"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; meta.nastaveni.pohyb=true; vizuální rozdíl neměřen"
+  },
+  "S43": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "systémové omezení pohybu nezkoušeno"
+  },
+  "S44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; vyzkoušeno na zkušebním sestavení, výsledek na obrazovce nebo v uložení"
+  },
+  "S49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "na 320 px jen mapa, bez překryvu; ostatní obrazovky ne"
+  },
+  "S50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; 844×390 a 1024×768: list mapy překryje horní lištu s menu (snímek 26); 600 a 840 nezkoušeno"
+  },
+  "S51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; 844×390: tlačítko Zmapovat až na y=1280, mimo obraz"
+  },
+  "S52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jih přepnut, rovník ne"
+  },
+  "S53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "65° zkoušeno jen v prosinci"
+  },
+  "S54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "nezkoušeno"
+  }
+ }
+}
