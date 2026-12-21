@@ -851,3 +851,121 @@ Stav při pozastavení:
 
 - 20. 12. 22:40 Design k zalomení tlačítek (9e0c37c, hra.css `.tlacitko:not(.ikonove)`): směr dobrý, patří do Smaragdu 2.4.5, ptá se Vojty. Pravidlo zatím nechat a nic na něm nestavět. Při ano: Design ho převezme s opravenou výškou (`padding-block: max(0px, (var(--dotyk) - 1lh - 2*var(--linka-sila))/2)`, protože při 200 % je dnes 63 px místo 47) a my ho z hra.css smažeme. Při ne: vrátit.
 - 20. 12. Vojta k zalomení tlačítek do Smaragdu: „Ano chci“. Předáno Designu. Až pošle 2.4.5, smazat pravidlo z hra.css a přeměřit.
+
+- **Výzva k hodnocení (21. 12., Továrna):** nová nativní závislost @capacitor-community/in-app-review 9.0.0 (MIT, peer @capacitor/core >= 9), zapsaná přes `cap update` do CapApp-SPM/Package.swift a do Android capacitor.settings.gradle a capacitor.build.gradle (Play Review 2.0.2). **Potřebuje nový build na zařízení** (Xcode a Android Studio). Bez buildu appka volání přeskočí, protože plugin není k dispozici. Pravidla jsou v hra/vyzva.js: výzva po dokončeném souhvězdí, od 2. návštěvy, ne 10 min po reklamě nebo nákupu, nejvýš 1× za 14 dní, na webu nikdy.
+- 21. 12. 01:15 Výzva k hodnocení a8d4a99 (in-app-review 9.0.0, nový build na zařízení). Řecké mýty I: obloha 8154507, karty dodá agent karet. Otevřené: svet-ukazka se při data/oblohy.py vygeneruje znovu (výstup z 0b34edb není commitnutý), rozhodnout, zda do buildu; HUD „Řecké mýty · 2 z 12“ podle PREMIUM.md chybí.
+
+## Čínská obloha zdarma (Továrna, 21. 12.)
+- cina-ukazka je ve hře zdarma (Vojta 20. 12.): bez balíčku a zámku, v novém seznamu Oblohy (řádek „Obloha: … · změnit“ na mapě od 2. návštěvy) se štítkem Zdarma, i v release.
+- Licence CC BY-SA 4.0: kredit (Stellarium, Karrie Berglund / Digitalis, Sun Shuwei, tým Stellaria, mapy HK Space Museum) a odkaz na licenci na každé kartě obrazce a v titulcích; upravená jména a texty jsou pod stejnou licencí (share-alike), zapsáno v titulcích.
+- **Před vydáním zkontroluje právník** (LICENCE.md v data/oblohy/cina-ukazka: verze 4.0 podle starého info.ini, DRM obchodů vs. 2.a.5.C, volné zveřejnění souboru hra/oblohy/cina-ukazka.json, VOP appky).
+- Citace, ZDROJE.md, KONTROLA-PODOBNOSTI.md a LICENCE.md v buildu nejsou (test_oblohy.test_do_hry_nejdou_cizi_texty).
+- 天狼 (jedna hvězda) do hry nejde, hra hrát obrazec z jednoho bodu neumí; ve zdroji zůstává.
+
+## Ptolemaios: čáry podle popisu v katalogu (Továrna, 21. 12. 02:55, commit 5218535)
+- cary.py má TAHY: ruční tahy podle pořadí částí těla u Ptolemaia (Peters a Knobel 1915, latinské popisy), u každého obrazce důvod. Upraveno 12: cep boo peg and tri ari cnc lep argo crt crv cen. Ostatních 36 jsem prošla na náhledu s čísly, tam čáry v pořadí katalogu sedí.
+- Pegas: uzavřený čtverec 1–2–4–3, Alpheratz (P 315) je i hlava Andromedy (SDILENE).
+- Test: žádné čáry se nekříží (všech 48), ruční tahy jsou ve hře, čtverec je cyklus. 202 testů.
+- Snímky: snimky/ptolemaios-cary-pred.svg, ptolemaios-cary-po.svg, ptolemaios-cary-po-cisla.html.
+- Pojistka Peters a Knobel jako skript zatím není.
+
+## Celé nebe, balíček 6, jen mechanika (Továrna, 21. 12. 03:00, commit 8dae4bc)
+- Atrapové ID `cele-nebe` (kód V, 9,99 USD atrapou). `OB.vlastni` pustí každou oblohu s balíčkem, když je v `meta.vlastnene` cele-nebe. Platí jen tam, kde je povolená atrapa. Skutečné ID obchodu není.
+- index.json má `celeNebe` {id, nazev, balicek, slib, slibHotovy} a žádný seznam obloh. Obsah skládá hra (`OB.obsahCelehoNebe`) z položek indexu s balíčkem. data/oblohy.py nepustí oblohu s kódem V nebo s id cele-nebe.
+- Slib: klíč `cele_nebe_slib` v textech záměrně není a `slibHotovy` je false. Náhled ukazuje „TEXT ČEKÁ NA VOJTU“ a release kartu ani nákup neukáže. Až Vojta rozhodne: napsat klíč ve 20 jazycích a `slibHotovy: True` v CELE_NEBE (data/oblohy.py).
+- Testy (test_cele_nebe.py, cele_nebe_test.mjs): odemyká všechny dnešní placené oblohy i nově přidanou, v release nic, jiný balíček neodemyká ostatní, obsah se rovná indexu, viditelnost release/náhled. Celkem 205 testů.
+- 03:01 doplněk (commit 6aa5fe0): obsahCelehoNebe vynechá ukazka: true i v náhledu (obsah: aratos-ovidius, moje-noc, ptolemaios, slavne-noci), test hlídá.
+- 03:02 sestavení se všemi 48 kartami (commit f9534ac, karty f100389), zdroje la-fasti a brown1885, 205 testů. Po kritikovi a Poháru sestavit znovu.
+- 21. 12. 03:06 Ptolemaios: kritika (overeni/kritika-ptolemaios.md) „pustit s úpravou“, agent karet opravuje. Do detailu balíčku přidat větu, že mýty jsou z Hygina a Ovidia jako u Řeckých mýtů I (vývojář s textem detailu). Po opravách znovu sestavit (vývojář).
+- 03:19 sestavení po kritice (commit 16ac22c; karty 6b444d6, citace 6a037ed), věta „Příběhy jsou z Hygina a Ovidia…“ v popisu balíčku cs/en (cary.py). Popis zatím žádná obrazovka nezobrazuje. 205 testů.
+
+- 21. 12. 03:50 premium-detail (5d51f26): obchod Oblohy (Tvoje / Další oblohy s miniaturou, cenou z atrapy obchodu, bez spojení „–“ a „Cenu teď nejde načíst“; Celé nebe; Obnovit nákupy; patička), Detail balíčku (náhled vedle čáry Základního nebe, popis, Koupit za {cena}, ukázka zdarma 1 souhvězdí bez uložení, Co uvidíš navíc, Co je uvnitř, Zdroje a licence). Ptolemaios: ceka "licence", v náhledu koupě zamčená, v release se nenabízí. Kód v hra/obchod.js (líný modul mimo svazek startu). 212 testů. Ověřeno v náhledu 375/320 px a 160 %.
+
+- 21. 12. 04:06 premium-5 svet-1 (457d279 generátor, cb183e3 sestavení): 12 obrazců ve 2 skupinách z tvary.py podle zadani.json agenta karet, 0 společných čar a tvar ≥ 0,08 od IAU i všech obloh (LICENCE.md), HIP v DOMLUVA.md. Index ceka "kontrola": v release se nenabízí, dokud nejsou karty a kroky 3, 4, 7. 221 testů, náhled 375 px (detail, ukázka Brodařova lampa).
+
+- 21. 12. 04:11 T CrB (6dc3e6a): HR 5958 měla V 2,0 z Wikidat (BSC má taky 2,00, vzplanutí 1866); OPRAVY_JASU v data/sestav.py dává klidový jas z Hipparcosu (I/239, HIP 78322, Vmag 10,08), hvězda je pod mezí pozadí a hra ji nekreslí (8286 hvězd). Jiné novy v katalogu nejsou. Miridy v maximu nahlášené koordinátorce, neopravené. 223 testů.
+
+- 21. 12. 04:15 kontrola uložené hry po 6dc3e6a: uložení z verze před opravou (3 zmapovaná souhvězdí, 3 rekordy, 310 světla) načtené v nové verzi, album, profil, rekordy a karty (Dnes vidět, hlavní hvězda) shodné. Uložení indexy hvězd neobsahuje.
+
+## 21. 12. 2026, vývojářka: svet-1 podle karet (d9fa359)
+- Id přejmenovaná podle karet. Do zdrojů přibyl allen1899. Jméno, název, popis a legenda jsou převzaté ze svet.json, karty se slučují z karty.json.
+- Nové pravidlo v podobnost.py: se známým asterismem nejvýš 2 společné hvězdy; s obrazcem IAU je zakázaný jen stav, kdy má víc než 2 společné hvězdy a zároveň víc než polovinu hvězd obrazce. Pravidlo je i v tvary.py, LICENCE.md a test_svet_1.
+- Přegenerované jsou Hrablo, Rákos (kruh zvětšený z 22° na 28°), Plochý člun a Solný krab. Nová HIP jsou v DOMLUVA.md. Karty těchto čtyř obrazců je potřeba upravit (agent karet).
+- Ve 4 skupinách prošlo 224 testů, native build je shodný. Náhled na 375 px: detail balíčku ukazuje stav „Čeká na kontrolu jmen“ a zdroj Allen.
+- Otevřené: svet-1 a svet-ukazka mají v obchodě stejný název „Hvězdy Solné mělčiny“.
+- 04:43, c40a363: sestavené karty z 24b4fe2. Ve 4 skupinách prošlo 224 testů. V náhledu na 375 px jsem otevřela karty Rákos, Plochý člun a Brodařova lampa (Movlet = Sírius); texty v „Jak ho najít“ sedí na nové hvězdy.
+- 04:55, eb07db6: id sebrud→rugdal a kesbyl→dyrnal. Jména jsou ze svet.json, kelbod je teď Soumar. Opravy karet z 26e1fcf jsou sestavené. Ve 4 skupinách prošlo 224 testů. V náhledu na 375 px jsem otevřela karty Dyrnal a Soumar. `ceka` zůstává „kontrola“ (TMview, WIPO, právník). Balíček 5 je z mé strany hotový.
+
+## 21. 12. 2026, vývojářka: druhý atlas Messier, krok 1 (5c18f08)
+- Data: `data/messier.py` z Wikidata (CC0, `stahni.py wd-messier`), výstup `data/vystup/messier.json`. Obsahuje 110 objektů: 12 mlhovin, 40 galaxií, 29 kulových a 29 otevřených hvězdokup. Souhvězdí jsou ověřená podle hranic VI/49 a nic nehlásí. V TITULKY je nový řádek.
+- Hraní: tahem bez čar se hrají M7, M44 a M45 (mají aspoň 3 hvězdy katalogu hry), ostatních 107 Mlhovinou. Příští objekt je ten vybraný v atlasu, jinak nejjasnější nehotový aspoň 15° nad obzorem.
+- Hra: `hra/messier.js` se načítá líně po 88 z 88 nebo přes vývojářské menu (Messier atlas now). Přidává druhou vrstvu mapy se 4 typy kresby a kroužkem kolem příštího objektu, druhý seznam v atlasu a text „Nový cíl… · n z 110. Příště …“.
+- Vývojářské menu je přesunuté do líného `hra/vyvojar.js`. hra.js má teď 278,7 kB z 280 kB.
+- Ověřeno: 231 testů ve 4 skupinách, shoda web/iOS/Android. Náhled na 375 px: skutečná cesta přes 88 z 88, M44 a M45 zahrané tahem přes pointer události, M42 zahraná hlazením.
+- Otevřené: velikost chybí u 38 objektů, 7 jasů je nejistých, chybí část vlastních jmen v zh a hi. Karta Messieru je zatím jen zástupná (krok 2).
+
+## Úkol: 2. pád jména souhvězdí v cs a pl (zapsáno 21. 12., zatím neřešit)
+Texty mlhovina_radek, roj_napoveda, ms_radek a novy_cil_m dosazují {souhvezdi} v 1. pádu, takže v cs vznikne „v souhvězdí Labuť“ a v pl „w gwiazdozbiorze Łabędź“. Je to starší chyba dat, ne nových textů. Řešení: buď pole s 2. pádem v datech souhvězdí (cs, pl), nebo formulace „souhvězdí: {souhvezdi}“. Nález z kontroly překladů Messieru (overeni/preklady-messier-1.md).
+
+## 21. 12. Messier: opravy po kroku 1 (commit 1ab3e05)
+- HUD: v nadpisu jen „M 42“, vlastní jméno na začátku podřádku. Na 375 px má podřádek jen 128 px, takže za jménem se „v souhvězdí … · 0 z 6 hvězd“ ořízne výpustkou (měřeno ve 20 jazycích). Stejně se ořezávala už dřív samotná mlhovina_radek v 16 jazycích. Čeká na rozhodnutí.
+- Karta se u Messiera nenabízí (ani „Nakreslit znovu a odemknout“).
+- Jména: doložená z Wikidata (alias, štítek zh) a názvů článků Wikipedie, oddíl messier v data/preklady; opravy po kontrole v messier_opravy. Bez jména v jazyce anglické, jinak jen kód.
+- M 24 má typ „oblak“ (ms_typ_oblak, 20 jazyků, nezkontrolované).
+- Kandidáti fotek: messier-fotky-kandidati.md (110 objektů, nic staženo).
+
+## 21. 12. HUD a kolo 2 (commity 4760322, 826024a)
+- 4760322: varianta b (počet první). 826024a ji nahradil podle Designu: nový klíč mlhovina_hud „{n}/{z} · {souhvezdi}“, u Messieru „{n}/{z} · jméno“. mlhovina_radek má zpět původní pořadí a je v aria-label podřádku a ve větě výsledku mlhoviny.
+- Měřeno na 375 px: počet je vidět vždy. Delší jména Messieru se ořezávají, například v cs 11 z 20, ve vi/ru/es/it/pt-BR/tr všechna, v zh 0.
+- zh M104 草帽星系 (alias ve Wikidata). ko ms_typ_oblak beze změny: 항성운 není doložené, článek 메시에 24 používá 별 무리.
+- Fotky: agent aa91e0010667e24b9 vybírá 1 fotku na objekt s ruční kontrolou licence do data/fotky-messier.json (necommitnuté). Test je připravený v $TMPDIR/test_fotky_messier.py.
+
+## 21. 12. Karty Messier dávka 1 (commit 7e76392)
+- data/messier.py: jasy podle DOMLUVA.md (M97 None, výběr dalšího bere chybějící jas jako nejslabší). Karty z data/karty/messier/karty.json jen oddíly → data/vystup/messier-karty/{cs,en}.json (líně), v messier.json karta:true a zdroje. Tvrzení a citace do buildu nejdou.
+- Pozor: messier.py čte karty.json z pracovní kopie. Agent karet tam má rozpracovanou dávku 2 (44 karet, necommitnuto), proto jsem messier.py po jejím objevení znovu nespouštěla. Vložené jsou jen karty dávky 1 (22).
+- Hra: po dohrání objektu s kartou se karta odemkne a nabídne „Otevřít kartu“ (mlhovina i tah). Atlas: hotový objekt s kartou otevře kartu. Obrazovka karty má třídu .messier (v hra.css skryje kresbu, kousky, údaje a tlačítka souhvězdí). Nový klíč k_co_je ve 20 jazycích (nezkontrolovaný). Texty karet jsou jen cs/en, ostatní jazyky ukazují en s lang=en.
+- Náhled 375 px: M42 dohraná přes dohraj() → Otevřít kartu → Co to je / Jak ho najít / Příběh / Zdroje; M57 karta i zdroje OK.
+- Fotky: výběr hotový (109/110, M56 bez fotky), ale zápis do data/fotky-messier.json hlídač agentovi zablokoval. Soubor leží v /private/tmp/claude-502/s/607269533638/scratchpad/fotky-messier.json, do repa jsem ho nekopírovala (čeká na rozhodnutí uživatele).
+
+## 21. 12. Karty Messier dávka 2 (commit 4205d9e)
+- data/messier.py čte karty jen přes git show HEAD:data/karty/messier/karty.json, pracovní kopii (rozpracované dávky 3 a 4) nečte. Ve hře 44 objektů s kartou. Další dávky: commit agenta karet, pak znovu python3 -I data/messier.py a hotovo4.
+
+## 21. 12. Fotky v kartách Messieru (commit 3dad64e)
+- messier.py: z data/fotky-messier.json do messier.json pole foto {stranka, src (náhled screen z cdn.eso.org, cdn.esahubble.org, cdn.esawebb.org, storage.noirlab.edu), kredit, licence}. Všech 109 src ověřeno HEAD dotazem (200 image/jpeg), nic staženo.
+- Karta: figure.foto (stávající rozvržení z hra.css) nad řádkem s typem, kredit „Foto: <kredit s odkazem na stránku> · CC BY 4.0“. Obrázek se načte až při otevření karty; onerror figuru odstraní. Obrazovka karty Messieru přesunutá do messier.js (rozpočet hra.js 279,7 kB z 280).
+- messier.py má volbu --karty <commit>; commit je sestavený s --karty ed64fe0 (dávky 1–2, 44 karet). Dávka 3 (4b51fb1, včetně M56) je commitnutá, ale nevložená, čeká na pokyn.
+- Náhled 375 px: M42 OK (1280 px), M31 fotka je mozaika přehlídky s černými zubatými okraji (k výměně?), M56 jen řádek s typem; chybná adresa fotky → zůstane jen řádek.
+
+## 21. 12. Dávka 3 karet a M31 (commit 644cce7)
+- Dávka 3 (4b51fb1) ověřená skripty agenta karet (scratchpad/messier/gen/over.py a ng.py, kopie spuštěná nad `git show 4b51fb1:…karty.json`): citace 483 z 483, šestislovné shody 0. Vloženo: python3 -I data/messier.py --karty 4b51fb1, ve hře 66 objektů s kartou.
+- M31: noao-m31 (NOIRLab, „T.A.Rector and B.A.Wolpa/NOIRLab/NSF/AURA“, CC BY 4.0, 8175×8292). Stránka i podmínky NOIRLab přečtené, náhled bez zubatých okrajů.
+
+## Hosté, které hra kontaktuje kvůli fotkám Messieru (soukromí, rozhoduje Vojta)
+Při otevření karty Messieru se načte náhled fotky přímo z CDN instituce (IP adresa hráče a User-Agent):
+- cdn.eso.org (ESO)
+- cdn.esahubble.org (ESA/Hubble)
+- cdn.esawebb.org (ESA/Webb)
+- storage.noirlab.edu (NOIRLab)
+Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.org, noirlab.edu. Nic jiného karta Messieru nekontaktuje (texty karet jsou ve hře).
+
+## 21. 12. Krok 2 atlasu hotový (commit a0739fb)
+- Dávka 4 (7c497e3) ověřená skripty agenta karet nad git show 7c497e3: citace 921/921, šestislovné shody 0. Vloženo --karty 7c497e3, karty má všech 110 objektů. Náhled 375 px: M87 a M102 (karta, fotka, kredit) OK.
+- Otevřené: jas M97 (null, chybí ověřený pramen), hindská jména galaxií a mlhovin (ověřit rodilým mluvčím, 10 objektů bez hi jména), soukromí fotek (hosté výše, rozhoduje Vojta), texty karet jen cs a en (18 jazyků ukazuje en), k_co_je a ms_typ_oblak bez kontroly druhým modelem, M56 bez fotky, 17 fotek pod 1600 px, 2. pád souhvězdí v cs/pl (samostatný úkol), dlouhá jména v HUD se ořezávají (podnět varianta c pro Design).
+
+## 21. 12. reklama-sdk (commit 6941a44)
+- Google WebView API for Ads podporuje jen AdSense, Google Publisher Tag a IMA HTML5 (developers.google.com/admob/ios/browser/webview/api-for-ads, …/android/browser/webview/api-for-ads), AdMob ne. Navíc chce obsah z URL sítě, Capacitor načítá lokálně.
+- Proto vlastní plugin KartaReklama: iOS v ios/App/App/CapacitorView.swift (MiraskyBridgeViewController, BannerView nad WKWebView v obalu s ořezem), Android KartaReklamaPlugin.kt (Next-Gen ads-mobile-sdk 1.7.0 jako @capacitor-community/admob 9.1, AdView v FrameLayout nad WebView). JS hra/banner.js (líně): poloha místa a výřezu, posun při rolování (rAF), schování při překrytí menu/dialogem, odstranění po zavření karty.
+- Jen testovací ID (iOS …/2934735716, Android …/6300978111). Reklama až od 2. návštěvy, po meta.souhlas a po rozhodnutí UMP (sit.consent.status.ads ≠ unknown); npa podle souhlasu. Web a náhled: atrapa „Ad 320×50“, banner.js se nenačte.
+- Neověřeno: překlad Swift/Kotlin (PB14). swiftc -parse prošlo (syntaxe). Kotlin v app modulu spoléhá na vestavěný Kotlin AGP 9 (modul admob pluginu má .kt bez pluginu kotlin-android). import GoogleMobileAds v cíli App jde přes CapApp-SPM tranzitivně, ověří až build.
+
+## ptolemaios-pk (21. 12., 08:32), commity 17efb2b a DOMLUVA
+- Ptolemaios stojí na Peters & Knobel 1915, Catalogue II (archive.org cu31924012300491, sken n72–n94), CDS (Verbunt a van Gent) se nepoužívá.
+- data/oblohy/ptolemaios/pk1915.tsv: 1 028 řádků (pořadí, Inf., velikost P&K, HR podle BSC, způsob, strana skenu). cary.py čte jen ji.
+- Ztotožnění:
+  - 864 hvězd podle polohy A. D. 100 (3 katalogy OCR);
+  - 20 hvězd podle Kat. III a Flamsteeda;
+  - 139 hvězd ručně ze skenu.
+  - Neztotožněné: 482, 716, 717, 788 a 542 (mimo BSC).
+  - Velikosti tam, kde se OCR neshodlo (348), jsem přečetla ze skenu.
+- Změny obrazců jsou v DOMLUVA.md. Karty se měnit nemusí.
+- Ptolemaios už nemá ceka, takže je ke koupi i v release. LICENCE.md a TITULKY jsou přepsané.
