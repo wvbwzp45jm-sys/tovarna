@@ -26,7 +26,7 @@ Designérka, 20. 12.
 | Hlavička | Zpět, „Oblohy“ a jedna věta: „Jiné nebe ke stejné hře. Každá obloha se platí jednou, bez předplatného.“ |
 | Tvoje | Základní nebe (zdarma, štítek „Hraješ“) a koupené oblohy (štítek „Koupeno“ nebo „Hraješ“). Štítek je stav, akce je klepnutí na řádek (K8). |
 | Další oblohy | V pořadí vydání. Každý řádek má náhled 56 px, jméno, jednu větu a pod ní tučnou cenu. Cena je na řádku vždy, ne až v detailu. |
-| Celé nebe | Vlastní karta: cena a věta „všechny oblohy vydané v Mirasky“. Pod ní „Platí se celá cena, i když už nějakou oblohu máš.“ Žádné přeškrtnuté ceny ani „ušetříš“ (K7). |
+| Celé nebe | Vlastní karta: cena a věta „Všech 5 placených obloh z této nabídky. Pozdější oblohy v ceně nejsou.“ (Vojta 21. 12.). Pod ní seznam těch 5 jmen a „Platí se celá cena, i když už nějakou oblohu máš.“ Žádné přeškrtnuté ceny ani „ušetříš“ (K7). V release je karta skrytá, dokud není k mání všech 5. |
 | Patička | jemné tlačítko **Obnovit nákupy** (Apple 3.1.1) a věta „Cenu v tvé měně ukazuje App Store nebo Google Play. Světlo se za peníze koupit nedá.“ |
 
 **6 balíčků podle rešerše:**
@@ -38,7 +38,7 @@ Designérka, 20. 12.
 | 3 | Nebe starých kultur | Ptolemaios (CDS, vlastní čáry). Čínská obloha jen po ověření licence, viz níže. | 3,99 | 119 |
 | 4 | Slavné noci | Apollo 11, první krok, Halley 1910, zatmění 1999 | 1,99 | 59 |
 | 5 | Hvězdy Vlastního světa I | 12 vlastních souhvězdí, až po 7 krocích kontroly a čerstvém kritikovi | 2,99 | 89 |
-| 6 | Celé nebe | všechny současné i budoucí | 9,99 | 299 |
+| 6 | Celé nebe | pevně balíčky 1–5: Řecké mýty I, Moje noc, Ptolemaiovo nebe, Slavné noci, Hvězdy Solné mělčiny; pozdější oblohy ne | 9,99 | 299 |
 
 **Ceny:**
 - Kč v náčrtu jsou orientační. Skutečný text ceny dodá obchod (StoreKit `displayPrice`, Play Billing `formattedPrice`) a hra ho nikdy neskládá sama.
@@ -139,7 +139,7 @@ Skutečné náhledy dodá obsah balíčku.
 |---|---|---|
 | 1 | Obloha jako datový balíček (obrazce, karty, prameny), přepínání a postup pro každou oblohu | 2 |
 | 2 | Obrazovka Oblohy a Detail, ceny z obchodu, stav bez spojení | 1,5 |
-| 3 | Nákup a Obnovit nákupy (StoreKit 2, Play Billing 7), ověření nákupu na zařízení, testy v sandboxu. Celé nebe odemyká každý balíček přes vlastní ID, takže nový balíček se kontroluje proti ID Celého nebe. | 2 |
+| 3 | Nákup a Obnovit nákupy (StoreKit 2, Play Billing 7), ověření nákupu na zařízení, testy v sandboxu. Celé nebe má vlastní ID a odemyká jen 5 obloh ze seznamu `CELE_NEBE.obsah` (data/oblohy.py); nový balíček se do něj nepřidává. | 2 |
 | 4 | Ukázka zdarma (1 souhvězdí bez uložení) | 0,5 |
 | 5 | Moje noc: formulář, offline seznam obcí, výpočet (precese, VSOP87) | 3 |
 | 6 | Řádek Oblohy v Souhvězdích a v Nastavení | 0,25 |
@@ -152,7 +152,7 @@ Skutečné náhledy dodá obsah balíčku.
 1. Jak se Řecké mýty I liší od Základního nebe (návrh: Aratovy celé postavy a nové karty).
 2. Čínská obloha: data zdarma, nebo bez ní, a právník.
 3. Moje noc: planety a Měsíc jako hlavní rozdíl.
-4. Rozsah Celého nebe: „vydané v Mirasky“. Zapsat do ROZHODNUTI.md až po Vojtově OK.
+4. ~~Rozsah Celého nebe~~ Rozhodnuto (Vojta 21. 12., ~/minie/data/rozhodnuti.md): jen 5 dnešních placených obloh, budoucí v ceně nejsou.
 
 ## 9. Kritika (20. 12.)
 

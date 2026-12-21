@@ -969,3 +969,13 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
   - Velikosti tam, kde se OCR neshodlo (348), jsem přečetla ze skenu.
 - Změny obrazců jsou v DOMLUVA.md. Karty se měnit nemusí.
 - Ptolemaios už nemá ceka, takže je ke koupi i v release. LICENCE.md a TITULKY jsou přepsané.
+
+## 21. 12. Celé nebe = pevně 5 obloh (commit 3313b8e)
+- Rozhodnutí Vojty 21. 12.: Řecké mýty I, Moje noc, Ptolemaiovo nebe, Slavné noci, Hvězdy Solné mělčiny. Pozdější oblohy v ceně nejsou. Nahrazuje mechaniku z 8dae4bc (odemykala každý placený balíček).
+- Seznam id je jen v data/oblohy.py (CELE_NEBE.obsah) → index.json celeNebe.obsah, hra, obchod i vývojářské menu čtou odtud. Sestavení (data/oblohy.py i hra/sestav_web.py) spadne na id, které chybí, opakuje se nebo není placené.
+- cele_nebe_slib je ve 20 jazycích, slibHotovy true. Překlady kromě cs nečetl druhý model ani rodilý mluvčí.
+- Release: karta i nákup Celého nebe jsou skryté, dokud není k mání všech 5 (dnes čeká svet-1, „kontrola“). Test pro 4 z 5 i 5 z 5. Nákup je dál jen atrapa.
+- Vývojářské menu padalo na id „dv-H.sestaveni“ a „dv-H.ted“ (chyba z dřívějška), opravené a hlídané testem.
+- 244 testů ve 4 skupinách, padá jen test_jasy_a_karty_v_datech (rozpracované překlady karet Messier). hra.js 279,8 kB z 280, skoro bez rezervy.
+- Snímky: snimky/cele-nebe-5/ (cs a de, 390 a 320 px, release bez karty).
+- Otevřené: jména obloh jsou jen cs a en, takže v němčině a dalších jazycích je „The Whole Sky“ a anglický výčet. Náčrt navrhy/premium/1-oblohy.html a ROZHODNUTI.md (20. 12.) mají ještě starý stav.
