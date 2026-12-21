@@ -26,3 +26,5 @@ Vojta: „Chtěl bych do továrny přidat uživatele … Agenta, který se chov�
 - Role `uzivatel`, skill `uzivatelsky-test`, šablona `sablony/UZIVATEL.md` a zdroje v `pravidla/UZIVATELE-ZDROJE.md`.
 - Pouští se po každé hratelné verzi, vždy se 3 personami a v každém kole aspoň s jednou novou.
 - Výsledek je hypotéza: silné signály jdou do návrhu, slabé jako otázka do testovací karty pro Vojtu.
+
+**Doplnění (Vojta 21. 12.):** Výzkum s 12 hráči testuje hypotézy, Továrna staví, a proto s nimi rovnou testuje, jestli hotová feature funguje. Po každé feature 3 hráči na skutečném sestavení (našel, pochopil, dokončil, s důkazem), před TestFlightem a před vydáním všech 12. Postup je ve skillu `uzivatelsky-test`, hráči v `pravidla/hraci/`.

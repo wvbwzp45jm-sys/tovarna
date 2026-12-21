@@ -8,6 +8,8 @@ Rešerše a zdroje: `pravidla/UZIVATELE-ZDROJE.md`.
 
 ## Kdy
 - Po prvních proklikatelných náhledech (fáze 3), na B5 a po každé větší změně flow (nová obrazovka, nový rytmus, onboarding).
+- **Po každé hotové feature (Vojta 21. 12.): kontrola funkčnosti**, viz níž.
+- **Před TestFlightem a před vydáním** projde skutečné sestavení všech 12 hráčů (6 agentů, jeden na druh, A a pak B s vyčištěným úložištěm). Mezi verzemi TestFlightu stačí kontrola funkčnosti toho, co přibylo.
 - U her i po 1. „dni“ a po „týdnu“ (v ukázce bez čekání), protože nadšení a únava jsou různé.
 
 ## Kolik a kdo
@@ -16,6 +18,21 @@ Rešerše a zdroje: `pravidla/UZIVATELE-ZDROJE.md`.
   2. **netrpělivý / skeptický** (málo času, už smazal podobné appky, čte jen nadpisy);
   3. **okrajový** (jiný jazyk nebo RTL, slabší zařízení, Omezit pohyb, první kontakt s žánrem, starší člověk nebo dítě, pokud k zadání patří).
 - Rotuj: v dalším kole aspoň jedna persona nová. Seznam použitých person je v `zakazky/<nazev>/UZIVATELE.md` nahoře.
+
+- **Zásoba hráčů:** `pravidla/hraci/HRACI-12.md` (6 druhů × 2 mentality, citace vedle). U her ber persony odsud, každé kolo jiné druhy. A a B téhož druhu nejsou nezávislé, do kola tří patří jen jedna z nich. Hlavní verze je ve Výzkumu, postup porovnání je v hlavičce souboru.
+
+## Kontrola funkčnosti po hotové feature
+Otázka zní „funguje to skutečnému hráči?“, ne „líbí se to?“.
+- 3 vybraní hráči, každý svůj agent, na **skutečném sestavení** (nikdy návrh, snímek ani popis). Vybírej ty, kterým má feature sloužit nebo je nejspíš zastaví.
+- Každý dostane 1–3 konkrétní úkoly jako cíl, bez návodu, kde to je a jak se to jmenuje.
+- U každého úkolu tři odpovědi ano / ne, každá s důkazem (snímek, krok a čas, doslovný text z obrazovky nebo stav uložení):
+  1. **našel** to sám;
+  2. **pochopil**, co to dělá (řekne vlastními slovy, vedoucí porovná se zadáním);
+  3. **dokončil** a výsledek opravdu nastal (ověřit ve stavu hry, ne podle dojmu).
+- **Verdikt feature:** funguje = všichni tři mají u hlavního úkolu 3× ano. Jinak nefunguje a napiš kde. „Nešlo ověřit“ je vlastní výsledek, ne ano.
+- Nefunguje → oprava → stejný úkol zopakuje hráč, který se zasekl, a jeden nový. Bez toho feature není hotová. Výjimku zapíše vedoucí s důvodem.
+- Důkaz se týká chování sestavení. Dojmy, SUS a přání hráčů zůstávají hypotéza.
+- Technické testy (`automaticke-kontroly`) ani zkoušku na telefonu (`test-na-zarizeni`) to nenahrazuje.
 
 ## Persona (vedoucí ji napíše do zadání agenta, 5–8 řádků)
 Jméno a věk, země a jazyk, zařízení a velikost, kde a kdy (situace, světlo, jedna ruka), nálada a kolik má času, proč to otevřel, co má rád a co ho štve u podobných produktů, **kdy to vzdá** (konkrétní práh).
@@ -40,7 +57,7 @@ Jméno a věk, země a jazyk, zařízení a velikost, kde a kdy (situace, světl
 ## Jak s tím zacházet
 - Je to **hypotéza, ne důkaz** (NN/g: syntetičtí uživatelé jsou příliš racionální, chválí a zplošťují rozdíly). Silný signál jde jako nález do DETAIL nebo do fronty vývojáře. Slabý signál jde do testovací karty pro Vojtu (Z3) jako otázka.
 - **Kalibrace:** když Vojta nebo Anička projdou stejný úkol, zapiš do UZIVATELE.md, která místa syntetičtí našli a která ne. Podle toho upravuj persony a tento skill (retrospektiva).
-- Brána B5 se uživatelským testem neblokuje. Vedoucí ale musí každý silný signál vyřešit, nebo zapsat důvod, proč ho nechává.
+- Dojmy z uživatelského testu bránu B5 neblokují, verdikt „nefunguje“ z kontroly funkčnosti ano. Vedoucí ale musí každý silný signál vyřešit, nebo zapsat důvod, proč ho nechává.
 
 ## Technika (poučení z kola 1, Mirasky 18. 12.)
 - **Každá persona má vlastní původ:**

@@ -2,7 +2,7 @@
 
 Použité persony: Tereza (typická, cs, iPhone 390), Daniel (netrpělivý, en, Pixel 412), Layla (okrajová, ar RTL, 360, větší písmo, Omezit pohyb).
 
-**Zásoba person pro další kola (Vojta 21. 12.):** 12 syntetických hráčů Výzkumu, 6 druhů × 2 mentality (Tereza, Jaroslav, Kenji, Fatma, Dewi, Lukas; vždy A a B) v `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/HRACI-12.md`, citace vedle v `CITACE-HRACI-2026-12-21.md`. Dál platí 3 persony na kolo, jen se vybírají odsud, a aspoň jedna je nová. A a B téhož druhu nejsou nezávislé, do jednoho kola patří jen jedna z nich. Jsou to hypotézy (váha 0).
+**Zásoba person pro další kola (Vojta 21. 12.):** 12 syntetických hráčů Výzkumu, 6 druhů × 2 mentality (Tereza, Jaroslav, Kenji, Fatma, Dewi, Lukas; vždy A a B) v `pravidla/hraci/HRACI-12.md` v kořeni Továrny, citace vedle (hlavní verze je ve Výzkumu). Dál platí 3 persony na kolo, jen se vybírají odsud, a aspoň jedna je nová. A a B téhož druhu nejsou nezávislé, do jednoho kola patří jen jedna z nich. Jsou to hypotézy (váha 0).
 
 ## Kolo 1 (18. 12. 2026 večer, verze mirasky 3ee2ecd, ?ukazka=1)
 
