@@ -334,7 +334,7 @@ python3 -I -m http.server 18801 --bind 127.0.0.1 --directory $D/release
 
 - **release** = co uvidí hráč na webu: limit kousků zapnutý, vývojářské menu skryté, žádné atrapy. Tady běží celý průchod.
 - **atrapa** = jen pro položky [náhled] a placené oblohy. Nákup navíc chce v uložení `meta.flagy.nakupAtrapa: true`. Limit i skryté vývojářské menu zůstávají jako v release.
-- `dist/mirasky-hra` bylo sestavené 21. 12. ve 23:14, po commitu 3313b8e. Před dávkou ověř, že je novější než poslední commit hry, a commit zapiš do záznamu.
+- `dist/mirasky-hra` bylo sestavené 21. 12. ve 23:28, po commitu 0bf7d43. Před dávkou ověř, že je novější než poslední commit hry, a commit zapiš do záznamu.
 - Kopii jsem zkusila spustit a soubory server vydal. V prohlížeči ověřená není, to udělá první hráč.
 - **Nepoužívat:** náhled v Domově (sestavení „nahled“: limit vypnutý, vývojářské menu hned vidět) a `dist/native` (teď je sestavené jako debug).
 
@@ -383,19 +383,19 @@ Zápis má zpoždění 1 s, před čtením počkej.
 
 ## Podle kódu nejspíš rozbité
 
-Nic neopraveno. Body 1 a 2 jsem ověřila spuštěním modulu sit-sdk v Node, ostatní jsou jen z čtení kódu a hráč je má potvrdit.
+Opravy 21. 12. ve 23:30 jsou u jednotlivých bodů, `dist/mirasky-hra` je sestavené po nich (0bf7d43). Čísla řádků hra.js platí pro 3313b8e. Body 1 a 2 jsem ověřila spuštěním modulu sit-sdk v Node, ostatní jsou jen z čtení kódu a hráč je má potvrdit.
 
-1. **Přenos na nový telefon odmítne správný kód.** Když se na novém telefonu cokoli uloží až po vytvoření kódu, `importCode` vrátí `older` a hra napíše „Kód je ze starší verze, nejde načíst.“ Tlačítko Potvrdit zůstane schované, takže to nejde obejít. (sit-sdk profil.js, hra.js :2957)
-2. **Náhled přenosu vždy ukáže 0 z 88.** Hra čte `r.preview.save`, sdk ho v náhledu nevrací. Hráč uvidí „Načte se …, 0 z 88 souhvězdí. Tvůj postup tady se přepíše.“ (hra.js :2958) Kdyby ho vracelo, počítala by i rozdělaná souhvězdí.
-3. **Upozornění nejde zapnout v Nastavení od návštěvy 2.** `#n-upoz` volá `zkusUpozorneni()`, ta ale mimo návštěvu 1 hned skončí. Přepínač skočí zpět bez vysvětlení a zmizí i pozdější tichá nabídka. Text přitom slibuje Nastavení. (hra.js :2785, :2502)
-4. **Po 88/88 nejde Messier spustit z mapy ani z výsledku.** Další kousek i `#m-spojit` potřebují nehotové souhvězdí. Objekt začne jen při novém otevření. (hra.js :1542, :1872)
-5. **„Jen hvězdy“ bez nehotového souhvězdí.** V Messierově Mlhovině vznikne tah bez hvězd a ven vede nejspíš jen Menu. (jadro.js jenHvezdy, hra.js :923)
-6. **Soukromí si odporuje s reklamou.** Text `soukromi_2` říká „Reklamu pustíš jen sám … Jinak žádnou neuvidíš“, ale odemčená karta má v appce od návštěvy 2 banner.
-7. **Release: nic placeného nejde koupit.** Skutečný nákup chybí, 4 balíčky mají „Cenu teď nejde načíst“, neaktivní Koupit a pro Moje noc a Slavné noci ani ukázku.
-8. **Z tahu nevede přímá cesta na mapu.** „Tvá obloha“ (`#mn-obloha`) a „Pokračovat“ (`#mn-pokracovat`) v menu jsou skryté a žádný kód je neodkryje. Zbývá Menu → Souhvězdí → zpět; ověřit, jestli se tím neztratí spojené hvězdy rozdělaného kousku.
-9. **Výpadek sítě se pamatuje do obnovení stránky.** Karty, seznam obloh, obce i zdroje si uloží prázdný výsledek. Po návratu sítě pořád „Takovou obec v seznamu nemám.“ nebo prázdná karta. (nactiKarty :1905, textyKaret :1911)
-10. **Při dosažení 88/88 může probliknout „Přijde v aktualizaci“**, protože se na načtení Messieru nečeká. (hra.js :1265)
-11. **Drobnosti:** datum roje „d. m.“ a čas zálohy ve 24 h ve všech jazycích (:385, :2987); 2. pád souhvězdí v cs a pl ve větách mlhoviny a roje (už je ve STAV.md); dlouhá jména Messieru se v HUD ořezávají (už ve STAV.md).
+1. **Přenos na nový telefon odmítne správný kód.** Když se na novém telefonu cokoli uloží až po vytvoření kódu, `importCode` vrátí `older` a hra napíše „Kód je ze starší verze, nejde načíst.“ Tlačítko Potvrdit zůstane schované, takže to nejde obejít. (sit-sdk profil.js, hra.js :2957) **Potvrzeno a opraveno 21. 12.: 18dde76 (náhled řekne, že se tu hrálo až po vytvoření kódu, přepíše se až po Načíst a přepsat).**
+2. **Náhled přenosu vždy ukáže 0 z 88.** Hra čte `r.preview.save`, sdk ho v náhledu nevrací. Hráč uvidí „Načte se …, 0 z 88 souhvězdí. Tvůj postup tady se přepíše.“ (hra.js :2958) Kdyby ho vracelo, počítala by i rozdělaná souhvězdí. **Potvrzeno a opraveno 21. 12.: 12e9cb8.**
+3. **Upozornění nejde zapnout v Nastavení od návštěvy 2.** `#n-upoz` volá `zkusUpozorneni()`, ta ale mimo návštěvu 1 hned skončí. Přepínač skočí zpět bez vysvětlení a zmizí i pozdější tichá nabídka. Text přitom slibuje Nastavení. (hra.js :2785, :2502) **Potvrzeno a opraveno 21. 12.: 5c04e51 (vypnutí nově zruší i naplánovaná upozornění).**
+4. **Po 88/88 nejde Messier spustit z mapy ani z výsledku.** Další kousek i `#m-spojit` potřebují nehotové souhvězdí. Objekt začne jen při novém otevření. (hra.js :1542, :1872) **Potvrzeno a opraveno 21. 12.: 771bd3a.**
+5. **„Jen hvězdy“ bez nehotového souhvězdí.** V Messierově Mlhovině vznikne tah bez hvězd a ven vede nejspíš jen Menu. (jadro.js jenHvezdy, hra.js :923) **Potvrzeno a opraveno 21. 12.: b25840f (bez nehotového souhvězdí je tlačítko skryté).**
+6. **Soukromí si odporuje s reklamou.** Text `soukromi_2` říká „Reklamu pustíš jen sám … Jinak žádnou neuvidíš“, ale odemčená karta má v appce od návštěvy 2 banner. **Potvrzeno a opraveno 21. 12.: cd19c0b (upravený text, reklama beze změny).**
+7. **Release: nic placeného nejde koupit.** Skutečný nákup chybí, 4 balíčky mají „Cenu teď nejde načíst“, neaktivní Koupit a pro Moje noc a Slavné noci ani ukázku. **Neopraveno, rozhodnutí o záměru.**
+8. **Z tahu nevede přímá cesta na mapu.** „Tvá obloha“ (`#mn-obloha`) a „Pokračovat“ (`#mn-pokracovat`) v menu jsou skryté a žádný kód je neodkryje. Zbývá Menu → Souhvězdí → zpět; ověřit, jestli se tím neztratí spojené hvězdy rozdělaného kousku. **Neopraveno, rozhodnutí o záměru.**
+9. **Výpadek sítě se pamatuje do obnovení stránky.** Karty, seznam obloh, obce i zdroje si uloží prázdný výsledek. Po návratu sítě pořád „Takovou obec v seznamu nemám.“ nebo prázdná karta. (nactiKarty :1905, textyKaret :1911) **Potvrzeno a opraveno 21. 12.: b9c0ebb.**
+10. **Při dosažení 88/88 může probliknout „Přijde v aktualizaci“**, protože se na načtení Messieru nečeká. (hra.js :1265) **Potvrzeno a opraveno 21. 12.: 3df9af0.**
+11. **Drobnosti:** datum roje „d. m.“ a čas zálohy ve 24 h ve všech jazycích (:385, :2987); 2. pád souhvězdí v cs a pl ve větách mlhoviny a roje (už je ve STAV.md); dlouhá jména Messieru se v HUD ořezávají (už ve STAV.md). **Datum roje a čas zálohy opraveno 21. 12.: 0bf7d43**, ostatní zůstává.
 
 ## Z výchozího výčtu ve hře není nebo je jinak
 
