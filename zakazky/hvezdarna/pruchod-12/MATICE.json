@@ -3,7 +3,7 @@
   "dewi-a": {
    "commit": "c2cf1641413dd5d546c3463683fc7e85c9b9db4c",
    "zacatek": "2026-12-22T05:13",
-   "konec": null
+   "konec": "2026-12-22T06:28"
   },
   "dewi-b": {
    "commit": "73a3d7f2831c6dac3793e50af94d1624c8f1b6de",
@@ -49,10 +49,10 @@
  "polozky": {
   "O01": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Memuat langit“, při zpožděném data.json zůstane do načtení"
    },
    "dewi-b": {
     "nasel": "ano",
@@ -553,10 +553,10 @@
   },
   "O10": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; zablokovaný data.json: „Game belum berjalan. Periksa koneksi…“; na release bez výpisu chyby, atrapa výpis ukazuje"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -609,10 +609,10 @@
   },
   "O11": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; poškozené uložení: „Kunjungan terakhir tidak tersimpan“ / „Progres tidak bisa dimuat“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -1841,10 +1841,10 @@
   },
   "O33": {
    "dewi-a": {
-    "nasel": "ne",
+    "nasel": "ano",
     "pochopil": "ano",
-    "dokoncil": "ne",
-    "dukaz": "zatím jen řádek „Bagaimana permainannya?“"
+    "dokoncil": "ano",
+    "dukaz": "Menu → Cara bermain: 4 kreslené ukázky a text"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -2401,10 +2401,10 @@
   },
   "O43": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; v release po 7 klepnutích na verzi se ukázalo „Developer“ a anglické menu"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -4753,10 +4753,10 @@
   },
   "F31": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; po 10 h nepřítomnosti mapa „3 bagian“; po 10 min „Bagian berikutnya hari ini pukul 6.53“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -5369,10 +5369,10 @@
   },
   "F42": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; „Dudukan teleskop“ za 250: stav.montaz=true, „Sudah ditukar. Sisa 350 cahaya.“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -5537,10 +5537,10 @@
   },
   "F45": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Nyalakan musik“ po prvním souhvězdí zapnulo meta.nastaveni.hudba"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -6153,10 +6153,10 @@
   },
   "F56": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; album: „Target berikutnya: 25“, „11 dari 25“, odznak 10 splněný"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -9793,10 +9793,10 @@
   },
   "S14": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; „Kamu masih kurang 50 cahaya.“, tlačítka vypnutá"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -9849,10 +9849,10 @@
   },
   "S15": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; skupina 1 hotová: hra sama ukázala „Dengan cahaya“ s další skupinou"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -10129,10 +10129,10 @@
   },
   "S20": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; „Masih kosong. Petakan rasi pertamamu…“ + „Petakan: Kasiopeia“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -10577,10 +10577,10 @@
   },
   "S28": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; rozbitý soubor čínské oblohy: hra ukázala základní oblohu (Aries), 100 světla zůstalo, bez hlášky"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -11025,10 +11025,10 @@
   },
   "S36": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; offline karta: „Belum berhasil dimuat. Coba lagi.“, hra nespadla"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -11081,10 +11081,10 @@
   },
   "S37": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; offline Oblohy: seznam + „Harga belum bisa dimuat sekarang“; Soukromí celé"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -11193,10 +11193,10 @@
   },
   "S39": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; „Progres tersimpan rusak, jadi cadangan dari 6.16 dimuat.“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -11249,10 +11249,10 @@
   },
   "S40": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; „Kamu mulai dari awal. Kalau punya kode dari ponsel lain, muat lewat Profil.“"
    },
    "dewi-b": {
     "nasel": "ne",
@@ -11417,10 +11417,10 @@
   },
   "S43": {
    "dewi-a": {
-    "nasel": "neověřeno",
-    "pochopil": "neověřeno",
-    "dokoncil": "neověřeno",
-    "dukaz": "zatím neprojito"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa), až podle soupisu; podvržené prefers-reduced-motion: „Kurangi gerakan“ zapnuté od začátku"
    },
    "dewi-b": {
     "nasel": "ne",
