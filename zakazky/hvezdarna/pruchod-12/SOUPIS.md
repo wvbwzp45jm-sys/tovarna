@@ -250,7 +250,7 @@ Stav kódu: `~/kod/mirasky` commit 3313b8e (21. 12. 2026). Sestaveno jen čtení
 | S05 | Návrat po 15 min až 4 h | pryč uprostřed tahu | pokracuj :3043 | kousek se uzavře, spojené zůstane | S: posunout hodiny stránky při skrytí |
 | S06 | Obnovení stránky uprostřed tahu | reload při tahu | start :144 | dokončené kousky zůstanou, rozdělaný začne znovu | P |
 | S07 | Hovor nebo zamčení displeje uprostřed tahu | telefon | pauza :3035 | tah i zvuk pokračují správně | T |
-| S08 | Den bez hraní | vynechat den | denni.js | žádný trest ani výčitka, série začne znovu | S: posun +48 h |
+| S08 | Den bez hraní | vynechat den | denni.js | žádný trest ani výčitka, série pokračuje (Vojta 20. 12.: bez trestu; opraveno po D1) | S: posun +48 h |
 
 ## Postup: stavy
 

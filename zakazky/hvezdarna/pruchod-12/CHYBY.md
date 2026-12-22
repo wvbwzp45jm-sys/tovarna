@@ -19,7 +19,7 @@
 | 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | jazyky |
 | 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | opravit |
 | 13 | drobná | 3 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
-| 14 | drobná | 3 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba je v soupisu S08. | soupis |
+| 14 | drobná | 3 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba byla v soupisu S08. | hotovo (soupis) |
 | 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
 | 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | opravit |
 | 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | jazyky |

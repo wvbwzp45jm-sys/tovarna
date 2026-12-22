@@ -993,3 +993,8 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Odhad stažení 42,4 MB z 50. Z toho 18 MB na kód appky je z debug APK, zpřesnit podle AAB (NATIVNI_CAST ve skripty/sestav_native.py).
 - Archiv iOS ze sandboxu relace NEJDE (CoreSimulatorService, SwiftPM permissionDenied). TestFlight proto přes schválenou rutinu nebo Terminál.
 - Nové texty v 19 jazycích ještě nečetl druhý model (jmena-jazyky).
+
+## 2026-12-22 1:10 · Průchod 12, dávka 1 hotová
+- Tereza B, Jaroslav B, Fatma B: záznamy pruchod-12/zaznamy, matice `python3 -I pruchod-12/matice.py`, chyby pruchod-12/CHYBY.md, recepty na stavy STAVY.md.
+- Běží ut12-o0 (opravy z D1, vývojářka); na konci připraví dist/pruchod-d2 pro dávku 2 (3:55; Kenji A, Dewi B, Lukas B: porty 18804–18806, atrapa +100, Sonnet, ZADANI-HRACE.md, jen složku kopie změnit na pruchod-d2 a přidat STAVY.md a CHYBY.md s úkolem ověřit opravy).
+- Potom velikost-build (AAB), jen když nikdo nesestavuje a nehraje. Žádost schvalovači pro TestFlight vložit až po 7:00. Souhrn Minii v 6:40.
