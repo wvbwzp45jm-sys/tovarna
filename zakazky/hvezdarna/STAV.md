@@ -1028,3 +1028,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Ověřuje nezávislý hráč na dist/pruchod-o2 (18820, atrapa 18920): zaznamy/overeni-o2.md.
 - 10:00 ověřeno nezávislým hráčem, do TestFlightu ano. Doopravené 82 a 83, HEAD e3057ec, 350 testů. Zbývá 84, otázka 85, 18 položek jen na telefonu.
 - Vojta 22. 12. večer: hvězdičky jen za celé souhvězdí (navrhy/hvezdicky-za-celek.md, po TestFlightu); přilepené tlačítko na šířku zůstává, výjimka jen pro Mirasky.
+- 22. 12. 21:52: první build Mirasek v TestFlightu, 20261222.2150 z e3057ec, appka 39,9 MB, zabalená 27,2 MB (Android 28,1). Klíč má roli Admin (App Manager na podpis v cloudu nestačil). Nahrání jde spustit i změnou ~/minie/stav/testflight-spustit. Změna testflight.sh, project.pbxproj nebo pluginů = nový kód od Vojty, slučovat. NATIVNI_CAST snížit až s dalším commitem hry (drobné kousky).
