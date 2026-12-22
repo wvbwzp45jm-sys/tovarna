@@ -81,7 +81,7 @@
 | 63 | drobná | Dewi A | Po dílčím kousku nápověda slibuje sdílení, které v panelu není. | | hotovo (db6eb66, b2efb2c) |
 | 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | hotovo (9954068, b2efb2c) |
 | 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
-| 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | schváleno a) (Vojta 22. 12.: „Přiblížit samo… nějakou hezkou animaci“), položka drobne-kousky |
+| 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | schváleno a) (Vojta 22. 12.: „Přiblížit samo… nějakou hezkou animaci“), položka drobne-kousky; hotovo (d40bf3c) |
 | 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | hotovo (8964f31, 347fe7d) |
 
 ## D4 (Jaroslav A, Kenji B, Lukas A), sestavení db6eb66
@@ -109,5 +109,5 @@
 |---|---|---|---|---|---|
 | 82 | drobná | ověření | „Rozkreslená“ prázdná při rozdělaném prvním kousku (zbytek 72). | | hotovo (e3057ec) |
 | 83 | drobná | ověření | „★★☆ 90 %“: procenta zaokrouhlená přes práh tří hvězd. | Procenta dolů. | hotovo (e3057ec) |
-| 84 | drobná | ověření | Hláška o kvízu překryje nápovědu nového stupně; „Všechno z otevřených skupin…“ v Za světlo zakryje tlačítko, dokud nezmizí. | Po TestFlightu s drobnými kousky. | opravit |
+| 84 | drobná | ověření | Hláška o kvízu překryje nápovědu nového stupně; „Všechno z otevřených skupin…“ v Za světlo zakryje tlačítko, dokud nezmizí. | Po TestFlightu s drobnými kousky. | hotovo (d40bf3c) |
 | 85 | – | ověření | Vícekouskové souhvězdí: výsledek ukáže ★★★ za poslední kousek, karta hned potom ★★ za celek. | Doporučení: při dokončení ukázat i celek. Mění výsledek, otázka po TestFlightu. | schváleno: jen za celek (Vojta 22. 12.), navrhy/hvezdicky-za-celek.md |
