@@ -24,7 +24,7 @@
 | 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | hotovo (eb23eac) |
 | 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | hotovo (0c42fd2), ověřit v D3 |
 | 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | hotovo (5d432b5) |
-| 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | otázka |
+| 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
 | 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | hotovo (61bd421) |
 | 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | hotovo (16b5550) |
 | 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | hotovo (61bd421) |
@@ -41,9 +41,9 @@
 | 28 | drobná | Dewi B | Od 600 px text vybízí k vytažení panelu výsledku, ale panel vytáhnout nejde. | Na boční list jiná věta. | hotovo (c8e85bb, e4d89e0) |
 | 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | hotovo (e4d89e0) |
 | 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | hotovo (c8e85bb) |
-| 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | otázka |
-| 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | otázka |
-| 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | otázka |
+| 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
+| 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
+| 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
 | 34 | vážná | Lukas B | de: hledání „Sti“ nabízí české aliasy (Štít, Štír) a „Triangulo estival“. | Hledat jen v jazyce hráče, latinsky a podle zkratky. | hotovo (4c3c819) |
 | 35 | drobná | Lukas B | 21 drží jen zčásti: Snímek noci má dlaždici „7 h“ a popisek „8 h 0 min“. | Stejné zaokrouhlení. | hotovo (c8e85bb) |
 | 36 | drobná | Lukas B | Dlaždice Přesnost: získané hvězdy šedé. | Barva získaných ze Smaragdu. | hotovo (ba2c722) |
@@ -80,6 +80,6 @@
 | 62 | drobná | Dewi A | „Ukázat na obloze“ nechá Andromedu z půlky mimo obraz. | | hotovo (db6eb66) |
 | 63 | drobná | Dewi A | Po dílčím kousku nápověda slibuje sdílení, které v panelu není. | | hotovo (db6eb66, b2efb2c) |
 | 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | hotovo (9954068, b2efb2c) |
-| 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | otázka |
+| 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
 | 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | otázka |
 | 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | opravit |
