@@ -5,7 +5,7 @@ Vše zkoušeno na sestavení 35d588b, 390×768, cs.
 
 ## Základ (společný)
 1. Na atrapě spusť hru a dohraj první kousek (stačí 2 s podržet hvězdu), ať vznikne uložení.
-2. Otevři `http://localhost:18902/parametry.json` (hra neběží, nepřepíše ti uložení).
+2. Otevři `http://localhost:18902/prazdna` (hra neběží, nepřepíše ti uložení).
 3. Vlož pomocníky (jednou na každé načtení stránky):
 
 ```js
@@ -70,7 +70,7 @@ await U((s,m)=>{for(const k in s.postup) s.postup[k]=0; m.obNavsteva=2; m.navste
 await U((s)=>{s.zasobnik=0},'2026-12-22T12:00')
 ```
 
-## O11, S39, S40 poškozené uložení (na parametry.json, bez pomocníků navíc)
+## O11, S39, S40 poškozené uložení (na prazdna, bez pomocníků navíc)
 ```js
 localStorage['sit:mirasky:postup']='{"a":1}';                 // se zálohou: hláška a záloha
 localStorage.removeItem('sit:mirasky:zaloha');                 // navíc: „Postup nejde načíst“
@@ -122,9 +122,9 @@ Recept Jasná noc a navíc `m.souhlas=false`. Po tahu „Další kousek“: klep
 `m.vlastnene=[]`. Na release (18802) jsou ceny „–“ (S24); uložení tam přeneseš přes `window.name` (stejná karta).
 
 ## S43 omezení pohybu (čistý start)
-Po smazání uložení na `parametry.json` vlož `index.html` přes `document.write` s podvrženým `matchMedia` pro `prefers-reduced-motion`; Nastavení pak má „Omezit pohyb“ zapnuté.
+Po smazání uložení na `prazdna` vlož `index.html` přes `document.write` s podvrženým `matchMedia` pro `prefers-reduced-motion`; Nastavení pak má „Omezit pohyb“ zapnuté.
 
 ## Pozor
-- Hra při odchodu ze stránky ukládá: `localStorage` měň jen na `parametry.json`.
+- Hra při odchodu ze stránky ukládá: `localStorage` měň jen na `prazdna`.
 - Nákupy z dřívějška zůstávají v `meta.vlastnene`.
 - Podržení hvězdy a 30s strop tahu běží jen, když se panel prohlížeče překresluje (ve skrytém panelu nemusí).

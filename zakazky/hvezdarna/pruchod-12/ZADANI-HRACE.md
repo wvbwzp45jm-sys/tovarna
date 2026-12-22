@@ -9,6 +9,12 @@ Kontrola na sestavení, ne recenze. Česky a stručně. Hru neopravuj, do repa h
 4. Skrytá záložka nespouští requestAnimationFrame: hra pak stojí. Není to nález. Když `document.hidden`, nahraď ho hned po načtení časovačem (`window.requestAnimationFrame = f => setTimeout(() => f(performance.now()), 16)`), nebo hru spusť ve viditelném iframu stejného původu, a do záznamu to napiš.
 5. Šetři voláními: víc kroků v jednom browser_batch nebo javascript_tool, snímky v menším měřítku a jen jako důkaz.
 
+6. **Nic nestahuj (Vojtovi pak na Macu vyskakuje dialog):** v prohlížeči otevírej jen stránku hry (`/` s parametry). Přímo neotevírej soubory `.json`, `.md`, `.txt`, `COMMIT` ani obrázky; obsah čti přes fetch nebo v terminálu. Když potřebuješ stránku stejného původu bez běžící hry, otevři `/prazdna` (odpověď 404). Hned po každém načtení hry vlož odchytávání, uložení Snímku noci, statistik, zálohy i sdílení se pak ověřuje podle `window.__stazeno`:
+
+```js
+if(!window.__stazeno){window.__stazeno=[];const c=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){if(this.hasAttribute('download')){__stazeno.push([this.download,this.href]);return}return c.call(this)};addEventListener('click',e=>{const a=e.target.closest?.('a[download]');if(a){e.preventDefault();__stazeno.push([a.download,a.href])}},true)}
+```
+
 ## A. Hraj jako persona (bez soupisu)
 Čistá instalace, tvůj jazyk, šířka a písmo. Od prvního spuštění přes souhlas, první tah, výsledek a mapu až k zavření, pak druhá a třetí návštěva (posun času podle „Jak testovat“). Hráči z dávky D1 začnou hned po první návštěvě cílem „podívat se, co se dá v Oblohách koupit, co přesně dostanu, a zjistit, co umí Moje noc“.
 Zapisuj po krocích, co vidíš, čekáš a co tě mate, a kde by persona skončila. Když by to vzdala, zapiš místo a důvod a pokračuj dál jako kontrola.
