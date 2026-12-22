@@ -16,13 +16,13 @@
 | 8 | vážná | 1 | 200 %: useknutý název v záhlaví, nápovědy přes hvězdy a tlačítka, „Karta odemčená“ přes nadpis, sbalená mapa „Kam“. | Opravit v rámci Smaragdu, bez změny vzhledu při 100 %. | hotovo (61bd421, 73a3d7f) |
 | 9 | vážná | 1 | Na šířku je hlavní tlačítko mimo obraz a list překrývá menu. | Opravit. | hotovo (eb23eac) |
 | 10 | vážná | 1 | Na webu text pro vývojáře v souhlasu s reklamou a ve zdrojích (overeni.py). | Do release nepatří. | hotovo (eb23eac) |
-| 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | jazyky |
+| 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | hotovo (0c42fd2, b4f3b87), ověřit v D3 |
 | 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | hotovo (16b5550) |
 | 13 | drobná | 3 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
 | 14 | drobná | 3 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba byla v soupisu S08. | hotovo (soupis) |
 | 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
 | 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | hotovo (eb23eac) |
-| 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | jazyky |
+| 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | hotovo (0c42fd2), ověřit v D3 |
 | 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | hotovo (5d432b5) |
 | 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | otázka |
 | 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | hotovo (61bd421) |
@@ -52,3 +52,4 @@
 | 39 | drobná | Lukas B | Řádek Jasné noci schovaný za tlačítkem Dobrou noc; dlaždice +160, řádek +80. | | opravit |
 | 40 | drobná | Lukas B | Prázdný filtr „Rozdělaná“ píše „To tu nemám, zkus jiné jméno“; „2 Spieltag“; ve statistikách pro odeslání zbytky češtiny; M 56 prázdný rámeček místo fotky; šipka v menu přesahuje při 320 px/160 %. | M 56 bez fotky: rámeček nezobrazit. | opravit |
 | 41 | jednou | Lukas B | 200 %: štítek „Karta odemčená“ přes nadpis (8 drží do 160 %). | Zopakovat. | opravit |
+| 42 | drobná | překladatelka | hi: souhvězdí Indián má z Wikidat „हिन्दी तारामंडल“ (hindština), nejspíš chyba. ar: v detailu oblohy špatný tvar po malých číslech („5 شكلًا“). hi soukromi_3 tečky místo „।“. | Doložit a opravit. | opravit |

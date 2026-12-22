@@ -1004,3 +1004,9 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Sestavení je debug (Vojta 19. 12.), pro obchod MIRASKY_RELEASE=1. testFlightInternalTestingOnly = nejde poslat do App Storu.
 - Podpis v cloudu s klíčem App Manager podle fór Applu někdy hlásí „Cloud signing permission error“, pak role Admin.
 - Žádost: ~/minie/schvalovani/testflight.txt.navrh, po 7:00 přejmenovat na testflight.txt. Archiv ani nahrání zatím neproběhly.
+
+## 2026-12-22 4:50 · Jména v jazycích hotová (mirasky 0c42fd2, b4f3b87, cb95187, 835e676)
+- Oblohy, Celé nebe, Slavné noci, obrazce a zdroje ve 20 jazycích; souhvězdí domácí v es, pt-BR, tr; id má doložených jen 17, zbylých 71 latinsky. Zdroj Wikipedie, data/preklady/KONTROLA.md. Rodilý mluvčí nečetl.
+- NEHOTOVÉ: dlouhé příběhy obrazců u placených obloh jsou jen cs a en, ostatním se ukáže angličtina. Před prodejem mimo cs/en rozhodnout.
+- Nativní části nejsou přestavěné (padá test_native_shoda), přestaví ut12-o1. hra.js 285 270 B z 286 720.
+- data/sestav.py při běhu zkracuje data/licence/CC-BY-4.0_ESO.txt: necommitovat, opravit v o1.
