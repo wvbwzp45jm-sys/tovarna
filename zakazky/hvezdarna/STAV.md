@@ -1020,3 +1020,9 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Automat na texty: ~/kod/mirasky/skripty/mereni_textu.py (20 jazyků × 8 oken × 4 písma, všechny obrazovky). Zbývá 52 drobných zlomů slov, 0 useknutých ani přetékajících.
 - Kopie dist/pruchod-d4. D4: Jaroslav A 18810, Kenji B 18811, Lukas A 18812 (atrapa +100). Pak ut12-o2.
 - Žádost TestFlight odeslaná schvalovači 7:04, čeká na kód od Vojty.
+
+## 2026-12-22 9:35 · Všech 12 hráčů hotových, závěrečné opravy (mirasky ad85cbc, 349 testů)
+- Vojta 22. 12. (přes Minii): ano „Zmapovat znovu“, rekord za celé souhvězdí, věta o kvízu, překlad příběhů (plán pribehy-jazyky); ztlumení ve hře NE (jen Nastavení); drobné kousky samo přiblížit s animací (navrhy/drobne-kousky.md, po TestFlightu). Přilepené tlačítko na šířku: dnešní stav do odpovědi.
+- Rekord: meta.celky, vážený průměr kousků podle počtu hvězd. Starší vícekouskové rekordy nejdou dopočítat, neukazují se.
+- Rutina cz.minie.testflight zapnutá 8:47, běží 2:30 z HEAD. Commity 8964f31 až c900e85 samostatně nestavět (řádky na špatném místě, srovnáno v 347fe7d). Otisky projektu sedí.
+- Ověřuje nezávislý hráč na dist/pruchod-o2 (18820, atrapa 18920): zaznamy/overeni-o2.md.
