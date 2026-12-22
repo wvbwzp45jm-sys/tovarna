@@ -28,3 +28,17 @@
 | 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | hotovo (61bd421) |
 | 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | hotovo (16b5550) |
 | 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | hotovo (61bd421) |
+
+## D2 (Kenji A, Dewi B, Lukas B), sestavení 73a3d7f
+
+| # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
+|---|---|---|---|---|---|
+| 23 | drobná | Dewi B | id: „Foto malam“ píše „8 h“, čte se jako 8 dní; jednotka hodin je v kódu napevno (Fatma B totéž v tr). | Jednotku brát z jazyka. | opravit |
+| 24 | drobná | Dewi B | Zapnutí a vypnutí polohy telefonu přepíše ručně zvolenou jižní polokouli na sever. | Po vypnutí vrátit ruční volbu. | opravit |
+| 25 | drobná | Dewi B | 18 nedrží v indonéštině: chybový blok je anglicky a ukazuje výpis chyby. | Ověřit postup z dewi-b.md; výpis chyby do release nepatří. | opravit |
+| 26 | drobná | Dewi B | 22 nedrží: při 160 % (en) useknuté „piece 2 of…“; id na 412 px useknuté „Seluruh garis · tanpa …“. | | opravit |
+| 27 | drobná | Dewi B | Pod výsledkem tahu stojí stejná věta dvakrát. | | opravit |
+| 28 | drobná | Dewi B | Od 600 px text vybízí k vytažení panelu výsledku, ale panel vytáhnout nejde. | Na boční list jiná věta. | opravit |
+| 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | jazyky |
+| 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | opravit |
+| 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | otázka |

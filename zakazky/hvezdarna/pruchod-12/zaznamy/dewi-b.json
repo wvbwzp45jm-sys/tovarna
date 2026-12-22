@@ -1,0 +1,1298 @@
+{
+ "hrac": "dewi-b",
+ "commit": "73a3d7f2831c6dac3793e50af94d1624c8f1b6de",
+ "zacatek": "2026-12-22T03:54:00+01:00",
+ "konec": "2026-12-22T04:37:34+01:00",
+ "polozky": {
+  "O01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Memuat langit“, pak data-spusteno=1"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Cassiopeia „bagian 1 dari 1“, tah hotový, „Selesai: Cassiopeia“"
+  },
+  "O03": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Petakan lagi dan buka“ a denní souhvězdí: celý obrys, „Seluruh garis · tanpa cahaya“ (useknuto)"
+  },
+  "O04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (21 h, zásobník 0): „Nebula Orion · 0/8 · Orion“, „Usap debu dengan jari“"
+  },
+  "O05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (montáž, 21 h): „Eksposur · sekitar Polaris“, stupně oblouku v HUD"
+  },
+  "O06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav, 26.–22. 12.: „Ursid 0/8“, „Ketuk meteor sebelum padam…“, „Lewati“"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po tahu animace a pak výsledek (snímek „Selesai: Cassiopeia“)"
+  },
+  "O08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (8 h po Expozici, ráno): „Foto malam“, snímek kruhů, „8 h · 277° busur · +110 cahaya“"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: list „Selesai: Cassiopeia ★★★ +99 cahaya“, po klepnutí na nadpis rozbalený s čísly"
+  },
+  "O10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "data.json zablokován: po chvíli blok „The game didn't start…“ (anglicky i s lang=id, pod tím user agent a stack)"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "totéž: karta chyby uložení s „Lanjutkan“"
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Ke mana sekarang?“ s dlaždicemi a „Petakan: Auriga“"
+  },
+  "O13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: atlas „Rasi bintang · 3 dari 88“, skupiny a filtr"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: karta Cassiopeia „Terbuka“, Kapan terlihat, příběh, zdroje"
+  },
+  "O15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: karta Northern Dipper „北斗 · Běidǒu“, text anglicky"
+  },
+  "O16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: karta M 31 s Apa ini, Cara menemukannya, Cerita, zdroje, fotka"
+  },
+  "O17": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A (2. návštěva): „Malam ini 49 dari 88 rasi terlihat“, Bulan, Ursid"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A (3. návštěva): Kuis kilat, „Rasi bintang apa ini?“"
+  },
+  "O19": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Kuis: 3 dari 3, +20 cahaya“"
+  },
+  "O20": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Profil, 12 obrázků, „Langitku 3/88“"
+  },
+  "O21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Peta langitmu“, 4 dari 10, milníky 10/25/50/88, filtr"
+  },
+  "O22": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Dengan cahaya“, koupena skupina Zodiak, 479 -> 429"
+  },
+  "O23": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Langit“ s oddíly Milikmu a Langit lainnya"
+  },
+  "O24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: detail Greek Myths I s náhledem, „Coba: Great Bear (Callisto)“"
+  },
+  "O25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: detail Ptolemy's sky s náhledem a ukázkou"
+  },
+  "O26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: detail My Night, bez ukázky, „Harga belum bisa dimuat sekarang“"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: detail Famous nights, bez ukázky"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Stars of the Salt Shallows“ s „Menunggu pemeriksaan nama“, koupě neaktivní"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „The Whole Sky“ – 5 obloh a věta, že pozdější nejsou v ceně"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: seznam Famous nights se 4 nocemi (texty anglicky, zdroje částečně česky)"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: formulář Malamku (datum, čas, místo, „Tampilkan malamku“)"
+  },
+  "O32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: menu Rasi bintang / Dengan cahaya / Cara bermain / Pengaturan / „game dari Minie · versi 1.0“"
+  },
+  "O33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Cara bermain“ se 4 kreslenými ukázkami"
+  },
+  "O34": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Pengaturan, vypnula jsem Suara a Getaran, meta.nastaveni.zvuky=false"
+  },
+  "O35": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla „Bahasa: Bahasa Indonesia“; po soupisu seznam 20 jazyků, vybraný se značkou"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Privasi dan iklan“, poslední věta o webu"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Kredit dan lisensi“ + Mirasky 1.0 (část vět česky, CHYBY #11)"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Tulis ke pengembang“, „Terima kasih! Tersimpan di ponselmu.“"
+  },
+  "O39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "list „Bagikan“ s obrázkem „Langitku 4/88“"
+  },
+  "O40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "?sit-upoz=1, 1. návštěva: po „Selamat malam“ „Mau kuberi tahu?“"
+  },
+  "O41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (atrapa): „Persetujuan iklan“ po „Bagian berikutnya“"
+  },
+  "O42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Opsi iklan“, přepínač Iklan sesuai minat, Simpan pilihan / Tolak semua"
+  },
+  "O43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: 7 klepnutí na verzi v menu otevře anglické menu „Developer“"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A i B: hlášky (toast) se objevují a samy mizí"
+  },
+  "O45": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "kapsle + − na mapě přiblíží; po otočení tlačítko návratu na sever"
+  },
+  "O46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A (2. návštěva): minimapa vlevo nahoře při tahu"
+  },
+  "O47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (26. 12. 19 h): saně po tahu, klepnutí „Sinterklas melambai balik. +25 cahaya.“, světlo +25"
+  },
+  "O48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: na kartě Cassiopeia „Ad 320×50“"
+  },
+  "O49": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: tah bez návodu, „Tarik dari bintang ke bintang.“"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: stav.postup Cas=5 po tazích"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po prvním tahu „Lanjutkan dari Ruchbah. Tidak perlu buru-buru.“, další tahy navázaly"
+  },
+  "F04": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A/po soupisu: tah skončený vedle hvězdy se k ní přichytil (Kanser)"
+  },
+  "F05": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla „Cukup“; po soupisu stisk: „Kanser · 2 dari 5 bintang · sisanya nanti saja“"
+  },
+  "F06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: podržení hvězdy 2,3 s (syntetický dotyk) spojilo celé Aries, bez hvězdiček"
+  },
+  "F07": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: tah držený 35 s bez zvednutí se sám uzavřel (další pohyb už nekreslil)"
+  },
+  "F08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: po 9 s „Tarik dari bintang ke bintang.“"
+  },
+  "F09": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: po posunutí dvěma prsty „Di mana mereka?“ vrátí pohled na kousek"
+  },
+  "F10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: po zvětšení dvěma prsty (synt.) šipka „→ 3 lagi“"
+  },
+  "F11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (skupina 4): tlačítko „Teleskop“, kruh za prstem"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: ★★★ na výsledku, na kartě 100%"
+  },
+  "F13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "letadlo při Zodiaku (release, skupina 2), nápověda „Baru: pesawat…“"
+  },
+  "F14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (soumrak 17.15): „Baru: rangkaian satelit“, řada světel letí oblohou"
+  },
+  "F15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: „Baru: awan…“, mraky se přesunou přes hvězdy (vypadají jako oranžové koule)"
+  },
+  "F16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (skupina 6, Canis Minor): „Baru: kabut di dekat cakrawala…“, mlha je velmi slabá"
+  },
+  "F17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: M 31, přejetí prachu -> „+160 cahaya“ (počet 0/8 · …)"
+  },
+  "F18": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Bintang saja“ v Mlhovině -> obyčejný tah (Kanser)"
+  },
+  "F19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: syntetický oblouk kolem Polaris -> „281° busur“, stav.zaverka uložena"
+  },
+  "F20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: klepáno (syntetické dotyky v mřížce), „Ursid 2026 · 1 dari 8 · +10“ ve výsledku"
+  },
+  "F21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: syntetické dva prsty zvětšily obraz, rozdělaný tah zůstal"
+  },
+  "F22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "syntetické dva prsty: mapa se otočí a objeví se tlačítko „Kembali ke utara“"
+  },
+  "F23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: dvojklep vrátil zarámování"
+  },
+  "F24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klepnutí na Libru v mapě: tlačítko „Petakan: Libra“"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klávesy + šipky ] 0: mapa se přibližuje, posouvá, resetuje"
+  },
+  "F26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klávesa vpravo v dlaždicích: výběr Libra -> Sagitarius (syntetická klávesa)"
+  },
+  "F27": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla „Tarik ke atas“; po soupisu synteticky na 412 px: nahoru rozbalí, dolů sbalí a skryje (na 840 px nahoru nefunguje, viz chyby)"
+  },
+  "F28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "history.back() v „Cara bermain“ -> zpět na mapu, adresa zůstala"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Bagian berikutnya“ spustila Aries"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Selamat malam“ -> mapa a „Bintang akan bertambah, meski kamu tidak bermain.“"
+  },
+  "F31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: zásobník prázdný „Potongan berikutnya hari ini pukul 12.45“, po odehrání „44 menit lagi“"
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Selesai: Auriga“"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu/A: na mapě dvě karty rasí s časem viditelnosti, „Pilih rasi bintang untuk kepingan berikutnya.“"
+  },
+  "F34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu (atrapa, port 18905): po podržení karta zamčená, „Petakan lagi dan buka“, tah 99 % -> meta.odemcene.Cas, světlo beze změny"
+  },
+  "F35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (rekord Cas 60 %): po přesném překreslení denní Cassiopeie meta.rekordy 0,99"
+  },
+  "F36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Profil „Bintang ketepatan: 12“"
+  },
+  "F37": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: dlaždice Auriga a „Petakan: Auriga“ spustily tah"
+  },
+  "F38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Tunjukkan di langit“ -> mapa s hláškou Orion a zvýrazněním (glóbus jen cca 80 px nad listem)"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: světlo 0 -> 99 -> 179 -> 259 -> 379"
+  },
+  "F40": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: koupena skupina Zodiak za 50, hláška „Sudah ditukar. Sisa 429 cahaya.“"
+  },
+  "F41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: teleskop koupen za 60, „tingkat 1 -> 2“, stav.dalekohled 1, „Sudah ditukar. Sisa 130“"
+  },
+  "F42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: dudukan teleskop za 250, stav.montaz true"
+  },
+  "F43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: ve výsledku „Tukar dengan 60 cahaya“ (neříká za co), otevře Dengan cahaya"
+  },
+  "F44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla „Malam Cerah ×2“; po soupisu klepnutí: atrapa, „+99 cahaya ekstra“, 528 -> 627, meta.jasna n=1"
+  },
+  "F45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: po hotovém souhvězdí „Nyalakan musik“, nastaveni.hudba=true (zvuk sám neslyšen)"
+  },
+  "F46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla řádek „Rasi hari ini“, hrála až podle soupisu: meta.denni n=1, „Rasi hari ini selesai · Rentetan: 1“"
+  },
+  "F47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: denní Cassiopeia dokreslena -> „Rasi hari ini selesai · Rentetan: 4“"
+  },
+  "F48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Tepat.“ po správné odpovědi"
+  },
+  "F49": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: 3 ze 3, +20 světla (379 -> 399)"
+  },
+  "F50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Langsung main“ -> tah, kvizStav.preskoceno +1"
+  },
+  "F51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: Malam ini „50 dari 88 rasi terlihat“, časy, Měsíc a nejbližší roj"
+  },
+  "F52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „ori“ najde Orion, „Biduk“ Ursa Mayor; „Vega“ nic (chyba z CHYBY #13)"
+  },
+  "F53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: filtr Selesai 3 karty, Sedang dikerjakan jen Perseus"
+  },
+  "F54": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu: atlas dole jen „Hujan meteor belum datang…“, seznam rojů s datem není (CHYBY #13)"
+  },
+  "F55": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: karta Cassiopeia s příběhem, jmény jiných kultur, fotkou NASA a zdroji"
+  },
+  "F56": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav 12 hotových: album „Target berikutnya: 25 · 12 dari 25“, „10 tercapai“"
+  },
+  "F57": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "filtr „Terpetakan“ 4 karty, „Semua“ 88"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: Katalog Messier, klepnutí na M 45 -> „Berikutnya kamu memainkan M 45 · Pleiades.“"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: M 31 Mlhovinou (+160), M 45 tahem po dvou částech, „2 dari 110“"
+  },
+  "F60": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: na mapě značky objektů (vrstva po 88/88)"
+  },
+  "F61": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: náhled fotky v kartě M 31 s autorem a CC BY 4.0, po klepnutí zvětšení (1280×1298 z noirlab.edu)"
+  },
+  "F62": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A viděla obchod; po soupisu přepnuto na Chinese sky (Northern Dipper), meta.obloha=cina-ukazka"
+  },
+  "F63": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čínská obloha od nuly, světlo společné (627 -> 766); po návratu IAU postup beze změny"
+  },
+  "F64": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "ukázka Great Bear dohrána podržením -> „Coba selesai: … Tidak ada yang disimpan.“, postup a světlo beze změny"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Dibeli: Greek Myths I“, meta.vlastnene"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Main di langit ini“ -> Great Bear (Callisto), meta.obloha"
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: koupě Celého nebe, „Dibeli: The Whole Sky“, vlastnene cele-nebe"
+  },
+  "F68": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Pulihkan pembelian“ -> „Toko belum bisa dihubungi. Coba lagi nanti.“"
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Bandung 12.3.1994 22.00 -> „Malamku 12/3/1994, 22.00“"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Solar eclipse 1999, mapa s korónou a planetami"
+  },
+  "F71": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon; skutečný nákup v kódu není, nejde koupit"
+  },
+  "F72": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přezdívka „Dewi“ a avatar 1 po obnovení stránky"
+  },
+  "F73": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Bagikan“ ve výsledku, obrázek 1080×1350; stažení zachyceno skriptem (mirasky-obloha.png), soubor se neukládal"
+  },
+  "F74": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Bagikan“ v Profilu, obrázek 1080×1350 „Langitku 4/88“"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Pindahkan ke ponsel lain“ -> kód SIT1.… v poli p-kod (schránku jsem neověřila)"
+  },
+  "F76": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "kód vložen na druhém úložišti (port 18905): „Dewi akan dimuat, 4 dari 88 rasi“, „Muat dan timpa“ -> světlo 766 a postup sedí"
+  },
+  "F77": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Suara vypnuto, v uložení zvuky=false"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.nastaveni.hudba=true po přepnutí (sluchem neověřeno)"
+  },
+  "F80": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Getaran vypnuto, v uložení vibrace=false"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: meta.nastaveni.pohyb=true"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 160 % se projevilo hned (25,6 px) a zůstalo po obnovení"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: tlačítka + a − při tahu"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: kviz=false, návrat po pauze bez kvízu"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: Mode zen, výsledek bez hvězdiček, přesnosti a počtu světla"
+  },
+  "F86": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (falešná poloha): „Sekarang sekitar lintang 7° selatan“, meta.poloha; odmítnutí: srozumitelná hláška a přepínač zpět"
+  },
+  "F87": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: polokoule Selatan, obloha a texty „lintang 50° selatan“"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "výběr šířky v Nastavení (27 voleb), věta se šířkou"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „Mulai dengan langitku“ -> „Kelompok sekarang disesuaikan … 50° selatan“; hotová zůstala (Cas Terbuka, 100 %)"
+  },
+  "F90": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepínač zapnul meta.upozorneni.zap=true (sit-upoz, ne skutečné upozornění)"
+  },
+  "F91": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tři druhy v Nastavení, vypnutí roj a tma uloženo v typy"
+  },
+  "F92": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (3. návštěva, zásobník prázdný): přepínač „Beri tahu aku saat langit siap“ jednou"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "jazyk přepnut v Nastavení, hra se změnila hned (ar, RTL)"
+  },
+  "F94": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepínač statistik vypnut a zapnut, stav checked se mění"
+  },
+  "F95": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "navigator.share zachycen: text exportu s analytikou a vzkazem (s českými řetězci)"
+  },
+  "F96": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po smazání „0 catatan · 0 pesan“"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "meta.vzkazy obsahuje k=idea, text „uji coba“"
+  },
+  "F98": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Nastavení „Bagaimana permainannya?“ -> anglická hláška „Store review page (after release)“"
+  },
+  "F99": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po reloadu uprostřed kousku zůstaly spojené hrany; klíče postup a zaloha"
+  },
+  "F100": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po skrytí stránky meta.upozPlan s obloha ve 21.30 (mimo 22–7)"
+  },
+  "F101": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: čistá instalace, rovnou tah, řádek „Bahasa: Bahasa Indonesia“, žádný souhlas"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po +24 h minimapa, Malam ini, Rasi hari ini, Langit"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po dalších +26 h kvíz"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: skrytí a 2 min (podvržené hodiny a viditelnost): tah pokračoval"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 25 min: kousek uzavřen (analytics play cast, spojeno 2/5), nová návštěva navázala na spojenou hranu (podvržené hodiny)"
+  },
+  "S06": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: reload po první spojené čáře, čára i „Lanjutkan dari Ruchbah“ zůstaly (oprava chyby 1; soupis tvrdí „rozdělaný začne znovu“)"
+  },
+  "S07": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: po vynechaném dni „Rentetan: 3“ zůstala, bez výčitky"
+  },
+  "S09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: štítek „1 bagian“ a aktivní „Petakan: …“"
+  },
+  "S10": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Potongan berikutnya hari ini pukul 4.41“; znovu na mapě po 3 kouscích"
+  },
+  "S11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: „Dipilih · bagian berikutnya 44 menit lagi“"
+  },
+  "S12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: po první polovině Aurigy „Bagian terpetakan ★★★“, druhá návštěva navázala „bagian 2 dari 2“"
+  },
+  "S13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: atlas „GRUP TERTUTUP“"
+  },
+  "S14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (5 světla): „Kamu masih kurang 55 cahaya.“, tlačítko neaktivní"
+  },
+  "S15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (skupina 1 celá): po startu „Dengan cahaya“ s nabídkou další skupiny Zodiak"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu, připravený stav (vše 999): atlas „88 dari 88“, mapa „atlas kedua, katalog Messier · 1 dari 110“"
+  },
+  "S17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: karta Orion „Belum terpetakan · 3 bagian“ a vysvětlení, jak odemknout"
+  },
+  "S18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: odemčená karta Cassiopeia s příběhem a fotkou"
+  },
+  "S19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta čínské oblohy v id: příběh anglicky, ne prázdno"
+  },
+  "S20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čistý stav: album „Masih kosong. Petakan rasi pertamamu…“"
+  },
+  "S21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: „zzqx“ -> „Tidak ada yang seperti itu. Coba nama lain.“"
+  },
+  "S22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: zen = bez čísel; po vypnutí (jiné stavy) se čísla vracejí"
+  },
+  "S23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: po 3 přeskočeních kvíz a ve výsledku „Kuis bisa dimatikan di Pengaturan.“"
+  },
+  "S24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Harga belum bisa dimuat sekarang“, tlačítko Koupit není"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: svet-1 čeká na kontrolu, tlačítko koupě zamčené a důvod"
+  },
+  "S26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: štítky „Dimainkan“, „Gratis“ (Koupeno jen atrapa)"
+  },
+  "S27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "reload uprostřed ukázky: postup beze změny, IAU, sessionStorage prázdné"
+  },
+  "S28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zablokovaný soubor koupené oblohy: hra naběhne na IAU, pokrok zůstal (bez hlášky)"
+  },
+  "S29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zavřeno křížkem bez volby: meta.souhlas=false a v téže návštěvě se už neptá"
+  },
+  "S30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: „Tolak“ -> meta.souhlas=true, reklamaOsobni=false, hra pokračuje (Virgo)"
+  },
+  "S31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "?sit-reklama=skipped: „Iklan tidak selesai, jadi tidak ada cahaya ekstra…“, světlo beze změny"
+  },
+  "S32": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "?sit-reklama=unavailable: „Iklan belum termuat…“, nabídka zmizela"
+  },
+  "S33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„Jangan sekarang“: meta.upozorneni.odmitnuto, znovu=1; neptá se hned znovu"
+  },
+  "S34": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: událost offline -> nabídka Malam Cerah skrytá, po online zpět"
+  },
+  "S36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: server vypnutý, karta Auriga „Belum berhasil dimuat. Coba lagi.“, hra jede; po zapnutí se text načetl"
+  },
+  "S37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: server vypnutý, Oblohy a Soukromí se zobrazí srozumitelně (z dříve načtených dat)"
+  },
+  "S38": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "poškozený klíč postup: „Kunjungan terakhir tidak tersimpan … cadangan dari 4.07 dimuat“"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "poškozeno bez zálohy: „Progres tidak bisa dimuat“, zmíní kód z Profilu"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„abc nonsense“ -> „Kode tidak bisa dibaca. Pastikan kode lengkap, lalu coba lagi.“"
+  },
+  "S42": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Omezit pohyb – přepínač uložen (meta.nastaveni.pohyb) a hra pak běží bez animací"
+  },
+  "S43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přes podvržené matchMedia: Nastavení má „Kurangi gerakan“ zapnuté od startu"
+  },
+  "S44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 160 %: nastavení, atlas, mapa, tah bez uříznutí v id; v en záhlaví „piece 2 of…“ (chyba)"
+  },
+  "S45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "kořenové písmo 200 %: hra se zvětší, souhlas i „Možnosti reklam“ včetně „Odmítnout vše“ dosažitelné"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: arabština zrcadlí záhlaví, menu, šipku zpět"
+  },
+  "S47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 20 jazyků přepnuto, v nastavení a mapě žádné klíče; anglicky zůstává „Today's sky (IAU)“ a obchod Oblohy"
+  },
+  "S48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: názvy a popisy obloh v indonéské hře anglicky"
+  },
+  "S49": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 320×640 mapa i tah, nic se nepřekrývá"
+  },
+  "S50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 840 a 1024 px boční list, menu i světlo klikatelné"
+  },
+  "S51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: 700×390, hlavní tlačítko vidět"
+  },
+  "S52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu: jižní polokoule: jiná první skupina (Mensa, Hydrus, Lepus…)"
+  },
+  "S53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav (70°, 21. 6.): „Malam ini di sini tidak gelap, bintang tidak terlihat.“"
+  },
+  "S54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav: 7. 1. „bulan baru. Langit paling gelap“, 22. 1. „bulan purnama“"
+  }
+ }
+}
