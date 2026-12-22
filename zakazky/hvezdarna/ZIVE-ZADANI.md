@@ -48,10 +48,9 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ:** čínská obloha je zdarma. Celé nebe = jen dnešních 5 placených obloh. Nákupy jsou zatím atrapa. Příběhy placených obloh se překládají do 18 jazyků (24. 12. ve 2:00).
 
 ## Pořadí
-Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory.
-1. Hned: vyznačený start na dnešních kouscích.
-2. Po ranní volbě: rozdělení na kousky jedním tahem, vyměnitelný seznam prvních souhvězdí, ceny, opakování, obtížnost, první návštěva.
-3. Výzkum: astrologie s onboardingem, pak vize. Stavět až po Vojtově ano.
+Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start na dnešních kouscích.
+1. Po ranní volbě: rozdělení na kousky jedním tahem, vyměnitelný seznam prvních souhvězdí, ceny, opakování, obtížnost, první návštěva.
+2. Výzkum: astrologie s onboardingem, pak vize. Stavět až po Vojtově ano.
 
 ## Změny
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
