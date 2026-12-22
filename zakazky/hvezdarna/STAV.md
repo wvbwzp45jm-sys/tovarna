@@ -998,3 +998,9 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Tereza B, Jaroslav B, Fatma B: záznamy pruchod-12/zaznamy, matice `python3 -I pruchod-12/matice.py`, chyby pruchod-12/CHYBY.md, recepty na stavy STAVY.md.
 - Běží ut12-o0 (opravy z D1, vývojářka); na konci připraví dist/pruchod-d2 pro dávku 2 (3:55; Kenji A, Dewi B, Lukas B: porty 18804–18806, atrapa +100, Sonnet, ZADANI-HRACE.md, jen složku kopie změnit na pruchod-d2 a přidat STAVY.md a CHYBY.md s úkolem ověřit opravy).
 - Potom velikost-build (AAB), jen když nikdo nesestavuje a nehraje. Žádost schvalovači pro TestFlight vložit až po 7:00. Souhrn Minii v 6:40.
+
+## 2026-12-22 4:20 · TestFlight připravený
+- Skript ~/minie/skripty/testflight.sh (zmer | nahraj), staví z commitnutého HEAD v ~/kod/nastroje/testflight, výsledek ~/minie/stav/testflight.json, log ~/minie/logy/testflight-*.log. Bez klíče jen změří.
+- Sestavení je debug (Vojta 19. 12.), pro obchod MIRASKY_RELEASE=1. testFlightInternalTestingOnly = nejde poslat do App Storu.
+- Podpis v cloudu s klíčem App Manager podle fór Applu někdy hlásí „Cloud signing permission error“, pak role Admin.
+- Žádost: ~/minie/schvalovani/testflight.txt.navrh, po 7:00 přejmenovat na testflight.txt. Archiv ani nahrání zatím neproběhly.
