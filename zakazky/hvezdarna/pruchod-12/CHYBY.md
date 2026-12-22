@@ -83,3 +83,15 @@
 | 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
 | 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | otázka |
 | 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | opravit |
+
+## D4 (Jaroslav A, Kenji B, Lukas A), sestavení db6eb66
+
+| # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
+|---|---|---|---|---|---|
+| 68 | drobná | Kenji B | 70° s. š. v červnu: „nesetmí se“, ale dlaždice mapy píšou časy viditelnosti (2×). | | opravit |
+| 69 | drobná | Kenji B | Atlas nabízí zvěrokruh „za 50 světla“ bez podmínky, obchod žádá 3 hotová souhvězdí (2×). | Atlas řekne i podmínku. | opravit |
+| 70 | drobná | Kenji B | Po řetězu „další kousek“ mapa nezůstane na zmapovaném souhvězdí. | Zopakovat na čistém stavu. | opravit |
+| 71 | drobná, jednou | Kenji B | Zen po Jasné noci ukáže „+119“. | S 55. | opravit |
+| 72 | drobná, jednou | Kenji B | Filtr „Rozdělaná“ prázdný, i když byl Perseus zpola hotový. | Zopakovat. | opravit |
+| 73 | drobná | Kenji B | ja: název obchodu „ひかりで“ zní useknutě, dvě slova pro „kousek“; web na Androidu píše „App Storeでの“ u nákupu. | Obchod podle platformy ve všech jazycích. | opravit |
+| 74 | – | Kenji B | S48 v soupisu je zastaralý, názvy obloh jsou přeložené. | | soupis |

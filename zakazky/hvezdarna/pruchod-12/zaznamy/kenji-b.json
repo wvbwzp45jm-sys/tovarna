@@ -1,0 +1,1298 @@
+{
+ "hrac": "kenji-b",
+ "commit": "db6eb66",
+ "zacatek": "2026-12-22T07:34",
+ "konec": "2026-12-22T08:35",
+ "polozky": {
+  "O01": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; zpožděný data.json: snímek „Loading the sky“ (anglicky jen v této simulaci), pak data-spusteno=1; až podle soupisu"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "první tah bez návodu, nadpis カシオペヤ座 / 1個中1個目のかけら"
+  },
+  "O03": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„全体の形 · 光なし“ po „もう一度記して開く“ a u denního souhvězdí; až podle soupisu"
+  },
+  "O04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; Orion 0/6 → +120 ひかり; až podle soupisu"
+  },
+  "O05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; Expozice tažená kolem pólu, stav.zaverka kvalita 0,95; až podle soupisu"
+  },
+  "O06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; しぶんぎ座流星群 0/8, スキップ; v dalším běhu chyceno 7/8; až podle soupisu"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "oslava po tahu, pak výsledek"
+  },
+  "O08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 夜の写真: snímek, 8時間, 323°, +119; až podle soupisu"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "sbalený výsledek, po tahu úchytem rozbalený (2/88, přesnost, +100)"
+  },
+  "O10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; odmítnutý fetch data.json: po cca 15 s blok „The game didn't start…“ (atrapa přidává technické řádky); až podle soupisu"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; poškozený postup: nadpis 前回の分が保存されていません i 進行状況を読み込めません; až podle soupisu"
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "mapa 次はどこへ？ s dlaždicemi a tlačítkem"
+  },
+  "O13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atlas 星座 · n中88"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta s názvem a štítkem 解放 / zamčená"
+  },
+  "O15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čínská obloha: karta 北斗 · Běidǒu s původním jménem; až podle soupisu"
+  },
+  "O16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 88/88: karta M 7 (これは何, 見つけ方, 物語, fotka ESO CC BY 4.0); až podle soupisu"
+  },
+  "O17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "今夜の空 se souhvězdími, Měsícem a událostí; až podle soupisu"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "クイック・クイズ, 3 možnosti"
+  },
+  "O19": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "クイズ:3問中3問 +20 ひかり"
+  },
+  "O20": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "profil s přezdívkou a avatary"
+  },
+  "O21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "album 次の目標, milníky, filtr; až podle soupisu"
+  },
+  "O22": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "ひかりで s cenami a důvody"
+  },
+  "O23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obchod 空: あなたの空 / ほかの空; až podle soupisu"
+  },
+  "O24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail ギリシャ神話 I (release bez ceny, ukázka); až podle soupisu"
+  },
+  "O25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Ptolemaios; až podle soupisu"
+  },
+  "O26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Moje noc bez ukázky; až podle soupisu"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Slavné noci; až podle soupisu"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 塩の浅瀬の星, 名前の確認待ち, koupě zamčená; až podle soupisu"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 空のすべて $9.99, 5 obloh; až podle soupisu"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: seznam 有名な夜 se 4 nocemi; až podle soupisu"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: formulář わたしの夜 (datum, čas, místo); až podle soupisu"
+  },
+  "O32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "menu 星座, ひかりで, あそびかた, 設定, verze"
+  },
+  "O33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "4 kreslené ukázky"
+  },
+  "O34": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "nastavení s přepínači"
+  },
+  "O35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "20 jazyků, 日本語 vybraný; až podle soupisu"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "text soukromí japonsky; až podle soupisu"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zdroje a licence, Mirasky 1.0; až podle soupisu"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "formulář vývojářům; až podle soupisu"
+  },
+  "O39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obrázek 1080×1350; až podle soupisu"
+  },
+  "O40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; ?sit-upoz=1: お知らせしましょうか？; až podle soupisu"
+  },
+  "O41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 広告への同意 (zástupce, webová kopie s atrapou); až podle soupisu"
+  },
+  "O42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 興味に基づく広告, 選択を保存 / すべて拒否; až podle soupisu"
+  },
+  "O43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release, 7 klepnutí na verzi: otevřelo se menu Developer (na samém konci); až podle soupisu"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "hláška zmizí sama, pod Omezit pohyb drží do klepnutí"
+  },
+  "O45": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "+ − mění zvětšení"
+  },
+  "O46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "minimapa vlevo nahoře při tahu (návštěva 2); až podle soupisu"
+  },
+  "O47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 22. 12. 22:00: サンタが手を振り返しました。ひかり +25。; až podle soupisu"
+  },
+  "O48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; na odemčené kartě rámeček „Ad 320×50“; až podle soupisu"
+  },
+  "O49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "uložený postup po prvním tahu"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "skutečný tah, postup vzrostl"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po zvednutí „Ruchbahから続けよう“"
+  },
+  "F04": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čára skočila na hvězdu i s odchylkou cca 10 px"
+  },
+  "F05": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "もう十分 → 5個中2個の星 · 残りはあとで"
+  },
+  "F06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "podržení 2,2 s spojilo kousek, +12, šedé hvězdy; až podle soupisu"
+  },
+  "F07": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po 31 s se tah uzavřel; až podle soupisu"
+  },
+  "F08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po cca 10 s nečinnosti text 星から星へなぞろう; prstenec jsem na snímku nezachytil; až podle soupisu"
+  },
+  "F09": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "どこ？ vrátilo výřez; až podle soupisu"
+  },
+  "F10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "šipka „→ ほか4個“; až podle soupisu"
+  },
+  "F11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 望遠鏡: kruh jde za prstem; až podle soupisu"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "★★★ a ★★ ve výsledcích (hranice 40/70/90 neměřeny)"
+  },
+  "F13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; světla letadla přes oblohu (snímek); až podle soupisu"
+  },
+  "F14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; řada teček vláčku družic přes obraz (3 snímky); až podle soupisu"
+  },
+  "F15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; rozmazané oranžové chomáče jdou přes hvězdy; až podle soupisu"
+  },
+  "F16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; mlha u obzoru, nápověda 地平線のもや; až podle soupisu"
+  },
+  "F17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; mlhovina, +120 ひかり; až podle soupisu"
+  },
+  "F18": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 星のみ → obyčejný tah かに座; až podle soupisu"
+  },
+  "F19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; oblouk kolem pólu, ráno vyvolaný snímek; až podle soupisu"
+  },
+  "F20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; klepáním chyceno 7/8, +70; až podle soupisu"
+  },
+  "F21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; syntetické dva prsty: zvětšení, tah zůstal; až podle soupisu"
+  },
+  "F22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; otočení: objevil se pv-sever; až podle soupisu"
+  },
+  "F23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "posun a dvojklep; až podle soupisu"
+  },
+  "F24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klepnutí v mapě změnilo dlaždici; až podle soupisu"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "+, šipky, ], 0 hýbou pohledem; až podle soupisu"
+  },
+  "F26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "šipky v dlaždicích, v arabštině obráceně; až podle soupisu"
+  },
+  "F27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "list tažen dolů a nahoru; až podle soupisu"
+  },
+  "F28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Zpět prohlížeče zavřel menu; až podle soupisu"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "次のかけら spustilo tah"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "おやすみなさい → mapa a hláška"
+  },
+  "F31": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po +5 h „かけらが3個届きました“"
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "完成"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "カード解放"
+  },
+  "F34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; もう一度記して開く: Beran odemčen; až podle soupisu"
+  },
+  "F35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; denní souhvězdí zvedlo rekord Býka 0,11 → 0,96; až podle soupisu"
+  },
+  "F36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "正確さの星 v profilu; až podle soupisu"
+  },
+  "F37": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "výběr dlaždice a 次の星座を記す"
+  },
+  "F38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "空で見る zvýraznilo souhvězdí na mapě; až podle soupisu"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "ひかり přibývá"
+  },
+  "F40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; koupě skupiny za 50: otevrene [1,2]; až podle soupisu"
+  },
+  "F41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "koupě dalekohledu 827→767; až podle soupisu"
+  },
+  "F42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; montáž 400→150, montaz true; až podle soupisu"
+  },
+  "F43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; ve výsledku ひかり60とこうかん otevřelo ひかりで; až podle soupisu"
+  },
+  "F44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 明るい夜: +100 navíc (atrapa reklamy); až podle soupisu"
+  },
+  "F45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 音楽をオンにする → hudba true; až podle soupisu"
+  },
+  "F46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 今日の星座ができました; až podle soupisu"
+  },
+  "F47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 連続記録 2 druhý den; až podle soupisu"
+  },
+  "F48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "正解 / 惜しい。これは…"
+  },
+  "F49": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3/3 → +20"
+  },
+  "F50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "すぐ遊ぶ → tah, preskoceno uloženo; až podle soupisu"
+  },
+  "F51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "今夜の空 s počtem a časy; až podle soupisu"
+  },
+  "F52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "hledání オリオン, はくちょう; až podle soupisu"
+  },
+  "F53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "filtry zužují seznam; až podle soupisu"
+  },
+  "F54": {
+   "nasel": "ne",
+   "pochopil": "ne",
+   "dokoncil": "ne",
+   "dukaz": "atlas dole jen „流星群はまだ来ていません“, seznam rojů s datem není (CHYBY 13, otázka); až podle soupisu"
+  },
+  "F55": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta: příběh, jiné kultury, foto, zdroje"
+  },
+  "F56": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 10 hotových: milník 10 達成, další 25; až podle soupisu"
+  },
+  "F57": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "filtr alba 記したもの; až podle soupisu"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 88/88: řádek M 7 → „次はM 7をプレイします。“; až podle soupisu"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; M 7 zahrán tahem na 2 kousky, karta odemčena; počítadlo n/110 po něm nepřečteno; až podle soupisu"
+  },
+  "F60": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; značky Messiera na mapě, příští v kroužku; až podle soupisu"
+  },
+  "F61": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; fotka M 7 s kreditem ESO CC BY 4.0 (M56 nezkoušen); až podle soupisu"
+  },
+  "F62": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepnutí na čínskou oblohu; až podle soupisu"
+  },
+  "F63": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "IAU postup zůstal, světlo společné; až podle soupisu"
+  },
+  "F64": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "お試し完了… 何も保存されていません; až podle soupisu"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 購入済み：空のすべて; až podle soupisu"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: koupená obloha se přepnula klepnutím na řádek; až podle soupisu"
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: vlastnene cele-nebe, všech 5 Koupeno; až podle soupisu"
+  },
+  "F68": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „いまはストアに接続できません…“; až podle soupisu"
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 大阪, 2024-07-07 → HUD 2024/7/7 22:00; až podle soupisu"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: noc zatmění 1999 → HUD 1999/8/11 12:39; až podle soupisu"
+  },
+  "F71": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F72": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přezdívka けんじ a avatar po obnovení; až podle soupisu"
+  },
+  "F73": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; obrázek se jménem souhvězdí 1080×1350; tlačítko 共有 předalo PNG (window.__stazeno); až podle soupisu"
+  },
+  "F74": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obrázek celé oblohy 1080×1350, PNG ve window.__stazeno; až podle soupisu"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "kód SIT1. (8893 znaků), コードをコピーしました; až podle soupisu"
+  },
+  "F76": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; druhé úložiště (port 18911): náhled 星座5/88, po přepsání souhlasí; až podle soupisu"
+  },
+  "F77": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepínač zůstal po obnovení; až podle soupisu"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepínač zůstal; až podle soupisu"
+  },
+  "F80": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepínač zůstal (vibrace samotné jen telefon); až podle soupisu"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; s Omezit pohyb hláška drží do klepnutí, bez něj zmizí; až podle soupisu"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "160 % hned a zůstane; až podle soupisu"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tlačítka +/− na obloze; až podle soupisu"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vypnutý kvíz nepřišel; až podle soupisu"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Zen: výsledek bez hvězdiček a počtů (po Jasné noci zůstane „+119“); až podle soupisu"
+  },
+  "F86": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; podstrčená poloha Ósaka: 北緯35°; až podle soupisu"
+  },
+  "F87": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "jižní polokoule −50; až podle soupisu"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "70° s. š. a 0° přes výběr, texty sedí; až podle soupisu"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "わたしの空ではじめる → hláška 南緯50°; až podle soupisu"
+  },
+  "F90": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; ?sit-upoz=1: vypnout a zapnout z Nastavení; až podle soupisu"
+  },
+  "F91": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; druh „roj“ vypnut a zapnut; ostatní dva neklikány; až podle soupisu"
+  },
+  "F92": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; návštěva 3, „空は待っています“: nabídka, po zaškrtnutí zap=true; až podle soupisu"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "přepnutí na العربية hned; až podle soupisu"
+  },
+  "F94": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "statistiky vypnuté → 0 záznamů; až podle soupisu"
+  },
+  "F95": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "hláška ファイルを保存しました (klikl jsem před zákazem stahování); až podle soupisu"
+  },
+  "F96": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "0件; až podle soupisu"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vzkaz v meta.vzkazy; až podle soupisu"
+  },
+  "F98": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: hláška „Store review page (after release)“; až podle soupisu"
+  },
+  "F99": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klíče postup a zaloha; záloha se načetla po poškození; až podle soupisu"
+  },
+  "F100": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; meta.upozPlan: obloha, mimo 22–7; až podle soupisu"
+  },
+  "F101": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "rovnou tah, řádek Jazyk, bez souhlasu"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po +5 h minimapa, Dnešní noc, album, bez kvízu"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "návštěva 3: kvíz a hledání"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; skrytí na 3 s: tah pokračuje; až podle soupisu"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; hodiny +20 min: kousek pokračuje „Hassalehから続けよう“; až podle soupisu"
+  },
+  "S06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po obnovení spojené čáry zůstaly; až podle soupisu"
+  },
+  "S07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; po +48 h série 2, bez výčitky; až podle soupisu"
+  },
+  "S09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„星図に記す“ aktivní, štítek počtu"
+  },
+  "S10": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "„空は待っています“ a čas"
+  },
+  "S11": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "選択済み · 次のかけらまで45分"
+  },
+  "S12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "částečný kousek bez hvězdiček"
+  },
+  "S13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "このグループはまだ開いていません"
+  },
+  "S14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "neaktivní tlačítko a důvod"
+  },
+  "S15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 開いているグループはすべて記しました; až podle soupisu"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 88/88 すべての星座を記しました + Messier; až podle soupisu"
+  },
+  "S17": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zamčená karta s vysvětlením"
+  },
+  "S18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "příběh, jména, fotky"
+  },
+  "S19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čínská karta: příběh anglicky, ne prázdno; až podle soupisu"
+  },
+  "S20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; まだ空っぽです… a tlačítko ven; až podle soupisu"
+  },
+  "S21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "見つかりません。ほかの名前を試してください; až podle soupisu"
+  },
+  "S22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; Zen: výsledek bez čísel (po Jasné noci „+119“); až podle soupisu"
+  },
+  "S23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; po 3 přeskočeních se nabídne až 3. příležitost, na konci „クイズは設定でオフにできます“; až podle soupisu"
+  },
+  "S24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: いまは価格を読み込めません; až podle soupisu"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 名前の確認待ち; až podle soupisu"
+  },
+  "S26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "プレイ中, 無料, atrapa 購入済み; až podle soupisu"
+  },
+  "S27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "obnovení v ukázce: postup beze změny; až podle soupisu"
+  },
+  "S28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; odmítnutý soubor čínské oblohy: hra naběhne na IAU, světlo zůstalo (simulace přes přepsaný fetch, texty v ní anglicky); až podle soupisu"
+  },
+  "S29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; zavřeno: v téže návštěvě se neptá, v další ano; až podle soupisu"
+  },
+  "S30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 断る: reklamaOsobni false, hra běží; až podle soupisu"
+  },
+  "S31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; skipped: hláška, bez světla; až podle soupisu"
+  },
+  "S32": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; unavailable: hláška, nabídka zmizí; až podle soupisu"
+  },
+  "S33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 今はしない: odmitnuto uloženo, pak jen přepínač v návštěvě 3; až podle soupisu"
+  },
+  "S34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; offline: 明るい夜 zmizí; až podle soupisu"
+  },
+  "S36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; offline: karta ukáže 読み込めませんでした, nespadne; až podle soupisu"
+  },
+  "S37": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "offline: Oblohy píšou, že cenu nejde načíst ( いまは価格を読み込めません); věta soukromi_offline se na webu neukazuje (jen appka); až podle soupisu"
+  },
+  "S38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; načetla zálohu a řekla to; až podle soupisu"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; bez zálohy: řekla to a zmínila kód; až podle soupisu"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "コードを読み取れません…; až podle soupisu"
+  },
+  "S42": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "přepínač se ukládá a hláška drží; klidnou oslavu jsem okem neověřil; až podle soupisu"
+  },
+  "S43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; emulace reduced-motion: pohyb=true od začátku; až podle soupisu"
+  },
+  "S44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 160 %, 320 px, 20 jazyků: mapa, Dnešní noc, atlas, nastavení bez přetečení a svislého textu; až podle soupisu"
+  },
+  "S45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; simulace 200 % na 320 px: nic přes sebe, hlavní tlačítka vidět; až podle soupisu"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "العربية: zrcadlené rozložení a šipky; až podle soupisu"
+  },
+  "S47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "20 jazyků: žádný chybějící klíč v texty/*.json, 4 obrazovky prošlé automatem; až podle soupisu"
+  },
+  "S48": {
+   "nasel": "ne",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "názvy a popisy obloh jsou dnes přeložené (ja, tr, id), takže anglický text z soupisu nenastal; až podle soupisu"
+  },
+  "S49": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 320 a 360 px bez překryvu; až podle soupisu"
+  },
+  "S50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 600, 840, 1024 px: list vedle oblohy od 840/1024, tlačítko vidět; až podle soupisu"
+  },
+  "S51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 640×360 a 844×390: hlavní tlačítko vidět a klikatelné; až podle soupisu"
+  },
+  "S52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "jih a rovník: texty sedí, „赤道“; až podle soupisu"
+  },
+  "S53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 70° s. š., červen: 今夜の空 a karta „今夜ここでは暗くならない“; dlaždice mapy ale dál píšou časy (chyba 1); až podle soupisu"
+  },
+  "S54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "připravený stav; 22. 1. 満月, 7. 1. 新月; až podle soupisu"
+  }
+ }
+}

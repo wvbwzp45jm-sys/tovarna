@@ -20,6 +20,11 @@
    "zacatek": "2026-12-21T23:47",
    "konec": "2026-12-22T00:48"
   },
+  "jaroslav-a": {
+   "commit": "db6eb6667548942f26c360b716b9772ea3980971",
+   "zacatek": "2026-12-22T07:28",
+   "konec": null
+  },
   "jaroslav-b": {
    "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
    "zacatek": "2026-12-21T23:47",
@@ -29,6 +34,16 @@
    "commit": "73a3d7f2831c6dac3793e50af94d1624c8f1b6de",
    "zacatek": "2026-12-22T03:54",
    "konec": "2026-12-22T04:46"
+  },
+  "kenji-b": {
+   "commit": "db6eb66",
+   "zacatek": "2026-12-22T07:34",
+   "konec": "2026-12-22T08:35"
+  },
+  "lukas-a": {
+   "commit": "db6eb66",
+   "zacatek": "2026-12-22 07:29",
+   "konec": "2026-12-22 08:26"
   },
   "lukas-b": {
    "commit": "73a3d7f",
@@ -72,6 +87,12 @@
     "dokoncil": "ano",
     "dukaz": "po načtení data-spusteno=1, hra naběhla"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: hra naběhla rovnou do tahu (data-spusteno)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -83,6 +104,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "release i atrapa naběhly, text 夜空を読み込み中 a pak tah"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; zpožděný data.json: snímek „Loading the sky“ (anglicky jen v této simulaci), pak data-spusteno=1; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release 18812: start ?lang=de, data-spusteno=1"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -128,6 +161,12 @@
     "dokoncil": "ano",
     "dukaz": "první tah Cassiopeia, Aries, Auriga, Perseus"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: tah Kasiopeja, „kousek 1 ze 1“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -139,6 +178,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "první tah Cassiopeia (カシオペヤ座), dále Auriga, Aries, Perseus"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "první tah bez návodu, nadpis カシオペヤ座 / 1個中1個目のかけら"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Kassiopeia Stück 1 von 1, tah 3★"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -184,6 +235,12 @@
     "dokoncil": "ano",
     "dukaz": "Yeniden haritala, denní i ukázka: v #radek 'Tüm şekil · ışık yok' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ukázka Ptolemaia: „Celý obrys · bez světla“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -195,6 +252,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "denní souhvězdí a ukázka balíčku: v záhlaví 全体の形 · 光なし (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„全体の形 · 光なし“ po „もう一度記して開く“ a u denního souhvězdí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: denní Widder znovu celý obrys „ohne Licht“, štítek v záhlaví"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -240,6 +309,12 @@
     "dokoncil": "ano",
     "dukaz": "Mlhovina dohrána: 6/6, +120 světla (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, připravený stav: „Mlhovina v Orionu | 0/7 · Orion“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -251,6 +326,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "mlhovina Orion dohrána tahy, +80 světla, stav.mlhovina M 42 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; Orion 0/6 → +120 ひかり; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 2.1. 12:00: „Orionnebel 0/6“, prach, přejeto → +120 světla (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -296,6 +383,12 @@
     "dokoncil": "ano",
     "dukaz": "Expozice po koupi montáže: snímek uložen, kvalita 0,995 (připravený stav, posun času) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Expozice | kolem Polárky · 0°“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -307,6 +400,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "oblouk Expozice, kvalita 0.954, 露出 +50 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; Expozice tažená kolem pólu, stav.zaverka kvalita 0,95; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 2.1. 22:00 (montaž): „Belichtung um den Polarstern“, oblouk 280° (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -352,6 +457,12 @@
     "dokoncil": "ano",
     "dukaz": "roj po tahu: 4/8, +40; stav.roje URS-2026:4 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Kvadrantidy | 0/8“, Přeskočit"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -363,6 +474,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "roj Kvadrantidy 0/8, klepání na meteory, QUA-2027:5; Ursidy se スキップ (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; しぶんぎ座流星群 0/8, スキップ; v dalším běhu chyceno 7/8; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Quadrantiden 2.1. · 0 von 8“, Überspringen; po 15 s výsledek (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -408,6 +531,12 @@
     "dokoncil": "ano",
     "dukaz": "po tahu oslava a list výsledku"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: oslava po tahu, „Hotovo: Kasiopeja“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -419,6 +548,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po tahu oslava a nápis 完成："
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "oslava po tahu, pak výsledek"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: oslava po tahu"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -464,6 +605,12 @@
     "dokoncil": "ano",
     "dukaz": "vyvolaný snímek po posunu času, +119 světla; čísla ukazují '8 h' místo '8 sa' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Snímek z noci · Polárka · 8 h 0 min · 323°“, dlaždice „8 h“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -475,6 +622,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karta 北極星 · 8時間0分 · 弧 323°, dlaždice 7 h / 323° / +119 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 夜の写真: snímek, 8時間, 323°, +119; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa +10 h: „Aufnahme der Nacht“ 8 h, 280°, +111; dlaždice i popisek „8 h“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -520,6 +679,12 @@
     "dokoncil": "ano",
     "dukaz": "'Tamam: Cassiopeia', tažením rozbalené detaily"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: výsledek se třemi hvězdami, rozbalený tahem nahoru (4/4, přesnost, +75)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -531,6 +696,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "sbalený, rozbalený tažením nahoru, skrytý tažením dolů (zbyl jen nadpis)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "sbalený výsledek, po tahu úchytem rozbalený (2/88, přesnost, +100)"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Fertig: Kassiopeia“, rozbalení tahem nahoru, skrytí tahem dolů"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -576,6 +753,12 @@
     "dokoncil": "ano",
     "dukaz": "data.json 404: po 15-20 s se ukáže #diag (česky); do té doby jen 'Gökyüzü yükleniyor' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kopie bez data.json: „Hra se nespustila. Zkontroluj připojení…“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -587,6 +770,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zablokovaný data.json: blok ゲームを開始できませんでした + technický výpis (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; odmítnutý fetch data.json: po cca 15 s blok „The game didn't start…“ (atrapa přidává technické řádky); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, zablokované načtení data.json: po 12 s hlášení „Das Spiel ist nicht gestartet…“ (atrapa i s výpisem chyby); předtím jen „Der Himmel lädt“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -632,6 +827,12 @@
     "dokoncil": "ano",
     "dukaz": "'İlerleme yüklenemiyor' (platný JSON se špatnou strukturou) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; chybové okno s „Pokračovat“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -643,6 +844,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "poškozený postup: 前回の分が保存されていません a záloha 4:30 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; poškozený postup: nadpis 前回の分が保存されていません i 進行状況を読み込めません; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: poškozený klíč postup → „Dein letzter Besuch wurde nicht gespeichert“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -688,6 +901,12 @@
     "dokoncil": "ano",
     "dukaz": "'Şimdi nereye?' po İyi geceler"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Kam teď?“ s dlaždicí a „Zmapovat: Vozka“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ne",
@@ -699,6 +918,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "mapa 次はどこへ? po prvním tahu"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "mapa 次はどこへ？ s dlaždicemi a tlačítkem"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Wohin jetzt?“ po Gute Nacht"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -744,6 +975,12 @@
     "dokoncil": "ano",
     "dukaz": "'Takımyıldızlar · 88’de 3'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A/atrapa: Menu → Souhvězdí; připravený stav 88/88: „Souhvězdí · 88 z 88“, karty všech 88 se otevřely bez přetečení (390/100 cs, 390/160 de+ru, 360/160 cs)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -755,6 +992,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "atlas 星座 se 88 řádky, skupiny, Messierův katalog (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atlas 星座 · n中88"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: atlas „Sternbilder · 1 von 88“, skupiny, filtr, hledání (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -800,6 +1049,12 @@
     "dokoncil": "ano",
     "dukaz": "karta Cassiopeia a Aries"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Otevřít kartu“, karta Kasiopeja"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -811,6 +1066,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karta Cassiopeia: foto se zdrojem, příběhy, kultury"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta s názvem a štítkem 解放 / zamčená"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta Kassiopeia a Widder z „Steckbrief öffnen“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -856,6 +1123,12 @@
     "dokoncil": "ano",
     "dukaz": "karta Northern Dipper na čínské obloze, příběh anglicky"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: karta Severní naběračka s „北斗 · Běidǒu“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -867,6 +1140,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karta Northern Dipper: 北斗 · Běidǒu, lang zh-Hant, zdroje (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čínská obloha: karta 北斗 · Běidǒu s původním jménem; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: karta „Nördlicher Scheffel“, 北斗 · Běidǒu, Quellen und Lizenzen (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -912,6 +1197,12 @@
     "dokoncil": "ano",
     "dukaz": "karta M44 s fotkou a kreditem NOIRLab CC BY 4.0 (připravený stav 88/88) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, připravený stav: karta M 75 „Freigeschaltet“, „Was ist das“, fotka"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -923,6 +1214,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karty M 45 a M 57 s fotkou a autorem (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 88/88: karta M 7 (これは何, 見つけ方, 物語, fotka ESO CC BY 4.0); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: karta M 31 (Was ist das, So findest du es, Geschichte, fotka), připravený stav (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -968,6 +1271,12 @@
     "dokoncil": "ano",
     "dukaz": "'Bu gece 88 takımyıldızdan 49 tanesi görünüyor'"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Dnes v noci je vidět 50 z 88 souhvězdí“, Měsíc, událost"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -979,6 +1288,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "今夜の空: 49–50 z 88, tři souhvězdí, Měsíc, další roj (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "今夜の空 se souhvězdími, Měsícem a událostí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A 3. návštěva: „Heute Nacht sind 49 von 88 …“, Vollmond, Ursiden"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1024,6 +1345,12 @@
     "dokoncil": "ano",
     "dukaz": "'Hızlı test' v návštěvě 3"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A, 3. návštěva"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1035,6 +1362,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kvízová otázka se dvěma a více možnostmi (připravený stav)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "クイック・クイズ, 3 možnosti"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A 3. návštěva: „Welches Sternbild ist das?“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -1080,6 +1419,12 @@
     "dokoncil": "ano",
     "dukaz": "výsledek kvízu 'Test: 3’te 3', +20; při 1 správné '3’te 1', +5 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Kvíz: 2 ze 3 · +10 světla“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1091,6 +1436,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "výsledek kvízu 3/3 a +20 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "クイズ:3問中3問 +20 ひかり"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Quiz: 3 von 3 +20 Licht“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -1136,6 +1493,12 @@
     "dokoncil": "ano",
     "dukaz": "Profil, přezdívka, avatary"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: Profil (přezdívka, avatary, postup)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1147,6 +1510,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "profil: přezdívka, avatary, součty"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "profil s přezdívkou a avatary"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Profil, přezdívka, 12 avatarů, Mein Himmel 0/88 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1192,6 +1567,12 @@
     "dokoncil": "ano",
     "dukaz": "'Gökyüzü haritan' 3/88"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Profil → Tvá mapa oblohy, 26 z 50, milníky 10 a 25 dosaženo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1203,6 +1584,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "album あなたの星図 s 88 kartami, 12/25 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "album 次の目標, milníky, filtr; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Deine Himmelskarte“ (prázdné) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1248,6 +1641,12 @@
     "dokoncil": "ano",
     "dukaz": "seznam vylepšení, koupen dalekohled, u neaktivních důvod (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: klepnutí na číslo světla otevřelo „Za světlo“, „Za peníze se koupit nedá“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1259,6 +1658,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "ひかりで: skupina, montáž, dalekohled"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ひかりで s cenami a důvody"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Menu → Für Licht"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1304,6 +1715,12 @@
     "dokoncil": "ano",
     "dukaz": "obchod Gökyüzleri, obsah anglicky"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: mapa „Obloha… změnit“ → Oblohy (Tvoje, Další oblohy)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1315,6 +1732,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "obchod 空 s cenami atrapy (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obchod 空: あなたの空 / ほかの空; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Himmel“, oddíly DEINE a WEITERE HIMMEL"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1360,6 +1789,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Greek Myths I"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Řecké mýty I, náhled, ukázka, obsah, zdroje"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1371,6 +1806,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "detail Greek Myths I, ukázka a koupě (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail ギリシャ神話 I (release bez ceny, ukázka); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: detail Griechische Mythen I, náhled, „Probe: Große Bärin“, popis (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1416,6 +1863,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Ptolemaios, 48 obrazců (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Ptolemaiovo nebe, 48 obrazců"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1427,6 +1880,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "detail Ptolemy's sky (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Ptolemaios; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: detail Ptolemäus, náhled, 48, „Probe: Kleiner Bär“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1472,6 +1937,12 @@
     "dokoncil": "ano",
     "dukaz": "detail My Night, pochopeno: datum, čas, obec, planety a Měsíc"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Moje noc, bez ukázky"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1483,6 +1954,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "detail My Night (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Moje noc bez ukázky; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A 3. návštěva: detail „Meine Nacht“ (release), bez náhledu a ukázky"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1528,6 +2011,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Slavných nocí: 4 noci, bez ukázky; stránka jde posouvat do strany (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Slavné noci, 4 noci, bez ukázky"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1539,6 +2028,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "detail Famous nights (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Slavné noci; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: detail Berühmte Nächte, 4 noci, bez ukázky (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1584,6 +2085,12 @@
     "dokoncil": "ano",
     "dukaz": "svet-1 'İsim kontrolü bekleniyor', koupě zamčená (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: Solná mělčina „Čeká na kontrolu jmen“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1595,6 +2102,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "detail Salt Shallows: koupě zamčená, 名前の確認待ち (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 塩の浅瀬の星, 名前の確認待ち, koupě zamčená; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa nákup: Sterne der Salzuntiefe zobrazena, „Wartet auf die Namensprüfung“, koupit neaktivní, „Probe: Lampe des Furtgängers“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1640,6 +2159,12 @@
     "dokoncil": "ano",
     "dukaz": "detail The Whole Sky (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: detail Celé nebe, 5 obloh a věta slibu"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1651,6 +2176,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "The Whole Sky $9.99, seznam 5 obloh (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 空のすべて $9.99, 5 obloh; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa nákup: „Der ganze Himmel“ 9,99 $, obsah vyjmenován (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1696,6 +2233,12 @@
     "dokoncil": "ano",
     "dukaz": "seznam Slavné noci se 4 nocemi po koupi atrapou (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa nákupu: seznam 4 nocí"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1707,6 +2250,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "seznam čtyř nocí na obloze Famous nights (R, atrapa nákupu) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: seznam 有名な夜 se 4 nocemi; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: list Meine Nacht (datum, čas, místo, „Jahre 1550 bis 2650“, „bleiben nur auf dem Telefon“) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1752,6 +2307,12 @@
     "dokoncil": "ano",
     "dukaz": "formulář Benim gecem, obec Istanbul (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa nákupu: formulář datum, čas, obec, „Ukázat moji noc“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1763,6 +2324,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "formulář わたしの夜: datum, čas, místo, tlačítko (R, atrapa nákupu) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: formulář わたしの夜 (datum, čas, místo); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Berühmte Nächte, 4 noci s popisy a zdroji (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1808,6 +2381,12 @@
     "dokoncil": "ano",
     "dukaz": "menu se 4 položkami"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: Menu „Kam dál?“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1819,6 +2398,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "menu 星座 / ひかりで / あそびかた / 設定 / verze 1.0"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "menu 星座, ひかりで, あそびかた, 設定, verze"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: menu Sternbilder, Für Licht, So spielst du, Einstellungen, vydavatel"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -1864,6 +2455,12 @@
     "dokoncil": "ano",
     "dukaz": "'Nasıl oynanır'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: Jak hrát"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1875,6 +2472,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "text あそびかた (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "4 kreslené ukázky"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „So spielst du“ s ukázkami (text; kresby neposuzovány snímkem) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -1920,6 +2529,12 @@
     "dokoncil": "ano",
     "dukaz": "'Ayarlar' se všemi přepínači (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: Nastavení"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1931,6 +2546,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "obrazovka 設定 se všemi volbami (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "nastavení s přepínači"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Einstellungen se všemi přepínači (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -1976,6 +2603,12 @@
     "dokoncil": "ano",
     "dukaz": "'Dil' 20 jazyků (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Jazyk: 20 jazyků + systém, Deutsch přepnul hned"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1987,6 +2620,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "20 jazyků + zpět (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "20 jazyků, 日本語 vybraný; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Sprache, 20 jazyků (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2032,6 +2677,12 @@
     "dokoncil": "ano",
     "dukaz": "'Gizlilik ve reklamlar' s webovou větou (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Soukromí a reklama“ text"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2043,6 +2694,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "プライバシーと広告, zmiňuje stahování velkých Messierových fotek a IP (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "text soukromí japonsky; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Datenschutz und Werbung“, text o banneru a „Im Web regelt die Seite … die Einwilligung“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2088,6 +2751,12 @@
     "dokoncil": "ano",
     "dukaz": "zdroje se zobrazí online, celé česky; offline jen verze (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Titulky a licence“, verze „Mirasky 1.0“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2099,6 +2768,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "クレジットとライセンス a Mirasky 1.0 (texty česky, viz CHYBY 11) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zdroje a licence, Mirasky 1.0; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Mitwirkende und Lizenzen“, „Mirasky 1.0“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2144,6 +2825,12 @@
     "dokoncil": "ano",
     "dukaz": "vzkaz 'deneme' uložen, 'Teşekkürler!' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Napsat vývojářům“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2155,6 +2842,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "vzkaz uložen, hláška ありがとう！スマホに保存したよ。 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "formulář vývojářům; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Den Entwicklern schreiben“, „Danke! Auf deinem Handy gespeichert.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2200,6 +2899,12 @@
     "dokoncil": "ano",
     "dukaz": "náhled sdílení, obrázek šířky 1080 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; náhled sh-obrazek 1080×1350"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2211,6 +2916,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "náhled sdílení s obrázkem 1080×1350 わたしの空 1/88 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obrázek 1080×1350; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Teilen“ náhled, obrázek 1080×1350 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2256,6 +2973,12 @@
     "dokoncil": "ano",
     "dukaz": "vlastní otázka na upozornění a 'Şimdi değil' (?sit-upoz=1) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ?sit-upoz=1: „Mám ti dát vědět?“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2267,6 +2990,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po おやすみなさい v návštěvě 1: お知らせしましょうか？ (?sit-upoz=1) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; ?sit-upoz=1: お知らせしましょうか？; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-upoz=1: „Gute Nacht“ → „Soll ich dir Bescheid geben?“ Mitteilungen erlauben / Jetzt nicht (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2312,6 +3047,12 @@
     "dokoncil": "ano",
     "dukaz": "'Reklam onayı' po Sonraki parça, zástupný text i na webu"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: „Souhlas s reklamou“ po 2. návštěvě (release web ho záměrně nezobrazuje)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2323,6 +3064,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zástupný souhlas 同意する / 断る / オプションを管理 (atrapa, R) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 広告への同意 (zástupce, webová kopie s atrapou); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa JN: „Einwilligung zu Werbung“ po Nächstes Stück, připravený stav (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2368,6 +3121,12 @@
     "dokoncil": "ano",
     "dukaz": "souhlas: volby s přepínačem osobní reklamy (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Spravovat možnosti“ → „Možnosti reklam“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ne",
@@ -2379,6 +3138,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "広告のオプション: přepínač, 選択を保存, すべて拒否 (atrapa, R) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 興味に基づく広告, 選択を保存 / すべて拒否; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Werbeoptionen“, přepínač a Auswahl speichern / Alle ablehnen (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2424,6 +3195,12 @@
     "dokoncil": "ano",
     "dukaz": "release 18803: 7 klepnutí na 'Mirasky 1.0' v Titulcích otevřelo vývojářské menu (anglické), meta.ladeni.odemceno=true (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "chybí",
+    "pochopil": "chybí",
+    "dokoncil": "chybí",
+    "dukaz": "chybí"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2435,6 +3212,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "release: 7 klepnutí na verzi v Nastavení, anglické Developer (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release, 7 klepnutí na verzi: otevřelo se menu Developer (na samém konci); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: 7 klepnutí na „Mirasky 1.0“ → anglické „Developer“ menu (až na konci průchodu) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2480,6 +3269,12 @@
     "dokoncil": "ano",
     "dukaz": "hláška 'Sen oynamasan da yıldızlar çoğalır.'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: hláška „Hvězdy budou přibývat, i když nehraješ.“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2491,6 +3286,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "hlášky (např. おかえりなさい…, 購入を復元しました。)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hláška zmizí sama, pod Omezit pohyb drží do klepnutí"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Getauscht. 473 Licht übrig.“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -2536,6 +3343,12 @@
     "dokoncil": "ano",
     "dukaz": "tlačítka + a − na mapě mění zvětšení"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: +/− vpravo na mapě"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2547,6 +3360,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kapsle + − a tlačítko severu, po klepnutí zmizí a mapa je zpět"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "+ − mění zvětšení"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: tlačítka + − na mapě vidět"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -2592,6 +3417,12 @@
     "dokoncil": "ano",
     "dukaz": "minimapa od návštěvy 2"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A, 2. návštěva: malá obloha vlevo nahoře (co to je, neřekne)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2603,6 +3434,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "minimapa vlevo nahoře při tahu"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "minimapa vlevo nahoře při tahu (návštěva 2); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A 2. návštěva: minimapa vlevo nahoře při tahu"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -2648,6 +3491,12 @@
     "dokoncil": "ano",
     "dukaz": "Santa: klepnutí, 'Noel Baba da el salladı. +25 ışık.', 200 na 225 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 22. 12. 22:00: „Santa zamával zpátky. +25 světla.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2659,6 +3508,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "klepnutí na saně: ひかり +25, 107→132 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 22. 12. 22:00: サンタが手を振り返しました。ひかり +25。; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 22. 12. 22:00, stupeň 2: po dokončení Krebs a roji přeletí sob, klepnutí → „Der Weihnachtsmann hat zurückgewinkt. +25 Licht.“ (přelet jen ~8 s) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2704,6 +3565,12 @@
     "dokoncil": "ano",
     "dukaz": "na odemčené kartě místo 'Ad 320×50' (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: na odemčené kartě „Ad 320×50“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2715,6 +3582,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "na kartě zástupný pruh Ad 320×50 (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; na odemčené kartě rámeček „Ad 320×50“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: na odemčené kartě „Ad 320×50“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -2760,6 +3639,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: skutečný banner je v nativním pluginu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2768,6 +3653,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -2816,6 +3713,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: skutečná reklama je v nativním SDK; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2824,6 +3727,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -2872,6 +3787,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémový souhlas UMP/ATT; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2880,6 +3801,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -2928,6 +3861,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémový dialog upozornění; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2936,6 +3875,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -2984,6 +3935,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémová výzva obchodu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2992,6 +3949,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -3040,6 +4009,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémový list sdílení; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3048,6 +4023,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -3096,6 +4083,12 @@
     "dokoncil": "ano",
     "dukaz": "'Yıldızdan yıldıza çiz', uložený postup po tahu"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Veď prst od hvězdy ke hvězdě.“, postup Cas=5"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3107,6 +4100,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "tah po čárkách dokončil souhvězdí"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "uložený postup po prvním tahu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Zieh von Stern zu Stern.“, první tah"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -3152,6 +4157,12 @@
     "dokoncil": "ano",
     "dukaz": "čáry a výsledek +100 ışık"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: tah prošel, světlo 0→100"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3163,6 +4174,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "spojování tažením"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "skutečný tah, postup vzrostl"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: tah spojil hvězdy, Kassiopeia hotová"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -3208,6 +4231,12 @@
     "dokoncil": "ano",
     "dukaz": "po prvním úseku 'Ruchbah yıldızından devam et'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: po zvednutí „Pokračuj od Mahasim. Nikam to nespěchá.“, spojené zůstaly"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3219,6 +4248,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "souhvězdí dokončeno po více tazích (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po zvednutí „Ruchbahから続けよう“"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Kassiopeia po hranách, „Mach bei Ruchbah weiter. Es eilt nicht.“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -3264,6 +4305,12 @@
     "dokoncil": "ano",
     "dukaz": "čára se při tahu přichytí ke hvězdě (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: čára se přichytila k hvězdě (tah o 6–8 px vedle prošel)"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3275,6 +4322,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "bod asi 20 px mimo se přichytil (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čára skočila na hvězdu i s odchylkou cca 10 px"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: čára se chytá hvězdy, tah blízko hvězdy spojil"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3320,6 +4379,12 @@
     "dokoncil": "ne",
     "dukaz": "Yeter na větvených obrazcích: hláška '4 z 7', ale postup a světlo se neuloží: NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A viděl „Stačí“ po zvednutí prstu; klepnuto podle soupisu: „3 z 7 hvězd · zbytek počká“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3331,6 +4396,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "もう十分: カシオペヤ座 · 5個中3個の星, rozdelane uloženo"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "もう十分 → 5個中2個の星 · 残りはあとで"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Genug“ po jedné hraně → „Krebs · 2 von 5 Sternen · der Rest kann warten“, po reloadu hrana zůstala (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3376,6 +4453,12 @@
     "dokoncil": "ano",
     "dukaz": "podržení hvězdy 1,5 s spojí celý kousek (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; podržení hvězdy 2,6 s spojilo Kasiopeju („+15 světla“)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3387,6 +4470,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "podržení 2,6 s spojilo kousek, karta zůstala zamčená (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "podržení 2,2 s spojilo kousek, +12, šedé hvězdy; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: podržení 2,3 s spojí celý kousek Kassiopeie, 0★, +15 světla (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3432,6 +4527,12 @@
     "dokoncil": "ano",
     "dukaz": "tah se po 30 s uzavřel (31 s): 'Acubens yıldızından devam et. Acele yok.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; prst položený 36 s: tah se uzavřel, „Pokračuj od Ruchbah“ + Stačí"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3443,6 +4544,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "držený tah se po ~30 s sám uzavřel (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 31 s se tah uzavřel; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: tah držený 33 s mimo hvězdy se v 29. s sám ukončil (rozdelane t:29), další pohyby ignorované; rAF nahrazen časovačem (panel skrytý) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3488,6 +4601,12 @@
     "dokoncil": "ano",
     "dukaz": "po 8 s nápověda 'Yeşil halkadaki yıldızdan devam et.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A viděl nápovědu; po 9 s „Veď prst od hvězdy ke hvězdě.“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3499,6 +4618,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po chvíli nápověda s pohybující se tečkou"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po cca 10 s nečinnosti text 星から星へなぞろう; prstenec jsem na snímku nezachytil; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A/atrapa: text „Mach bei … weiter“ a trojúhelník nad hvězdou"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3544,6 +4675,12 @@
     "dokoncil": "ano",
     "dukaz": "'Neredeler?' vrátil výřez (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Cefeus: dvojklep + „Kde jsou?“ vrátil výřez"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3555,6 +4692,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "どこ？ vrátilo výřez (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "どこ？ vrátilo výřez; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa stupeň 4–5: po přiblížení „Wo sind sie?“ vrátí výřez (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3600,6 +4749,12 @@
     "dokoncil": "ano",
     "dukaz": "šipka '→ 5 tane daha' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „← 3 další“, klepnutí vrátí výřez"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3611,6 +4766,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "šipka → ほか4個 / ほか5個 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipka „→ ほか4個“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po přiblížení šipka „↑ 6 weitere“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3656,6 +4823,12 @@
     "dokoncil": "ano",
     "dukaz": "tlačítko Teleskop: kruh za prstem (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Jednorožec: „Dalekohled“ a držení = zvětšovací kruh"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3667,6 +4840,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kruh dalekohledu u prstu, aria-pressed (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 望遠鏡: kruh jde za prstem; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, Eridanus: „Fernrohr“ → zvětšený kruh za prstem (screenshot) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3712,6 +4897,12 @@
     "dokoncil": "ano",
     "dukaz": "3 hvězdičky, rekord %100"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: tři hvězdy a přesnost ve výsledku"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3723,6 +4914,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "výsledky s 0–3 hvězdami"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "★★★ a ★★ ve výsledcích (hranice 40/70/90 neměřeny)"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: 3★ přesný tah, 2★ u křivého Widderu (rekord 79 %)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -3768,6 +4971,12 @@
     "dokoncil": "ano",
     "dukaz": "letadlo přeletělo (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: letadlo přeletělo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3779,6 +4988,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "světla letadla přes hvězdy (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; světla letadla přes oblohu (snímek); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Neu: Flugzeuge. Dein Strich fängt sie nicht…“ (skupina 2); let letadla jsem neviděl, jen hlášku (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3824,6 +5045,12 @@
     "dokoncil": "ano",
     "dukaz": "vláček družic (připravený stav, soumrak) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: řada teček vláčku po ~30 s"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3835,6 +5062,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "řada teček vláčku družic (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; řada teček vláčku družic přes obraz (3 snímky); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 17:40, Großer Bär (stupeň 3): přelétá řada světel přes oblohu; zpráva o vláčku se neukázala, přebila ji „größer als das Display“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3880,6 +5119,12 @@
     "dokoncil": "ano",
     "dukaz": "mraky; vypadají jako oranžové skvrny (vzhled) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: oranžové mraky"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3891,6 +5136,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "oranžové mraky (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; rozmazané oranžové chomáče jdou přes hvězdy; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Neu: Wolken. Nach ein paar Sekunden ziehen sie weiter…“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3936,6 +5193,12 @@
     "dokoncil": "ano",
     "dukaz": "mlha u obzoru (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Nové: opar u obzoru.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3947,6 +5210,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "opar u obzoru (地平線のもや) (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; mlha u obzoru, nápověda 地平線のもや; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, stupeň 5: „Neu: Dunst am Horizont“; vizuálně slabé (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -3992,6 +5267,12 @@
     "dokoncil": "ano",
     "dukaz": "Mlhovina: hlazení a hledání skrytých hvězd, výsledek 6/6 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: hlazení vodorovně, „+140 světla“, stav.svetlo 92→232"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4003,6 +5284,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "mlhovina Orion, světlo připsáno (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; mlhovina, +120 ひかり; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: hlazení prachu → „Orionnebel +120 Licht“, uložené světlo 135 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4048,6 +5341,12 @@
     "dokoncil": "ano",
     "dukaz": "'Yalnızca yıldızlar' spustilo obyčejný tah (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Jen hvězdy“ spustil obyčejný tah „Rak | kousek 1 ze 1“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4059,6 +5358,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "星のみ dalo obyčejný kousek (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 星のみ → obyčejný tah かに座; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Nur Sterne“ → obyčejný tah Krebs (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4104,6 +5415,12 @@
     "dokoncil": "ano",
     "dukaz": "tah kolem pólu uložil snímek (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: oblouk proti směru hodin, „Expozice | +70 světla“, stav.zaverka kvalita 1"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4115,6 +5432,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "oblouk expozice (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; oblouk kolem pólu, ráno vyvolaný snímek; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: tah kolem pólu → stav.zaverka kvalita 0.92 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4160,6 +5489,12 @@
     "dokoncil": "ano",
     "dukaz": "chycené meteory ve výsledku (4/8); rok vypsán '2.026' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav, klepání: 7/8, stav.roje {\"QUA-2027\":7}"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4171,6 +5506,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "chytané meteory, počet ve stavu roje (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; klepáním chyceno 7/8, +70; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: ťukání na meteory (souřadnice čteny z plátna), 4 z 8, stav.roje QUA-2027=4, +40 světla (syntetické) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4216,6 +5563,12 @@
     "dokoncil": "ano",
     "dukaz": "zvětšení dvěma prsty (syntetické dotyky) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické dva prsty: přiblížení, tah se nerozpadl"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4227,6 +5580,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "přiblížení dvěma prsty (umělé doteky) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; syntetické dva prsty: zvětšení, tah zůstal; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: syntetické dva prsty, obraz se zvětšil, kousek zůstal (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4272,6 +5637,12 @@
     "dokoncil": "ano",
     "dukaz": "otočení mapy, objevilo se tlačítko na sever (syntetické dotyky) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; otočení dvěma prsty, objevilo se tlačítko „Zpět na sever“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4283,6 +5654,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "otočení dvěma prsty: východ nahoře, objevilo se tlačítko severu, to vrátilo sever (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; otočení: objevil se pv-sever; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: otočení dvěma prsty (syntetické) → tlačítko kompasu pv-sever (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4328,6 +5711,12 @@
     "dokoncil": "ano",
     "dukaz": "posun a dvojklep (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; dvojklep přiblížil (syntetické dotyky)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4339,6 +5728,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "posun a dvojklep (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "posun a dvojklep; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa mapa: dvojklep zvětší, tah posune, dvojklep vrátí (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4384,6 +5785,12 @@
     "dokoncil": "ano",
     "dukaz": "klepnutí do mapy vybralo souhvězdí (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; klepnutí do mapy vybralo Andromedu / Vodnáře"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4395,6 +5802,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "klepnutí do mapy vybralo Býka, tlačítko se změnilo (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí v mapě změnilo dlaždici; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa mapa: klepnutí na Andromedu → „Einzeichnen: Andromeda“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4440,6 +5859,12 @@
     "dokoncil": "ano",
     "dukaz": "klávesy +, šipky, ] pohnuly pohledem (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; + šipky [ 0 mění pohled"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4451,6 +5876,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "klávesy + − šipky [ ] 0 mění plátno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "+, šipky, ], 0 hýbou pohledem; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: + − šipky [ ] 0 mění pohled (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4496,6 +5933,12 @@
     "dokoncil": "ano",
     "dukaz": "šipky v dlaždicích výběru; v arabštině obráceně (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; šipka dolů posunula výběr dlaždice"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4507,6 +5950,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "v arabštině šipky v dlaždicích obrácené (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipky v dlaždicích, v arabštině obráceně; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: šipky v dlaždicích mění výběr; v arabštině obráceně (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4552,6 +6007,12 @@
     "dokoncil": "ano",
     "dukaz": "list výsledku rozbalen tažením (syntetickým; tažení nástrojem a klepnutí na úchyt nerozbalilo, jednou)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; list stažen a vytažen (syntetický tah)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4563,6 +6024,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "list mapy stažen dolů i nahoru (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "list tažen dolů a nahoru; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: list mapy tažením dolů sbalen (top 228→772) a zpět (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4608,6 +6081,12 @@
     "dokoncil": "ano",
     "dukaz": "Zpět prohlížeče zavřelo menu (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Zpět prohlížeče zavřel atlas, zůstal na mapě"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4619,6 +6098,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zpět v prohlížeči zavřelo menu, jazyk i nastavení postupně (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Zpět prohlížeče zavřel menu; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: history.back v Nastavení zavře vrstvu do menu (na mapě „odejde“ nezkoušeno) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -4664,6 +6155,12 @@
     "dokoncil": "ano",
     "dukaz": "'Sonraki parça' spustila nový tah"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Další kousek“ spustil Beran a Perseus"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -4675,6 +6172,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "次のかけら nabídne další tah"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "次のかけら spustilo tah"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Nächstes Stück“ spustil další tah"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -4720,6 +6229,12 @@
     "dokoncil": "ano",
     "dukaz": "'İyi geceler' vedlo na mapu s hláškou"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Dobrou noc“ → mapa a „Hvězdy budou přibývat…“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -4731,6 +6246,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "おやすみなさい vrátí na mapu"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "おやすみなさい → mapa a hláška"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Gute Nacht → mapa, „Es kommen immer mehr Sterne dazu“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -4776,6 +6303,12 @@
     "dokoncil": "ano",
     "dukaz": "'3 parça geldi' po +5 h"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Další kousek dnes v 8:15“, po posunu „přibyly 3 kousky“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4787,6 +6320,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "3 kousky, při 0 空は待っています a čas dalšího"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po +5 h „かけらが3個届きました“"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po +17 h „3 Stücke dazugekommen“; atrapa zasobnik=0 ukazuje čas dalšího (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -4832,6 +6377,12 @@
     "dokoncil": "ano",
     "dukaz": "'Tamam: Auriga'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Hotovo: Vozka“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -4843,6 +6394,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "souhvězdí dokončeno a započítáno"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "完成"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Fertig: Fuhrmann“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -4888,6 +6451,12 @@
     "dokoncil": "ano",
     "dukaz": "'Kart açıldı' a 'Kartı aç'"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Karta odemčená“"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -4899,6 +6468,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "カード解放 při ≥40 %"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "カード解放"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Steckbrief freigeschaltet“, karta"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -4944,6 +6525,12 @@
     "dokoncil": "ano",
     "dukaz": "zmapovat znovu odemklo kartu (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Zmapovat znovu a odemknout“ → karta odemčená (99 %)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4955,6 +6542,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "もう一度記して開く: druhý tah 99 % kartu odemkl (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; もう一度記して開く: Beran odemčen; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Neu einzeichnen und freischalten“ → Kassiopeia odemčena (odemcene.Cas), syntetický tah (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5000,6 +6599,12 @@
     "dokoncil": "ano",
     "dukaz": "'Rekorun %100' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; rekord Kasiopeji 0 % → 99 %"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5011,6 +6616,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "rekord Vir 0,50 → 0,99 po denním tahu (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; denní souhvězdí zvedlo rekord Býka 0,11 → 0,96; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: rekord Cas po překreslení 0.9975 (z 0★); opakované zlepšení viz Widder v A (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5056,6 +6673,12 @@
     "dokoncil": "ano",
     "dukaz": "'İsabet yıldızları: 6' v Profilu (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Profil „Hvězdičky za přesnost: 3“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5067,6 +6690,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "正確さの星 24 = součet z rekordů (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "正確さの星 v profilu; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Sternchen für Genauigkeit: 12“ = 4 souhvězdí po 3★ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5112,6 +6747,12 @@
     "dokoncil": "ano",
     "dukaz": "výběr dalšího souhvězdí, tah začal (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vybraná dlaždice → „Zmapovat: …“ spustilo tah"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5123,6 +6764,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "dlaždice a 星図に記す"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "výběr dlaždice a 次の星座を記す"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: dlaždice + „Einzeichnen: …“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5168,6 +6821,12 @@
     "dokoncil": "ano",
     "dukaz": "karta, ukázat na obloze: mapa se zvýraznila (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A karta měla „Ukázat na obloze“; klepnuto: Andromeda zvýrazněná a celá v obraze"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ne",
@@ -5179,6 +6838,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "空で見る ukázalo Cassiopeiu na mapě (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "空で見る zvýraznilo souhvězdí na mapě; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Am Himmel zeigen“ → mapa se zvýrazněným souhvězdím (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5224,6 +6895,12 @@
     "dokoncil": "ano",
     "dukaz": "světlo 0→100→219→298"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: světlo 100→175→252→371"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -5235,6 +6912,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "světlo se po tahu zvýšilo"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ひかり přibývá"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: světlo 100→523"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5280,6 +6969,12 @@
     "dokoncil": "ano",
     "dukaz": "koupena další skupina (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: skupina 2 koupena, stav.otevrene [1,2], 1000→950"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5291,6 +6986,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "koupena skupina 2: 400→350 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; koupě skupiny za 50: otevrene [1,2]; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Für Licht, Tierkreis za 50 („Getauscht. 473 Licht übrig.“)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5336,6 +7043,12 @@
     "dokoncil": "ano",
     "dukaz": "koupen dalekohled (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; dalekohled úroveň 2, „Vyměněno. Zbývá 532 světla.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5347,6 +7060,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "dalekohled úroveň 1 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "koupě dalekohledu 827→767; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, připravené světlo 500: Fernrohr za 60 → dalekohled 1, „Getauscht. 440 Licht übrig.“, další stupeň 108 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5392,6 +7117,12 @@
     "dokoncil": "ano",
     "dukaz": "koupena montáž (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: stav.montaz true (890→640)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5403,6 +7134,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "montáž: 300→50, stav.montaz true, こうかんしました (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; montáž 400→150, montaz true; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, připravený stav (10. den): Fernrohr-Montierung za 250 → „gehört dir“, 190 Licht (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5448,6 +7191,12 @@
     "dokoncil": "ano",
     "dukaz": "nabídka výměny za světlo otevřela vylepšení (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, připravený stav: ve výsledku „Vyměnit za 60 světla“ otevře Za světlo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5459,6 +7208,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "ひかり60とこうかん ve výsledku otevřelo ひかりで (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; ve výsledku ひかり60とこうかん otevřelo ひかりで; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: ve výsledku „Für 60 Licht tauschen“ → otevře Für Licht (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5504,6 +7265,12 @@
     "dokoncil": "ano",
     "dukaz": "Berrak Gece x2: +140 (atrapa reklamy) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A, 3. návštěva: „Jasná noc ×2“ klepnuta, atrapa reklamy, „+80 světla navíc“, 536→616"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5515,6 +7282,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "明るい夜: 211→330, +119 追加 (R, atrapa reklamy) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 明るい夜: +100 navíc (atrapa reklamy); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Klare Nacht ×2 → +100 extra, meta.jasna.n 1, připravený stav (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5560,6 +7339,12 @@
     "dokoncil": "ano",
     "dukaz": "'Müziği aç' v rozbaleném výsledku nastavilo hudba=true (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: „Zapnout hudbu“ ve výsledku → nastaveni.hudba true"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5571,6 +7356,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "音楽をオンにする: meta.nastaveni.hudba true (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 音楽をオンにする → hudba true; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa čistý stav: po 1. Kassiopeii „Musik einschalten“ → meta.nastaveni.hudba true (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5616,6 +7413,12 @@
     "dokoncil": "ano",
     "dukaz": "denní souhvězdí dohráno, 'hotovo' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Dnešní souhvězdí je hotové · Série: 1“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5627,6 +7430,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "今日の星座 dohráno, meta.denni hotovo (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 今日の星座ができました; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A 3. návštěva: „Sternbild des Tages: Widder“, překreslen, „geschafft“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5672,6 +7487,12 @@
     "dokoncil": "ano",
     "dukaz": "série 1, 2, 3 ('Seri: n') (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun o den: „Série: 2“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5683,6 +7504,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "連続記録 5 → 6 po vynechaných dnech (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 連続記録 2 druhý den; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: denní Widder, po +24 h denní Orion → „Serie: 2“ (připravený posun času) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5728,6 +7561,12 @@
     "dokoncil": "ano",
     "dukaz": "správná odpověď, +5 světla (100 na 105)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: kvíz „Přesně tak.“, světlo +5"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5739,6 +7578,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "正解。/ 惜しい。これはおひつじ座。 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "正解 / 惜しい。これは…"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: kvíz „Genau.“, světlo 424→444"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5784,6 +7635,12 @@
     "dokoncil": "ano",
     "dukaz": "3 ze 3: +20 světla (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Kvíz: 3 ze 3 · +20 světla“ (Math.random zafixován)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5795,6 +7652,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "3 ze 3: +20 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "3/3 → +20"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Quiz: 3 von 3 +20 Licht“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -5840,6 +7709,12 @@
     "dokoncil": "ano",
     "dukaz": "'Hemen oyna' přeskočilo kvíz, tah začal (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Rovnou hrát“ → tah Perseus"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -5851,6 +7726,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "すぐ遊ぶ přeskočilo kvíz"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "すぐ遊ぶ → tah, preskoceno uloženo; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Gleich spielen“ → tah Krebs, kvizStav.preskoceno 1 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5896,6 +7783,12 @@
     "dokoncil": "ano",
     "dukaz": "časy v Bu gece sedí s kartou (Orion 18:00–4:50, nejvýš 23:30)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Dnešní noc: seznam a časy („Orion 17:00–3:50“)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5907,6 +7800,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "Orion 17:00〜3:30, 22:10 sedí s kartou (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "今夜の空 s počtem a časy; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Heute Nacht: Orion, Fuhrmann, Stier s časy"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -5952,6 +7857,12 @@
     "dokoncil": "ne",
     "dukaz": "hledání funguje pro Kanatlı, Büyük Kepçe, Boğa, Lyra; 'Koç' vrací Coma Berenices, jména hvězd (Vega, Sirius, Polaris, Betelgeuse) nic: NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „orio“ → Orion, „velky vuz“ → Velká medvědice; jméno hvězdy „Vega“ nenajde (známé #13)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -5963,6 +7874,18 @@
     "pochopil": "ano",
     "dokoncil": "ne",
     "dukaz": "aliasy (オリオン, Orion, 北斗) fungují; jména hvězd Vega, シリウス nic nenajdou (CHYBY 13) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hledání オリオン, はくちょう; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa hledání: „Sti“→Stier/Grabstichel, „Großer Wagen“→Großer Bär; hvězdu „Schedar“ nenajde (známá otázka 13) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6008,6 +7931,12 @@
     "dokoncil": "ano",
     "dukaz": "filtr atlasu zúžil seznam (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; filtr Rozkreslená „Zatím tu nic není.“, Hotová jen hotová"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6019,6 +7948,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "filtry zužují seznam; chyba u prázdného 途中, viz tabulka (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtry zužují seznam; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: filtr Fertig/Begonnen zúží seznam; prázdný „Hier ist noch nichts.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6064,6 +8005,12 @@
     "dokoncil": "ne",
     "dukaz": "sekce rojů ukazuje jen chycené roje ('Ursidler 2026 4/8'), žádný kalendář s daty: NEsplněno (nesoulad se soupisem, může být záměr) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; dole jen „Roj ještě nepřišel…“, seznam s datem není (známé #13)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6075,6 +8022,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "dole v atlasu 流星群: しぶんぎ座流星群 2027 · 5/8; jen rok, ne datum (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ne",
+    "dukaz": "atlas dole jen „流星群はまだ来ていません“, seznam rojů s datem není (CHYBY 13, otázka); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po chycení Ursid (6 z 8) v atlasu #a-roje „Ursiden 2026 · 6 von 8“ (datum jen rokem) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6120,6 +8079,12 @@
     "dokoncil": "ano",
     "dukaz": "karta Cassiopeia: příběh, jiné oblohy, fotka (online)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: karta s příběhem, jmény, fotkou"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6131,6 +8096,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karta: příběh, kultury, fotky se zdroji, odkazy"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta: příběh, jiné kultury, foto, zdroje"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta Kassiopeia: Geschichte, An anderen Himmeln, Fotos, Quellen"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -6176,6 +8153,12 @@
     "dokoncil": "ano",
     "dukaz": "milník 10 splněn ('12 / 25') (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „10 dosaženo 25 dosaženo 50 88“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6187,6 +8170,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "milník 10 達成, další cíl 25 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 10 hotových: milník 10 達成, další 25; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa připravený stav 18/88: album „10 erreicht“, „Nächster Meilenstein: 25 · 18 von 25“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6232,6 +8227,12 @@
     "dokoncil": "ano",
     "dukaz": "filtr alba zúžil karty (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; filtr alba Zmapované 26, Chybí 62"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6243,6 +8244,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "filtr alba 12 / 76 / 88 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr alba 記したもの; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: filtr alba Alle 88 / Eingezeichnet 18 / Fehlt 70 (počty z DOM) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6288,6 +8301,12 @@
     "dokoncil": "ano",
     "dukaz": "výběr M 6: 'Bir dahaki sefere M 6 … oynayacaksın', messierVybrany=M6 (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, připravený stav 88/88: a-messier, 110 objektů (M 40 „dvojhvězda“, M 24 „hvězdné mračno“, M 73 „seskupení hvězd“)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6299,6 +8318,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "klepnutí v Messierově katalogu: 次はM 57…をプレイします (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 88/88: řádek M 7 → „次はM 7をプレイします。“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: „Als Nächstes spielst du M 57 · Ringnebel.“, messierVybrany=M57 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6344,6 +8375,12 @@
     "dokoncil": "ano",
     "dukaz": "M 44 dohrán, +51, '1/110' (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, připravený stav 88/88: hra po otevření začala M 31 („M 31 | 0/7 · Galaxie v Andromedě“)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6355,6 +8392,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "M 45 tahem po 2 kouscích, M 57 a M 56 jako mlhovina (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; M 7 zahrán tahem na 2 kousky, karta odemčena; počítadlo n/110 po něm nepřečteno; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: M 31 Mlhovinou, „+120 Licht“; počet „1 von 110“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6400,6 +8449,12 @@
     "dokoncil": "ano",
     "dukaz": "značky Messier na mapě, příští v kroužku (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav 88/88: na mapě značky objektů a zelený kroužek u M 31"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6411,6 +8466,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kroužky Messierů na mapě, další zakroužkovaný (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; značky Messiera na mapě, příští v kroužku; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: mapa s vrstvou a kroužkem u dalšího objektu (snímek po překreslení); značky 4 typů neposouzeny jednotlivě (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6456,6 +8523,12 @@
     "dokoncil": "ano",
     "dukaz": "fotka s autorem a licencí (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; všech 110 karet se otevřelo, fotka a kredit (M 75: „Foto: ESA/Hubble & NASA, F. Ferraro et al. · CC BY 4.0“)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6467,6 +8540,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "fotka s autorem; M 56 bez fotky a karta čistá (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; fotka M 7 s kreditem ESO CC BY 4.0 (M56 nezkoušen); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: M 31 ./messier-fotky/M31.webp 720 px, kredit NOIRLab CC BY 4.0 (zvětšení neotevřeno) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6512,6 +8597,12 @@
     "dokoncil": "ano",
     "dukaz": "klepnutí na Chinese sky (zdarma) přepnulo oblohu"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Čínská obloha zdarma přepnuta (meta.obloha cina-ukazka)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6523,6 +8614,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "přepnutí na Chinese sky a zpět, hra se načte znovu (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnutí na čínskou oblohu; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: přepnutí na Chinesischer Himmel (Kostprobe), meta.obloha cina-ukazka (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6568,6 +8671,12 @@
     "dokoncil": "ano",
     "dukaz": "přepnutí na čínskou oblohu a zpět: postup zvlášť, světlo společné (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; IAU 1 z 88 a Čína 1 z 6 zůstaly odděleně, světlo společné 231"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6579,6 +8688,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "Chinese beidou 7, IAU Cas zůstal, světlo společné (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "IAU postup zůstal, světlo společné; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: čínský postup (beidou) a IAU (Ari, Aur, Cas, Per) zvlášť, světlo 154 společné (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6624,6 +8745,12 @@
     "dokoncil": "ano",
     "dukaz": "ukázka: 'Deneme bitti… Hiçbir şey kaydedilmedi' (první načtení pár sekund prázdno) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Ukázka hotová: Malá medvědice. Nic se neuložilo.“, uložení beze změny"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -6635,6 +8762,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "ukázka Great Bear dohrána: お試し完了…何も保存されていません (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "お試し完了… 何も保存されていません; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: ukázka Ptolemäus Kleiner Bär → „Probe fertig … Nichts wurde gespeichert.“, postup beze změny (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6680,6 +8819,12 @@
     "dokoncil": "ano",
     "dukaz": "'Satın alındı: My Night' (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: „Koupeno“, meta.vlastnene slavne-noci"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6691,6 +8836,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "koupě atrapou: 購入済み：Famous nights (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 購入済み：空のすべて; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa (meta.flagy.nakupAtrapa): Meine Nacht „Gekauft: Meine Nacht“, tlačítko „Auf diesem Himmel spielen“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6736,6 +8893,12 @@
     "dokoncil": "ano",
     "dukaz": "'Bu gökyüzünde oyna' přepnulo oblohu (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Hrát na této obloze“ → obloha Slavné noci"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6747,6 +8910,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "この空で遊ぶ přepnulo oblohu (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: koupená obloha se přepnula klepnutím na řádek; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Auf diesem Himmel spielen“ → meta.obloha moje-noc / slavne-noci, hra s Widder (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6792,6 +8967,12 @@
     "dokoncil": "ano",
     "dukaz": "vlastnene obsahuje cele-nebe (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: „Koupeno: Celé nebe“, vlastnene cele-nebe"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6803,6 +8984,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "購入済み：The Whole Sky, všech 5 označeno (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: vlastnene cele-nebe, všech 5 Koupeno; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: koupě „Der ganze Himmel“ → vlastnene cele-nebe, seznam ukazuje „Gekauft“ u všech (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6848,6 +9041,12 @@
     "dokoncil": "ano",
     "dukaz": "'Satın alımlar geri yüklendi.' (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Obchod teď nejde zastihnout. Zkus to později.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6859,6 +9058,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "atrapa 購入を復元しました。; release いまはストアに接続できません (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „いまはストアに接続できません…“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa bez flagu: „Käufe wiederherstellen“ → „Der Store ist gerade nicht erreichbar…“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6904,6 +9115,12 @@
     "dokoncil": "ano",
     "dukaz": "obec Istanbul, datum 15.06.1985 22:00 v HUD i na mapě (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Olomouc 15. 6. 1955 23:30, HUD „Moje noc“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6915,6 +9132,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "大阪 (Asia/Tokyo), 1997-05-05 22:00, obloha té noci (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 大阪, 2024-07-07 → HUD 2024/7/7 22:00; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 9.10.1989 + Leipzig → „Meine Nacht zeigen“ → hlavička s datem, mapa s časy (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -6960,6 +9189,12 @@
     "dokoncil": "ano",
     "dukaz": "Halley 1910: HUD '24.05.1910 21:00' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; výběr 4 nocí, „Zatmění Slunce 1999 | 11. 8. 1999 12:39“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -6971,6 +9206,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "noc zatmění 1999: Slunce zakryté Měsícem, datum v záhlaví (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: noc zatmění 1999 → HUD 1999/8/11 12:39; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Sonnenfinsternis 1999“ → hlavička 11.8.1999, 12:39, mapa s Měsícem přes Slunce (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7016,6 +9263,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: skutečný nákup v kódu není a obchod je jen v appce; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -7024,6 +9277,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -7072,6 +9337,12 @@
     "dokoncil": "ano",
     "dukaz": "přezdívka Fatma a avatar zůstaly po obnovení (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "podle soupisu přepsáno: přezdívka „Jarda“, avatar 9 (Lyra) v sit:_sit:profil"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7083,6 +9354,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "けんじ a avatar 3 uložené i po obnovení (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přezdívka けんじ a avatar po obnovení; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: přezdívka Lukas a avatar 3 uloženy v sit:_sit:profil, po přenosu vidět (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7128,6 +9411,12 @@
     "dokoncil": "ano",
     "dukaz": "stažen PNG 1080×1350, 'Görüntü indirildi.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; sh-obrazek 1080×1350, __stazeno mirasky-obloha.png"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7139,6 +9428,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "v-sdilet z výsledku: PNG 1080×1350 předán ke sdílení (share zachycen) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; obrázek se jménem souhvězdí 1080×1350; tlačítko 共有 předalo PNG (window.__stazeno); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: výsledek „Teilen“ → obrázek 1080×1350, mirasky-obloha.png zachycen v __stazeno, „Das Bild wurde heruntergeladen.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7184,6 +9485,12 @@
     "dokoncil": "ano",
     "dukaz": "obrázek celé oblohy 1080×1350 v náhledu; stažení z Profilu jsem na jeden pokus nezachytila (stejné tlačítko u F73 funguje) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Sdílet → __stazeno mirasky-obloha.png, „Obrázek se stáhl.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7195,6 +9502,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "p-sdilet: mirasky-obloha.png 1080×1350 (share zachycen) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obrázek celé oblohy 1080×1350, PNG ve window.__stazeno; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: PNG mirasky-obloha.png zachycen ve __stazeno (nestaženo), „Das Bild wurde heruntergeladen.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7240,6 +9559,12 @@
     "dokoncil": "ano",
     "dukaz": "kód SIT1 (6619 znaků), 'Kod panoda.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kód SIT1.…, „Kód je ve schránce.“; při odmítnuté schránce „Zkopírovat to nejde…“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7251,6 +9576,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kód SIT1.… 6711 znaků, コードをコピーしました。 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kód SIT1. (8893 znaků), コードをコピーしました; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: kód SIT1.…; s odmítnutou schránkou „Kopieren ging nicht. Der Code ist markiert…“; úspěšné zkopírování neověřeno (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7296,6 +9633,12 @@
     "dokoncil": "ano",
     "dukaz": "kód vložen do prázdného úložiště: náhled 'Fatma yüklenecek…', po potvrzení načteno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kód z 18810 na 18910: náhled, „Načíst a přepsat“, světlo 5 → 92"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7307,6 +9650,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po smazání postupu kód načten: けんじ、星座1/88, 読み込んで上書き (stejný port, čisté úložiště) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; druhé úložiště (port 18911): náhled 星座5/88, po přepsání souhlasí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release (druhý port): náhled „Lukas, 0 von 88“, Laden und überschreiben → postup přepsán (světlo 15) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7352,6 +9707,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: potřebuje dva telefony s appkou; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -7360,6 +9721,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -7408,6 +9781,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.nastaveni: zvuky false (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A viděl; přepnuto: nastaveni.zvuky false"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7419,6 +9798,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po tahu 60 zvuků (počítáno createOscillator), sluchem neověřeno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač zůstal po obnovení; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: zvuky false v meta.nastaveni (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7464,6 +9855,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.nastaveni: hudba true (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnuto: hudba false po vypnutí"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7475,6 +9872,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "s hudbou 6 tónů za 12 s bez dotyku, bez ní 0; sluchem neověřeno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač zůstal; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: hudba true (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7520,6 +9929,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.nastaveni: vibrace false (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnuto: vibrace false"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7531,6 +9946,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "navigator.vibrate voláno 8× během tahu (nahrazeno počítadlem), na telefonu neověřeno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač zůstal (vibrace samotné jen telefon); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: vibrace false (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7576,6 +10003,12 @@
     "dokoncil": "ano",
     "dukaz": "s Hareketi azalt zůstala hláška 7 s a zmizela až klepnutím, bez něj zmizela sama (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnuto: pohyb true"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7587,6 +10020,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "přepínač 動きを減らす uložen a platí po načtení; vzhled animací neposouzen (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; s Omezit pohyb hláška drží do klepnutí, bez něj zmizí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: pohyb true, hláška zůstala 7 s a zmizela klepnutím (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7632,6 +10077,12 @@
     "dokoncil": "ano",
     "dukaz": "160 % drží po obnovení (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; napodobená geolokace: „Teď přibližně 34° jižní šířky“, vypnutí"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7643,6 +10094,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "160 %: kořen 25,6 px, nastavení bez ořezu (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "160 % hned a zůstane; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 160 % hned, html 25,6 px, meta.pismo 1.6, scrollWidth 430 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7688,6 +10151,12 @@
     "dokoncil": "ano",
     "dukaz": "+ a − na obloze po zapnutí (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnuto: tlacitka true"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7699,6 +10168,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zapnuté 拡大・縮小: tlačítka + − na obrazovce tahu (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tlačítka +/− na obloze; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: tlacitka true (tlačítka pohledu) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7744,6 +10225,12 @@
     "dokoncil": "ano",
     "dukaz": "kvíz vypnutý: nepřišel ani se 4 hotovými (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; nastaveni.kviz=false → návštěva začne tahem"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7755,6 +10242,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kvíz vypnutý v uložení, po návratu se nenabídl (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vypnutý kvíz nepřišel; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: kviz přepínač uložen; po vypnutí kvíz v receptech nepřišel (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7800,6 +10299,12 @@
     "dokoncil": "ano",
     "dukaz": "Zen: výsledek bez hvězdiček a čísel (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A viděl přepínač v Nastavení; se Zen je výsledek Raka bez čísel"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7811,6 +10316,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "禅モード: výsledek bez hvězd a čísel (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zen: výsledek bez hvězdiček a počtů (po Jasné noci zůstane „+119“); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: zen true uloženo; výsledek viz S22 (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7856,6 +10373,12 @@
     "dokoncil": "ano",
     "dukaz": "falešná poloha: '40° kuzey enlemi', meta.poloha.zap=true (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; napodobená poloha, meta.poloha sirka -34"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7867,6 +10390,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "podstrčená poloha: 35° s. š., hláška 別の空の下にいます (poloha nahrazena) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; podstrčená poloha Ósaka: 北緯35°; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: podstrčená poloha -33,9 → „Jetzt etwa 34° südlicher Breite“, po vypnutí zpět 50,1 (simulace) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7912,6 +10447,12 @@
     "dokoncil": "ano",
     "dukaz": "Ekvator: 'Gruplar artık gökyüzün için: 0° kuzey enlemi' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; polokoule Jih / Rovník přepnuta, „Ručně zvolená šířka: rovník.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7923,6 +10464,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "polokoule / jih v Nastavení změnily skupiny (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "jižní polokoule −50; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Süd → obloha 50° j., hláška (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -7968,6 +10521,12 @@
     "dokoncil": "ano",
     "dukaz": "'Elle seçilen enlem: 35° güney enlemi.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 35° jižní šířky, stav.misto.sirka -35"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -7979,6 +10538,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "výběr šířky: グループを、あなたの空に合わせました, hotová zůstala (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "70° s. š. a 0° přes výběr, texty sedí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: šířka -10, 0 z výběru; texty „der Äquator“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8024,6 +10595,12 @@
     "dokoncil": "ano",
     "dukaz": "'Gruplar artık gökyüzün için: 35° güney enlemi.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Skupiny jsou teď pro tvou oblohu: 35° jižní šířky.“, hotová zůstala"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8035,6 +10612,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "わたしの空ではじめる: skupiny přepočítány, Ari Aur Cas Per zůstaly hotové (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "わたしの空ではじめる → hláška 南緯50°; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Mit meinem Himmel starten“ → hláška, hotová Kassiopeia zůstala (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8080,6 +10669,12 @@
     "dokoncil": "ano",
     "dukaz": "hlavní přepínač upozornění (?sit-upoz=1) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: přepínač Upozornění zap/vyp, uloženo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8091,6 +10686,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "hlavní přepínač 通知 zap/vyp v meta.upozorneni (?sit-upoz=1) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; ?sit-upoz=1: vypnout a zapnout z Nastavení; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-upoz=1: přepínač n-upoz v 2. návštěvě → otázka → zap true, vypnutí zap false (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8136,6 +10743,12 @@
     "dokoncil": "ano",
     "dukaz": "přepínače druhů se uložily (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Teď ne“ → „Hvězdy budou přibývat, i když nehraješ.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8147,6 +10760,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "tři druhy, obloha a roj vypnuté se uložily (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; druh „roj“ vypnut a zapnut; ostatní dva neklikány; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: přepínače obloha/roj/tma, vypnutí „roj“ → typy.roj false (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8192,6 +10817,12 @@
     "dokoncil": "ano",
     "dukaz": "po 'Teď ne' tichá nabídka v 3. návštěvě, jen jednou (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ve 3. návštěvě „Dej mi vědět, až bude obloha připravená“, zapnuto"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8203,6 +10834,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "ve výsledku 空の準備ができたら知らせて, po zapnutí zap=true (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; návštěva 3, „空は待っています“: nabídka, po zaškrtnutí zap=true; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 3. návštěva po „Jetzt nicht“, prázdný zásobník: „Der Himmel wartet / Gib mir Bescheid…“ s přepínačem (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8248,6 +10891,12 @@
     "dokoncil": "ano",
     "dukaz": "ar (rtl) a zpět tr, hned (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Einstellungen“ po volbě Deutsch"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8259,6 +10908,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "přepnutí na arabštinu, hra se načetla (připravený stav)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnutí na العربية hned; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: přepnuto do 20 jazyků, celé nastavení se změnilo hned, lang/dir sedí (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8304,6 +10965,12 @@
     "dokoncil": "ano",
     "dukaz": "vypnutí: souhrn z '19 kayıt' na '0 kayıt', analytika_vyp=1 (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „335 záznamů · 1 vzkaz“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8315,6 +10982,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "přepínač statistik, po vypnutí 0 záznamů (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "statistiky vypnuté → 0 záznamů; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: statistiky vyp/zap, souhrn „0 Einträge“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8360,6 +11039,12 @@
     "dokoncil": "ano",
     "dukaz": "statistiky se stáhly jako soubor, nic se neposlalo samo (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa, odchytáno mirasky-zpetna-vazba.txt"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8371,6 +11056,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "odeslání zachyceno: Mirasky · mock · ja…, obsahuje české věty (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hláška ファイルを保存しました (klikl jsem před zákazem stahování); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Die Datei wurde heruntergeladen. Schick sie…“ (stažený soubor vznikl v panelu prohlížeče) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8416,6 +11113,12 @@
     "dokoncil": "ano",
     "dukaz": "'İstatistikler ve mesajlar silindi.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Statistiky a vzkazy jsou smazané.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8427,6 +11130,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "統計を削除 smazalo záznamy (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "0件; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „0 Einträge · 0 Nachrichten“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8472,6 +11187,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.vzkazy s textem deneme (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Díky! Uloženo v telefonu.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8483,6 +11204,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "vzkaz uložen s potvrzením (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vzkaz v meta.vzkazy; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: meta.vzkazy obsahuje testovací vzkaz (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8528,6 +11261,12 @@
     "dokoncil": "ano",
     "dukaz": "otevřel dialog a anglickou hlášku 'Store review page (after release)' (náhled) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: „Jak se ti hraje?“ → „Store review page (after release)“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8539,6 +11278,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "atrapa: hláška Store review page (after release) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: hláška „Store review page (after release)“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Wie gefällt es dir?“ → „Store review page (after release)“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8584,6 +11335,12 @@
     "dokoncil": "ano",
     "dukaz": "klíče postup a zaloha existují (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vypnuto → 0 záznamů, zapnuto zpět"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8595,6 +11352,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "klíče postup a zaloha, postup drží přes návštěvy"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klíče postup a zaloha; záloha se načetla po poškození; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: postup po obnovení drží (klíč sit:mirasky:postup)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8640,6 +11409,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.upozPlan [{typ:'obloha'}] (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; volby „Obloha je připravená / Roj dnes v noci / Tmavá noc“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -8651,6 +11426,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po odchodu meta.upozPlan s typem obloha (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; meta.upozPlan: obloha, mimo 22–7; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-upoz=1, povolení uložené: odchod (emulované skrytí stránky) → meta.upozPlan s 1 upozorněním typu obloha (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -8696,6 +11483,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: doručení upozornění dělá systém; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8704,6 +11497,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -8752,6 +11557,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: poslech na telefonu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8760,6 +11571,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -8808,6 +11631,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: vibrace v ruce; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8816,6 +11645,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -8864,6 +11705,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: Zpět na Androidu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8872,6 +11719,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -8920,6 +11779,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémové písmo a pohyb za běhu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8928,6 +11793,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -8976,6 +11853,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: systémový dialog polohy; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -8984,6 +11867,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -9032,6 +11927,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: opravdové prsty; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -9040,6 +11941,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -9088,6 +12001,12 @@
     "dokoncil": "ano",
     "dukaz": "čisté úložiště: rovnou tah, řádek 'Dil: Türkçe', bez souhlasu"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: čistá instalace, rovnou tah, „Jazyk: Čeština“, žádný souhlas"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -9099,6 +12018,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "čistá instalace: hned tah Cassiopeia, žádný souhlas v release"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "rovnou tah, řádek Jazyk, bez souhlasu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: čistá instalace: rovnou tah, „Sprache: Deutsch“, žádný souhlas"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9144,6 +12075,12 @@
     "dokoncil": "ano",
     "dukaz": "minimapa a obchod od návštěvy 2"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: 2. návštěva po posunu, „Vítej zpátky“, malá obloha"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -9155,6 +12092,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "2. návštěva (+5 h): おかえりなさい, rovnou tah"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po +5 h minimapa, Dnešní noc, album, bez kvízu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: +17 h: minimapa, Heute Nacht, Sternbild des Tages, Himmel, kvíz ne"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9200,6 +12149,12 @@
     "dokoncil": "ano",
     "dukaz": "kvíz v návštěvě 3"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: 3. návštěva, kvíz"
+   },
    "jaroslav-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -9211,6 +12166,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "3. návštěva (+29 h): nabídka kvízu"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "návštěva 3: kvíz a hledání"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: +24 h: kvíz; hledání ověřeno v části B"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9256,6 +12223,12 @@
     "dokoncil": "ano",
     "dukaz": "skrýt a vrátit hned: tah pokračoval (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; skrytí stránky a návrat: čára zůstala, „Stačí“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9267,6 +12240,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "návrat do 15 min bez pozdravu (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; skrytí na 3 s: tah pokračuje; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: skrytí a návrat po 5 min (podstrčený Date a visibilitychange), tah pokračuje; simulace (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9312,6 +12297,12 @@
     "dokoncil": "ne",
     "dukaz": "15+ min pryč uprostřed tahu (větvený kousek): spojené čáry zmizí, nic neuloženo: NEsplněno (2x, posunutý Date) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; skrytí + hodiny o 1 h: nová návštěva, kousek se vrátil se spojenou hranou"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9323,6 +12314,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po delší pauze pozdrav; rozdělané čáry po 20 min zůstaly"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; hodiny +20 min: kousek pokračuje „Hassalehから続けよう“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: návrat po 30 min, spojená hrana zůstala, hra hlásí „Mach bei … weiter“ (simulace; uzavření kousku vizuálně neodlišitelné) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9368,6 +12371,12 @@
     "dokoncil": "ano",
     "dukaz": "reload po prvním úseku prvního tahu: kousek začal znovu (dle soupisu správně)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po obnovení spojené hrany zůstaly (kód rozdelane n 7)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9379,6 +12388,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "obnovení uprostřed tahu: čáry zůstaly (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po obnovení spojené čáry zůstaly; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: reload uprostřed Krebs, spojené hrany zůstaly, „Mach bei Asellus Australis weiter.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9424,6 +12445,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: hovor a zamčení displeje; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -9432,6 +12459,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -9480,6 +12519,12 @@
     "dokoncil": "ne",
     "dukaz": "po vynechaných dnech série pokračuje, nezačne znovu (denni.js 'Série jen roste'): NEsplněno proti soupisu, patrně záměr (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun 2 dny: série 2 zůstala, bez výčitky"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9491,6 +12536,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po vynechaných dnech série pokračuje, žádná výčitka (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; po +48 h série 2, bez výčitky; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po +48 h bez hraní na mapě stále „Serie: 2“, žádná výčitka (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9536,6 +12593,12 @@
     "dokoncil": "ano",
     "dukaz": "'Haritala: Perseus', štítek počtu"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Zmapovat: Vozka“, „1 kousek“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9547,6 +12610,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "připravené kousky: 新しいかけらが3個届きました"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„星図に記す“ aktivní, štítek počtu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: štítek počtu kousků a aktivní „Einzeichnen“"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9592,6 +12667,12 @@
     "dokoncil": "ano",
     "dukaz": "'Gökyüzü bekler' a čas (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: „Další kousek dnes v 8:15“ po odehrání"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9603,6 +12684,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "0 kousků: 空は待っています + čas (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„空は待っています“ a čas"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa zasobnik=0: „Nächstes Stück heute um 12:45.“, připravený stav (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9648,6 +12741,12 @@
     "dokoncil": "ano",
     "dukaz": "vybráno bez kousku: hláška s časem (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Vybráno · další kousek za 45 min“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9659,6 +12758,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "選択済み · 次のかけらまで44分, tlačítko neaktivní"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "選択済み · 次のかけらまで45分"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po klepnutí „Einzeichnen: Perseus“ bez kousku → „Ausgewählt · nächstes Stück in 45 Min.“, tlačítko disabled (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -9704,6 +12815,12 @@
     "dokoncil": "ne",
     "dukaz": "Yeter po části: výsledek bez hvězd, ale postup 0: NEsplněno (Orion, Three Stars) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Severní naběračka · 3 z 7 hvězd · zbytek počká“, bez hvězdiček"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9715,6 +12832,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "rozdělaný kousek se nabídne k dokončení (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "částečný kousek bez hvězdiček"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: částečný kousek bez hvězdiček, „der Rest kann warten“, zbytek se dohrává (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9760,6 +12889,12 @@
     "dokoncil": "ano",
     "dukaz": "'Bu grup henüz kapalı.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „zavřená skupina“, „Otevřeš za 400 světla…“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9771,6 +12906,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "閉じたグループ v atlasu; klepnutí otevře ひかりで (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "このグループはまだ開いていません"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa atlas: „geschlossene Gruppe“, klepnutí na Krebs otevře Für Licht (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9816,6 +12963,12 @@
     "dokoncil": "ano",
     "dukaz": "neaktivní tlačítko s důvodem (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; neaktivní tlačítko a důvod"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9827,6 +12980,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "bez světla tlačítko neaktivní s důvodem (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "neaktivní tlačítko a důvod"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa Für Licht: „Dir fehlen noch 159 Licht.“, neaktivní (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9872,6 +13037,12 @@
     "dokoncil": "ano",
     "dukaz": "'Açık gruplardaki her şeyi haritaladın. Sonraki grubu aç.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Všechno z otevřených skupin máš zmapované. Otevři si další skupinu.“ + Za světlo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9883,6 +13054,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "vše otevřené hotové: nabídka další skupiny (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 開いているグループはすべて記しました; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa připravený stav: všechny otevřené hotové → „Du hast alles in den offenen Gruppen eingezeichnet. Öffne die nächste Gruppe.“ + Für Licht (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9928,6 +13111,12 @@
     "dokoncil": "ano",
     "dukaz": "'88’de 88' a nový cíl 'ikinci atlas, Messier kataloğu' (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Všechna souhvězdí máš zmapovaná“, „Nový cíl: Messierův katalog · 0 z 110“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9939,6 +13128,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "všech 88 hotovo (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 88/88 すべての星座を記しました + Messier; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: „Du hast alle Sternbilder eingezeichnet.“ a „Sternbilder · 88 von 88“, nový cíl Messier (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -9984,6 +13185,12 @@
     "dokoncil": "ano",
     "dukaz": "zamčená karta s vysvětlením (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Zmapuj celé souhvězdí aspoň na jednu hvězdičku…“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -9995,6 +13202,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zamčená karta (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zamčená karta s vysvětlením"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po podržení karta zamčená, výzva „Ein Zug mit mindestens einem Stern…“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10040,6 +13259,12 @@
     "dokoncil": "ano",
     "dukaz": "odemčená karta s příběhem (online)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: odemčená karta s příběhem"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10051,6 +13276,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "odemčená karta po tahu"
+   },
+   "kenji-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "příběh, jména, fotky"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: odemčená karta s příběhem, fotkou a zdroji; atrapa 88 karet de/ru 160 %"
    },
    "lukas-b": {
     "nasel": "ano",
@@ -10096,6 +13333,12 @@
     "dokoncil": "ano",
     "dukaz": "karty jiných obloh anglicky, ne prázdné (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; de karta čínské oblohy: příběh anglicky, ne prázdno"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10107,6 +13350,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "karta Northern Dipper v ja: příběh anglicky, ne prázdno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čínská karta: příběh anglicky, ne prázdno; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: příběh čínské karty anglicky, ne prázdno (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10152,6 +13407,12 @@
     "dokoncil": "ano",
     "dukaz": "prázdné album s cestou ven (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Zatím je prázdná…“ a „Zmapovat: Kasiopeja“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10163,6 +13424,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "まだ空っぽです + 星図に記す: カシオペヤ座 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; まだ空っぽです… a tlačítko ven; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa návštěva 2: „Noch leer. Zeichne dein erstes Sternbild ein…“ + „Einzeichnen: Kassiopeia“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10208,6 +13481,12 @@
     "dokoncil": "ano",
     "dukaz": "'Böyle bir şey yok…' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Nic takového nemám. Zkus jiné jméno.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10219,6 +13498,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "qqqxyz: 見つかりません。ほかの名前を試してください。 (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "見つかりません。ほかの名前を試してください; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa hledání „xqzzk“: „Das habe ich nicht. Versuch einen anderen Namen.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10264,6 +13555,12 @@
     "dokoncil": "ano",
     "dukaz": "Zen zapnutý: výsledek bez čísel (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa): po vypnutí Zen je na kartě znovu „rekord 73 %“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10275,6 +13572,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zen: výsledek bez čísel (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; Zen: výsledek bez čísel (po Jasné noci „+119“); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa Zen: výsledek bez hvězdiček a čísel (zbyla jen cena „Für 60 Licht tauschen“ a „×2“) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10320,6 +13629,12 @@
     "dokoncil": "ano",
     "dukaz": "po 3 přeskočeních jen každá 3. příležitost, ve výsledku 'Testi Ayarlar’dan kapatabilirsin.'; hráči, který přeskočí, se věta neukáže nikdy (chyba) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 4. nabídka po 3 přeskočeních: na výsledku „Kvíz vypneš v Nastavení.“ (při přeskočení se nezobrazí, známé #19)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10331,6 +13646,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "po 3 přeskočeních クイズは設定でオフにできます。 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; po 3 přeskočeních se nabídne až 3. příležitost, na konci „クイズは設定でオフにできます“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 3× přeskočeno → 3 návštěvy bez kvízu, pak kvíz a na konci „Das Quiz schaltest du in den Einstellungen aus.“ (čítač třetí příležitosti nastaven ručně) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10376,6 +13703,12 @@
     "dokoncil": "ano",
     "dukaz": "'Fiyat şu anda yüklenemiyor', tlačítko '– karşılığında satın al' neaktivní"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; release: „Cenu teď nejde načíst“, bez Koupit"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10387,6 +13720,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "release: いまは価格を読み込めません, koupit neaktivní (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: いまは価格を読み込めません; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A release: „Der Preis kann gerade nicht geladen werden“"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10432,6 +13777,12 @@
     "dokoncil": "ano",
     "dukaz": "koupě zamčená s důvodem (atrapa) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Čeká na kontrolu jmen“, koupě Solné mělčiny"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10443,6 +13794,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "Salt Shallows: čeká na kontrolu, koupě zamčená (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 名前の確認待ち; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Sterne der Salzuntiefe „Wartet auf die Namensprüfung“, koupit neaktivní (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10488,6 +13851,12 @@
     "dokoncil": "ano",
     "dukaz": "štítky Oynuyorsun, Satın alındı, Ücretsiz (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; štítky Hraješ, Zdarma, Koupeno"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10499,6 +13868,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "štítky プレイ中, 無料, 購入済み (atrapa) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "プレイ中, 無料, atrapa 購入済み; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: štítky „Aktiv“, „Kostenlos“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10544,6 +13925,12 @@
     "dokoncil": "ano",
     "dukaz": "obnovení během ukázky: postup beze změny (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; obnovení v ukázce, postup beze změny"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10555,6 +13942,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "reload v ukázce: postup i světlo beze změny (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obnovení v ukázce: postup beze změny; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: reload během ukázky, postup Ari/Aur/Cas/Per beze změny, sessionStorage prázdné (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10600,6 +13999,12 @@
     "dokoncil": "ano",
     "dukaz": "zablokovaný aratos-ovidius.json po přepnutí: spadne na IAU, nic se neztratí (mlčky) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; zablokovaný soubor čínské oblohy: hra spadla na IAU, postup 1 z 88 zůstal (tiše)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10611,6 +14016,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "zablokovaný soubor oblohy: hra přešla na základní, postup a nákupy zůstaly (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; odmítnutý soubor čínské oblohy: hra naběhne na IAU, světlo zůstalo (simulace přes přepsaný fetch, texty v ní anglicky); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: čínská obloha vrací 404 → hra naběhne na dnešní obloze (Widder), volba oblohy zůstává (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10656,6 +14073,12 @@
     "dokoncil": "ano",
     "dukaz": "v téže návštěvě se neptá, příště ano (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Odmítnout“ → hra pokračovala dalším kouskem"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10667,6 +14090,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "souhlas zavřen křížkem: v téže návštěvě se neptá, příště ano (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; zavřeno: v téže návštěvě se neptá, v další ano; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: souhlas zavřen křížkem → v téže návštěvě už ne, po +17 h znovu (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10712,6 +14147,12 @@
     "dokoncil": "ano",
     "dukaz": "'Reddet', hra pokračovala, světlo zůstalo"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; volby reklam: „Uložit volby“, „Odmítnout vše“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10723,6 +14164,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "すべて拒否: reklamaOsobni false, hra běží (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 断る: reklamaOsobni false, hra běží; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Alle ablehnen“ → meta.reklamaOsobni false, hra pokračuje (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10768,6 +14221,12 @@
     "dokoncil": "ano",
     "dukaz": "?sit-reklama=skipped: hláška, bez světla (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Reklama nedoběhla, tak světlo navíc není.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10779,6 +14238,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "?sit-reklama=skipped: hláška, světlo beze změny (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; skipped: hláška, bez světla; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-reklama=skipped: „Die Werbung lief nicht zu Ende, deshalb gibt es kein Licht extra.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10824,6 +14295,12 @@
     "dokoncil": "ano",
     "dukaz": "?sit-reklama=unavailable: hláška, nabídka zmizí (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Reklama se teď nenačetla.“, nabídka zmizela"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10835,6 +14312,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "?sit-reklama=unavailable: hláška, nabídka zmizela (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; unavailable: hláška, nabídka zmizí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-reklama=unavailable: „Die Werbung hat gerade nicht geladen.“, nabídka zmizela (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10880,6 +14369,12 @@
     "dokoncil": "ano",
     "dukaz": "po 'Şimdi değil' už jen přepínač (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Roj dnes v noci“ vypnut → typy.roj=false"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -10891,6 +14386,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "今はしない: odmitnuto, znovu 1 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 今はしない: odmitnuto uloženo, pak jen přepínač v návštěvě 3; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Jetzt nicht“ → meta.upozorneni.zap false, 2. návštěva se neptá (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -10936,6 +14443,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: zákaz v systémovém dialogu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -10944,6 +14457,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -10992,6 +14517,12 @@
     "dokoncil": "ano",
     "dukaz": "offline tah i výsledek šly; Jasná noc se ve výsledku neobjevila"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; server vypnut: hra jede, Jasná noc zmizela"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11003,6 +14534,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "offline po načtení: Jasná noc zmizela (síť nahrazena) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; offline: 明るい夜 zmizí; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: navigator.onLine=false + událost offline skryla Klare Nacht (simulace) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11048,6 +14591,12 @@
     "dokoncil": "ne",
     "dukaz": "offline: karta napíše 'ayrıntıları hâlâ yazıyorum', nenačtená fotka jako rozbitý obrázek: NEsplněno"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; offline karta: „Teď se to nenačetlo. Zkus to znovu.“, bez pádu"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11059,6 +14608,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "offline karta: 読み込めませんでした, hra nespadla (síť nahrazena) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; offline: karta ukáže 読み込めませんでした, nespadne; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, fetch odpojen: karta „Das hat gerade nicht geladen. Versuch es noch einmal.“; po obnovení sítě se načte (fotky offline neověřeny) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11104,6 +14665,12 @@
     "dokoncil": "ne",
     "dukaz": "offline: Gizlilik věta v pořádku, ale odkaz na Oblohy zmizí bez věty: NEsplněno"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; offline Oblohy: srozumitelná věta; Soukromí na webu ukazuje webovou verzi textu"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -11115,6 +14682,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "offline Oblohy: 読み込めませんでした。もう一度お試しください。; Soukromí se zobrazí (síť nahrazena) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "offline: Oblohy píšou, že cenu nejde načíst ( いまは価格を読み込めません); věta soukromi_offline se na webu neukazuje (jen appka); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, fetch odpojen: Himmel „Das hat gerade nicht geladen…“, Datenschutz se zobrazí (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11160,6 +14739,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon: letadlový režim nativní appky od startu; v prohlížeči není co spustit"
    },
+   "jaroslav-a": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "jaroslav-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -11168,6 +14753,18 @@
    },
    "kenji-a": {
     "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "kenji-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-a": {
+    "nasel": "ne",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
     "dukaz": "jen telefon"
@@ -11216,6 +14813,12 @@
     "dokoncil": "ne",
     "dukaz": "nečitelný JSON v postup se zálohou: začne nová hra bez hlášky, záloha nepoužita: NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Poslední návštěva se neuložila… načetla zálohu z 8:15“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -11227,6 +14830,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "poškozený postup se zálohou: hláška a záloha (i pro nečitelné {xx) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; načetla zálohu a řekla to; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: poškozený postup se zálohou → „…Sicherung von 8:00 geladen“ (připravený stav) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11272,6 +14887,12 @@
     "dokoncil": "ano",
     "dukaz": "postup={x:1} bez zálohy: 'İlerleme yüklenemiyor' (nečitelný JSON ale bez hlášky) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Postup nejde načíst… načti kód v Profilu“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11283,6 +14904,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "bez zálohy: 進行状況を読み込めません + rada s kódem (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; bez zálohy: řekla to a zmínila kód; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: bez zálohy → „Fortschritt lässt sich nicht laden … Code … im Profil“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11328,6 +14961,12 @@
     "dokoncil": "ano",
     "dukaz": "'Kod okunamıyor. Eksiksiz olduğunu kontrol et ve tekrar dene.' (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Kód nejde přečíst. Zkontroluj, že je celý, a zkus to znovu.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11339,6 +14978,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "nesmyslný kód: コードを読み取れません… (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "コードを読み取れません…; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Der Code lässt sich nicht lesen.“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11384,6 +15035,12 @@
     "dokoncil": "ano",
     "dukaz": "Hareketi azalt: hláška drží do klepnutí; zkrácení oslavy jen z kódu (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; přepínač Omezit pohyb uložen"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11395,6 +15052,18 @@
     "pochopil": "ano",
     "dokoncil": "neověřeno",
     "dukaz": "přepínač zapnutý a uložený, klidnost oslavy v skrytém panelu neposouzena (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "přepínač se ukládá a hláška drží; klidnou oslavu jsem okem neověřil; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Bewegung reduzieren zapnuto, hláška drží do klepnutí; klid oslavy okem neposouzen (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11440,6 +15109,12 @@
     "dokoncil": "ano",
     "dukaz": "emulace prefers-reduced-motion (vlastní server vložil náhradu matchMedia): přepínač zapnutý od začátku (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kopie s napodobeným prefers-reduced-motion: nová hra má „Omezit pohyb“ zapnutý"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11451,6 +15126,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "emulovaný prefers-reduced-motion: přepínač zapnutý od začátku (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; emulace reduced-motion: pohyb=true od začátku; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, emulované prefers-reduced-motion před startem: n-pohyb zapnutý (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11496,6 +15183,12 @@
     "dokoncil": "ne",
     "dukaz": "%130 bez závad, %160 na 360×640 uřízne HUD 'parç…': NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Platí, když polohu vypneš nebo nepovolíš.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11507,6 +15200,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "130/160 %: nic uříznutého na 412; na 320 nadpis svisle, viz tabulka (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 160 %, 320 px, 20 jazyků: mapa, Dnešní noc, atlas, nastavení bez přetečení a svislého textu; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 160 % nastavení, atlas, karty 88, mapa ja 320 bez svislých názvů a přetečení (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11552,6 +15257,12 @@
     "dokoncil": "ne",
     "dukaz": "200 % na 320 px: v HUD zbude 'A', v menu uřízne '1 / 88', atlas 327/320: NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "část A: kořenové písmo 200 % vloženým stylem (simulace)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11563,6 +15274,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "kořen 200 %: tah, výsledek, menu, nastavení, souhlas použitelné; drobné zalomení, viz tabulka (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; simulace 200 % na 320 px: nic přes sebe, hlavní tlačítka vidět; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa, kořen 200 %: tah, výsledek („Steckbrief freigeschaltet“ nepřekrývá nadpis), karta bez vodorovného posunu; ja 320 px nadpis mapy vodorovně (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11608,6 +15331,12 @@
     "dokoncil": "ano",
     "dukaz": "ar: dir=rtl, mapa, listy, nastavení zrcadlené, šipky v dlaždicích obráceně (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; arabština dir=rtl, zrcadlený atlas"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11619,6 +15348,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "arabština: dir rtl, zrcadleno (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "العربية: zrcadlené rozložení a šipky; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?lang=ar: dir rtl, zrcadlené, šipky obráceně (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11664,6 +15405,12 @@
     "dokoncil": "ne",
     "dukaz": "všech 20 jazyků má 510 klíčů a v UI žádný holý klíč; v tr ale anglické názvy obchodu a oblohy a české zdroje: NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 20 jazyků: mapa, menu, Nastavení bez klíčů a přetečení"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11675,6 +15422,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "20 jazyků se načte bez holých klíčů; v ja zbývá anglické jméno oblohy (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "20 jazyků: žádný chybějící klíč v texty/*.json, 4 obrazovky prošlé automatem; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: nastavení, menu, Jak hrát a vzkaz v 20 jazycích bez klíčů; anglická slova jen jako domácí (Privacy, Credits, Music it). Ostatní obrazovky viz namátka (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11720,6 +15479,12 @@
     "dokoncil": "ano",
     "dukaz": "názvy a popisy obloh anglicky v turečtině"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; de: názvy a popisy obloh přeložené, příběhy karet placených obloh anglicky"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11731,6 +15496,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "jména a popisy obloh v ja anglicky"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "názvy a popisy obloh jsou dnes přeložené (ja, tr, id), takže anglický text z soupisu nenastal; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "v de jsou názvy a popisy obloh německy (anglicky jen testovací Sample sky); podmínka soupisu „anglický text“ nenastala, soupis zastaralý"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11776,6 +15553,12 @@
     "dokoncil": "ano",
     "dukaz": "320 px: nic se nepřekrývá, jen HUD uřízne podřádek (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 320×640 a 360×740: hlavní tlačítko vidět, bez přetečení"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11787,6 +15570,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "320 a 360 px bez vodorovného posuvu; chyby zalomení a ořezu viz tabulka (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 320 a 360 px bez překryvu; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 320 px ja 160 %: atlas a mapa bez překryvů; list mapy zakryje celou mapu (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11832,6 +15627,12 @@
     "dokoncil": "ne",
     "dukaz": "600 px v pořádku; na 840 a 1024 px boční list překryje světlo, profil i menu na mapě a ve výsledku (klepnutí na menu nic neudělá): NEsplněno (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 600, 840, 1024 px: list vedle oblohy"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11843,6 +15644,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "600, 840, 1024 px: list vedle oblohy, menu jde otevřít (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 600, 840, 1024 px: list vedle oblohy od 840/1024, tlačítko vidět; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 600 a 1024 px: list vedle oblohy, „Auf den Titel tippen…“ a klepnutí otevře detaily (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11888,6 +15701,12 @@
     "dokoncil": "ano",
     "dukaz": "360×560 i 740×360: hlavní tlačítko vidět (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 640×360: tlačítko vidět, list vpravo"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11899,6 +15718,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "840×412: hlavní tlačítko vidět, menu funguje (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 640×360 a 844×390: hlavní tlačítko vidět a klikatelné; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 640×360 a 844×390: kousek vyplňuje plochu, Genug vidět (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -11944,6 +15775,12 @@
     "dokoncil": "ano",
     "dukaz": "Güney: hláška '50,1° güney enlemi', první skupina jiná (Men, Hyi…) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 35° j.: jiná první skupina (Hyi, Ari, Lep…)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -11955,6 +15792,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "jižní šířka: jiná první skupina, texty sedí (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "jih a rovník: texty sedí, „赤道“; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Süd a Äquator, texty „50° südlicher Breite“, „der Äquator“ (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -12000,6 +15849,12 @@
     "dokoncil": "ano",
     "dukaz": "68°, červen: 'Bu gece burada hava kararmıyor, yıldızlar görünmeyecek.' (připravený stav) (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 70° červen: „Dnes se tu nesetmí, hvězdy vidět nebudou.“"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -12011,6 +15866,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "šířka 70°, 21. 6. 23:00: 今夜ここでは暗くならないので、星は見えません。 (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 70° s. š., červen: 今夜の空 a karta „今夜ここでは暗くならない“; dlaždice mapy ale dál píšou časy (chyba 1); až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 67° s. š., 21. 6.: „Heute wird es hier nicht dunkel, Sterne sind nicht zu sehen.“ (připravený stav) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
@@ -12056,6 +15923,12 @@
     "dokoncil": "ano",
     "dukaz": "'Bugün dolunay…' a 'Bugün yeni ay…' v příslušné dny (až podle soupisu)"
    },
+   "jaroslav-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; „Dnes je nov“ (7. 1.) a „Dnes je úplněk“ (22. 1.)"
+   },
    "jaroslav-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -12067,6 +15940,18 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "7. 1. nov, 22. 1. úplněk: věty sedí (připravený stav) (až podle soupisu)"
+   },
+   "kenji-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav; 22. 1. 満月, 7. 1. 新月; až podle soupisu"
+   },
+   "lukas-a": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 22. 1. „Heute ist Vollmond…“, 6. 2. „Heute ist Neumond…“ (posun času) (až podle soupisu)"
    },
    "lukas-b": {
     "nasel": "ne",
