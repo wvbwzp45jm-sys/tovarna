@@ -6,25 +6,25 @@
 
 | # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
 |---|---|---|---|---|---|
-| 1 | blokuje | 3 | „Stačí“ nebo přerušení nad 15 min v rozdělaném kousku: „zbytek počká“, ale neuloží se nic. | Pravidlo Vojta 19. 12. zůstává (kousek platí až se všemi hranami, jinak nic nepřidá a **počká**). Uložit spojené hrany rozdělaného kousku a příště od nich pokračovat; světlo a postup až po dokončení. | opravit |
-| 2 | blokuje | 1 | Změna zeměpisné šířky smaže hotové souhvězdí (hra.js prepocitejOblohu, odZacatku). | Hotová zůstávají hotová vždy, jak slibuje text; nulovat smí jen nedokončená mimo novou 1. skupinu. Platí i pro polohu z telefonu. | opravit |
-| 3 | vážná | 1 | Každá změna velikosti okna během kousku (otočení, klávesnice, lišta) posune hvězdy asi o 140 px, čára zůstane na starém místě a tah selže. Písmem to není (původní zápis byl chybný). Na telefonu při prvním doteku neověřeno. | Zarámování před a po změně musí být stejné, rozdělaný tah se nesmí utrhnout. | opravit |
-| 4 | vážná | 3 | Nečitelné uložení: tiše nová hra, záloha se nepoužije. | Zkusit zálohu a říct to; poškozený soubor nepřepsat, dokud není jasno. | opravit |
-| 5 | vážná | 3 | Bez sítě: karta „ještě píšu“, Oblohy prázdné, odkaz na Oblohy zmizí, přenos nic nedělá. | Říct pravdu „teď se nenačetlo, zkus to znovu“. V appce jsou soubory uvnitř, týká se hlavně webu. | opravit |
-| 6 | vážná | 1 | Ukázka zdarma nemá cestu zpět, dá se dostat na mapu nekoupené oblohy a výsledek hlásí jiné souhvězdí. | Odchod z ukázky vždy vrátí na výchozí oblohu. | opravit |
-| 7 | vážná | 1 | 200 %: „Možnosti reklam“ nejdou posunout, Odmítnout vše nedosažitelné. | List musí jít posouvat. Souhlas je sice jen zástupce, ale Odmítnout musí být dosažitelné. | opravit |
-| 8 | vážná | 1 | 200 %: useknutý název v záhlaví, nápovědy přes hvězdy a tlačítka, „Karta odemčená“ přes nadpis, sbalená mapa „Kam“. | Opravit v rámci Smaragdu, bez změny vzhledu při 100 %. | opravit |
-| 9 | vážná | 1 | Na šířku je hlavní tlačítko mimo obraz a list překrývá menu. | Opravit. | opravit |
-| 10 | vážná | 1 | Na webu text pro vývojáře v souhlasu s reklamou a ve zdrojích (overeni.py). | Do release nepatří. | opravit |
+| 1 | blokuje | 3 | „Stačí“ nebo přerušení nad 15 min v rozdělaném kousku: „zbytek počká“, ale neuloží se nic. | Pravidlo Vojta 19. 12. zůstává (kousek platí až se všemi hranami, jinak nic nepřidá a **počká**). Uložit spojené hrany rozdělaného kousku a příště od nich pokračovat; světlo a postup až po dokončení. | hotovo (eb388bc) |
+| 2 | blokuje | 1 | Změna zeměpisné šířky smaže hotové souhvězdí (hra.js prepocitejOblohu, odZacatku). | Hotová zůstávají hotová vždy, jak slibuje text; nulovat smí jen nedokončená mimo novou 1. skupinu. Platí i pro polohu z telefonu. | hotovo (a13858d) |
+| 3 | vážná | 1 | Každá změna velikosti okna během kousku (otočení, klávesnice, lišta) posune hvězdy asi o 140 px, čára zůstane na starém místě a tah selže. Písmem to není (původní zápis byl chybný). Na telefonu při prvním doteku neověřeno. | Zarámování před a po změně musí být stejné, rozdělaný tah se nesmí utrhnout. | hotovo (45986bd, 73a3d7f) |
+| 4 | vážná | 3 | Nečitelné uložení: tiše nová hra, záloha se nepoužije. | Zkusit zálohu a říct to; poškozený soubor nepřepsat, dokud není jasno. | hotovo (e2b8367) |
+| 5 | vážná | 3 | Bez sítě: karta „ještě píšu“, Oblohy prázdné, odkaz na Oblohy zmizí, přenos nic nedělá. | Říct pravdu „teď se nenačetlo, zkus to znovu“. V appce jsou soubory uvnitř, týká se hlavně webu. | hotovo (3b061cb) |
+| 6 | vážná | 1 | Ukázka zdarma nemá cestu zpět, dá se dostat na mapu nekoupené oblohy a výsledek hlásí jiné souhvězdí. | Odchod z ukázky vždy vrátí na výchozí oblohu. | hotovo (b8b8ad2, 6bf4d24) |
+| 7 | vážná | 1 | 200 %: „Možnosti reklam“ nejdou posunout, Odmítnout vše nedosažitelné. | List musí jít posouvat. Souhlas je sice jen zástupce, ale Odmítnout musí být dosažitelné. | hotovo (eb23eac) |
+| 8 | vážná | 1 | 200 %: useknutý název v záhlaví, nápovědy přes hvězdy a tlačítka, „Karta odemčená“ přes nadpis, sbalená mapa „Kam“. | Opravit v rámci Smaragdu, bez změny vzhledu při 100 %. | hotovo (61bd421, 73a3d7f) |
+| 9 | vážná | 1 | Na šířku je hlavní tlačítko mimo obraz a list překrývá menu. | Opravit. | hotovo (eb23eac) |
+| 10 | vážná | 1 | Na webu text pro vývojáře v souhlasu s reklamou a ve zdrojích (overeni.py). | Do release nepatří. | hotovo (eb23eac) |
 | 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | jazyky |
-| 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | opravit |
+| 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | hotovo (16b5550) |
 | 13 | drobná | 3 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
 | 14 | drobná | 3 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba byla v soupisu S08. | hotovo (soupis) |
 | 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
-| 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | opravit |
+| 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | hotovo (eb23eac) |
 | 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | jazyky |
-| 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | opravit |
+| 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | hotovo (5d432b5) |
 | 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | otázka |
-| 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | opravit |
-| 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | opravit |
-| 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | opravit |
+| 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | hotovo (61bd421) |
+| 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | hotovo (16b5550) |
+| 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | hotovo (61bd421) |
