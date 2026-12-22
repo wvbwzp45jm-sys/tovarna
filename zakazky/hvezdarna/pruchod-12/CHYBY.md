@@ -42,3 +42,13 @@
 | 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | jazyky |
 | 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | opravit |
 | 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | otázka |
+| 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | otázka |
+| 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | otázka |
+| 34 | vážná | Lukas B | de: hledání „Sti“ nabízí české aliasy (Štít, Štír) a „Triangulo estival“. | Hledat jen v jazyce hráče, latinsky a podle zkratky. | opravit |
+| 35 | drobná | Lukas B | 21 drží jen zčásti: Snímek noci má dlaždici „7 h“ a popisek „8 h 0 min“. | Stejné zaokrouhlení. | opravit |
+| 36 | drobná | Lukas B | Dlaždice Přesnost: získané hvězdy šedé. | Barva získaných ze Smaragdu. | opravit |
+| 37 | drobná | Lukas B | Po ruční volbě polokoule text tvrdí „podle časové zóny telefonu“; hláška „50,1°“. | | opravit |
+| 38 | drobná | Lukas B | „Celý obrys · bez světla“ useknuté i na 430 px (de). Stejná rodina jako 26. | | opravit |
+| 39 | drobná | Lukas B | Řádek Jasné noci schovaný za tlačítkem Dobrou noc; dlaždice +160, řádek +80. | | opravit |
+| 40 | drobná | Lukas B | Prázdný filtr „Rozdělaná“ píše „To tu nemám, zkus jiné jméno“; „2 Spieltag“; ve statistikách pro odeslání zbytky češtiny; M 56 prázdný rámeček místo fotky; šipka v menu přesahuje při 320 px/160 %. | M 56 bez fotky: rámeček nezobrazit. | opravit |
+| 41 | jednou | Lukas B | 200 %: štítek „Karta odemčená“ přes nadpis (8 drží do 160 %). | Zopakovat. | opravit |

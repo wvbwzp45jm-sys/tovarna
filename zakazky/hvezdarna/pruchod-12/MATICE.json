@@ -1,5 +1,10 @@
 {
  "hraci": {
+  "dewi-b": {
+   "commit": "73a3d7f2831c6dac3793e50af94d1624c8f1b6de",
+   "zacatek": "2026-12-22T03:54:00+01:00",
+   "konec": "2026-12-22T04:37:34+01:00"
+  },
   "fatma-b": {
    "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
    "zacatek": "2026-12-21T23:47",
@@ -10,6 +15,11 @@
    "zacatek": "2026-12-21T23:47",
    "konec": "2026-12-22T00:20"
   },
+  "lukas-b": {
+   "commit": "73a3d7f",
+   "zacatek": "2026-12-22 03:55",
+   "konec": "2026-12-22 (po dojití všech 215 položek)"
+  },
   "tereza-b": {
    "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
    "zacatek": "2026-12-21T23:47",
@@ -18,6 +28,12 @@
  },
  "polozky": {
   "O01": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Memuat langit“, pak data-spusteno=1"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -30,6 +46,12 @@
     "dokoncil": "ano",
     "dukaz": "data-spusteno=1"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Mirasky „Der Himmel lädt“ při startu"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -38,6 +60,12 @@
    }
   },
   "O02": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Cassiopeia „bagian 1 dari 1“, tah hotový, „Selesai: Cassiopeia“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -50,6 +78,12 @@
     "dokoncil": "ano",
     "dukaz": "první tah Kasiopeja"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Kassiopeia, tahy, 3★"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -58,6 +92,12 @@
    }
   },
   "O03": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Petakan lagi dan buka“ a denní souhvězdí: celý obrys, „Seluruh garis · tanpa cahaya“ (useknuto)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -70,6 +110,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; ukázka, Zmapovat znovu, denní"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Widder „Ganzer Umriss · ohne Licht“, překreslen na 99 %"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -78,6 +124,12 @@
    }
   },
   "O04": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (21 h, zásobník 0): „Nebula Orion · 0/8 · Orion“, „Usap debu dengan jari“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -90,6 +142,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Mlhovina v Orionu | 0/8 · Orion“ (31)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 2027-01-02T12: Orionnebel, setřen prach, +80 světla (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -98,6 +156,12 @@
    }
   },
   "O05": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (montáž, 21 h): „Eksposur · sekitar Polaris“, stupně oblouku v HUD"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -110,6 +174,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Expozice | kolem Polárky · 0°“, +20 světla (32)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Belichtung, oblouk kolem Polárky 200°, +40 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -118,6 +188,12 @@
    }
   },
   "O06": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav, 26.–22. 12.: „Ursid 0/8“, „Ketuk meteor sebelum padam…“, „Lewati“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -130,6 +206,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Kvadrantidy | 2. 1. · 0 z 8“ (33)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release Ursidy (chyceno 4 z 8, +40), atrapa Quadrantidy 4 z 8 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -138,6 +220,12 @@
    }
   },
   "O07": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po tahu animace a pak výsledek (snímek „Selesai: Cassiopeia“)"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -150,6 +238,12 @@
     "dokoncil": "ano",
     "dukaz": "oslava \"Hotovo:\""
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: oslava po dokončení"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -158,6 +252,12 @@
    }
   },
   "O08": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (8 h po Expozici, ráno): „Foto malam“, snímek kruhů, „8 h · 277° busur · +110 cahaya“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -170,6 +270,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Snímek z noci … 7 h 60 min … +119 světla“ (30)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Aufnahme der Nacht“, 323°, +119 (dlaždice „7 h“ vs popisek „8 h 0 min“) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -178,6 +284,12 @@
    }
   },
   "O09": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: list „Selesai: Cassiopeia ★★★ +99 cahaya“, po klepnutí na nadpis rozbalený s čísly"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -190,6 +302,12 @@
     "dokoncil": "ano",
     "dukaz": "„Hotovo: Rak | Karta odemčená“, rozbalené „přesnost +200 světla“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: výsledek „Fertig: …“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -198,6 +316,12 @@
    }
   },
   "O10": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "data.json zablokován: po chvíli blok „The game didn't start…“ (anglicky i s lang=id, pod tím user agent a stack)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -210,6 +334,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; blok \"Hra se nespustila\" při blokaci data.json (až po cca 20 s)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: zablokovaný data.json, blok „Das Spiel ist nicht gestartet“ s technickým výpisem (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -218,6 +348,12 @@
    }
   },
   "O11": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "totéž: karta chyby uložení s „Lanjutkan“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -230,6 +366,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Postup nejde načíst\" / \"Poslední návštěva se neuložila\""
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Dein letzter Besuch wurde nicht gespeichert“ a „Fortschritt lässt sich nicht laden“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -238,6 +380,12 @@
    }
   },
   "O12": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Ke mana sekarang?“ s dlaždicemi a „Petakan: Auriga“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -250,6 +398,12 @@
     "dokoncil": "ano",
     "dukaz": "„Kam teď? | 3 kousky“, dlaždice Perseus, „Zmapovat: Perseus“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: mapa „Wohin jetzt?“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -258,6 +412,12 @@
    }
   },
   "O13": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: atlas „Rasi bintang · 3 dari 88“, skupiny a filtr"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -270,6 +430,12 @@
     "dokoncil": "ano",
     "dukaz": "atlas „Dnes nad tebou · 8 z 8, Zvěrokruh · 10 z 10 …“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: atlas se seznamem a filtry (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -278,6 +444,12 @@
    }
   },
   "O14": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta Cassiopeia „Terbuka“, Kapan terlihat, příběh, zdroje"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -290,6 +462,12 @@
     "dokoncil": "ano",
     "dukaz": "karta „Kasiopeja | Odemčená“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta Kassiopeia"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -298,6 +476,12 @@
    }
   },
   "O15": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: karta Northern Dipper „北斗 · Běidǒu“, text anglicky"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -310,6 +494,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; karta Severní naběračka"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: karta Northern Dipper, 北斗 · Běidǒu, licence (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -318,6 +508,12 @@
    }
   },
   "O16": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: karta M 31 s Apa ini, Cara menemukannya, Cerita, zdroje, fotka"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -330,6 +526,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; karta M 1 s fotkou (připravený stav 88/88)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: karty M 31 a M 56 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -338,6 +540,12 @@
    }
   },
   "O17": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A (2. návštěva): „Malam ini 49 dari 88 rasi terlihat“, Bulan, Ursid"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -350,6 +558,12 @@
     "dokoncil": "ano",
     "dukaz": "„Dnes v noci je vidět 49 z 88 souhvězdí“, Měsíc, událost"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Heute Nacht“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -358,6 +572,12 @@
    }
   },
   "O18": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A (3. návštěva): Kuis kilat, „Rasi bintang apa ini?“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -370,6 +590,12 @@
     "dokoncil": "ano",
     "dukaz": "otázky kvízu"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Schnellquiz, otázky"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -378,6 +604,12 @@
    }
   },
   "O19": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Kuis: 3 dari 3, +20 cahaya“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -390,6 +622,12 @@
     "dokoncil": "ano",
     "dukaz": "\"Kvíz: 3 ze 3 +20 světla\""
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Quiz 3 ze 3, +20"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -398,6 +636,12 @@
    }
   },
   "O20": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Profil, 12 obrázků, „Langitku 3/88“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -410,6 +654,12 @@
     "dokoncil": "ano",
     "dukaz": "Profil: přezdívka, 12 avatarů, „3/88“, 117 světla"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa: Profil (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -418,6 +668,12 @@
    }
   },
   "O21": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Peta langitmu“, 4 dari 10, milníky 10/25/50/88, filtr"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -430,6 +686,12 @@
     "dokoncil": "ano",
     "dukaz": "album: milníky 10/25/50/88, filtr, 88 karet"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa: „Deine Himmelskarte“ prázdná i 88 z 88 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -438,6 +700,12 @@
    }
   },
   "O22": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Dengan cahaya“, koupena skupina Zodiak, 479 -> 429"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -450,6 +718,12 @@
     "dokoncil": "ano",
     "dukaz": "Za světlo: ceny 50/250/60 a „Ještě to nejde…“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa: „Für Licht“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -458,6 +732,12 @@
    }
   },
   "O23": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Langit“ s oddíly Milikmu a Langit lainnya"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -470,6 +750,12 @@
     "dokoncil": "ano",
     "dukaz": "Oblohy: „TVOJE | Dnešní obloha (IAU) … Hraješ“ a další s cenami"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Himmel (obchod) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -478,6 +764,12 @@
    }
   },
   "O24": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: detail Greek Myths I s náhledem, „Coba: Great Bear (Callisto)“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -490,6 +782,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Řecké mýty: popis, ukázka, obsah, zdroje"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: detail Greek Myths (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -498,6 +796,12 @@
    }
   },
   "O25": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: detail Ptolemy's sky s náhledem a ukázkou"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -510,6 +814,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Ptolemaiovo nebe: popis, „Ukázka: Malá medvědice“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: detail Ptolemy (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -518,6 +828,12 @@
    }
   },
   "O26": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: detail My Night, bez ukázky, „Harga belum bisa dimuat sekarang“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -530,6 +846,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Moje noc: bez tlačítka ukázky"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: detail My Night (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -538,6 +860,12 @@
    }
   },
   "O27": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: detail Famous nights, bez ukázky"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -550,6 +878,12 @@
     "dokoncil": "ano",
     "dukaz": "detail Slavné noci: „4 noci z historie“, bez ukázky"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: detail Famous nights (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -558,6 +892,12 @@
    }
   },
   "O28": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Stars of the Salt Shallows“ s „Menunggu pemeriksaan nama“, koupě neaktivní"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -570,6 +910,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; detail Solné mělčiny, Koupit neaktivní, \"Čeká na kontrolu jmen\" (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Salt Shallows, „Wartet auf die Namensprüfung“, koupě zamčená (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -578,6 +924,12 @@
    }
   },
   "O29": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „The Whole Sky“ – 5 obloh a věta, že pozdější nejsou v ceně"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -590,6 +942,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; detail Celé nebe (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: The Whole Sky, 5 oblohy a podmínky (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -598,6 +956,12 @@
    }
   },
   "O30": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: seznam Famous nights se 4 nocemi (texty anglicky, zdroje částečně česky)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -610,6 +974,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; seznam 4 nocí (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: seznam 4 nocí (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -618,6 +988,12 @@
    }
   },
   "O31": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: formulář Malamku (datum, čas, místo, „Tampilkan malamku“)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -630,6 +1006,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; formulář Moje noc (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: formulář „Meine Nacht“ (datum, čas, obec) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -638,6 +1020,12 @@
    }
   },
   "O32": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: menu Rasi bintang / Dengan cahaya / Cara bermain / Pengaturan / „game dari Minie · versi 1.0“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -650,6 +1038,12 @@
     "dokoncil": "ano",
     "dukaz": "menu „Souhvězdí | Za světlo | Jak hrát | Nastavení | hra od Minie“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: menu"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -658,6 +1052,12 @@
    }
   },
   "O33": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Cara bermain“ se 4 kreslenými ukázkami"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -670,6 +1070,12 @@
     "dokoncil": "ano",
     "dukaz": "Jak hrát: texty a 5 kreslených ukázek"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „So spielst du“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -678,6 +1084,12 @@
    }
   },
   "O34": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Pengaturan, vypnula jsem Suara a Getaran, meta.nastaveni.zvuky=false"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -690,6 +1102,12 @@
     "dokoncil": "ano",
     "dukaz": "Nastavení: všechny přepínače přečteny a přepnuty"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Einstellungen (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -698,6 +1116,12 @@
    }
   },
   "O35": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla „Bahasa: Bahasa Indonesia“; po soupisu seznam 20 jazyků, vybraný se značkou"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -710,6 +1134,12 @@
     "dokoncil": "ano",
     "dukaz": "20 jazyků, vybraná Čeština"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: seznam 20 jazyků (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -718,6 +1148,12 @@
    }
   },
   "O36": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Privasi dan iklan“, poslední věta o webu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -730,6 +1166,12 @@
     "dokoncil": "ano",
     "dukaz": "„Soukromí a reklama | Hra je zdarma…“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Datenschutz und Werbung (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -738,6 +1180,12 @@
    }
   },
   "O37": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Kredit dan lisensi“ + Mirasky 1.0 (část vět česky, CHYBY #11)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -750,6 +1198,12 @@
     "dokoncil": "ano",
     "dukaz": "„Titulky a licence“, 15 odkazů, „Mirasky 1.0“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Mitwirkende und Lizenzen, Mirasky 1.0 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -758,6 +1212,12 @@
    }
   },
   "O38": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Tulis ke pengembang“, „Terima kasih! Tersimpan di ponselmu.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -770,6 +1230,12 @@
     "dokoncil": "ano",
     "dukaz": "vzkaz uložen: „Díky! Uloženo v telefonu.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Den Entwicklern schreiben“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -778,6 +1244,12 @@
    }
   },
   "O39": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "list „Bagikan“ s obrázkem „Langitku 4/88“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -790,6 +1262,12 @@
     "dokoncil": "ano",
     "dukaz": "sh-obrazek 1080×1350"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: náhled sdílení 1080×1350 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -798,6 +1276,12 @@
    }
   },
   "O40": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "?sit-upoz=1, 1. návštěva: po „Selamat malam“ „Mau kuberi tahu?“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -810,6 +1294,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Mám ti dát vědět?\" (?sit-upoz=1)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-upoz=1: „Soll ich dir Bescheid geben?“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -818,6 +1308,12 @@
    }
   },
   "O41": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (atrapa): „Persetujuan iklan“ po „Bagian berikutnya“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -830,6 +1326,12 @@
     "dokoncil": "ano",
     "dukaz": "po „Další kousek“ list Souhlas s reklamou"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Einwilligung zu Werbung“ (zástupce) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -838,6 +1340,12 @@
    }
   },
   "O42": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Opsi iklan“, přepínač Iklan sesuai minat, Simpan pilihan / Tolak semua"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -850,6 +1358,12 @@
     "dokoncil": "ne",
     "dukaz": "dialog 893 px na výšce 768, nejde posouvat; Uložit na hraně, Odmítnout vše mimo (snímek 17)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Werbeoptionen“, přepínač, Uložit/Odmítnout (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -858,6 +1372,12 @@
    }
   },
   "O43": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: 7 klepnutí na verzi v menu otevře anglické menu „Developer“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -870,6 +1390,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; 7 klepnutí na verzi otevřelo Developer"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: 7× klepnutí na verzi, menu Developer (na samém konci) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -878,6 +1404,12 @@
    }
   },
   "O44": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A i B: hlášky (toast) se objevují a samy mizí"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -890,6 +1422,12 @@
     "dokoncil": "ano",
     "dukaz": "toasty viděny (např. „Příště zahraješ M 2.“)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: hlášky dole/nahoře, zmizí"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -898,6 +1436,12 @@
    }
   },
   "O45": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kapsle + − na mapě přiblíží; po otočení tlačítko návratu na sever"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -910,6 +1454,12 @@
     "dokoncil": "ano",
     "dukaz": "pv-vetsi/pv-mensi, po otočení „sever“ a klepnutím zmizel"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: kapsle + / − / sever"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -918,6 +1468,12 @@
    }
   },
   "O46": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A (2. návštěva): minimapa vlevo nahoře při tahu"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -930,6 +1486,12 @@
     "dokoncil": "ano",
     "dukaz": "minimapa v rohu (snímek 31, 34)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: minimapa"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -938,6 +1500,12 @@
    }
   },
   "O47": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (26. 12. 19 h): saně po tahu, klepnutí „Sinterklas melambai balik. +25 cahaya.“, světlo +25"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -950,6 +1518,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: po tahu sáně, klepnutí: svetlo 132→157, „+25 světla“ (46)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 22.12. 22:00: sáně, klepnutí +25 („Der Weihnachtsmann hat zurückgewinkt“) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -958,6 +1532,12 @@
    }
   },
   "O48": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: na kartě Cassiopeia „Ad 320×50“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -970,6 +1550,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Ad 320×50\" na kartě (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: na kartě blok „Ad 320×50“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -978,6 +1564,12 @@
    }
   },
   "O49": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -985,6 +1577,12 @@
     "dukaz": "jen telefon: skutečný banner je v nativním pluginu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -998,6 +1596,12 @@
    }
   },
   "O50": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -1005,6 +1609,12 @@
     "dukaz": "jen telefon: skutečná reklama je v nativním SDK; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -1018,6 +1628,12 @@
    }
   },
   "O51": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -1025,6 +1641,12 @@
     "dukaz": "jen telefon: systémový souhlas UMP/ATT; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -1038,6 +1660,12 @@
    }
   },
   "O52": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -1045,6 +1673,12 @@
     "dukaz": "jen telefon: systémový dialog upozornění; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -1058,6 +1692,12 @@
    }
   },
   "O53": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -1065,6 +1705,12 @@
     "dukaz": "jen telefon: systémová výzva obchodu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -1078,6 +1724,12 @@
    }
   },
   "O54": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -1085,6 +1737,12 @@
     "dukaz": "jen telefon: systémový list sdílení; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -1098,6 +1756,12 @@
    }
   },
   "F01": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: tah bez návodu, „Tarik dari bintang ke bintang.“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1110,6 +1774,12 @@
     "dokoncil": "ano",
     "dukaz": "první tah proveden (snímek 03)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: rovnou tah bez návodu"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1118,6 +1788,12 @@
    }
   },
   "F02": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: stav.postup Cas=5 po tazích"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1130,6 +1806,12 @@
     "dokoncil": "ano",
     "dukaz": "stav.postup.Cnc 0→5"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: tah z hvězdy na hvězdu"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1138,6 +1820,12 @@
    }
   },
   "F03": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po prvním tahu „Lanjutkan dari Ruchbah. Tidak perlu buru-buru.“, další tahy navázaly"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1150,6 +1838,12 @@
     "dokoncil": "ano",
     "dukaz": "po 2 hvězdách zůstaly spojené, tlačítko „Stačí“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: víc tahů na jeden kousek"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1158,6 +1852,12 @@
    }
   },
   "F04": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A/po soupisu: tah skončený vedle hvězdy se k ní přichytil (Kanser)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1170,6 +1870,12 @@
     "dokoncil": "ano",
     "dukaz": "konce tahu 15 px vedle hvězd se přichytily"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: tah se přichytil k hvězdě (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1178,6 +1884,12 @@
    }
   },
   "F05": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla „Cukup“; po soupisu stisk: „Kanser · 2 dari 5 bintang · sisanya nanti saja“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1190,6 +1902,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Perseus · 2 z 4 hvězd · zbytek počká\" (viz chyba u S12)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Genug“, „2 von 4 Sternen · der Rest kann warten“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1198,6 +1916,12 @@
    }
   },
   "F06": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: podržení hvězdy 2,3 s (syntetický dotyk) spojilo celé Aries, bez hvězdiček"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1210,6 +1934,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; podržení 2 s spojilo kousek, 0 hvězdiček"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: podržení spojilo kousek, +25, bez hvězdiček (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1218,6 +1948,12 @@
    }
   },
   "F07": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: tah držený 35 s bez zvednutí se sám uzavřel (další pohyb už nekreslil)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1230,6 +1966,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "30s strop: v skrytém panelu neběží snímky hry, po 40 s držení tah dál spojoval; nelze rozlišit od chyby"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: držený tah se po 30 s sám uzavřel (gesta.tah 0) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1238,6 +1980,12 @@
    }
   },
   "F08": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: po 9 s „Tarik dari bintang ke bintang.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1250,6 +1998,12 @@
     "dokoncil": "ano",
     "dukaz": "nápověda s textem (snímek 02)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: po 9 s „Zieh von Stern zu Stern.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1258,6 +2012,12 @@
    }
   },
   "F09": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: po posunutí dvěma prsty „Di mana mereka?“ vrátí pohled na kousek"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1270,6 +2030,12 @@
     "dokoncil": "ano",
     "dukaz": "po dvojkliku „Kde jsou?“ vrátilo pohled"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Wo sind sie?“ vrátí výřez na kousek (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1278,6 +2044,12 @@
    }
   },
   "F10": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: po zvětšení dvěma prsty (synt.) šipka „→ 3 lagi“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1290,6 +2062,12 @@
     "dokoncil": "ano",
     "dukaz": "šipka „↑ 1 další“ po zvětšení"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: šipka „→ 4 weitere“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1298,6 +2076,12 @@
    }
   },
   "F11": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (skupina 4): tlačítko „Teleskop“, kruh za prstem"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1310,6 +2094,12 @@
     "dokoncil": "ano",
     "dukaz": "Dalekohled aria-pressed, zelený kruh pod prstem (39)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Fernrohr, kruh za prstem (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1318,6 +2108,12 @@
    }
   },
   "F12": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: ★★★ na výsledku, na kartě 100%"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1330,6 +2126,12 @@
     "dokoncil": "ano",
     "dukaz": "rekordy .99/.7/.45 = „3/2/1 hvězdička“ v atlasu"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "release: .33 = 0★, .67 = 1★, ≥.97 = 3★; výsledek neříká, proč 1★"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1338,6 +2140,12 @@
    }
   },
   "F13": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "letadlo při Zodiaku (release, skupina 2), nápověda „Baru: pesawat…“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1350,6 +2158,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: letadlo po 6 s (34)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa recept letadlo: letadlo přeletělo (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -1358,6 +2172,12 @@
    }
   },
   "F14": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (soumrak 17.15): „Baru: rangkaian satelit“, řada světel letí oblohou"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1370,6 +2190,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: vláček teček (35)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa recept vláček: řada teček (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -1378,6 +2204,12 @@
    }
   },
   "F15": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: „Baru: awan…“, mraky se přesunou přes hvězdy (vypadají jako oranžové koule)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1390,6 +2222,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: oranžové mraky (36)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa recept mraky: oranžové mraky (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -1398,6 +2236,12 @@
    }
   },
   "F16": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (skupina 6, Canis Minor): „Baru: kabut di dekat cakrawala…“, mlha je velmi slabá"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1410,6 +2254,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Nové: opar u obzoru“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa recept mlha: opar u obzoru (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -1418,6 +2268,12 @@
    }
   },
   "F17": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: M 31, přejetí prachu -> „+160 cahaya“ (počet 0/8 · …)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1430,6 +2286,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „+160 světla“, svetlo 117→277, stav.mlhovina M 42"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: setření prachu dalo výsledek a světlo (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1438,6 +2300,12 @@
    }
   },
   "F18": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Bintang saja“ v Mlhovině -> obyčejný tah (Kanser)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1450,6 +2318,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Jen hvězdy“ dalo „Rak | kousek 1 ze 1“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Nur Sterne“ dalo obyčejný kousek (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1458,6 +2332,12 @@
    }
   },
   "F19": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: syntetický oblouk kolem Polaris -> „281° busur“, stav.zaverka uložena"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1470,6 +2350,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: zaverka.kvalita 0.9995, „Expozice +20 světla“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: oblouk uložen (stav.zaverka), ráno vyvoláno (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1478,6 +2364,12 @@
    }
   },
   "F20": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: klepáno (syntetické dotyky v mřížce), „Ursid 2026 · 1 dari 8 · +10“ ve výsledku"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1490,6 +2382,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: stav.roje {\"QUA-2027\":2}"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa: meteory chytány klepnutím (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1498,6 +2396,12 @@
    }
   },
   "F21": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: syntetické dva prsty zvětšily obraz, rozdělaný tah zůstal"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1510,6 +2414,12 @@
     "dokoncil": "ano",
     "dukaz": "roztažení dvěma prsty zvětšilo, spojení nezrušilo"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: zvětšení dvěma prsty (syntetické) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1518,6 +2428,12 @@
    }
   },
   "F22": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "syntetické dva prsty: mapa se otočí a objeví se tlačítko „Kembali ke utara“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1530,6 +2446,12 @@
     "dokoncil": "ano",
     "dukaz": "po otočení se objevil pv-sever"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: otočení dvěma prsty (syntetické) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1538,6 +2460,12 @@
    }
   },
   "F23": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: dvojklep vrátil zarámování"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1550,6 +2478,12 @@
     "dokoncil": "ano",
     "dukaz": "dvojklep a posun vedle, „Kde jsou?“ vrátilo"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: dvojklep a posun (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1558,6 +2492,12 @@
    }
   },
   "F24": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí na Libru v mapě: tlačítko „Petakan: Libra“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1570,6 +2510,12 @@
     "dokoncil": "ano",
     "dukaz": "klepnutí do mapy: „Zmapovat: Andromeda“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: klepnutí na souhvězdí v mapě vybere dlaždici (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1578,6 +2524,12 @@
    }
   },
   "F25": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klávesy + šipky ] 0: mapa se přibližuje, posouvá, resetuje"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1590,6 +2542,12 @@
     "dokoncil": "ano",
     "dukaz": "šipky a + změnily pohled oblohy"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: klávesy, šipky, [ ] ; 0 nevrací otočení (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1598,6 +2556,12 @@
    }
   },
   "F26": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klávesa vpravo v dlaždicích: výběr Libra -> Sagitarius (syntetická klávesa)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1610,6 +2574,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: šipka dolů: aria-checked a tlačítko z Perseus na Velryba"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: šipky v dlaždicích (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1618,6 +2588,12 @@
    }
   },
   "F27": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla „Tarik ke atas“; po soupisu synteticky na 412 px: nahoru rozbalí, dolů sbalí a skryje (na 840 px nahoru nefunguje, viz chyby)"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1630,6 +2606,12 @@
     "dokoncil": "ano",
     "dukaz": "list mapy z y=207 na 696"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: tažení listu dolů a nahoru (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1638,6 +2620,12 @@
    }
   },
   "F28": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "history.back() v „Cara bermain“ -> zpět na mapu, adresa zůstala"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1650,6 +2638,12 @@
     "dokoncil": "ano",
     "dukaz": "zpět prohlížeče zavřel vrstvy (Za světlo, atlas)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: zpět zavírá vrstvy, na mapě opustí stránku (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1658,6 +2652,12 @@
    }
   },
   "F29": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Bagian berikutnya“ spustila Aries"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1670,6 +2670,12 @@
     "dokoncil": "ano",
     "dukaz": "„Další kousek“ otevřel „Panna | kousek 1 ze 1“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Nächstes Stück“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1678,6 +2684,12 @@
    }
   },
   "F30": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Selamat malam“ -> mapa a „Bintang akan bertambah, meski kamu tidak bermain.“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1690,6 +2702,12 @@
     "dokoncil": "ano",
     "dukaz": "„Hvězdy budou přibývat, i když nehraješ.“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Gute Nacht“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1698,6 +2716,12 @@
    }
   },
   "F31": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: zásobník prázdný „Potongan berikutnya hari ini pukul 12.45“, po odehrání „44 menit lagi“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1710,6 +2734,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav zásobník 0; \"další kousek za 43 min\""
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: zásobník, 45 min / 43 min s dalekohledem, doplnění po posunu"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1718,6 +2748,12 @@
    }
   },
   "F32": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Selesai: Auriga“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1730,6 +2766,12 @@
     "dokoncil": "ano",
     "dukaz": "„Hotovo: Rak“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Fertig: Fuhrmann“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1738,6 +2780,12 @@
    }
   },
   "F33": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu/A: na mapě dvě karty rasí s časem viditelnosti, „Pilih rasi bintang untuk kepingan berikutnya.“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1750,6 +2798,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.odemcene.Cnc, „Otevřít kartu“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta se odemkne po tahu s hvězdou"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1758,6 +2812,12 @@
    }
   },
   "F34": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu (atrapa, port 18905): po podržení karta zamčená, „Petakan lagi dan buka“, tah 99 % -> meta.odemcene.Cas, světlo beze změny"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1770,6 +2830,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "kartu dokončeného, ale neodemčeného souhvězdí se nepodařilo připravit (podržení ve skrytém panelu neproběhlo, ruční stav nedal „Zmapovat znovu“)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Neu einzeichnen und freischalten“ u zamčené karty (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1778,6 +2844,12 @@
    }
   },
   "F35": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (rekord Cas 60 %): po přesném překreslení denní Cassiopeie meta.rekordy 0,99"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1790,6 +2862,12 @@
     "dokoncil": "neověřeno",
     "dukaz": "zvýšení rekordu: opakované zmapování hotového souhvězdí se nepodařilo připravit (stejný důvod jako F34)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "release: rekord .365→.97, .62→.99; atrapa: rekord zůstal 100 % po tahu 68 %"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1798,6 +2876,12 @@
    }
   },
   "F36": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Profil „Bintang ketepatan: 12“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1810,6 +2894,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: Profil „Hvězdičky za přesnost: 6“ = 3+2+1 z rekordů"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Sternchen für Genauigkeit: 15“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1818,6 +2908,12 @@
    }
   },
   "F37": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: dlaždice Auriga a „Petakan: Auriga“ spustily tah"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1830,6 +2926,12 @@
     "dokoncil": "ano",
     "dukaz": "vybrané souhvězdí změněno a tah začal"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: výběr dalšího souhvězdí na mapě"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1838,6 +2940,12 @@
    }
   },
   "F38": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Tunjukkan di langit“ -> mapa s hláškou Orion a zvýrazněním (glóbus jen cca 80 px nad listem)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1850,6 +2958,12 @@
     "dokoncil": "ano",
     "dukaz": "„Ukázat na obloze“ otevřelo mapu s Perseem"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Am Himmel zeigen“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1858,6 +2972,12 @@
    }
   },
   "F39": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: světlo 0 -> 99 -> 179 -> 259 -> 379"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1870,6 +2990,12 @@
     "dokoncil": "ano",
     "dukaz": "svetlo 117→217"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: světlo za tah"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -1878,6 +3004,12 @@
    }
   },
   "F40": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: koupena skupina Zodiak za 50, hláška „Sudah ditukar. Sisa 429 cahaya.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1890,6 +3022,12 @@
     "dokoncil": "ano",
     "dukaz": "stav.otevrene [1]→[1,2], svetlo 900→850"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: skupina Zodiak za 50 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1898,6 +3036,12 @@
    }
   },
   "F41": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: teleskop koupen za 60, „tingkat 1 -> 2“, stav.dalekohled 1, „Sudah ditukar. Sisa 130“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1910,6 +3054,12 @@
     "dokoncil": "ano",
     "dukaz": "dalekohled 0→1, svetlo 850→790, 45→43 min"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: dalekohled 1–3, „Getauscht. 419 Licht übrig.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1918,6 +3068,12 @@
    }
   },
   "F42": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: dudukan teleskop za 250, stav.montaz true"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1930,6 +3086,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; světlo 441 na 191, montaz=true (připravený stav)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: montáž za 250, „Getauscht. 150 Licht übrig.“, „gehört dir“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1938,6 +3100,12 @@
    }
   },
   "F43": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: ve výsledku „Tukar dengan 60 cahaya“ (neříká za co), otevře Dengan cahaya"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1950,6 +3118,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Vyměnit za 60 světla“, klepnutí otevřelo Za světlo"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: ve výsledku „Für 60 Licht tauschen“ otevře „Für Licht“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1958,6 +3132,12 @@
    }
   },
   "F44": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla „Malam Cerah ×2“; po soupisu klepnutí: atrapa, „+99 cahaya ekstra“, 528 -> 627, meta.jasna n=1"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1970,6 +3150,12 @@
     "dokoncil": "ano",
     "dukaz": "„Jasná noc: +100 světla navíc.“, svetlo 217→317"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Klare Nacht ×2“, atrapa reklamy, +80"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1978,6 +3164,12 @@
    }
   },
   "F45": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: po hotovém souhvězdí „Nyalakan musik“, nastaveni.hudba=true (zvuk sám neslyšen)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1990,6 +3182,12 @@
     "dokoncil": "ano",
     "dukaz": "„Zapnout hudbu“: meta.nastaveni.hudba true"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: nabídka hudby; atrapa: klepnutí zapnulo hudbu"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -1998,6 +3196,12 @@
    }
   },
   "F46": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla řádek „Rasi hari ini“, hrála až podle soupisu: meta.denni n=1, „Rasi hari ini selesai · Rentetan: 1“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2010,6 +3214,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.denni.hotovo, „Dnešní souhvězdí je hotové“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Sternbild des Tages Widder, Serie 1"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2018,6 +3228,12 @@
    }
   },
   "F47": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: denní Cassiopeia dokreslena -> „Rasi hari ini selesai · Rentetan: 4“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2030,6 +3246,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Série: 6“ a druhý den „Série: 7“ (41)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Stier, „Serie: 6“ po 5 vynechaných dnech (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2038,6 +3260,12 @@
    }
   },
   "F48": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Tepat.“ po správné odpovědi"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2050,6 +3278,12 @@
     "dokoncil": "ano",
     "dukaz": "„Přesně tak.“ a „Kvíz: 1 ze 3 +5 světla“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: odpověď +5"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2058,6 +3292,12 @@
    }
   },
   "F49": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: 3 ze 3, +20 světla (379 -> 399)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2070,6 +3310,12 @@
     "dokoncil": "ano",
     "dukaz": "„Kvíz: 3 ze 3 | +20 světla“, svetlo 117→137 (obrázky poznány na více pokusů)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: +20 za 3 ze 3"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -2078,6 +3324,12 @@
    }
   },
   "F50": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Langsung main“ -> tah, kvizStav.preskoceno +1"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2090,6 +3342,12 @@
     "dokoncil": "ano",
     "dukaz": "kvizStav.preskoceno 3→4, začal tah"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Spielen“ z kvízu rovnou na tah (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2098,6 +3356,12 @@
    }
   },
   "F51": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: Malam ini „50 dari 88 rasi terlihat“, časy, Měsíc a nejbližší roj"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2110,6 +3374,12 @@
     "dokoncil": "ano",
     "dukaz": "Dnešní noc: Orion 17:50–4:40 aj."
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: časy v „Heute Nacht“ sedí s kartou (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2118,6 +3388,12 @@
    }
   },
   "F52": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „ori“ najde Orion, „Biduk“ Ursa Mayor; „Vega“ nic (chyba z CHYBY #13)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2130,6 +3406,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; jména souhvězdí ano, hvězdy Vega/Schedar nic nenajdou"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Großer Wagen“ najde Großer Bär; jméno hvězdy Sirius nenajde (CHYBY 13) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -2138,6 +3420,12 @@
    }
   },
   "F53": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: filtr Selesai 3 karty, Sedang dikerjakan jen Perseus"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2150,6 +3438,12 @@
     "dokoncil": "ano",
     "dukaz": "filtr Hotová 36→3, „kas“ → 1"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: filtr Alle/Begonnen/Fertig (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2158,6 +3452,12 @@
    }
   },
   "F54": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu: atlas dole jen „Hujan meteor belum datang…“, seznam rojů s datem není (CHYBY #13)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2170,6 +3470,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; jen \"Roj ještě nepřišel…\", žádný seznam s daty"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "v buildu není kalendář, jen „Noch kein Schauer…“ (CHYBY 13) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -2178,6 +3484,12 @@
    }
   },
   "F55": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: karta Cassiopeia s příběhem, jmény jiných kultur, fotkou NASA a zdroji"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2190,6 +3502,12 @@
     "dokoncil": "ano",
     "dukaz": "karta: příběh, foto s autorem, 12 odkazů"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: příběh, jiné kultury, fotky, zdroje"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2198,6 +3516,12 @@
    }
   },
   "F56": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav 12 hotových: album „Target berikutnya: 25 · 12 dari 25“, „10 tercapai“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2210,6 +3534,12 @@
     "dokoncil": "ano",
     "dukaz": "album „10/25/50/88 dosaženo“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 88/88: milníky 10, 25, 50, 88 „erreicht“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2218,6 +3548,12 @@
    }
   },
   "F57": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr „Terpetakan“ 4 karty, „Semua“ 88"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2230,6 +3566,12 @@
     "dokoncil": "ano",
     "dukaz": "filtr Zmapované → 3 karty"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: filtr alba 88/5/83 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2238,6 +3580,12 @@
    }
   },
   "F58": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: Katalog Messier, klepnutí na M 45 -> „Berikutnya kamu memainkan M 45 · Pleiades.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2250,6 +3598,12 @@
     "dokoncil": "ano",
     "dukaz": "„Příště zahraješ M 2.“, messierVybrany M2"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Messierův katalog, „Als Nächstes spielst du M 56.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2258,6 +3612,12 @@
    }
   },
   "F59": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: M 31 Mlhovinou (+160), M 45 tahem po dvou částech, „2 dari 110“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2270,6 +3630,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; M 1 zahrán hlazením, +140 světla"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: M 31, M 24, M 56 odehrány (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2278,6 +3644,12 @@
    }
   },
   "F60": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: na mapě značky objektů (vrstva po 88/88)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2290,6 +3662,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: na mapě značky objektů a příští v kroužku (40)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: značky Messierů na mapě (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2298,6 +3676,12 @@
    }
   },
   "F61": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: náhled fotky v kartě M 31 s autorem a CC BY 4.0, po klepnutí zvětšení (1280×1298 z noirlab.edu)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2310,6 +3694,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; fotka NASA/ESA s kreditem"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: M 31 fotka s kreditem, klepnutí zvětší (noirlab, 1280 px), zavřít ✕; M 56 fotku nemá (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2318,6 +3708,12 @@
    }
   },
   "F62": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A viděla obchod; po soupisu přepnuto na Chinese sky (Northern Dipper), meta.obloha=cina-ukazka"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2330,6 +3726,12 @@
     "dokoncil": "ano",
     "dukaz": "přepnuto na Čínskou (ukázka), hra se načetla"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Chinese sky zdarma a zpět (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2338,6 +3740,12 @@
    }
   },
   "F63": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čínská obloha od nuly, světlo společné (627 -> 766); po návratu IAU postup beze změny"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2350,6 +3758,12 @@
     "dokoncil": "ano",
     "dukaz": "svetlo 117 společné, postup IAU uložen zvlášť"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release/atrapa: postup zvlášť (beidou 7, IAU beze změny) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2358,6 +3772,12 @@
    }
   },
   "F64": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ukázka Great Bear dohrána podržením -> „Coba selesai: … Tidak ada yang disimpan.“, postup a světlo beze změny"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2370,6 +3790,12 @@
     "dokoncil": "ano",
     "dukaz": "„Ukázka hotová: Malá medvědice. Nic se neuložilo.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: ukázka Great Bear, „Nichts wurde gespeichert.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2378,6 +3804,12 @@
    }
   },
   "F65": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Dibeli: Greek Myths I“, meta.vlastnene"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2390,6 +3822,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; koupeno Moje noc, Slavné noci (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: koupě Famous nights, My Night (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2398,6 +3836,12 @@
    }
   },
   "F66": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Main di langit ini“ -> Great Bear (Callisto), meta.obloha"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2410,6 +3854,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Hrát na této obloze\""
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Auf diesem Himmel spielen“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2418,6 +3868,12 @@
    }
   },
   "F67": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: koupě Celého nebe, „Dibeli: The Whole Sky“, vlastnene cele-nebe"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2430,6 +3886,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; vlastnene obsahuje cele-nebe (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Celé nebe koupeno (meta.vlastnene cele-nebe) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2438,6 +3900,12 @@
    }
   },
   "F68": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Pulihkan pembelian“ -> „Toko belum bisa dihubungi. Coba lagi nanti.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2450,6 +3918,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; release: \"Obchod teď nejde zastihnout. Zkus to později.\""
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Der Store ist gerade nicht erreichbar.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2458,6 +3932,12 @@
    }
   },
   "F69": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Bandung 12.3.1994 22.00 -> „Malamku 12/3/1994, 22.00“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2470,6 +3950,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; Olomouc, 12. 5. 1985 22:00 (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Liber“ → Liberec, 15.6.1987 22:30 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2478,6 +3964,12 @@
    }
   },
   "F70": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Solar eclipse 1999, mapa s korónou a planetami"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2490,6 +3982,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; Zatmění Slunce 1999 (atrapa)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: přepnuto na Halley 1910 (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2498,6 +3996,12 @@
    }
   },
   "F71": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon; skutečný nákup v kódu není, nejde koupit"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2505,6 +4009,12 @@
     "dukaz": "jen telefon: skutečný nákup v kódu není a obchod je jen v appce; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -2518,6 +4028,12 @@
    }
   },
   "F72": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přezdívka „Dewi“ a avatar 1 po obnovení stránky"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2530,6 +4046,12 @@
     "dokoncil": "ano",
     "dukaz": "po obnovení „Jarda B“, avatar 2"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přezdívka Lukas a avatar zůstaly (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2538,6 +4060,12 @@
    }
   },
   "F73": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Bagikan“ ve výsledku, obrázek 1080×1350; stažení zachyceno skriptem (mirasky-obloha.png), soubor se neukládal"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2550,6 +4078,12 @@
     "dokoncil": "ano",
     "dukaz": "sdílení souhvězdí Rak 1080×1350"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: sdílení souhvězdí, stažení zachyceno (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2558,6 +4092,12 @@
    }
   },
   "F74": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Bagikan“ v Profilu, obrázek 1080×1350 „Langitku 4/88“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2570,6 +4110,12 @@
     "dokoncil": "ano",
     "dukaz": "mirasky-obloha.png image/png 871 kB (sdílení podvrženo)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: obraz celé oblohy, stažení zachyceno (soubor neuložen) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2578,6 +4124,12 @@
    }
   },
   "F75": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Pindahkan ke ponsel lain“ -> kód SIT1.… v poli p-kod (schránku jsem neověřila)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2590,6 +4142,12 @@
     "dokoncil": "ano",
     "dukaz": "kód SIT1.… 7936 znaků, „Kód je ve schránce.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "release: kód SIT1 (8180 znaků) vytvořen; zkopírování odmítla schránka v testu (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2598,6 +4156,12 @@
    }
   },
   "F76": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kód vložen na druhém úložišti (port 18905): „Dewi akan dimuat, 4 dari 88 rasi“, „Muat dan timpa“ -> světlo 766 a postup sedí"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2610,6 +4174,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; kód z portu 18802 načten na 18902: Jarda, Ari 6, Cas 5"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: kód načten na čisté hře, postup i nákupy zpět (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2618,6 +4188,12 @@
    }
   },
   "F77": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -2625,6 +4201,12 @@
     "dukaz": "jen telefon: potřebuje dva telefony s appkou; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -2638,6 +4220,12 @@
    }
   },
   "F78": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Suara vypnuto, v uložení zvuky=false"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2650,6 +4238,12 @@
     "dokoncil": "ano",
     "dukaz": "n-zvuky true→false v meta.nastaveni"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -2658,6 +4252,12 @@
    }
   },
   "F79": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.nastaveni.hudba=true po přepnutí (sluchem neověřeno)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2670,6 +4270,12 @@
     "dokoncil": "ano",
     "dukaz": "n-hudba → meta.nastaveni.hudba"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2678,6 +4284,12 @@
    }
   },
   "F80": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Getaran vypnuto, v uložení vibrace=false"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2690,6 +4302,12 @@
     "dokoncil": "ano",
     "dukaz": "n-vibrace → false (vibrace samy jen telefon)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2698,6 +4316,12 @@
    }
   },
   "F81": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: meta.nastaveni.pohyb=true"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2710,6 +4334,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.nastaveni.pohyb true"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2718,6 +4348,12 @@
    }
   },
   "F82": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 160 % se projevilo hned (25,6 px) a zůstalo po obnovení"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2730,6 +4366,12 @@
     "dokoncil": "ano",
     "dukaz": "160 %: font 25,6 px i po obnovení"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa: 130/160 % se použije a drží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2738,6 +4380,12 @@
    }
   },
   "F83": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: tlačítka + a − při tahu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2750,6 +4398,12 @@
     "dokoncil": "ano",
     "dukaz": "tlačítka + a − na obloze"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2758,6 +4412,12 @@
    }
   },
   "F84": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: kviz=false, návrat po pauze bez kvízu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2770,6 +4430,12 @@
     "dokoncil": "ano",
     "dukaz": "kviz false: kvíz při 3. návštěvě nepřišel"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2778,6 +4444,12 @@
    }
   },
   "F85": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: Mode zen, výsledek bez hvězdiček, přesnosti a počtu světla"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2790,6 +4462,12 @@
     "dokoncil": "ano",
     "dukaz": "Zen: výsledek bez hvězdiček a čísel"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač se uloží (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2798,6 +4476,12 @@
    }
   },
   "F86": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (falešná poloha): „Sekarang sekitar lintang 7° selatan“, meta.poloha; odmítnutí: srozumitelná hláška a přepínač zpět"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2810,6 +4494,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; 67° s. š. (nahrazená geolokace)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: poloha (podvržená) přepne na 34° j. š. (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2818,6 +4508,12 @@
    }
   },
   "F87": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: polokoule Selatan, obloha a texty „lintang 50° selatan“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2830,6 +4526,12 @@
     "dokoncil": "ano",
     "dukaz": "rovník: toast 0° severní šířky"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2838,6 +4540,12 @@
    }
   },
   "F88": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "výběr šířky v Nastavení (27 voleb), věta se šířkou"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2850,6 +4558,12 @@
     "dokoncil": "ano",
     "dukaz": "35°: „Jsi pod jinou oblohou…“, stav.misto.sirka 35"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -2858,6 +4572,12 @@
    }
   },
   "F89": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „Mulai dengan langitku“ -> „Kelompok sekarang disesuaikan … 50° selatan“; hotová zůstala (Cas Terbuka, 100 %)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2870,6 +4590,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Skupiny jsou teď pro tvou oblohu: 65° severní šířky.\""
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -2878,6 +4604,12 @@
    }
   },
   "F90": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač zapnul meta.upozorneni.zap=true (sit-upoz, ne skutečné upozornění)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2890,6 +4622,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; ?sit-upoz=1"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: hlavní přepínač zapnout a vypnout (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2898,6 +4636,12 @@
    }
   },
   "F91": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tři druhy v Nastavení, vypnutí roj a tma uloženo v typy"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2910,6 +4654,12 @@
     "dokoncil": "ano",
     "dukaz": "upozorneni.typy.roj false/true"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: vypnutí „Dunkle Nacht“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2918,6 +4668,12 @@
    }
   },
   "F92": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (3. návštěva, zásobník prázdný): přepínač „Beri tahu aku saat langit siap“ jednou"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2930,6 +4686,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: přepínač ve výsledku, upozorneni.zap true (znovu 1→0)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-upoz=1: tichá nabídka ve výsledku, zapnutí (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2938,6 +4700,12 @@
    }
   },
   "F93": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "jazyk přepnut v Nastavení, hra se změnila hned (ar, RTL)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2950,6 +4718,12 @@
     "dokoncil": "ano",
     "dukaz": "English: „Settings“, klíč sit:_sit:mirasky:jazyk=en"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: en, ar, zpět de (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2958,6 +4732,12 @@
    }
   },
   "F94": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač statistik vypnut a zapnut, stav checked se mění"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2970,6 +4750,12 @@
     "dokoncil": "ano",
     "dukaz": "přepínač statistik a souhrn „0 záznamů · 1 vzkaz“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: vypnutí smaže záznam (0 Einträge) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2978,6 +4764,12 @@
    }
   },
   "F95": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "navigator.share zachycen: text exportu s analytikou a vzkazem (s českými řetězci)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2990,6 +4782,12 @@
     "dokoncil": "ano",
     "dukaz": "text ke sdílení se vzkazem, „Odesláno ke sdílení.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: text ke sdílení (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -2998,6 +4796,12 @@
    }
   },
   "F96": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po smazání „0 catatan · 0 pesan“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3010,6 +4814,12 @@
     "dokoncil": "ano",
     "dukaz": "„Statistiky a vzkazy jsou smazané.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Statistik und Nachrichten gelöscht.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3018,6 +4828,12 @@
    }
   },
   "F97": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.vzkazy obsahuje k=idea, text „uji coba“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3030,6 +4846,12 @@
     "dokoncil": "ano",
     "dukaz": "meta.vzkazy obsahuje „Zkouška vzkazu“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Danke! Auf deinem Handy gespeichert.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3038,6 +4860,12 @@
    }
   },
   "F98": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: Nastavení „Bagaimana permainannya?“ -> anglická hláška „Store review page (after release)“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3050,6 +4878,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; hláška \"Store review page (after release)\" (atrapa, anglická náhrada)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Wie gefällt es dir?“ dá hlášku „Store review page (after release)“ anglicky (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3058,6 +4892,12 @@
    }
   },
   "F99": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po reloadu uprostřed kousku zůstaly spojené hrany; klíče postup a zaloha"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3070,6 +4910,12 @@
     "dokoncil": "ano",
     "dukaz": "klíče sit:mirasky:postup a zaloha"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: klíče postup a zaloha (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3078,6 +4924,12 @@
    }
   },
   "F100": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po skrytí stránky meta.upozPlan s obloha ve 21.30 (mimo 22–7)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3090,6 +4942,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: upozPlan: typ obloha, 11. 1. 2027 10:15"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: meta.upozPlan po odchodu (obloha, 11.1. ráno) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3098,6 +4956,12 @@
    }
   },
   "F101": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3105,6 +4969,12 @@
     "dukaz": "jen telefon: doručení upozornění dělá systém; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3118,6 +4988,12 @@
    }
   },
   "F102": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3125,6 +5001,12 @@
     "dukaz": "jen telefon: poslech na telefonu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3138,6 +5020,12 @@
    }
   },
   "F103": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3145,6 +5033,12 @@
     "dukaz": "jen telefon: vibrace v ruce; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3158,6 +5052,12 @@
    }
   },
   "F104": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3165,6 +5065,12 @@
     "dukaz": "jen telefon: Zpět na Androidu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3178,6 +5084,12 @@
    }
   },
   "F105": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3185,6 +5097,12 @@
     "dukaz": "jen telefon: systémové písmo a pohyb za běhu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3198,6 +5116,12 @@
    }
   },
   "F106": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3205,6 +5129,12 @@
     "dukaz": "jen telefon: systémový dialog polohy; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3218,6 +5148,12 @@
    }
   },
   "F107": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3225,6 +5161,12 @@
     "dukaz": "jen telefon: opravdové prsty; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3238,6 +5180,12 @@
    }
   },
   "S01": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: čistá instalace, rovnou tah, řádek „Bahasa: Bahasa Indonesia“, žádný souhlas"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3250,6 +5198,12 @@
     "dokoncil": "ano",
     "dukaz": "čistá instalace: rovnou tah (snímek 01)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: čisté úložiště"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3258,6 +5212,12 @@
    }
   },
   "S02": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po +24 h minimapa, Malam ini, Rasi hari ini, Langit"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3270,6 +5230,12 @@
     "dokoncil": "ano",
     "dukaz": "2. návštěva: minimapa, na mapě Dnešní noc a Oblohy, kvíz nepřišel"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: +17 h"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3278,6 +5244,12 @@
    }
   },
   "S03": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po dalších +26 h kvíz"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3290,6 +5262,12 @@
     "dokoncil": "ano",
     "dukaz": "3. návštěva: kvíz a hledání v atlasu"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: +24 h"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3298,6 +5276,12 @@
    }
   },
   "S04": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: skrytí a 2 min (podvržené hodiny a viditelnost): tah pokračoval"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3310,6 +5294,12 @@
     "dokoncil": "ano",
     "dukaz": "po skrytí a zobrazení spojené čáry zůstaly (bez posunu času)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: skryto 5 min, tah pokračuje (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3318,6 +5308,12 @@
    }
   },
   "S05": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 25 min: kousek uzavřen (analytics play cast, spojeno 2/5), nová návštěva navázala na spojenou hranu (podvržené hodiny)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3330,6 +5326,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; po 15+ min spojená čára zmizela, postup 0"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: +30 min, nová návštěva, spojené hvězdy zůstaly (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -3338,6 +5340,12 @@
    }
   },
   "S06": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: reload po první spojené čáře, čára i „Lanjutkan dari Ruchbah“ zůstaly (oprava chyby 1; soupis tvrdí „rozdělaný začne znovu“)"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3350,6 +5358,12 @@
     "dokoncil": "ano",
     "dukaz": "po obnovení rozdělaný kousek začal znovu, stav.n zůstal"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: reload drží spojené hrany (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3358,6 +5372,12 @@
    }
   },
   "S07": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3365,6 +5385,12 @@
     "dukaz": "jen telefon: hovor a zamčení displeje; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3378,6 +5404,12 @@
    }
   },
   "S08": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: po vynechaném dni „Rentetan: 3“ zůstala, bez výčitky"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3390,6 +5422,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: po 5 dnech pauzy bez výčitky, série se jen nepřičetla (autorský záměr „série jen roste“, soupis říká „začne znovu“)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po 5 dnech série 6, žádná výčitka (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3398,6 +5436,12 @@
    }
   },
   "S09": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: štítek „1 bagian“ a aktivní „Petakan: …“"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3410,6 +5454,12 @@
     "dokoncil": "ano",
     "dukaz": "„3 kousky“ a aktivní „Zmapovat: Perseus“"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: kousek připravený"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3418,6 +5468,12 @@
    }
   },
   "S10": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Potongan berikutnya hari ini pukul 4.41“; znovu na mapě po 3 kouscích"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3430,6 +5486,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Další kousek dnes v 11:01.\" a \"za 43 min\" (rozdíl je z posunutého času testu)"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: zásobník prázdný"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3438,6 +5500,12 @@
    }
   },
   "S11": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: „Dipilih · bagian berikutnya 44 menit lagi“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3450,6 +5518,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Vybráno · další kousek za 43 min\""
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Ausgewählt · nächstes Stück in 45 Min.“"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3458,6 +5532,12 @@
    }
   },
   "S12": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: po první polovině Aurigy „Bagian terpetakan ★★★“, druhá návštěva navázala „bagian 2 dari 2“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3470,6 +5550,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; po Stačí se částečný kousek neuložil, další kousek má znovu všechny hvězdy"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: nedokončený kousek nepřidá postup, počká (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -3478,6 +5564,12 @@
    }
   },
   "S13": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: atlas „GRUP TERTUTUP“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3490,6 +5582,12 @@
     "dokoncil": "ano",
     "dukaz": "klepnutí do mapy: „Skupina je zatím zavřená.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Diese Gruppe ist noch geschlossen.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3498,6 +5596,12 @@
    }
   },
   "S14": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (5 světla): „Kamu masih kurang 55 cahaya.“, tlačítko neaktivní"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3510,6 +5614,12 @@
     "dokoncil": "ano",
     "dukaz": "neaktivní výměna s důvodem „Chybí ti ještě 133 světla.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: 0 světla, tlačítka neaktivní, „Dir fehlen noch 60 Licht.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3518,6 +5628,12 @@
    }
   },
   "S15": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (skupina 1 celá): po startu „Dengan cahaya“ s nabídkou další skupiny Zodiak"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3530,6 +5646,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: toast „Všechno z otevřených skupin máš zmapované. Otevři si další skupinu.“ (44)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Du hast alles in den offenen Gruppen eingezeichnet. Öffne die nächste Gruppe.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3538,6 +5660,12 @@
    }
   },
   "S16": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu, připravený stav (vše 999): atlas „88 dari 88“, mapa „atlas kedua, katalog Messier · 1 dari 110“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3550,6 +5678,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; atlas 88 z 88 (připravený stav)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Der ganze Atlas 88 von 88“, Messier (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3558,6 +5692,12 @@
    }
   },
   "S17": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: karta Orion „Belum terpetakan · 3 bagian“ a vysvětlení, jak odemknout"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3570,6 +5710,12 @@
     "dokoncil": "ano",
     "dukaz": "zamčená karta: „Zmapuj celé souhvězdí aspoň na jednu hvězdičku…“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: zamčená karta s vysvětlením (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3578,6 +5724,12 @@
    }
   },
   "S18": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: odemčená karta Cassiopeia s příběhem a fotkou"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3590,6 +5742,12 @@
     "dokoncil": "ano",
     "dukaz": "odemčená karta s příběhem a fotkou"
    },
+   "lukas-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: odemčená karta"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3598,6 +5756,12 @@
    }
   },
   "S19": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta čínské oblohy v id: příběh anglicky, ne prázdno"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3610,6 +5774,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: chybějící de překlad nasimulován (prázdná odpověď): text karty anglicky"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: karta jiné oblohy v de anglicky, ne prázdná (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -3618,6 +5788,12 @@
    }
   },
   "S20": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čistý stav: album „Masih kosong. Petakan rasi pertamamu…“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3630,6 +5806,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Zatím je prázdná. Zmapuj první souhvězdí\" (připravený stav)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Noch leer…“ a tlačítko Einzeichnen (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3638,6 +5820,12 @@
    }
   },
   "S21": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: „zzqx“ -> „Tidak ada yang seperti itu. Coba nama lain.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3650,6 +5838,12 @@
     "dokoncil": "ano",
     "dukaz": "„Nic takového nemám. Zkus jiné jméno.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: hledání bez výsledku (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3658,6 +5852,12 @@
    }
   },
   "S22": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: zen = bez čísel; po vypnutí (jiné stavy) se čísla vracejí"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3670,6 +5870,12 @@
     "dokoncil": "ano",
     "dukaz": "Zen: výsledek bez čísel"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Zen, výsledek bez hvězd a čísel (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3678,6 +5884,12 @@
    }
   },
   "S23": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: po 3 přeskočeních kvíz a ve výsledku „Kuis bisa dimatikan di Pengaturan.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3690,6 +5902,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: 3. příležitost: „Kvíz vypneš v Nastavení.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: po 3 přeskočeních „Das Quiz schaltest du in den Einstellungen aus.“ na konci kvízu (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3698,6 +5916,12 @@
    }
   },
   "S24": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: „Harga belum bisa dimuat sekarang“, tlačítko Koupit není"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3710,6 +5934,12 @@
     "dokoncil": "ano",
     "dukaz": "release: „– | Cenu teď nejde načíst“, „Koupit za –“ disabled"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Der Preis kann gerade nicht geladen werden“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3718,6 +5948,12 @@
    }
   },
   "S25": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: svet-1 čeká na kontrolu, tlačítko koupě zamčené a důvod"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3730,6 +5966,12 @@
     "dokoncil": "ano",
     "dukaz": "„Čeká na kontrolu jmen“ u Solné mělčiny"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: čeká na kontrolu, koupě zamčená (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3738,6 +5980,12 @@
    }
   },
   "S26": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: štítky „Dimainkan“, „Gratis“ (Koupeno jen atrapa)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3750,6 +5998,12 @@
     "dokoncil": "ano",
     "dukaz": "štítky Hraješ, Zdarma, Koupeno"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: štítky Aktiv/Kostenlos/Gekauft (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3758,6 +6012,12 @@
    }
   },
   "S27": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "reload uprostřed ukázky: postup beze změny, IAU, sessionStorage prázdné"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3770,6 +6030,12 @@
     "dokoncil": "ano",
     "dukaz": "ukázka přerušená obnovením, postup IAU beze změny"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: reload v ukázce, postup stejný (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3778,6 +6044,12 @@
    }
   },
   "S28": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zablokovaný soubor koupené oblohy: hra naběhne na IAU, pokrok zůstal (bez hlášky)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3790,6 +6062,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; blokace oblohy/cina-ukazka: hra naběhla na základní obloze, postup zůstal"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: poškozený soubor Ptolemaia → zpět na IAU, postup celý (připravený stav) (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -3798,6 +6076,12 @@
    }
   },
   "S29": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zavřeno křížkem bez volby: meta.souhlas=false a v téže návštěvě se už neptá"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3810,6 +6094,12 @@
     "dokoncil": "ano",
     "dukaz": "klepnutí mimo kartu: souhlas false, hra běží; další návštěva se zeptala"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: zavřeno ✕, v návštěvě se neptá, v další ano (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3818,6 +6108,12 @@
    }
   },
   "S30": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: „Tolak“ -> meta.souhlas=true, reklamaOsobni=false, hra pokračuje (Virgo)"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3830,6 +6126,12 @@
     "dokoncil": "ano",
     "dukaz": "„Odmítnout“: hra pokračovala na mapu"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Alle ablehnen“, hra běží dál (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3838,6 +6140,12 @@
    }
   },
   "S31": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "?sit-reklama=skipped: „Iklan tidak selesai, jadi tidak ada cahaya ekstra…“, světlo beze změny"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3850,6 +6158,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: toast „Reklama nedoběhla…“, svetlo beze změny"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-reklama=skipped: „Die Werbung lief nicht zu Ende…“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3858,6 +6172,12 @@
    }
   },
   "S32": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "?sit-reklama=unavailable: „Iklan belum termuat…“, nabídka zmizela"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3870,6 +6190,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: toast „Reklama se teď nenačetla. Světlo z tahu máš.“, nabídka zmizela (43)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa ?sit-reklama=unavailable: „Die Werbung hat gerade nicht geladen.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3878,6 +6204,12 @@
    }
   },
   "S33": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Jangan sekarang“: meta.upozorneni.odmitnuto, znovu=1; neptá se hned znovu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3890,6 +6222,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Teď ne\", zap=false, odmitnuto"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: „Jetzt nicht“, v návštěvě 3 jen přepínač (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3898,6 +6236,12 @@
    }
   },
   "S34": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3905,6 +6249,12 @@
     "dukaz": "jen telefon: zákaz v systémovém dialogu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3918,6 +6268,12 @@
    }
   },
   "S35": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: událost offline -> nabídka Malam Cerah skrytá, po online zpět"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3930,6 +6286,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: offline: #v-jasna skryté, online zpět"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: offline, nabídka Klare Nacht zmizí (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -3938,6 +6300,12 @@
    }
   },
   "S36": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: server vypnutý, karta Auriga „Belum berhasil dimuat. Coba lagi.“, hra jede; po zapnutí se text načetl"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3950,6 +6318,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Podrobnosti k tomuto souhvězdí ještě píšu...\" (offline zavádějící text)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: offline karta „Das hat gerade nicht geladen.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -3958,6 +6332,12 @@
    }
   },
   "S37": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: server vypnutý, Oblohy a Soukromí se zobrazí srozumitelně (z dříve načtených dat)"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -3970,6 +6350,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; offline Oblohy: prázdný seznam bez vysvětlení"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: offline Himmel „Das hat gerade nicht geladen.“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -3978,6 +6364,12 @@
    }
   },
   "S38": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
    "fatma-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
@@ -3985,6 +6377,12 @@
     "dukaz": "jen telefon: letadlový režim nativní appky od startu; v prohlížeči není co spustit"
    },
    "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "lukas-b": {
     "nasel": "neověřeno",
     "pochopil": "neověřeno",
     "dokoncil": "neověřeno",
@@ -3998,6 +6396,12 @@
    }
   },
   "S39": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "poškozený klíč postup: „Kunjungan terakhir tidak tersimpan … cadangan dari 4.07 dimuat“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4010,6 +6414,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; platný JSON se špatnou strukturou: hlášení a záloha OK; useknutý JSON: tiše nová hra od nuly, záloha se nepoužije (snímek 25)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: poškozené uložení se zálohou, záloha načtena a řečeno (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -4018,6 +6428,12 @@
    }
   },
   "S40": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "poškozeno bez zálohy: „Progres tidak bisa dimuat“, zmíní kód z Profilu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4030,6 +6446,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; \"Postup nejde načíst\" (připravený stav)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: bez zálohy „Fortschritt lässt sich nicht laden“, i nečitelný JSON (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4038,6 +6460,12 @@
    }
   },
   "S41": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„abc nonsense“ -> „Kode tidak bisa dibaca. Pastikan kode lengkap, lalu coba lagi.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4050,6 +6478,12 @@
     "dokoncil": "ano",
     "dukaz": "„Kód nejde přečíst. Zkontroluj, že je celý…“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „Der Code lässt sich nicht lesen…“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4058,6 +6492,12 @@
    }
   },
   "S42": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: Omezit pohyb – přepínač uložen (meta.nastaveni.pohyb) a hra pak běží bez animací"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4070,6 +6510,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; meta.nastaveni.pohyb=true; vizuální rozdíl neměřen"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: přepínač pohybu (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -4078,6 +6524,12 @@
    }
   },
   "S43": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přes podvržené matchMedia: Nastavení má „Kurangi gerakan“ zapnuté od startu"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4090,6 +6542,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: čistý start s reduced-motion: „Omezit pohyb“ zapnuté"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa: podvržené prefers-reduced-motion, přepínač zapnutý sám (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "neověřeno",
@@ -4098,6 +6556,12 @@
    }
   },
   "S44": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 160 %: nastavení, atlas, mapa, tah bez uříznutí v id; v en záhlaví „piece 2 of…“ (chyba)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4110,6 +6574,12 @@
     "dokoncil": "ne",
     "dukaz": "160 % ve hře: záhlaví ořízne „kousek …“; menu a výsledek jinak bez posunu do stran"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release a atrapa 320/360 px: 130 a 160 % čitelné (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4118,6 +6588,12 @@
    }
   },
   "S45": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kořenové písmo 200 %: hra se zvětší, souhlas i „Možnosti reklam“ včetně „Odmítnout vše“ dosažitelné"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4130,6 +6606,12 @@
     "dokoncil": "ne",
     "dukaz": "200 %: svislá tlačítka po písmenech (29), useknuté názvy a popisky (20, 22, 23)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen simulace kořenového písma 200 %; skutečné písmo telefonu neověřeno; v simulaci štítek „Steckbrief freigeschaltet“ překryl nadpis (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4138,6 +6620,12 @@
    }
   },
   "S46": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: arabština zrcadlí záhlaví, menu, šipku zpět"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4150,6 +6638,12 @@
     "dokoncil": "ano",
     "dukaz": "arabština: dir=rtl, nastavení zrcadlené"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: arabština zrcadlená (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4158,6 +6652,12 @@
    }
   },
   "S47": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 20 jazyků přepnuto, v nastavení a mapě žádné klíče; anglicky zůstává „Today's sky (IAU)“ a obchod Oblohy"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4170,6 +6670,12 @@
     "dokoncil": "ano",
     "dukaz": "20 jazyků, Nastavení: žádný holý klíč"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: 20 souborů textů po 514 klíčích; hledání ukazuje cizí aliasy (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4178,6 +6684,12 @@
    }
   },
   "S48": {
+   "dewi-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "A: názvy a popisy obloh v indonéské hře anglicky"
+   },
    "fatma-b": {
     "nasel": "ano",
     "pochopil": "ano",
@@ -4190,6 +6702,12 @@
     "dokoncil": "ano",
     "dukaz": "de: 8 prvků s lang=en v Oblohách"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: názvy a popisy obloh anglicky s lang=en (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4198,6 +6716,12 @@
    }
   },
   "S49": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 320×640 mapa i tah, nic se nepřekrývá"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4210,6 +6734,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: 320×640: mapa, tah, menu, nastavení, Za světlo, výsledek, karta bez překryvu a posunu do stran; záhlaví jen ořízne „kousek …“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 320×640: nic se nepřekrývá, šipka řádku v menu přesahuje (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4218,6 +6748,12 @@
    }
   },
   "S50": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 840 a 1024 px boční list, menu i světlo klikatelné"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4230,6 +6766,12 @@
     "dokoncil": "ne",
     "dukaz": "600×900 v pořádku; 840×700, 844×390, 1024×768: list mapy zakryje horní lištu (menu nedosažitelné)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 600/840/1024: list vedle oblohy (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4238,6 +6780,12 @@
    }
   },
   "S51": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: 700×390, hlavní tlačítko vidět"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4250,6 +6798,12 @@
     "dokoncil": "ne",
     "dukaz": "až podle soupisu; 844×390: tlačítko Zmapovat až na y=1280, mimo obraz"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 932×430: hlavní tlačítko vidět (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4258,6 +6812,12 @@
    }
   },
   "S52": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu: jižní polokoule: jiná první skupina (Mensa, Hydrus, Lepus…)"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4270,6 +6830,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: „Skupiny jsou teď pro tvou oblohu: 0° severní šířky.“"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: jižní polokoule a rovník (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ne",
@@ -4278,6 +6844,12 @@
    }
   },
   "S53": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav (70°, 21. 6.): „Malam ini di sini tidak gelap, bintang tidak terlihat.“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4290,6 +6862,12 @@
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: 70°, 21. 6.: „Dnes se tu nesetmí, hvězdy vidět nebudou.“ (42)"
    },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 70° s. š. v červnu: „Heute wird es hier nicht dunkel…“ (až podle soupisu)"
+   },
    "tereza-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4298,6 +6876,12 @@
    }
   },
   "S54": {
+   "dewi-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "připravený stav: 7. 1. „bulan baru. Langit paling gelap“, 22. 1. „bulan purnama“"
+   },
    "fatma-b": {
     "nasel": "ne",
     "pochopil": "ano",
@@ -4309,6 +6893,12 @@
     "pochopil": "ano",
     "dokoncil": "ano",
     "dukaz": "až podle soupisu; připravený stav: 7. 1.: „Dnes je nov. Obloha je nejtmavší.“"
+   },
+   "lukas-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atrapa 7.1.2027: „Heute ist Neumond.“ (až podle soupisu)"
    },
    "tereza-b": {
     "nasel": "ne",

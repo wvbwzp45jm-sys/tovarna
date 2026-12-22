@@ -1,0 +1,1298 @@
+{
+ "hrac": "lukas-b",
+ "commit": "73a3d7f",
+ "zacatek": "2026-12-22 03:55",
+ "konec": "2026-12-22 (po dojití všech 215 položek)",
+ "polozky": {
+  "O01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Mirasky „Der Himmel lädt“ při startu"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Kassiopeia, tahy, 3★"
+  },
+  "O03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Widder „Ganzer Umriss · ohne Licht“, překreslen na 99 %"
+  },
+  "O04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 2027-01-02T12: Orionnebel, setřen prach, +80 světla (až podle soupisu)"
+  },
+  "O05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Belichtung, oblouk kolem Polárky 200°, +40 (až podle soupisu)"
+  },
+  "O06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release Ursidy (chyceno 4 z 8, +40), atrapa Quadrantidy 4 z 8 (až podle soupisu)"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: oslava po dokončení"
+  },
+  "O08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Aufnahme der Nacht“, 323°, +119 (dlaždice „7 h“ vs popisek „8 h 0 min“) (až podle soupisu)"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: výsledek „Fertig: …“"
+  },
+  "O10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: zablokovaný data.json, blok „Das Spiel ist nicht gestartet“ s technickým výpisem (až podle soupisu)"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Dein letzter Besuch wurde nicht gespeichert“ a „Fortschritt lässt sich nicht laden“ (až podle soupisu)"
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: mapa „Wohin jetzt?“"
+  },
+  "O13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: atlas se seznamem a filtry (až podle soupisu)"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: karta Kassiopeia"
+  },
+  "O15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: karta Northern Dipper, 北斗 · Běidǒu, licence (až podle soupisu)"
+  },
+  "O16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 88/88: karty M 31 a M 56 (až podle soupisu)"
+  },
+  "O17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Heute Nacht“ (až podle soupisu)"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Schnellquiz, otázky"
+  },
+  "O19": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Quiz 3 ze 3, +20"
+  },
+  "O20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa: Profil (až podle soupisu)"
+  },
+  "O21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa: „Deine Himmelskarte“ prázdná i 88 z 88 (až podle soupisu)"
+  },
+  "O22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa: „Für Licht“ (až podle soupisu)"
+  },
+  "O23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Himmel (obchod) (až podle soupisu)"
+  },
+  "O24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: detail Greek Myths (až podle soupisu)"
+  },
+  "O25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: detail Ptolemy (až podle soupisu)"
+  },
+  "O26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: detail My Night (až podle soupisu)"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: detail Famous nights (až podle soupisu)"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Salt Shallows, „Wartet auf die Namensprüfung“, koupě zamčená (až podle soupisu)"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: The Whole Sky, 5 oblohy a podmínky (až podle soupisu)"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: seznam 4 nocí (až podle soupisu)"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: formulář „Meine Nacht“ (datum, čas, obec) (až podle soupisu)"
+  },
+  "O32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: menu"
+  },
+  "O33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „So spielst du“"
+  },
+  "O34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Einstellungen (až podle soupisu)"
+  },
+  "O35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: seznam 20 jazyků (až podle soupisu)"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Datenschutz und Werbung (až podle soupisu)"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Mitwirkende und Lizenzen, Mirasky 1.0 (až podle soupisu)"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Den Entwicklern schreiben“ (až podle soupisu)"
+  },
+  "O39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: náhled sdílení 1080×1350 (až podle soupisu)"
+  },
+  "O40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa ?sit-upoz=1: „Soll ich dir Bescheid geben?“ (až podle soupisu)"
+  },
+  "O41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Einwilligung zu Werbung“ (zástupce) (až podle soupisu)"
+  },
+  "O42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Werbeoptionen“, přepínač, Uložit/Odmítnout (až podle soupisu)"
+  },
+  "O43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: 7× klepnutí na verzi, menu Developer (na samém konci) (až podle soupisu)"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: hlášky dole/nahoře, zmizí"
+  },
+  "O45": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: kapsle + / − / sever"
+  },
+  "O46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: minimapa"
+  },
+  "O47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 22.12. 22:00: sáně, klepnutí +25 („Der Weihnachtsmann hat zurückgewinkt“) (až podle soupisu)"
+  },
+  "O48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: na kartě blok „Ad 320×50“ (až podle soupisu)"
+  },
+  "O49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: rovnou tah bez návodu"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: tah z hvězdy na hvězdu"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: víc tahů na jeden kousek"
+  },
+  "F04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: tah se přichytil k hvězdě (až podle soupisu)"
+  },
+  "F05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Genug“, „2 von 4 Sternen · der Rest kann warten“ (až podle soupisu)"
+  },
+  "F06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: podržení spojilo kousek, +25, bez hvězdiček (až podle soupisu)"
+  },
+  "F07": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: držený tah se po 30 s sám uzavřel (gesta.tah 0) (až podle soupisu)"
+  },
+  "F08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: po 9 s „Zieh von Stern zu Stern.“ (až podle soupisu)"
+  },
+  "F09": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Wo sind sie?“ vrátí výřez na kousek (až podle soupisu)"
+  },
+  "F10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: šipka „→ 4 weitere“ (až podle soupisu)"
+  },
+  "F11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Fernrohr, kruh za prstem (až podle soupisu)"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ne",
+   "dokoncil": "ano",
+   "dukaz": "release: .33 = 0★, .67 = 1★, ≥.97 = 3★; výsledek neříká, proč 1★"
+  },
+  "F13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa recept letadlo: letadlo přeletělo (až podle soupisu)"
+  },
+  "F14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa recept vláček: řada teček (až podle soupisu)"
+  },
+  "F15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa recept mraky: oranžové mraky (až podle soupisu)"
+  },
+  "F16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa recept mlha: opar u obzoru (až podle soupisu)"
+  },
+  "F17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: setření prachu dalo výsledek a světlo (až podle soupisu)"
+  },
+  "F18": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Nur Sterne“ dalo obyčejný kousek (až podle soupisu)"
+  },
+  "F19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: oblouk uložen (stav.zaverka), ráno vyvoláno (až podle soupisu)"
+  },
+  "F20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa: meteory chytány klepnutím (až podle soupisu)"
+  },
+  "F21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: zvětšení dvěma prsty (syntetické) (až podle soupisu)"
+  },
+  "F22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: otočení dvěma prsty (syntetické) (až podle soupisu)"
+  },
+  "F23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: dvojklep a posun (až podle soupisu)"
+  },
+  "F24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: klepnutí na souhvězdí v mapě vybere dlaždici (až podle soupisu)"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: klávesy, šipky, [ ] ; 0 nevrací otočení (až podle soupisu)"
+  },
+  "F26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: šipky v dlaždicích (až podle soupisu)"
+  },
+  "F27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: tažení listu dolů a nahoru (až podle soupisu)"
+  },
+  "F28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: zpět zavírá vrstvy, na mapě opustí stránku (až podle soupisu)"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Nächstes Stück“"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Gute Nacht“"
+  },
+  "F31": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: zásobník, 45 min / 43 min s dalekohledem, doplnění po posunu"
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Fertig: Fuhrmann“"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: karta se odemkne po tahu s hvězdou"
+  },
+  "F34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Neu einzeichnen und freischalten“ u zamčené karty (až podle soupisu)"
+  },
+  "F35": {
+   "nasel": "ano",
+   "pochopil": "ne",
+   "dokoncil": "ano",
+   "dukaz": "release: rekord .365→.97, .62→.99; atrapa: rekord zůstal 100 % po tahu 68 %"
+  },
+  "F36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Sternchen für Genauigkeit: 15“ (až podle soupisu)"
+  },
+  "F37": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: výběr dalšího souhvězdí na mapě"
+  },
+  "F38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Am Himmel zeigen“ (až podle soupisu)"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: světlo za tah"
+  },
+  "F40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: skupina Zodiak za 50 (až podle soupisu)"
+  },
+  "F41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: dalekohled 1–3, „Getauscht. 419 Licht übrig.“ (až podle soupisu)"
+  },
+  "F42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: montáž za 250, „Getauscht. 150 Licht übrig.“, „gehört dir“ (až podle soupisu)"
+  },
+  "F43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: ve výsledku „Für 60 Licht tauschen“ otevře „Für Licht“ (až podle soupisu)"
+  },
+  "F44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Klare Nacht ×2“, atrapa reklamy, +80"
+  },
+  "F45": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: nabídka hudby; atrapa: klepnutí zapnulo hudbu"
+  },
+  "F46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: Sternbild des Tages Widder, Serie 1"
+  },
+  "F47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Stier, „Serie: 6“ po 5 vynechaných dnech (až podle soupisu)"
+  },
+  "F48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: odpověď +5"
+  },
+  "F49": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: +20 za 3 ze 3"
+  },
+  "F50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Spielen“ z kvízu rovnou na tah (až podle soupisu)"
+  },
+  "F51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: časy v „Heute Nacht“ sedí s kartou (až podle soupisu)"
+  },
+  "F52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Großer Wagen“ najde Großer Bär; jméno hvězdy Sirius nenajde (CHYBY 13) (až podle soupisu)"
+  },
+  "F53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: filtr Alle/Begonnen/Fertig (až podle soupisu)"
+  },
+  "F54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "v buildu není kalendář, jen „Noch kein Schauer…“ (CHYBY 13) (až podle soupisu)"
+  },
+  "F55": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: příběh, jiné kultury, fotky, zdroje"
+  },
+  "F56": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 88/88: milníky 10, 25, 50, 88 „erreicht“ (až podle soupisu)"
+  },
+  "F57": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: filtr alba 88/5/83 (až podle soupisu)"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Messierův katalog, „Als Nächstes spielst du M 56.“ (až podle soupisu)"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: M 31, M 24, M 56 odehrány (až podle soupisu)"
+  },
+  "F60": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: značky Messierů na mapě (až podle soupisu)"
+  },
+  "F61": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: M 31 fotka s kreditem, klepnutí zvětší (noirlab, 1280 px), zavřít ✕; M 56 fotku nemá (až podle soupisu)"
+  },
+  "F62": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Chinese sky zdarma a zpět (až podle soupisu)"
+  },
+  "F63": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release/atrapa: postup zvlášť (beidou 7, IAU beze změny) (až podle soupisu)"
+  },
+  "F64": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: ukázka Great Bear, „Nichts wurde gespeichert.“ (až podle soupisu)"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: koupě Famous nights, My Night (až podle soupisu)"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Auf diesem Himmel spielen“ (až podle soupisu)"
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: Celé nebe koupeno (meta.vlastnene cele-nebe) (až podle soupisu)"
+  },
+  "F68": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Der Store ist gerade nicht erreichbar.“ (až podle soupisu)"
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Liber“ → Liberec, 15.6.1987 22:30 (až podle soupisu)"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: přepnuto na Halley 1910 (až podle soupisu)"
+  },
+  "F71": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F72": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přezdívka Lukas a avatar zůstaly (až podle soupisu)"
+  },
+  "F73": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: sdílení souhvězdí, stažení zachyceno (až podle soupisu)"
+  },
+  "F74": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: obraz celé oblohy, stažení zachyceno (soubor neuložen) (až podle soupisu)"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "release: kód SIT1 (8180 znaků) vytvořen; zkopírování odmítla schránka v testu (až podle soupisu)"
+  },
+  "F76": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: kód načten na čisté hře, postup i nákupy zpět (až podle soupisu)"
+  },
+  "F77": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F80": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa: 130/160 % se použije a drží (až podle soupisu)"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač se uloží (až podle soupisu)"
+  },
+  "F86": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: poloha (podvržená) přepne na 34° j. š. (až podle soupisu)"
+  },
+  "F87": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: polokoule, šířka po 5°, „Die Gruppen passen jetzt zu deinem Himmel“ (až podle soupisu)"
+  },
+  "F90": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: hlavní přepínač zapnout a vypnout (až podle soupisu)"
+  },
+  "F91": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: vypnutí „Dunkle Nacht“ (až podle soupisu)"
+  },
+  "F92": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa ?sit-upoz=1: tichá nabídka ve výsledku, zapnutí (až podle soupisu)"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: en, ar, zpět de (až podle soupisu)"
+  },
+  "F94": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: vypnutí smaže záznam (0 Einträge) (až podle soupisu)"
+  },
+  "F95": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: text ke sdílení (až podle soupisu)"
+  },
+  "F96": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Statistik und Nachrichten gelöscht.“ (až podle soupisu)"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Danke! Auf deinem Handy gespeichert.“ (až podle soupisu)"
+  },
+  "F98": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Wie gefällt es dir?“ dá hlášku „Store review page (after release)“ anglicky (až podle soupisu)"
+  },
+  "F99": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: klíče postup a zaloha (až podle soupisu)"
+  },
+  "F100": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: meta.upozPlan po odchodu (obloha, 11.1. ráno) (až podle soupisu)"
+  },
+  "F101": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: čisté úložiště"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: +17 h"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: +24 h"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: skryto 5 min, tah pokračuje (až podle soupisu)"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: +30 min, nová návštěva, spojené hvězdy zůstaly (až podle soupisu)"
+  },
+  "S06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: reload drží spojené hrany (až podle soupisu)"
+  },
+  "S07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: po 5 dnech série 6, žádná výčitka (až podle soupisu)"
+  },
+  "S09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: kousek připravený"
+  },
+  "S10": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: zásobník prázdný"
+  },
+  "S11": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: „Ausgewählt · nächstes Stück in 45 Min.“"
+  },
+  "S12": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: nedokončený kousek nepřidá postup, počká (až podle soupisu)"
+  },
+  "S13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Diese Gruppe ist noch geschlossen.“ (až podle soupisu)"
+  },
+  "S14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: 0 světla, tlačítka neaktivní, „Dir fehlen noch 60 Licht.“ (až podle soupisu)"
+  },
+  "S15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Du hast alles in den offenen Gruppen eingezeichnet. Öffne die nächste Gruppe.“ (až podle soupisu)"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Der ganze Atlas 88 von 88“, Messier (až podle soupisu)"
+  },
+  "S17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: zamčená karta s vysvětlením (až podle soupisu)"
+  },
+  "S18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "A: odemčená karta"
+  },
+  "S19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: karta jiné oblohy v de anglicky, ne prázdná (až podle soupisu)"
+  },
+  "S20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Noch leer…“ a tlačítko Einzeichnen (až podle soupisu)"
+  },
+  "S21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: hledání bez výsledku (až podle soupisu)"
+  },
+  "S22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Zen, výsledek bez hvězd a čísel (až podle soupisu)"
+  },
+  "S23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: po 3 přeskočeních „Das Quiz schaltest du in den Einstellungen aus.“ na konci kvízu (až podle soupisu)"
+  },
+  "S24": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Der Preis kann gerade nicht geladen werden“ (až podle soupisu)"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: čeká na kontrolu, koupě zamčená (až podle soupisu)"
+  },
+  "S26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: štítky Aktiv/Kostenlos/Gekauft (až podle soupisu)"
+  },
+  "S27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: reload v ukázce, postup stejný (až podle soupisu)"
+  },
+  "S28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: poškozený soubor Ptolemaia → zpět na IAU, postup celý (připravený stav) (až podle soupisu)"
+  },
+  "S29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: zavřeno ✕, v návštěvě se neptá, v další ano (až podle soupisu)"
+  },
+  "S30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Alle ablehnen“, hra běží dál (až podle soupisu)"
+  },
+  "S31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa ?sit-reklama=skipped: „Die Werbung lief nicht zu Ende…“ (až podle soupisu)"
+  },
+  "S32": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa ?sit-reklama=unavailable: „Die Werbung hat gerade nicht geladen.“ (až podle soupisu)"
+  },
+  "S33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: „Jetzt nicht“, v návštěvě 3 jen přepínač (až podle soupisu)"
+  },
+  "S34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: offline, nabídka Klare Nacht zmizí (až podle soupisu)"
+  },
+  "S36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: offline karta „Das hat gerade nicht geladen.“ (až podle soupisu)"
+  },
+  "S37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: offline Himmel „Das hat gerade nicht geladen.“ (až podle soupisu)"
+  },
+  "S38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: poškozené uložení se zálohou, záloha načtena a řečeno (až podle soupisu)"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: bez zálohy „Fortschritt lässt sich nicht laden“, i nečitelný JSON (až podle soupisu)"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: „Der Code lässt sich nicht lesen…“ (až podle soupisu)"
+  },
+  "S42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: přepínač pohybu (až podle soupisu)"
+  },
+  "S43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa: podvržené prefers-reduced-motion, přepínač zapnutý sám (až podle soupisu)"
+  },
+  "S44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release a atrapa 320/360 px: 130 a 160 % čitelné (až podle soupisu)"
+  },
+  "S45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen simulace kořenového písma 200 %; skutečné písmo telefonu neověřeno; v simulaci štítek „Steckbrief freigeschaltet“ překryl nadpis (až podle soupisu)"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: arabština zrcadlená (až podle soupisu)"
+  },
+  "S47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: 20 souborů textů po 514 klíčích; hledání ukazuje cizí aliasy (až podle soupisu)"
+  },
+  "S48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: názvy a popisy obloh anglicky s lang=en (až podle soupisu)"
+  },
+  "S49": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 320×640: nic se nepřekrývá, šipka řádku v menu přesahuje (až podle soupisu)"
+  },
+  "S50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 600/840/1024: list vedle oblohy (až podle soupisu)"
+  },
+  "S51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 932×430: hlavní tlačítko vidět (až podle soupisu)"
+  },
+  "S52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: jižní polokoule a rovník (až podle soupisu)"
+  },
+  "S53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 70° s. š. v červnu: „Heute wird es hier nicht dunkel…“ (až podle soupisu)"
+  },
+  "S54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atrapa 7.1.2027: „Heute ist Neumond.“ (až podle soupisu)"
+  }
+ }
+}
