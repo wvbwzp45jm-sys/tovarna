@@ -111,5 +111,5 @@
 | 83 | drobná | ověření | „★★☆ 90 %“: procenta zaokrouhlená přes práh tří hvězd. | Procenta dolů. | hotovo (e3057ec) |
 | 84 | drobná | ověření | Hláška o kvízu překryje nápovědu nového stupně; „Všechno z otevřených skupin…“ v Za světlo zakryje tlačítko, dokud nezmizí. | Po TestFlightu s drobnými kousky. | hotovo (d40bf3c) |
 | 85 | – | ověření | Vícekouskové souhvězdí: výsledek ukáže ★★★ za poslední kousek, karta hned potom ★★ za celek. | Doporučení: při dokončení ukázat i celek. Mění výsledek, otázka po TestFlightu. | schváleno: jen za celek (Vojta 22. 12.), navrhy/hvezdicky-za-celek.md; hotovo (2cf0e08) |
-| 86 | drobná | vývojářka | Výsledek německy na 320 px: nadpis „Fertig: Fuhrmann“ se překrývá se štítkem „Steckbrief freigeschaltet“. | Starší vada, plán dolad-po-prevozu. | opravit |
+| 86 | drobná | vývojářka | Výsledek německy na 320 px: nadpis „Fertig: Fuhrmann“ se překrývá se štítkem „Steckbrief freigeschaltet“. | Starší vada, plán dolad-po-prevozu. | hotovo (981b92e), štítek jde pod nadpis |
 | 87 | ověřit | vývojářka | Android: systémové gesto zpět může přerušit tah u kraje displeje (setSystemGestureExclusionRects je nativní změna). | Zkusit na telefonu, sloučit s další nativní změnou. | telefon |
