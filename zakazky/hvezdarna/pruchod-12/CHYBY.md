@@ -57,3 +57,14 @@
 | 44 | drobná | Kenji A | 200 %: „Mira…“ v záhlaví, šipka „ほ/か3個“ na dva řádky; 360 px oříznutý název v záhlaví. | S 26 a 38. | hotovo (ba2c722) |
 | 45 | drobná | Kenji A | M 24 v japonském atlasu anglicky. | Zkontrolovat všech 110 jmen ve 20 jazycích. | hotovo (7a35948) |
 | 46 | drobná | Kenji A | Prach v mlhovině je ostrý obdélník. | Vzhled. | otázka |
+
+## D3 (Tereza A, Fatma A, Dewi A), sestavení c2cf164
+
+| # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
+|---|---|---|---|---|---|
+| 47 | drobná | Fatma A | 39 nedrží na 360×740: štítek „Jasná noc · +N světla navíc“ je schovaný pod tlačítky a list nejde posunout (2×). | | opravit |
+| 48 | drobná | Fatma A | tr, seznam Slavných nocí: Zdroje a licence mají české věty („staženo“, „dílo vlády USA, volné“), detail téže oblohy je turecky. | Projít všechny seznamy zdrojů ve všech jazycích. | opravit |
+| 49 | drobná | Fatma A | Moje noc a Slavné noci: záhlaví na 360 px usekne datum a čas. | Změřit i tyhle obrazovky ve 20 jazycích. | opravit |
+| 50 | drobná | Fatma A | Atlas Messier píše u M 40 „otevřená hvězdokupa“, je to dvojhvězda. | Věcná chyba, projít druh u všech 110 (M 24, M 40, M 73). | opravit |
+| 51 | drobná | Fatma A | Seznam nocí: štítek „Hraješ“ zúží text hrané noci asi na půlku. | | opravit |
+| 52 | – | Fatma A | Moje noc: v bezplatné obloze nejde vybrat město, jen šířka. | Záměr? | otázka |

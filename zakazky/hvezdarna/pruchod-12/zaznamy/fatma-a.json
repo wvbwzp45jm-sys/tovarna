@@ -1,0 +1,1298 @@
+{
+ "hrac": "fatma-a",
+ "commit": "c2cf164",
+ "zacatek": "2026-12-22T05:13",
+ "konec": "2026-12-22T06:01",
+ "polozky": {
+  "O01": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; obrazovka 'Gökyüzü yükleniyor', po startu data-spusteno=1"
+  },
+  "O02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "cista instalace ?lang=tr: Kassiopeia parça 1/1"
+  },
+  "O03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Deneme: Büyükayı: obrys, Hiçbir şey kaydedilmez, Geri → detail"
+  },
+  "O04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; mlhovina 'Orion Bulutsusu 0/8', prach a tlačítko 'Yalnızca yıldızlar'"
+  },
+  "O05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; obrazovka Pozlama v turečtině"
+  },
+  "O06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; roj Kuadrantidler s tlačítkem 'Atla'"
+  },
+  "O07": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po tahu animace, pak Tamam: Kassiopeia"
+  },
+  "O08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; Gecenin fotoğrafı: 8 sa, 323°, +119"
+  },
+  "O09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "vysledek Tamam: Kassiopeia, sbaleny i rozbaleny"
+  },
+  "O10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; zablokovaný data.json: release 'Oyun başlamadı. Bağlantını kontrol edip yeniden aç.'"
+  },
+  "O11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; poškozený postup: 'Son ziyaret kaydedilmedi' / 'İlerleme yüklenemiyor'"
+  },
+  "O12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "mapa Şimdi nereye? s dlaždicemi a Haritala: Arabacı"
+  },
+  "O13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "atlas Takımyıldızlar · 88’de 4"
+  },
+  "O14": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Kassiopeia: fotka, příběh, Diğer gökyüzlerinde, zdroje"
+  },
+  "O15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; karta Čínské oblohy s názvem 北斗 · Běidǒu (release) a karta Küçükayı v koupené obloze"
+  },
+  "O16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; karta M 31 s fotkou a kreditem"
+  },
+  "O17": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Bu gece: 49 z 88, Orion/Arabacı/Boğa s časy, Ay, Ursidler"
+  },
+  "O18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3. návštěva: Hızlı test, 3’te 3, +20 ışık"
+  },
+  "O19": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3. návštěva: Hızlı test, 3’te 3, +20 ışık"
+  },
+  "O20": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Profil: přezdívka Fatma a avatar po obnovení drží"
+  },
+  "O21": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "album: karty, Haritalanan 4 / Eksik 84"
+  },
+  "O22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Işıkla: ceny a důvody"
+  },
+  "O23": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Gökyüzleri: Seninkiler / Diğer gökyüzleri, turecky"
+  },
+  "O24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Yunan mitleri I: popis, obsah, zdroje, Fiyat şu anda yüklenemiyor"
+  },
+  "O25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: detail Batlamyus'un gökyüzü, cena $3,99, 'Deneme: Küçükayı'"
+  },
+  "O26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "detail Benim gecem bez náhledu a ukázky"
+  },
+  "O27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: detail Ünlü geceler, bez ukázky"
+  },
+  "O28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: detail Tuz Sığlığı, 'İsim kontrolü bekleniyor', koupě neaktivní"
+  },
+  "O29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: Bütün gökyüzü, 5 obloh a věta slibu"
+  },
+  "O30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: seznam 4 nocí Ünlü geceler"
+  },
+  "O31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: formulář Benim gecem (datum, čas, místo, Gecemi göster)"
+  },
+  "O32": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; menu: Takımyıldızlar, Işıkla, Nasıl oynanır, Ayarlar, Minie’nin bir oyunu"
+  },
+  "O33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Nasıl oynanır, 4 kreslené ukázky turecky"
+  },
+  "O34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Ayarlar: všechny přepínače"
+  },
+  "O35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 20 jazyků, Türkçe označená; přepnutí hned, klíč jazyka"
+  },
+  "O36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Gizlilik: turecky, bez vývojářských textů"
+  },
+  "O37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Emeği geçenler ve lisanslar turecky, Mirasky 1.0, bez češtiny"
+  },
+  "O38": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Geliştiricilere yaz → Teşekkürler! meta.vzkazy 1 záznam"
+  },
+  "O39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "náhled Paylaş 1080×1350, share PNG mirasky-obloha.png"
+  },
+  "O40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; ?sit-upoz=1, čistá hra, Dobrou noc: 'Sana haber vereyim mi?'"
+  },
+  "O41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: 'Reklam onayı' po Sonraki parça (web release souhlas nemá)"
+  },
+  "O42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: přepínač zapnut, 'Seçimleri kaydet', reklamaOsobni true, souhlas true"
+  },
+  "O43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; release: 7 klepnutí na 'Mirasky' dole v Nastavení otevře anglické menu Developer"
+  },
+  "O44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "toast Sen oynamasan da yıldızlar çoğalır"
+  },
+  "O45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; syntetická rotace dvěma prsty: #pv-sever se objevil, klepnutím zpět"
+  },
+  "O46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "2. návštěva: minimapa, Bu gece, Gökyüzü: değiştir"
+  },
+  "O47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 22. 12. večer, po roji sáně; klepnutí: 'Noel Baba da el salladı. +25 ışık.'"
+  },
+  "O48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: 'Ad 320×50' na odemčené kartě"
+  },
+  "O49": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O50": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O51": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O52": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O53": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "O54": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "stav.n roste, první tah Kassiopeia bez návodu; Yıldızdan yıldıza çiz"
+  },
+  "F02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tah po úsecích, Ruchbah yıldızından devam et; čára skočí na hvězdu"
+  },
+  "F03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tah po úsecích, Ruchbah yıldızından devam et; čára skočí na hvězdu"
+  },
+  "F04": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tah po úsecích, Ruchbah yıldızından devam et; čára skočí na hvězdu"
+  },
+  "F05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Yeter: Perseus · 5 yıldızdan 3 tanesi, rozdelane iau:Per; další tah jen zbytek"
+  },
+  "F06": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; podržení hvězdy 2,4 s spojí kousek Boğa bez přesnosti, +12"
+  },
+  "F07": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; tah držený 31,5 s se sám uzavřel (Yeşil halkadaki yıldızdan devam et před zvednutím)"
+  },
+  "F08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; po 10 s text Yıldızdan yıldıza çiz a prstenec"
+  },
+  "F09": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 'Neredeler?' vrátil výřez na kousek"
+  },
+  "F10": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; po přiblížení šipka '→ 1 tane daha'"
+  },
+  "F11": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; tlačítko Teleskop, při držení kruh za prstem"
+  },
+  "F12": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Cas 100 %, ★★★"
+  },
+  "F13": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; letadlo vidět asi po 9 s"
+  },
+  "F14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; řada světel přes oblohu (vláček)"
+  },
+  "F15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; oranžové mraky přes hvězdy"
+  },
+  "F16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; opar u obzoru a text 'ufukta pus var'"
+  },
+  "F17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; přejetí plochy: +160 ışık, světlo 93 na 253"
+  },
+  "F18": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 'Yalnızca yıldızlar' dalo obyčejný kousek Yengeç"
+  },
+  "F19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; oblouk kolem středu, zaverka kvalita 0.88"
+  },
+  "F20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; po rozbalení 'Kuadrantidler 2027 · 5 / 8 · +50'"
+  },
+  "F21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; viz F22: syntetické dotyky; zvětšení přes + a dvojklep"
+  },
+  "F22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; syntetická rotace dvěma prsty: #pv-sever se objevil, klepnutím zpět"
+  },
+  "F23": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tah posunul mapu, dvojklep přiblížil a druhý vrátil"
+  },
+  "F24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "klepnutí na Andromedu v mapě: Haritala: Andromeda"
+  },
+  "F25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; + + + přiblíží, [ otočí, 0 vrátí (snímky)"
+  },
+  "F26": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; ArrowDown/Right v #m-volby: Haritala: Andromeda → Orion"
+  },
+  "F27": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "tažení úchytu dolů list sbalil, klepnutím rozbalil"
+  },
+  "F28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; history.back při tahu otevřel menu, další zavřel; z nastavení zpět po vrstvách"
+  },
+  "F29": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Sonraki parça → nový tah; İyi geceler → mapa s hláškou"
+  },
+  "F30": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Sonraki parça → nový tah; İyi geceler → mapa s hláškou"
+  },
+  "F31": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "po posunu času přibyly kousky (Bu arada 3 parça geldi)"
+  },
+  "F32": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Tamam: Kassiopeia, Kart açıldı, meta.odemcene"
+  },
+  "F33": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Tamam: Kassiopeia, Kart açıldı, meta.odemcene"
+  },
+  "F34": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; kousek podržením (0 hvězd), 'Yeniden haritala ve aç', pak 3 hvězdy a karta"
+  },
+  "F35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; karta Perseus Rekorun %99, meta.rekordy.Per"
+  },
+  "F36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; İsabet yıldızları: 12 (4×3)"
+  },
+  "F37": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "dlaždice, Haritala: … spustí tah"
+  },
+  "F38": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Gökyüzünde göster: mapa se zvýrazněným Perseem"
+  },
+  "F39": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "+100/+80 ışık, stav.svetlo"
+  },
+  "F40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 50 ışık: otevrene [1,2], Takas edildi"
+  },
+  "F41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 60 ışık: stav.dalekohled=1"
+  },
+  "F42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 5. den, 400 světla: '250 ışıkla takas et', montaz=true, 'Takas edildi. 150 ışık kaldı.'"
+  },
+  "F43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; tlačítko '60 ışıkla takas et' ve výsledku"
+  },
+  "F44": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Berrak Gece ×2: +79 → +158, svetlo 557→636, meta.jasna.n=1 (atrapa reklamy)"
+  },
+  "F45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; čistá hra, první souhvězdí: 'Müziği aç', meta hudba true"
+  },
+  "F46": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Bugünün takımyıldızı: Boğa → Bugünün takımyıldızı tamam, meta.denni"
+  },
+  "F47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; dnešní souhvězdí Başak dohráno, 'Seri: 6'"
+  },
+  "F48": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3. návštěva: Hızlı test, 3’te 3, +20 ışık"
+  },
+  "F49": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3. návštěva: Hızlı test, 3’te 3, +20 ışık"
+  },
+  "F50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 'Hemen oyna' přeskočí kvíz, preskoceno 3"
+  },
+  "F51": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Bu gece: 49 z 88, Orion/Arabacı/Boğa s časy, Ay, Ursidler"
+  },
+  "F52": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "hledání Koç→jen Koç, İkiz→İkizler, Büyük Kepçe→Büyükayı"
+  },
+  "F53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Devam eden: Burada henüz bir şey yok; Biten: 4 hotová"
+  },
+  "F54": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "atlas dole jen 'Meteor yağmurları: Yağmur henüz gelmedi', žádný seznam s daty (CHYBY #13)"
+  },
+  "F55": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Kassiopeia: fotka, příběh, Diğer gökyüzlerinde, zdroje"
+  },
+  "F56": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; album: 11 / 25, milník 10 'ulaşıldı'"
+  },
+  "F57": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "album: karty, Haritalanan 4 / Eksik 84"
+  },
+  "F58": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atlas Messier, klepnutí na M 45: 'Bir dahaki sefere M 45 · Ülker oynayacaksın.'"
+  },
+  "F59": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; M 31 mlhovinou, M 45 tahem (Parça haritalandı)"
+  },
+  "F60": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; na mapě značky Messierových objektů; kroužek příštího jsem na výřezu neviděla"
+  },
+  "F61": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; fotka M 31, autor a CC BY 4.0"
+  },
+  "F62": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; přepnuto na Çin gökyüzü (örnek), hra načtena znovu, obloha cina-ukazka"
+  },
+  "F63": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; přepnutí Ptolemaios/IAU a zpět: postup zvlášť, světlo společné"
+  },
+  "F64": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Deneme: Büyükayı: obrys, Hiçbir şey kaydedilmez, Geri → detail"
+  },
+  "F65": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: 'Satın alındı: Batlamyus'un gökyüzü', meta.vlastnene"
+  },
+  "F66": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: 'Bu gökyüzünde oyna' přepnulo oblohu"
+  },
+  "F67": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: koupě Bütün gökyüzü odemkla všech 5"
+  },
+  "F68": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; release 'Satın alımları geri yükle': 'Mağazaya şu anda ulaşılamıyor. Daha sonra tekrar dene.'"
+  },
+  "F69": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: hledání 'İstan', Istanbul 26.04.1986 23:00, obloha a datum v HUD"
+  },
+  "F70": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: vybrána Halleyova noc 24.05.1910, HUD ji ukazuje"
+  },
+  "F71": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F72": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "Profil: přezdívka Fatma a avatar po obnovení drží"
+  },
+  "F73": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "v-sdilet ve výsledku Boğa: obrázek a PNG"
+  },
+  "F74": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "náhled Paylaş 1080×1350, share PNG mirasky-obloha.png"
+  },
+  "F75": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; SIT1. kód 8498 znaků, Kodu kopyala → Kod panoda."
+  },
+  "F76": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; kód z portu 18808 na 18908: náhled, 'Yükle ve üzerine yaz', postup přepsán"
+  },
+  "F77": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F78": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; přepínače mění meta.nastaveni.zvuky/hudba/vibrace"
+  },
+  "F79": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; přepínače mění meta.nastaveni.zvuky/hudba/vibrace"
+  },
+  "F80": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; přepínače mění meta.nastaveni.zvuky/hudba/vibrace"
+  },
+  "F81": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Hareketi azalt: meta.nastaveni.pohyb=true, toast zůstává do klepnutí (animace okem neporovnány)"
+  },
+  "F82": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; %160: fs 25,6 px, nastavení, výsledek, profil, album bez ořezu; uloženo"
+  },
+  "F83": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Yakınlaştırma düğmeleri: meta.nastaveni.tlacitka, vypnutím + − zmizí"
+  },
+  "F84": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Dönüşte test vypnuto: meta.nastaveni.kviz=false (že nepřijde viz F84 pozn.)"
+  },
+  "F85": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Zen: výsledek Boğa bez hvězd a čísel, světlo a rekord se počítají; po vypnutí ověřeno dále"
+  },
+  "F86": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; poloha s falešnou geolokací: Şu an yaklaşık 41° kuzey enlemi; vypnutí vrátilo Güney"
+  },
+  "F87": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Güney: Elle seçilen enlem 50° güney, nabídka přepočtu"
+  },
+  "F88": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Enlem 40°: meta.sirkaRucne=40, věta i texty"
+  },
+  "F89": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Gökyüzümle başla: Gruplar artık gökyüzün için: 50° güney enlemi; hotová zůstala hotová"
+  },
+  "F90": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; Nastavení: hlavní přepínač vypnul a zapnul meta.upozorneni.zap"
+  },
+  "F91": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; vypnutý 'Bu gece meteor yağmuru' uložen do typy.roj=false"
+  },
+  "F92": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; návštěva 3: přepínač 'Gökyüzü hazır olunca bana haber ver' ve výsledku"
+  },
+  "F93": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; 20 jazyků, Türkçe označená; přepnutí hned, klíč jazyka"
+  },
+  "F94": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Oyun istatistikleri vyp/zap; İstatistikleri sil → 0 kayıt"
+  },
+  "F95": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Geri bildirim gönder → navigator.share s textem, Paylaşıldı."
+  },
+  "F96": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Oyun istatistikleri vyp/zap; İstatistikleri sil → 0 kayıt"
+  },
+  "F97": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Geliştiricilere yaz → Teşekkürler! meta.vzkazy 1 záznam"
+  },
+  "F98": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ne",
+   "dukaz": "až podle soupisu; atrapa: klepnutí v Nastavení dá jen anglický zástupný text 'Store review page (after release)', stránka obchodu není"
+  },
+  "F99": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; po kousku jsou oba klíče postup i zaloha"
+  },
+  "F100": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; meta.upozPlan s jedním upozorněním 'obloha'; ticho 22-7 jsem zvlášť neměřila"
+  },
+  "F101": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F102": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F103": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F104": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F105": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F106": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "F107": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S01": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "čisté úložiště: rovnou tah, řádek Dil: Türkçe, žádný souhlas"
+  },
+  "S02": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "2. návštěva: minimapa, Bu gece, Gökyüzü: değiştir"
+  },
+  "S03": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "3. návštěva: kvíz"
+  },
+  "S04": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; hodiny stránky +5 min při skryté záložce: tah pokračuje, spojené zůstalo"
+  },
+  "S05": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; +35 min: nová návštěva, spojená hrana zůstala (meta.rozdelane), hraje se zbytek"
+  },
+  "S06": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "reload uprostřed Arabacı: spojené hrany zůstaly, Mahasim yıldızından devam et"
+  },
+  "S07": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S08": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; vynechaný den: série zůstala 'Seri: 6', žádná výčitka"
+  },
+  "S09": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "2 parça štítek; po odehrání Gökyüzü bekler + čas; Seçildi · sonraki parça 45 dk sonra"
+  },
+  "S10": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "2 parça štítek; po odehrání Gökyüzü bekler + čas; Seçildi · sonraki parça 45 dk sonra"
+  },
+  "S11": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "2 parça štítek; po odehrání Gökyüzü bekler + čas; Seçildi · sonraki parça 45 dk sonra"
+  },
+  "S12": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Yeter: Perseus · 5 yıldızdan 3 tanesi, rozdelane iau:Per; další tah jen zbytek"
+  },
+  "S13": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "zavřené skupiny 'kapalı grup', klepnutí na mapě: Bu grup henüz kapalı."
+  },
+  "S14": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Henüz değil: … 5 takımyıldızı daha tamamla; 250 neaktivní, 4. günden itibaren"
+  },
+  "S15": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; vše z otevřené skupiny: 'Açık gruplardaki her şeyi haritaladın. Sonraki grubu aç.'"
+  },
+  "S16": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 88/88: 'Tüm takımyıldızları haritaladın', nový cíl Messier"
+  },
+  "S17": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atlas: nezmapovaný Koç, karta vysvětlí, jak odemknout"
+  },
+  "S18": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "karta Kassiopeia: fotka, příběh, Diğer gökyüzlerinde, zdroje"
+  },
+  "S19": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; karta Ptolemaiovy oblohy v tr: příběh anglicky, ne prázdno"
+  },
+  "S20": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; prázdné album: 'Henüz boş...' a tlačítko Haritala"
+  },
+  "S21": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; zzzz: Böyle bir şey yok. Başka bir ad dene."
+  },
+  "S22": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Zen: výsledek Boğa bez hvězd a čísel, světlo a rekord se počítají; po vypnutí ověřeno dále"
+  },
+  "S23": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; po třech přeskočeních kvíz jen každou 3. příležitost a 'Testi Ayarlar'dan kapatabilirsin.'"
+  },
+  "S24": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Fiyat şu anda yüklenemiyor; štítky Oynuyorsun, Ücretsiz"
+  },
+  "S25": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; atrapa: tlačítko koupě disabled s důvodem"
+  },
+  "S26": {
+   "nasel": "ano",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "release: Fiyat şu anda yüklenemiyor; štítky Oynuyorsun, Ücretsiz"
+  },
+  "S27": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; reload uprostřed ukázky: obloha iau a postup beze změny"
+  },
+  "S28": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; zablokovaný cina-ukazka.json: hra spadla na základní oblohu, postup zůstal"
+  },
+  "S29": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; souhlas zavřen Zpět: hra pokračovala, souhlas neuložen"
+  },
+  "S30": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 'Reddet': hra běžela dál, reklamaOsobni false"
+  },
+  "S31": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; ?sit-reklama=skipped: 'Reklam bitmedi, o yüzden fazladan ışık yok...', světlo beze změny"
+  },
+  "S32": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; ?sit-reklama=unavailable: 'Reklam şu an yüklenmedi...', nabídka zmizela"
+  },
+  "S33": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 'Şimdi değil': uloženo odmitnuto, pozdější nabídka jen přepínačem"
+  },
+  "S34": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S35": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; podvržené offline po načtení: tah jde dál, Jasná noc zmizí a po online se vrátí"
+  },
+  "S36": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; offline: karta se otevře, místo příběhu 'Şu anda yüklenemedi. Tekrar dene.', nespadne"
+  },
+  "S37": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; offline: Oblohy a Emeği geçenler 'Şu anda yüklenemedi. Tekrar dene.', Soukromí text zůstane"
+  },
+  "S38": {
+   "nasel": "neověřeno",
+   "pochopil": "neověřeno",
+   "dokoncil": "neověřeno",
+   "dukaz": "jen telefon"
+  },
+  "S39": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; se zálohou: načtena záloha z 5:29 a řečeno to"
+  },
+  "S40": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; bez zálohy: 'İlerleme yüklenemiyor', zmíní kód z Profilu, soubor nepřepsán"
+  },
+  "S41": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; nesmysl: Kod okunamıyor. Eksiksiz olduğunu kontrol et"
+  },
+  "S42": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; Hareketi azalt: meta.nastaveni.pohyb=true, toast zůstává do klepnutí (animace okem neporovnány)"
+  },
+  "S43": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; emulované prefers-reduced-motion: Nastavení 'Hareketi azalt' zapnuté"
+  },
+  "S44": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; %160: fs 25,6 px, nastavení, výsledek, profil, album bez ořezu; uloženo"
+  },
+  "S45": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; kořenové písmo 200 %: výsledek, mapa, souhlas použitelné"
+  },
+  "S46": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; العربية: dir=rtl, zrcadlené nastavení, výsledek"
+  },
+  "S47": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; všech 20 jazyků přepnuto v nastavení: bez klíčů a ořezu (kontrolována obrazovka Nastavení)"
+  },
+  "S48": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; názvy a popisy placených obloh jsou v tr přeložené; anglicky jen testovací 'Sample sky' (bez lang=en) v atrapě"
+  },
+  "S49": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 320 px (ja, písmo 200 %): nic se nepřekrývá, nadpis mapy vodorovně"
+  },
+  "S50": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 600, 840 a 1024 px: boční listy, menu funguje"
+  },
+  "S51": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 740×360: hlavní tlačítko vidět"
+  },
+  "S52": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; šířka 50° j. š. v Nastavení (release): dokončená zůstala, jiné počty v první skupině"
+  },
+  "S53": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 70° s. š., 21. 6.: 'Bu gece burada hava kararmıyor, yıldızlar görünmeyecek.'"
+  },
+  "S54": {
+   "nasel": "ne",
+   "pochopil": "ano",
+   "dokoncil": "ano",
+   "dukaz": "až podle soupisu; připravený stav; 7. 1. 2027: 'Bugün yeni ay. Gökyüzü en karanlık hâlinde.'"
+  }
+ }
+}
