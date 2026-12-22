@@ -16,7 +16,7 @@ Hodnoty jsou výchozí. Výjimka ze Smaragdu není potřeba. Dvě pasti v dnešn
 - Začátek 40–90 px od radiantu, délka 110–160 px, dál od radiantu delší. Hlava nejméně 24 px od boku. Dráha kratší než 90 px: strmější úhel.
 - Konec nejníž v 75 % volné plochy. Let 0,9 s, dohasínání a dotyk 32 px kolem hlavy beze změny.
 
-## 3. Konec (asi 2,4 s, klepnutí skočí na výsledek)
+## 3. Konec (asi 2,4 s, nejde přeskočit, viz Bez přeskakování)
 Uprostřed volné plochy, text přímo na obloze, bez panelu a skla.
 - 0–0,9 s: 8 malých teček, chycené se po jedné rozsvítí limetkově a „6 z 8“ (.cislice) dočítá s nimi. Tečky, ne hvězdičky.
 - 0,9–1,3 s: „+60 světla“ s ikonou světla v --sodik.
@@ -28,9 +28,15 @@ Uprostřed volné plochy, text přímo na obloze, bez panelu a skla.
 Osm tlumených teček, „Tentokrát všechny uletěly.“ běžným písmem, menší „0 z 8“ v .slabe. Bez „+0 světla“, zvuku, vibrace a červené.
 
 ## 5. Ostatní stavy
-- Přeskočit během roje: aspoň jeden chycený = konec, nula = rovnou výsledek.
 - Omezit pohyb: konečný stav hned, 2 s, pak výsledek, číslo nahoře rovnou.
 - Zen: jen tečky, bez čísel.
 
 ## Snímky na kontrolu
 320×568 při 100 a 200 %, 568×320, jeden RTL. V každém: průběh se všemi 8 dráhami přes sebe (ladicí překryv), konec 6 z 8, nula.
+
+## Bez přeskakování (Vojta 22. 12., přes Minii; má přednost před Designem)
+„přeskočit jde úplně do prdele, ty animace nejsou tak dlouhé. Aby to člověk musel přeskakovat.“
+- Pryč tlačítko Přeskočit u meteorů i jeho texty, pokud se jinde nepoužívají. Roj (15 s) skončí sám a přejde do konce s výsledkem.
+- Pryč přeskočení klepnutím: přiblížení kousku, oslava kousku i celého souhvězdí, konec roje.
+- Klepnutí nebo začátek tahu během animace nic nepokazí, hráč kreslí hned po dojezdu.
+- Beze změny: „Rovnou hrát“ u kvízu, omezení pohybu, zavření a zpět, dva prsty u přiblížení (ruční pohled není přeskočení).

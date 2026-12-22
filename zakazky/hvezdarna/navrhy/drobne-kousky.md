@@ -20,3 +20,5 @@ Průběh: celé souhvězdí stojí → záře na kousku → přejezd k němu →
 - Omezení pohybu (nastaveni.pohyb, ověřit i volbu v systému): střih tam i zpět, stání se září bez rozsvěcení.
 
 **Před vydáním:** Hydra na 320 px na výšku i na šířku, omezení pohybu, přerušení oběma způsoby. Krátké video poslat Designu a Minii (pro Vojtu).
+
+**Změna 22. 12. večer (Vojta):** klepnutí jedním prstem už přejezd nepřeskočí, viz meteory-design.md, Bez přeskakování.
