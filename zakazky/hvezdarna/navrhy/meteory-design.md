@@ -40,3 +40,11 @@ Osm tlumených teček, „Tentokrát všechny uletěly.“ běžným písmem, me
 - Pryč přeskočení klepnutím: přiblížení kousku, oslava kousku i celého souhvězdí, konec roje.
 - Klepnutí nebo začátek tahu během animace nic nepokazí, hráč kreslí hned po dojezdu.
 - Beze změny: „Rovnou hrát“ u kvízu, omezení pohybu, zavření a zpět, dva prsty u přiblížení (ruční pohled není přeskočení).
+- Klepnutí během závěru nic nedělá a nepropadne na výsledek pod ním. Přejezd jeden prst ignoruje, tah začne až novým dotykem po dojezdu.
+- Oslava dílčího kousku vždy 1,2 s (Design, délka podle přesnosti by prozrazovala hodnocení). Celé souhvězdí zůstává 4,6 s (Vojta chtěl slavit déle). Omezený pohyb 0,8 a 2 s beze změny.
+
+## Nakreslené souhvězdí zůstává (Vojta 22. 12., přes Minii; mění bod 1)
+„mělo by tam zůstat to namalovaný souhvězdí.“
+- Pohled se NEPŘEPÍNÁ na oblohu radiantu. Během roje i konce je vidět souhvězdí, které hráč právě kreslil, i s čarami a právě dokončeným kouskem, trochu ztlumené (výchozí krytí asi 0,5), ať se nepletou s meteory.
+- Po drobném kousku se nejdřív vrátí pohled na celé souhvězdí, pak začne roj.
+- Radiant nahoře podle náhradní varianty Designu: jen měkká záře a jméno souhvězdí, bez domalovaných hvězd.
