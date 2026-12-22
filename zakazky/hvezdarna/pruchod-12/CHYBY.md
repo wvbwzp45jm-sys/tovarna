@@ -81,7 +81,7 @@
 | 63 | drobná | Dewi A | Po dílčím kousku nápověda slibuje sdílení, které v panelu není. | | hotovo (db6eb66, b2efb2c) |
 | 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | hotovo (9954068, b2efb2c) |
 | 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
-| 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | otázka |
+| 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | otázka, poslaná Minii 22. 12. (D4: jde nakreslit jen naslepo, přiblížení prsty pomůže; 28 prvních kousků pod 60 px) |
 | 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | opravit |
 
 ## D4 (Jaroslav A, Kenji B, Lukas A), sestavení db6eb66
