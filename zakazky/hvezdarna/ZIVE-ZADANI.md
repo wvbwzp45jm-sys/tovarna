@@ -21,14 +21,14 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ:** hvězdičky a procenta jen za celé souhvězdí, až po dokreslení. Karta se odemyká podle celku. Hvězdičky jsou podle přesnosti, prohrát nejde a za vynechaný den není trest.
 - **PLATÍ:** další souhvězdí se vždy vybírá ze tří. (Výjimky navržené Továrnou: první návštěva, denní souhvězdí, ukázka placené oblohy, Messier. Vojta o nich ví, neodmítl je, výslovně je nepotvrdil.)
 - **PLATÍ, směr:** světlo má být výzva. Hráč má chtít tři hvězdičky a opakovat souhvězdí, protože opakováním se učí. Nahrazuje dřívější „Zmapovat znovu bez světla“, ale až se zavedou nové ceny.
-- **ČEKÁ (23. 12. ráno):** ceny mírnější / přísnější a čekání 45 minut zrušit / nechat. Zrušení by změnilo Vojtovu volbu z 18. 12. (atlas za 5–7 týdnů). V TestFlightu je čekání vypnuté, zapne se jen v ostré verzi.
+- **ČEKÁ (23. 12. ráno):** ceny mírnější / přísnější / nejpřísnější (jen ta drží 5–7 týdnů, při 5 minutách denně) a čekání 45 minut zrušit / nechat. Zrušení by změnilo Vojtovu volbu z 18. 12. (atlas za 5–7 týdnů). V TestFlightu je čekání vypnuté, zapne se jen v ostré verzi.
 
 ## Meteory a animace
 - **PLATÍ:** meteory létají shora z jednoho místa různými směry, ne dole. Nakreslené souhvězdí zůstává ztlumeně vidět. Na konci animace s počtem a získaným světlem.
 - **PLATÍ:** animace se nepřeskakují, mají být krátké. Oslava celého souhvězdí se nezkracuje (4,6 s), dílčí kousek 1,2 s. „Rovnou hrát“ u kvízu zůstává.
 
 ## První návštěva a přizpůsobení
-- **ČEKÁ (23. 12. ráno):** pět souhvězdí / čtyři a cesta k Polárce / čtyři a malá Mlhovina. V každém případě držet pořadí prvních souhvězdí jako seznam, který jde měnit.
+- **ČEKÁ (23. 12. ráno):** pět souhvězdí / čtyři a cesta k Polárce / čtyři a malá Mlhovina. Na jižní polokouli Polárka vidět není, tam vždy pět souhvězdí po sobě. V každém případě držet pořadí prvních souhvězdí jako seznam, který jde měnit.
 - **VÝZKUM, jeden celek:**
   1. Volba „kdo jsem“: astronom, nadšenec do hvězd, astrolog, nadšenec do horoskopů. Hra se podle ní trochu přizpůsobí.
   2. Datum narození, na začátku nebo po prvním souhvězdí.
@@ -56,3 +56,4 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory.
 ## Změny
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
 - 22. 12. 2026: verze 2, doplněná dřívější platná pravidla a opravené pořadí podle kontroly Továrny.
+- 22. 12. 2026: třetí možnost cen a jižní polokoule (Výzkum).

@@ -10,3 +10,9 @@
 7. RTL: „+60“ se kreslí jako „60+“. Číslo se znaménkem do <bdi dir="ltr">, projít všechna „+N“ ve hře. Tečky se rozsvěcují zprava.
 
 Snímky pro Design (navrhy/meteory-snimky/): dráhy na šířku, dráhy při 200 %, závěr při 200 %. Nové video mirasky-meteory.mp4.
+
+## Pořadí oslavy a meteorů (Minie 22. 12., Vojta o tom ví a může změnit)
+Nakresleno → oslava kousku 1,2 s → meteory → „6 z 8“ se světlem → výsledek. U posledního kousku celá oslava 4,6 s před meteory.
+- Hvězdičky a procenta zůstávají až na výsledku a v oslavě celku jako dnes. Po závěru roje jde hra rovnou na výsledek, oslava se neopakuje.
+- Bod 2: během závěru ztlumit na 0,2, na oslavu už není co vracet. Bod 5: během oslavy je v HUD „Vozka 1/2“, jméno roje až se začátkem roje.
+- Kousek uložený před oslavou; zavření hry během oslavy nebo roje nic neztratí a roj se nabídne znovu.
