@@ -1,0 +1,10 @@
+# Doladění 23. 12. po 14:00 (Design 22. 12. ve 23:15)
+
+0. Nejdřív uvolnit místo v hra.js (sestavený soubor má 286 652 z 286 720 B): přesunout část do líného modulu. Strop nezvyšovat.
+1. **Nápověda roje**, jen když je volná plocha s nápovědou nižší než 150 px (568×320 při 200 %): věta se ukáže sama 3 s, zmizí za 0,2 s, teprve pak začne roj a jeho 15 s. Dráhy počítat z plochy bez nápovědy. Pro čtečku věta zůstává. Jinde beze změny.
+2. **Klepnutí v překryvu kruhů** chytí nejbližší hlavu, ne první v seznamu do 32 px. Test.
+3. **„Dalekohled“ a „Kde jsou?“** schovat od konce tahu přes oslavu, návrat i roj; vrátit, až jde zase kreslit (u drobného kousku po dojezdu, spolu s nápovědou). Přes visibility, ať pás drží výšku. Návrat 120 ms (--rychle), při omezeném pohybu hned.
+4. **Start kousku jen vnější prstenec.** Dokud svítí, kroužek „už spojená“ na téže hvězdě nekreslit; vrátí se se začátkem tahu.
+5. Ověřit návrat po víc než 15 minutách během oslavy a roje.
+
+Další snímky Design nepotřebuje. Na telefonu: chytání meteorů, plynulost přiblížení, viditelnost prstence pod prstem.
