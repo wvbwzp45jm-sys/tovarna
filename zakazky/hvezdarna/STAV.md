@@ -1027,3 +1027,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Rutina cz.minie.testflight zapnutá 8:47, běží 2:30 z HEAD. Commity 8964f31 až c900e85 samostatně nestavět (řádky na špatném místě, srovnáno v 347fe7d). Otisky projektu sedí.
 - Ověřuje nezávislý hráč na dist/pruchod-o2 (18820, atrapa 18920): zaznamy/overeni-o2.md.
 - 10:00 ověřeno nezávislým hráčem, do TestFlightu ano. Doopravené 82 a 83, HEAD e3057ec, 350 testů. Zbývá 84, otázka 85, 18 položek jen na telefonu.
+- Vojta 22. 12. večer: hvězdičky jen za celé souhvězdí (navrhy/hvezdicky-za-celek.md, po TestFlightu); přilepené tlačítko na šířku zůstává, výjimka jen pro Mirasky.
