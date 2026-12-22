@@ -66,6 +66,7 @@ Příklad s 8 hvězdami: odměna 30 / 50 / 75 / 100, cena 50 → 100 → 130 →
 - Jedno lehké souhvězdí (4 hvězdy, vždy 3★, každý den) dá za 30 dní asi 340 světla, tedy na 2 až 3 další. Donekonečna z něj žít nejde.
 - **Obsah je krátký:** 147 kousků je asi hodina čistého kreslení. Když zmizí čekání a slabé hvězdy, drží tempo jen cena a opakování.
 - **Přísnější ceny** (0,5 / 1,2 / 1,6 / 2,0 / 2,6): 2★ hráč 32 / 13 dní, 1★ 65 / 23 dní, 2★ opakuje 2,5× / 4,3× na nové.
+- **Tempo z 18. 12. (atlas za 5–7 týdnů, ROZHODNUTI.md)** doporučené ani přísnější ceny nedrží. Drží ho násobky 0,5 / 1,4 / 2,0 / 2,6 / 3,4: 2★ hráč 48 / 19 dní, 3★ 35 / 15, 1★ 97 / 33, opakování 2★ hráče 4,4 / 6,8 na nové (`vysledky-tempo.txt`).
 - **S reklamou a bonusy** (+300 světla denně) 2★ hráč při 5 min skoro neopakuje: 0,5× na nové místo 1,5×. Reklamy neměním, jen upozorňuji.
 - **S čekáním 45 min** by se platilo dvakrát, časem i světlem. Vzorec B počítá s hrou bez čekání (varianta V3 C). Když Vojta čekání nechá, musí se přepočítat.
 
@@ -111,7 +112,7 @@ Kandidáti jinde (skript `prvnich5.py`): v červnu v Praze Lyra, Panna, Cefeus, 
 **Odhad stavby:** 60–90 AI minut bez překladů (úsudek). Přeložit přes 20 jazyků. Vzhled výběru s cenami a výsledku přes Design systém.
 
 ## 9. Otázky pro Vojtu
-1. **Tempo:** a) doporučené ceny *(doporučuji, tři hvězdičky na začátku zaplatí další souhvězdí)*, b) přísnější, víc opakování.
+1. **Tempo:** a) doporučené ceny *(doporučuji, tři hvězdičky na začátku zaplatí další souhvězdí)*, b) přísnější, víc opakování, c) nejpřísnější, jediné drží 5–7 týdnů z 18. 12.
 2. **Slabé hvězdy bez čar:** a) zrušit jako kousky *(doporučuji)*, b) nechat nepovinné.
 3. **Čekání 45 min:** a) zrušit, brzdí světlo *(doporučuji)*, b) nechat, pak se ceny přepočítají.
 
