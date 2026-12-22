@@ -1036,3 +1036,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - Budoucí funkce (Vojta 22. 12.), nestavět, čeká na Výzkum a pak na Vojtu: astrologický základ v kartách, horoskop z data narození, obloha dne narození (navazuje na Moje noc, datum jen jednou). Plán: astrologie.
 - 22. 12. večer: karta podle celku hotová (mirasky 0703e7f), doladění od Designu (981b92e), 368 testů. Běží meteory, pak start kousku.
 - 22. 12. 22:55: meteory a animace bez přeskakování hotové (mirasky 3b5ebb2, 8afa1c3, 370 testů), videa mirasky-meteory.mp4 a mirasky-priblizeni.mp4 v ~/minie/data/hlaseni. Běží vyznačený start kousku. Ráno do 7:00 souhrn Minii, 7:10 vše zastavit.
+- 22. 12. 23:00: živé zadání je ZIVE-ZADANI.md (píše jen hlavní Minie, má přednost). PLATÍ stavíme, ČEKÁ a VÝZKUM ne. Pořadí prvních souhvězdí stavět jako samostatný seznam, který jde měnit (dnes se počítá podle sezóny a šířky a ukládá do stav.tiery[0]), spolu s první návštěvou.
