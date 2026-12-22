@@ -52,7 +52,7 @@ await prekazka('mlha',6,'2027-01-10T12:00',['letadlo','mraky','mlha']); // opar 
 ```js
 await U((s,m,d,T)=>{tier(s,2); s.start=T-240; s.zasobnik=3; s.posledni=T-10; s.santa=null; s.montaz=false; s.mlhovina=null; s.zaverka=null},'2026-12-22T22:00')
 ```
-Santa se má ukázat po dokončeném tahu (viz jaroslav-b.json, jestli se povedlo).
+Ověřeno: po tahu přijde roj Ursid, „Přeskočit“, ve výsledku sáně (`#santa`), klepnutí dá +25 světla.
 
 ## S16, F58, F59, F61, O16 všech 88 a Messier
 ```js
@@ -76,3 +76,54 @@ localStorage['sit:mirasky:postup']='{"a":1}';                 // se zálohou: hl
 localStorage.removeItem('sit:mirasky:zaloha');                 // navíc: „Postup nejde načíst“
 localStorage['sit:mirasky:postup']='{xx';                      // nečitelné: tiše nová hra (chyba)
 ```
+
+## Jasná noc: F44, S31, S32, S35 (2027-01-10T12:00, kousek Rak)
+```js
+await U((s,m,d,T)=>{tier(s,2); s.start=T-240; s.zasobnik=3; s.posledni=T-10; s.montaz=false; s.mlhovina=null; s.zaverka=null; m.souhlas=true; m.reklamaOsobni=false; m.jasna={den:0,n:0}; m.obNavsteva=2; m.navstevy=2},'2027-01-10T12:00')
+```
+Kousek dokonči skutečným tahem (podržení dá 0 hvězd a Jasná noc se nenabídne). Na 390×768 hvězdy asi (105,440), (208,366), (285,190), (251,564) a (240,315); vždy ověř snímkem.
+Bez parametru dostaneš „+100 světla navíc“, `?lang=cs&sit-reklama=skipped` hlášku „nedoběhla“, `?sit-reklama=unavailable` hlášku „nenačetla“ a nabídka zmizí.
+S35: `Object.defineProperty(navigator,'onLine',{configurable:true,get:()=>false}); dispatchEvent(new Event('offline'))` nabídku skryje.
+
+## Kvíz: F48, F49, F50, S23
+```js
+await U((s,m,d,T)=>{tier(s,2); s.start=T-240; for(const id of s.tiery[0].slice(0,5)) s.postup[id]=999; s.zasobnik=3; s.posledni=T-10; m.obNavsteva=3; m.navstevy=3; m.obKonecH=T-20; m.nastaveni.kviz=true; m.kviz=null; m.kvizStav={}; m.souhlas=true},'2027-01-10T12:00')
+```
+S23 („Kvíz vypneš v Nastavení“): stejně, ale `m.kvizStav={preskoceno:3,odPreskoceni:2}`. Pořadí otázek se po obnovení mění, pro 3 ze 3 poznávej obrázky.
+
+## F47, S08 denní série
+```js
+await U((s,m,d,T)=>{s.zasobnik=0; s.posledni=T-1; const D=Math.floor(T/24); m.denni={den:D-1,id:'Ari',n:5,hotovo:D-5,posledni:D-5,posun:1}},'2027-01-10T12:00')
+```
+Mapa: „Dnešní souhvězdí“, podržet hvězdu 2,3 s (panel prohlížeče musí být vidět). Druhý den: totéž s `'2027-01-11T12:00'` a `s.zasobnik=0`.
+
+## S15 vše z otevřené skupiny hotovo
+```js
+await U((s,m,d,T)=>{tier(s,1); s.start=T-240; for(const id of s.tiery[0]) s.postup[id]=999; s.zasobnik=3},'2027-01-10T12:00')
+```
+
+## F43 nabídka výměny ve výsledku
+Recept Jasná noc a navíc `m.videno=m.videno.filter(x=>x!=='ob_vymena'); s.dalekohled=0; s.svetlo=117`. Po tahu rozbal výsledek tažením nahoru.
+
+## F92 tichá nabídka upozornění, F100 plán
+```js
+await U((s,m,d,T)=>{m.upozorneni={zap:false,odmitnuto:H('2027-01-05T12:00'),znovu:1,typy:{}}; m.obNavsteva=3; m.navstevy=3; m.obKonecH=H('2027-01-10T11:00'); s.zasobnik=1},'2027-01-10T12:00')
+```
+Navíc smaž `localStorage['sit:_sit:mirasky:upoz-povoleno']` a otevři `?lang=cs&sit-upoz=1`. Přepínač je ve výsledku po tahu. Plán: `meta.upozPlan` po odchodu ze hry.
+
+## S29, S30, O41 souhlas
+Recept Jasná noc a navíc `m.souhlas=false`. Po tahu „Další kousek“: klepnutí mimo kartu = odložit, „Odmítnout“ = S30.
+
+## S53, S54 nesetmí se, nov
+`await U((s,m)=>{m.sirkaRucne=70; s.misto.sirka=70; m.poloha={zap:false}},'2027-06-21T23:00')` a Dnešní noc. Nov: čas `'2027-01-07T21:00'`.
+
+## O23 až O27, S24, S25 obchod bez nákupů
+`m.vlastnene=[]`. Na release (18802) jsou ceny „–“ (S24); uložení tam přeneseš přes `window.name` (stejná karta).
+
+## S43 omezení pohybu (čistý start)
+Po smazání uložení na `parametry.json` vlož `index.html` přes `document.write` s podvrženým `matchMedia` pro `prefers-reduced-motion`; Nastavení pak má „Omezit pohyb“ zapnuté.
+
+## Pozor
+- Hra při odchodu ze stránky ukládá: `localStorage` měň jen na `parametry.json`.
+- Nákupy z dřívějška zůstávají v `meta.vlastnene`.
+- Podržení hvězdy a 30s strop tahu běží jen, když se panel prohlížeče překresluje (ve skrytém panelu nemusí).

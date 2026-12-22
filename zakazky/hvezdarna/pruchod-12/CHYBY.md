@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | 1 | blokuje | 3 | „Stačí“ nebo přerušení nad 15 min v rozdělaném kousku: „zbytek počká“, ale neuloží se nic. | Pravidlo Vojta 19. 12. zůstává (kousek platí až se všemi hranami, jinak nic nepřidá a **počká**). Uložit spojené hrany rozdělaného kousku a příště od nich pokračovat; světlo a postup až po dokončení. | opravit |
 | 2 | blokuje | 1 | Změna zeměpisné šířky smaže hotové souhvězdí (hra.js prepocitejOblohu, odZacatku). | Hotová zůstávají hotová vždy, jak slibuje text; nulovat smí jen nedokončená mimo novou 1. skupinu. Platí i pro polohu z telefonu. | opravit |
-| 3 | blokuje | 1 | Písmo 200 %: hvězdy po prvním doteku uskočí o 144 px (resize scény), tah selže. | Rozvržení se během tahu nesmí posunout. | opravit |
+| 3 | vážná | 1 | Každá změna velikosti okna během kousku (otočení, klávesnice, lišta) posune hvězdy asi o 140 px, čára zůstane na starém místě a tah selže. Písmem to není (původní zápis byl chybný). Na telefonu při prvním doteku neověřeno. | Zarámování před a po změně musí být stejné, rozdělaný tah se nesmí utrhnout. | opravit |
 | 4 | vážná | 3 | Nečitelné uložení: tiše nová hra, záloha se nepoužije. | Zkusit zálohu a říct to; poškozený soubor nepřepsat, dokud není jasno. | opravit |
 | 5 | vážná | 3 | Bez sítě: karta „ještě píšu“, Oblohy prázdné, odkaz na Oblohy zmizí, přenos nic nedělá. | Říct pravdu „teď se nenačetlo, zkus to znovu“. V appce jsou soubory uvnitř, týká se hlavně webu. | opravit |
 | 6 | vážná | 1 | Ukázka zdarma nemá cestu zpět, dá se dostat na mapu nekoupené oblohy a výsledek hlásí jiné souhvězdí. | Odchod z ukázky vždy vrátí na výchozí oblohu. | opravit |
@@ -18,10 +18,13 @@
 | 10 | vážná | 1 | Na webu text pro vývojáře v souhlasu s reklamou a ve zdrojích (overeni.py). | Do release nepatří. | opravit |
 | 11 | vážná | 1 | tr: Zdroje česky, obchod anglicky, souhvězdí latinsky. | Jména jmena-jazyky; věty ve Zdrojích přeložit. | jazyky |
 | 12 | drobná | 1 | „Kousky už čekají“ i při 0; „přibyly N“ ukazuje celý zásobník; rok „2 027“; „13 %“ v tr; detail oblohy se posouvá do stran; „brnqyyh · Barranquilla“; „88 souhvězdí Základního nebe“; hlášky visí přes další obrazovky; pomlčka místo ceny. | | opravit |
-| 13 | drobná | 2 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
-| 14 | drobná | 1 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba je v soupisu S08. | soupis |
+| 13 | drobná | 3 | Hledání nenajde jména hvězd, roje bez kalendáře. | Ověřit, zda to zadání slibuje; když ne, opravit soupis. | otázka |
+| 14 | drobná | 3 | Série po vynechaných dnech pokračuje. | Text hry to slibuje, chyba je v soupisu S08. | soupis |
 | 15 | – | 1 | Tereza při první návštěvě nenašla Oblohy. | Záměr (od 2. návštěvy). | otázka |
 | 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | opravit |
 | 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | jazyky |
 | 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | opravit |
 | 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | otázka |
+| 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | opravit |
+| 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | opravit |
+| 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | opravit |

@@ -1,0 +1,4321 @@
+{
+ "hraci": {
+  "fatma-b": {
+   "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
+   "zacatek": "2026-12-21T23:47",
+   "konec": "2026-12-22T00:48"
+  },
+  "jaroslav-b": {
+   "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
+   "zacatek": "2026-12-21T23:47",
+   "konec": "2026-12-22T00:20"
+  },
+  "tereza-b": {
+   "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
+   "zacatek": "2026-12-21T23:47",
+   "konec": "2026-12-22T00:41"
+  }
+ },
+ "polozky": {
+  "O01": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po načtení data-spusteno=1, hra naběhla"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "data-spusteno=1"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; načtení je příliš rychlé, text jsem nezachytila"
+   }
+  },
+  "O02": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "první tah Cassiopeia, Aries, Auriga, Perseus"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "první tah Kasiopeja"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: Kasiopeja, zelený start, \"Veď prst od hvězdy ke hvězdě.\""
+   }
+  },
+  "O03": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Yeniden haritala, denní i ukázka: v #radek 'Tüm şekil · ışık yok' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ukázka, Zmapovat znovu, denní"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; denní souhvězdí a \"Zmapovat znovu\": \"Celý obrys · bez světla\""
+   }
+  },
+  "O04": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Mlhovina dohrána: 6/6, +120 světla (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Mlhovina v Orionu | 0/8 · Orion“ (31)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav (zásobník 0, den 14): \"Mlhovina v Orionu 0/6\""
+   }
+  },
+  "O05": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Expozice po koupi montáže: snímek uložen, kvalita 0,995 (připravený stav, posun času) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Expozice | kolem Polárky · 0°“, +20 světla (32)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; montáž koupená, noc: \"Expozice kolem Polárky\""
+   }
+  },
+  "O06": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "roj po tahu: 4/8, +40; stav.roje URS-2026:4 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Kvadrantidy | 2. 1. · 0 z 8“ (33)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po tahu obrazovka Ursidy / Kvadrantidy \"Klepni na meteor\""
+   }
+  },
+  "O07": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po tahu oslava a list výsledku"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "oslava \"Hotovo:\""
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: po tahu oslava a výsledek"
+   }
+  },
+  "O08": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vyvolaný snímek po posunu času, +119 světla; čísla ukazují '8 h' místo '8 sa' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Snímek z noci … 7 h 60 min … +119 světla“ (30)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun +8 h: \"Snímek z noci · oblouk 161° · +89 světla\""
+   }
+  },
+  "O09": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Tamam: Cassiopeia', tažením rozbalené detaily"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Hotovo: Rak | Karta odemčená“, rozbalené „přesnost +200 světla“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Hotovo: Kasiopeja / Karta odemčená / ★★★ · +100 světla\""
+   }
+  },
+  "O10": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "data.json 404: po 15-20 s se ukáže #diag (česky); do té doby jen 'Gökyüzü yükleniyor' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; blok \"Hra se nespustila\" při blokaci data.json (až po cca 20 s)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; nezkoušeno: kopii hry měnit nesmím a data.json jsem neměla čím zablokovat"
+   }
+  },
+  "O11": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'İlerleme yüklenemiyor' (platný JSON se špatnou strukturou) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Postup nejde načíst\" / \"Poslední návštěva se neuložila\""
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: '{\"x\":1}' v postupu -> \"Poslední návštěva se neuložila ... záloha z 0:10\""
+   }
+  },
+  "O12": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Şimdi nereye?' po İyi geceler"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "„Kam teď? | 3 kousky“, dlaždice Perseus, „Zmapovat: Perseus“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Kam teď?\", dlaždice a Zmapovat"
+   }
+  },
+  "O13": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Takımyıldızlar · 88’de 3'"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atlas „Dnes nad tebou · 8 z 8, Zvěrokruh · 10 z 10 …“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "atlas se skupinami a počtem"
+   }
+  },
+  "O14": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta Cassiopeia a Aries"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta „Kasiopeja | Odemčená“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta Kasiopeje: Kdy je vidět, Schedar, rekord 100 %, příběh"
+   }
+  },
+  "O15": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta Northern Dipper na čínské obloze, příběh anglicky"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; karta Severní naběračka"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: karta Severní naběračky, 北斗 · Běidǒu"
+   }
+  },
+  "O16": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta M44 s fotkou a kreditem NOIRLab CC BY 4.0 (připravený stav 88/88) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; karta M 1 s fotkou (připravený stav 88/88)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav 88/88 + syntetický tah: karta M 45, foto NOIRLab CC BY 4.0"
+   }
+  },
+  "O17": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Bu gece 88 takımyıldızdan 49 tanesi görünüyor'"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Dnes v noci je vidět 49 z 88 souhvězdí“, Měsíc, událost"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Dnes v noci je vidět 49 z 88 souhvězdí\", Měsíc, Ursidy"
+   }
+  },
+  "O18": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Hızlı test' v návštěvě 3"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "otázky kvízu"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Rychlý kvíz\" při 3. návštěvě"
+   }
+  },
+  "O19": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "výsledek kvízu 'Test: 3’te 3', +20; při 1 správné '3’te 1', +5 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Kvíz: 3 ze 3 +20 světla\""
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Kvíz: 2 ze 3, +10 světla\""
+   }
+  },
+  "O20": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Profil, přezdívka, avatary"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Profil: přezdívka, 12 avatarů, „3/88“, 117 světla"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "profil: přezdívka, 12 avatarů, přenos"
+   }
+  },
+  "O21": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Gökyüzü haritan' 3/88"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "album: milníky 10/25/50/88, filtr, 88 karet"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; album s kartami, milníky, filtr"
+   }
+  },
+  "O22": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "seznam vylepšení, koupen dalekohled, u neaktivních důvod (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Za světlo: ceny 50/250/60 a „Ještě to nejde…“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Za světlo s cenami a důvody"
+   }
+  },
+  "O23": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obchod Gökyüzleri, obsah anglicky"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Oblohy: „TVOJE | Dnešní obloha (IAU) … Hraješ“ a další s cenami"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Oblohy od 2. návštěvy přes \"změnit\""
+   }
+  },
+  "O24": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Greek Myths I"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Řecké mýty: popis, ukázka, obsah, zdroje"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Řecké mýty I, \"Koupit za –\""
+   }
+  },
+  "O25": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Ptolemaios, 48 obrazců (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Ptolemaiovo nebe: popis, „Ukázka: Malá medvědice“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Ptolemaiovo nebe, 48 obrazců"
+   }
+  },
+  "O26": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail My Night, pochopeno: datum, čas, obec, planety a Měsíc"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Moje noc: bez tlačítka ukázky"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Moje noc bez náhledu a ukázky"
+   }
+  },
+  "O27": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Slavných nocí: 4 noci, bez ukázky; stránka jde posouvat do strany (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail Slavné noci: „4 noci z historie“, bez ukázky"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: detail Slavné noci"
+   }
+  },
+  "O28": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "svet-1 'İsim kontrolü bekleniyor', koupě zamčená (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Solné mělčiny, Koupit neaktivní, \"Čeká na kontrolu jmen\" (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: detail Solné mělčiny, \"Čeká na kontrolu jmen\", Koupit neaktivní"
+   }
+  },
+  "O29": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "detail The Whole Sky (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; detail Celé nebe (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: detail Celé nebe"
+   }
+  },
+  "O30": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "seznam Slavné noci se 4 nocemi po koupi atrapou (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; seznam 4 nocí (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: seznam 4 nocí"
+   }
+  },
+  "O31": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "formulář Benim gecem, obec Istanbul (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; formulář Moje noc (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: formulář Moje noc"
+   }
+  },
+  "O32": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "menu se 4 položkami"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "menu „Souhvězdí | Za světlo | Jak hrát | Nastavení | hra od Minie“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "menu \"Kam dál?\""
+   }
+  },
+  "O33": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Nasıl oynanır'"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Jak hrát: texty a 5 kreslených ukázek"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Jak hrát"
+   }
+  },
+  "O34": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Ayarlar' se všemi přepínači (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Nastavení: všechny přepínače přečteny a přepnuty"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Nastavení"
+   }
+  },
+  "O35": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Dil' 20 jazyků (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "20 jazyků, vybraná Čeština"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 20 jazyků, vybraný označený"
+   }
+  },
+  "O36": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Gizlilik ve reklamlar' s webovou větou (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Soukromí a reklama | Hra je zdarma…“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; text soukromí pro web"
+   }
+  },
+  "O37": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zdroje se zobrazí online, celé česky; offline jen verze (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Titulky a licence“, 15 odkazů, „Mirasky 1.0“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Titulky a licence, \"Mirasky 1.0\""
+   }
+  },
+  "O38": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vzkaz 'deneme' uložen, 'Teşekkürler!' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vzkaz uložen: „Díky! Uloženo v telefonu.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: \"Díky! Uloženo v telefonu.\""
+   }
+  },
+  "O39": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "náhled sdílení, obrázek šířky 1080 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "sh-obrazek 1080×1350"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; náhled sdílení 1080x1350"
+   }
+  },
+  "O40": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vlastní otázka na upozornění a 'Şimdi değil' (?sit-upoz=1) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Mám ti dát vědět?\" (?sit-upoz=1)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ?sit-upoz=1: \"Mám ti dát vědět?\""
+   }
+  },
+  "O41": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Reklam onayı' po Sonraki parça, zástupný text i na webu"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po „Další kousek“ list Souhlas s reklamou"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Souhlas s reklamou\" (zástupce) po Další kousek"
+   }
+  },
+  "O42": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "souhlas: volby s přepínačem osobní reklamy (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ne",
+    "dokoncil": "ne",
+    "dukaz": "dialog 893 px na výšce 768, nejde posouvat; Uložit na hraně, Odmítnout vše mimo (snímek 17)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Možnosti reklam, Uložit volby, Odmítnout vše"
+   }
+  },
+  "O43": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release 18803: 7 klepnutí na 'Mirasky 1.0' v Titulcích otevřelo vývojářské menu (anglické), meta.ladeni.odemceno=true (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 7 klepnutí na verzi otevřelo Developer"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; release: 7 klepnutí na verzi otevřelo anglické menu Developer (až nakonec)"
+   }
+  },
+  "O44": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hláška 'Sen oynamasan da yıldızlar çoğalır.'"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "toasty viděny (např. „Příště zahraješ M 2.“)"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "toast po Dobrou noc"
+   }
+  },
+  "O45": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tlačítka + a − na mapě mění zvětšení"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "pv-vetsi/pv-mensi, po otočení „sever“ a klepnutím zmizel"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; tlačítka + − a po otočení kompas"
+   }
+  },
+  "O46": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "minimapa od návštěvy 2"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "minimapa v rohu (snímek 31, 34)"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "minimapa od 2. návštěvy"
+   }
+  },
+  "O47": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Santa: klepnutí, 'Noel Baba da el salladı. +25 ışık.', 200 na 225 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: po tahu sáně, klepnutí: svetlo 132→157, „+25 světla“ (46)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po tahu Santa; \"Santa zamával zpátky. +25 světla.\", 318 -> 343"
+   }
+  },
+  "O48": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "na odemčené kartě místo 'Ad 320×50' (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Ad 320×50\" na kartě (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: na odemčené kartě zástupce \"Ad 320×50\""
+   }
+  },
+  "O49": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: skutečný banner je v nativním pluginu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "O50": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: skutečná reklama je v nativním SDK; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "O51": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémový souhlas UMP/ATT; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "O52": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémový dialog upozornění; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "O53": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémová výzva obchodu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "O54": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémový list sdílení; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F01": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Yıldızdan yıldıza çiz', uložený postup po tahu"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "první tah proveden (snímek 03)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; klepnutí mimo hvězdu: \"Začni na zářící hvězdě.\""
+   }
+  },
+  "F02": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čáry a výsledek +100 ışık"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "stav.postup.Cnc 0→5"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tah spojil hvězdy, postup uložen"
+   }
+  },
+  "F03": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po prvním úseku 'Ruchbah yıldızından devam et'"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 2 hvězdách zůstaly spojené, tlačítko „Stačí“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Pokračuj od Ruchbah\""
+   }
+  },
+  "F04": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čára se při tahu přichytí ke hvězdě (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "konce tahu 15 px vedle hvězd se přichytily"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetický tah ~18 px vedle se přichytil"
+   }
+  },
+  "F05": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "Yeter na větvených obrazcích: hláška '4 z 7', ale postup a světlo se neuloží: NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Perseus · 2 z 4 hvězd · zbytek počká\" (viz chyba u S12)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Stačí\" dá výsledek i s neúplným kouskem (viz chyba 2)"
+   }
+  },
+  "F06": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "podržení hvězdy 1,5 s spojí celý kousek (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; podržení 2 s spojilo kousek, 0 hvězdiček"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické podržení 3 s spojilo kousek, karta zamčená"
+   }
+  },
+  "F07": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tah se po 30 s uzavřel (31 s): 'Acubens yıldızından devam et. Acele yok.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "30s strop: v skrytém panelu neběží snímky hry, po 40 s držení tah dál spojoval; nelze rozlišit od chyby"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetický tah držený 31 s se sám uzavřel"
+   }
+  },
+  "F08": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 8 s nápověda 'Yeşil halkadaki yıldızdan devam et.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "nápověda s textem (snímek 02)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po 9 s nápověda a značka"
+   }
+  },
+  "F09": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Neredeler?' vrátil výřez (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po dvojkliku „Kde jsou?“ vrátilo pohled"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; skupina 4: po posunu šipka, \"Kde jsou?\" vrátilo výřez"
+   }
+  },
+  "F10": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipka '→ 5 tane daha' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipka „↑ 1 další“ po zvětšení"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; šipka \"→ 4 další\""
+   }
+  },
+  "F11": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tlačítko Teleskop: kruh za prstem (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Dalekohled aria-pressed, zelený kruh pod prstem (39)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; skupina 4: Dalekohled, kruh za prstem"
+   }
+  },
+  "F12": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "3 hvězdičky, rekord %100"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "rekordy .99/.7/.45 = „3/2/1 hvězdička“ v atlasu"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hvězdičky 3; 0,796 -> 2 hvězdičky"
+   }
+  },
+  "F13": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "letadlo přeletělo (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: letadlo po 6 s (34)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; překážky jsou náhodné, v syntetickém běhu jsem je nerozpoznala"
+   }
+  },
+  "F14": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vláček družic (připravený stav, soumrak) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: vláček teček (35)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; překážky jsou náhodné, v syntetickém běhu jsem je nerozpoznala"
+   }
+  },
+  "F15": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "mraky; vypadají jako oranžové skvrny (vzhled) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: oranžové mraky (36)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; překážky jsou náhodné, v syntetickém běhu jsem je nerozpoznala"
+   }
+  },
+  "F16": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "mlha u obzoru (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Nové: opar u obzoru“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; překážky jsou náhodné, v syntetickém běhu jsem je nerozpoznala"
+   }
+  },
+  "F17": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Mlhovina: hlazení a hledání skrytých hvězd, výsledek 6/6 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „+160 světla“, svetlo 117→277, stav.mlhovina M 42"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické hlazení: 6 z 6 hvězd, +120 světla"
+   }
+  },
+  "F18": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Yalnızca yıldızlar' spustilo obyčejný tah (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Jen hvězdy“ dalo „Rak | kousek 1 ze 1“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Jen hvězdy\" spustilo obyčejný tah"
+   }
+  },
+  "F19": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tah kolem pólu uložil snímek (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: zaverka.kvalita 0.9995, „Expozice +20 světla“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetický oblouk 161°, snímek uložen"
+   }
+  },
+  "F20": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "chycené meteory ve výsledku (4/8); rok vypsán '2.026' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: stav.roje {\"QUA-2027\":2}"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; roj proběhl, meteor jsem syntetickým klepnutím nechytila (0 z 8)"
+   }
+  },
+  "F21": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zvětšení dvěma prsty (syntetické dotyky) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "roztažení dvěma prsty zvětšilo, spojení nezrušilo"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické dva prsty: obraz se zmenšil, tah se nezrušil"
+   }
+  },
+  "F22": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "otočení mapy, objevilo se tlačítko na sever (syntetické dotyky) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po otočení se objevil pv-sever"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické otočení mapy, objevil se kompas"
+   }
+  },
+  "F23": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "posun a dvojklep (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "dvojklep a posun vedle, „Kde jsou?“ vrátilo"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetický posun a dvojklep"
+   }
+  },
+  "F24": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí do mapy vybralo souhvězdí (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí do mapy: „Zmapovat: Andromeda“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; klepnutí do mapy: \"Zmapovat: Orion\""
+   }
+  },
+  "F25": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klávesy +, šipky, ] pohnuly pohledem (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipky a + změnily pohled oblohy"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; + šipky 0 fungují"
+   }
+  },
+  "F26": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "šipky v dlaždicích výběru; v arabštině obráceně (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: šipka dolů: aria-checked a tlačítko z Perseus na Velryba"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; šipky posouvají výběr dlaždic"
+   }
+  },
+  "F27": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "list výsledku rozbalen tažením (syntetickým; tažení nástrojem a klepnutí na úchyt nerozbalilo, jednou)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "list mapy z y=207 na 696"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; syntetické vícekrokové tažení listu (drag nástroje to neumí)"
+   }
+  },
+  "F28": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zpět prohlížeče zavřelo menu (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zpět prohlížeče zavřel vrstvy (Za světlo, atlas)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Zpět prohlížeče zavřel menu"
+   }
+  },
+  "F29": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Sonraki parça' spustila nový tah"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Další kousek“ otevřel „Panna | kousek 1 ze 1“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Další kousek otevře nový tah"
+   }
+  },
+  "F30": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'İyi geceler' vedlo na mapu s hláškou"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Hvězdy budou přibývat, i když nehraješ.“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "mapa a \"Hvězdy budou přibývat, i když nehraješ.\""
+   }
+  },
+  "F31": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'3 parça geldi' po +5 h"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav zásobník 0; \"další kousek za 43 min\""
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Další kousek zítra v 0:33\""
+   }
+  },
+  "F32": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Tamam: Auriga'"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Hotovo: Rak“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Hotovo: Kasiopeja\""
+   }
+  },
+  "F33": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Kart açıldı' a 'Kartı aç'"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.odemcene.Cnc, „Otevřít kartu“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Karta odemčená\""
+   }
+  },
+  "F34": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zmapovat znovu odemklo kartu (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "kartu dokončeného, ale neodemčeného souhvězdí se nepodařilo připravit (podržení ve skrytém panelu neproběhlo, ruční stav nedal „Zmapovat znovu“)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Zmapovat znovu a odemknout\" odemklo kartu"
+   }
+  },
+  "F35": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Rekorun %100' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "zvýšení rekordu: opakované zmapování hotového souhvězdí se nepodařilo připravit (stejný důvod jako F34)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; rekord 50 % -> 99,6 %"
+   }
+  },
+  "F36": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'İsabet yıldızları: 6' v Profilu (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: Profil „Hvězdičky za přesnost: 6“ = 3+2+1 z rekordů"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: \"Hvězdičky za přesnost: 3\""
+   }
+  },
+  "F37": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "výběr dalšího souhvězdí, tah začal (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vybrané souhvězdí změněno a tah začal"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; klepnutí na dlaždici změní tlačítko"
+   }
+  },
+  "F38": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta, ukázat na obloze: mapa se zvýraznila (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "„Ukázat na obloze“ otevřelo mapu s Perseem"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Ukázat na obloze zvýrazní souhvězdí"
+   }
+  },
+  "F39": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "světlo 0→100→219→298"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "svetlo 117→217"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "+100 světla, uloženo"
+   }
+  },
+  "F40": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "koupena další skupina (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "stav.otevrene [1]→[1,2], svetlo 900→850"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: Zvěrokruh za 50, 500 -> 450, otevrene [1,2]"
+   }
+  },
+  "F41": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "koupen dalekohled (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "dalekohled 0→1, svetlo 850→790, 45→43 min"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: dalekohled 155 -> 95, \"Vyměněno. Zbývá 95 světla.\""
+   }
+  },
+  "F42": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "koupena montáž (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; světlo 441 na 191, montaz=true (připravený stav)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; montáž za 250, 600 -> 350"
+   }
+  },
+  "F43": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "nabídka výměny za světlo otevřela vylepšení (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Vyměnit za 60 světla“, klepnutí otevřelo Za světlo"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun času: \"Vyměnit za 60 světla\" ve výsledku"
+   }
+  },
+  "F44": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Berrak Gece x2: +140 (atrapa reklamy) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Jasná noc: +100 světla navíc.“, svetlo 217→317"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa reklamy: 298 -> 378, \"Jasná noc: +80 světla navíc.\""
+   }
+  },
+  "F45": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Müziği aç' v rozbaleném výsledku nastavilo hudba=true (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Zapnout hudbu“: meta.nastaveni.hudba true"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Zapnout hudbu\", meta hudba true"
+   }
+  },
+  "F46": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "denní souhvězdí dohráno, 'hotovo' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.denni.hotovo, „Dnešní souhvězdí je hotové“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav + syntetický tah: Dnešní souhvězdí Býk hotové, meta.denni uloženo"
+   }
+  },
+  "F47": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "série 1, 2, 3 ('Seri: n') (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Série: 6“ a druhý den „Série: 7“ (41)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun +24 h: \"Série: 2\""
+   }
+  },
+  "F48": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "správná odpověď, +5 světla (100 na 105)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Přesně tak.“ a „Kvíz: 1 ze 3 +5 světla“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Skoro. Tohle je Beran. Zeptám se zase brzy.\""
+   }
+  },
+  "F49": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "3 ze 3: +20 světla (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Kvíz: 3 ze 3 | +20 světla“, svetlo 117→137 (obrázky poznány na více pokusů)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; 3 ze 3 se mi náhodnými odpověďmi nepodařilo trefit"
+   }
+  },
+  "F50": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Hemen oyna' přeskočilo kvíz, tah začal (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kvizStav.preskoceno 3→4, začal tah"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Rovnou hrát\" spustí tah"
+   }
+  },
+  "F51": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "časy v Bu gece sedí s kartou (Orion 18:00–4:50, nejvýš 23:30)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Dnešní noc: Orion 17:50–4:40 aj."
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; seznam a časy zobrazeny; s kartou porovnáno jen u Kasiopeji z dřívějška ne"
+   }
+  },
+  "F52": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "hledání funguje pro Kanatlı, Büyük Kepçe, Boğa, Lyra; 'Koç' vrací Coma Berenices, jména hvězd (Vega, Sirius, Polaris, Betelgeuse) nic: NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; jména souhvězdí ano, hvězdy Vega/Schedar nic nenajdou"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; hledá lidová jména, nehledá jména hvězd (viz drobné)"
+   }
+  },
+  "F53": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr atlasu zúžil seznam (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr Hotová 36→3, „kas“ → 1"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Hotová filtruje; Rozkreslená prázdná píše \"Nic takového nemám...\""
+   }
+  },
+  "F54": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "sekce rojů ukazuje jen chycené roje ('Ursidler 2026 4/8'), žádný kalendář s daty: NEsplněno (nesoulad se soupisem, může být záměr) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; jen \"Roj ještě nepřišel…\", žádný seznam s daty"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; atlas ROJE jen \"Roj ještě nepřišel...\", žádná data rojů"
+   }
+  },
+  "F55": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta Cassiopeia: příběh, jiné oblohy, fotka (online)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta: příběh, foto s autorem, 12 odkazů"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta: příběh, jiné oblohy, fotka, zdroje"
+   }
+  },
+  "F56": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "milník 10 splněn ('12 / 25') (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "album „10/25/50/88 dosaženo“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 88/88: milníky 10/25/50/88 \"dosaženo\""
+   }
+  },
+  "F57": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr alba zúžil karty (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "filtr Zmapované → 3 karty"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: Zmapované 2, Chybí 86"
+   }
+  },
+  "F58": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "výběr M 6: 'Bir dahaki sefere M 6 … oynayacaksın', messierVybrany=M6 (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Příště zahraješ M 2.“, messierVybrany M2"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav 88/88: Messier 0 z 110, objekt jako příští"
+   }
+  },
+  "F59": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "M 44 dohrán, +51, '1/110' (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; M 1 zahrán hlazením, +140 světla"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav + syntetický tah: M 45 oba kousky, počet 1 z 110"
+   }
+  },
+  "F60": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "značky Messier na mapě, příští v kroužku (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: na mapě značky objektů a příští v kroužku (40)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 88/88: značky na mapě a kroužek u příštího"
+   }
+  },
+  "F61": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "fotka s autorem a licencí (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; fotka NASA/ESA s kreditem"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; fotka 1280 px s autorem a licencí"
+   }
+  },
+  "F62": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí na Chinese sky (zdarma) přepnulo oblohu"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnuto na Čínskou (ukázka), hra se načetla"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun času: přepnutí na Čínskou oblohu"
+   }
+  },
+  "F63": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepnutí na čínskou oblohu a zpět: postup zvlášť, světlo společné (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "svetlo 117 společné, postup IAU uložen zvlášť"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; IAU 2 z 88 po návratu, světlo společné 357"
+   }
+  },
+  "F64": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ukázka: 'Deneme bitti… Hiçbir şey kaydedilmedi' (první načtení pár sekund prázdno) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Ukázka hotová: Malá medvědice. Nic se neuložilo.“"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ukázka Řeckých mýtů (viz chyba 4)"
+   }
+  },
+  "F65": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Satın alındı: My Night' (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; koupeno Moje noc, Slavné noci (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: \"Koupeno: Ptolemaiovo nebe\""
+   }
+  },
+  "F66": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Bu gökyüzünde oyna' přepnulo oblohu (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Hrát na této obloze\""
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: \"Hrát na této obloze\" přepnulo oblohu"
+   }
+  },
+  "F67": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vlastnene obsahuje cele-nebe (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vlastnene obsahuje cele-nebe (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: \"Koupeno: Celé nebe\""
+   }
+  },
+  "F68": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Satın alımlar geri yüklendi.' (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; release: \"Obchod teď nejde zastihnout. Zkus to později.\""
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Obchod teď nejde zastihnout. Zkus to později.\""
+   }
+  },
+  "F69": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obec Istanbul, datum 15.06.1985 22:00 v HUD i na mapě (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Olomouc, 12. 5. 1985 22:00 (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: Brno, 20. 7. 1969 23:00 (viz drobná: podivná jména v hledání)"
+   }
+  },
+  "F70": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Halley 1910: HUD '24.05.1910 21:00' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Zatmění Slunce 1999 (atrapa)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: Zatmění Slunce 1999, datum v záhlaví"
+   }
+  },
+  "F71": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: skutečný nákup v kódu není a obchod je jen v appce; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F72": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přezdívka Fatma a avatar zůstaly po obnovení (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po obnovení „Jarda B“, avatar 2"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; přezdívka Terka a avatar zůstaly"
+   }
+  },
+  "F73": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "stažen PNG 1080×1350, 'Görüntü indirildi.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "sdílení souhvězdí Rak 1080×1350"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; obrázek 1080x1350; stažení PNG nezkoušeno (chce souhlas se stažením)"
+   }
+  },
+  "F74": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obrázek celé oblohy 1080×1350 v náhledu; stažení z Profilu jsem na jeden pokus nezachytila (stejné tlačítko u F73 funguje) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "mirasky-obloha.png image/png 871 kB (sdílení podvrženo)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; obrázek 1080×1350 z Profilu; stažení nezkoušeno"
+   }
+  },
+  "F75": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kód SIT1 (6619 znaků), 'Kod panoda.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kód SIT1.… 7936 znaků, „Kód je ve schránce.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kód SIT1. a \"Kopírovat kód\"; kopírování neklepnuto"
+   }
+  },
+  "F76": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kód vložen do prázdného úložiště: náhled 'Fatma yüklenecek…', po potvrzení načteno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kód z portu 18802 načten na 18902: Jarda, Ari 6, Cas 5"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; náhled, \"Načíst a přepsat\" funguje"
+   }
+  },
+  "F77": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: potřebuje dva telefony s appkou; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F78": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.nastaveni: zvuky false (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "n-zvuky true→false v meta.nastaveni"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zvuky vypnuty a uloženy"
+   }
+  },
+  "F79": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.nastaveni: hudba true (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "n-hudba → meta.nastaveni.hudba"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: meta.nastaveni.hudba true"
+   }
+  },
+  "F80": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.nastaveni: vibrace false (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "n-vibrace → false (vibrace samy jen telefon)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vibrace false uloženo"
+   }
+  },
+  "F81": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "s Hareketi azalt zůstala hláška 7 s a zmizela až klepnutím, bez něj zmizela sama (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.nastaveni.pohyb true"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; pohyb true uloženo"
+   }
+  },
+  "F82": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "160 % drží po obnovení (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "160 %: font 25,6 px i po obnovení"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 160 % hned a po obnovení, nic uříznuté"
+   }
+  },
+  "F83": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "+ a − na obloze po zapnutí (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "tlačítka + a − na obloze"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; tlačítka pohledu true uloženo"
+   }
+  },
+  "F84": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kvíz vypnutý: nepřišel ani se 4 hotovými (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kviz false: kvíz při 3. návštěvě nepřišel"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; s vypnutým kvízem se při nové návštěvě neukázal"
+   }
+  },
+  "F85": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zen: výsledek bez hvězdiček a čísel (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zen: výsledek bez hvězdiček a čísel"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; zen true uloženo"
+   }
+  },
+  "F86": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "falešná poloha: '40° kuzey enlemi', meta.poloha.zap=true (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 67° s. š. (nahrazená geolokace)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; falešná poloha 64°: \"Teď přibližně 64° severní šířky\""
+   }
+  },
+  "F87": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Ekvator: 'Gruplar artık gökyüzün için: 0° kuzey enlemi' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "rovník: toast 0° severní šířky"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Rovník: \"Jsi pod jinou oblohou: 0° severní šířky\", hotová zůstala (2+)"
+   }
+  },
+  "F88": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Elle seçilen enlem: 35° güney enlemi.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "35°: „Jsi pod jinou oblohou…“, stav.misto.sirka 35"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; posun šířky maže hotové souhvězdí (chyba 1)"
+   }
+  },
+  "F89": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Gruplar artık gökyüzün için: 35° güney enlemi.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Skupiny jsou teď pro tvou oblohu: 65° severní šířky.\""
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; tlačítko vidět při 2+ hotových a postup zůstal; při 1 hotovém viz chyba 1"
+   }
+  },
+  "F90": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "hlavní přepínač upozornění (?sit-upoz=1) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ?sit-upoz=1"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: přepínač upozornění zapnut"
+   }
+  },
+  "F91": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínače druhů se uložily (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "upozorneni.typy.roj false/true"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; roj vypnut a uložen"
+   }
+  },
+  "F92": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 'Teď ne' tichá nabídka v 3. návštěvě, jen jednou (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: přepínač ve výsledku, upozorneni.zap true (znovu 1→0)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 3. návštěva, plný odpočet: \"Dej mi vědět, až bude obloha připravená\""
+   }
+  },
+  "F93": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ar (rtl) a zpět tr, hned (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "English: „Settings“, klíč sit:_sit:mirasky:jazyk=en"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; en/ar/de/cs se přepnou hned"
+   }
+  },
+  "F94": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vypnutí: souhrn z '19 kayıt' na '0 kayıt', analytika_vyp=1 (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "přepínač statistik a souhrn „0 záznamů · 1 vzkaz“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vypnutí: 0 záznamů, Poslat skryté"
+   }
+  },
+  "F95": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "statistiky se stáhly jako soubor, nic se neposlalo samo (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "text ke sdílení se vzkazem, „Odesláno ke sdílení.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa se zachyceným sdílením: \"Odesláno ke sdílení.\""
+   }
+  },
+  "F96": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'İstatistikler ve mesajlar silindi.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Statistiky a vzkazy jsou smazané.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Statistiky a vzkazy jsou smazané.\""
+   }
+  },
+  "F97": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.vzkazy s textem deneme (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.vzkazy obsahuje „Zkouška vzkazu“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vzkaz uložen"
+   }
+  },
+  "F98": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "otevřel dialog a anglickou hlášku 'Store review page (after release)' (náhled) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; hláška \"Store review page (after release)\" (atrapa, anglická náhrada)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: \"Jak se ti hraje?\" -> anglická hláška náhledu"
+   }
+  },
+  "F99": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klíče postup a zaloha existují (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klíče sit:mirasky:postup a zaloha"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; klíče postup i zaloha"
+   }
+  },
+  "F100": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "meta.upozPlan [{typ:'obloha'}] (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: upozPlan: typ obloha, 11. 1. 2027 10:15"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; meta.upozPlan obloha zhruba 21:30, mimo ticho"
+   }
+  },
+  "F101": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: doručení upozornění dělá systém; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F102": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: poslech na telefonu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F103": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: vibrace v ruce; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F104": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: Zpět na Androidu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F105": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémové písmo a pohyb za běhu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F106": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: systémový dialog polohy; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "F107": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: opravdové prsty; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "S01": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čisté úložiště: rovnou tah, řádek 'Dil: Türkçe', bez souhlasu"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "čistá instalace: rovnou tah (snímek 01)"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "rovnou tah, \"Jazyk: Čeština\", bez souhlasu"
+   }
+  },
+  "S02": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "minimapa a obchod od návštěvy 2"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "2. návštěva: minimapa, na mapě Dnešní noc a Oblohy, kvíz nepřišel"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "posun +24 h: minimapa, Dnešní noc, Oblohy"
+   }
+  },
+  "S03": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "kvíz v návštěvě 3"
+   },
+   "jaroslav-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "3. návštěva: kvíz a hledání v atlasu"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "posun času: kvíz při 3. návštěvě"
+   }
+  },
+  "S04": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "skrýt a vrátit hned: tah pokračoval (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po skrytí a zobrazení spojené čáry zůstaly (bez posunu času)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; skrytí a návrat: tah pokračuje"
+   }
+  },
+  "S05": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "15+ min pryč uprostřed tahu (větvený kousek): spojené čáry zmizí, nic neuloženo: NEsplněno (2x, posunutý Date) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; po 15+ min spojená čára zmizela, postup 0"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; posun hodin stránky se v simulaci neprojevil"
+   }
+  },
+  "S06": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "reload po prvním úseku prvního tahu: kousek začal znovu (dle soupisu správně)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po obnovení rozdělaný kousek začal znovu, stav.n zůstal"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; obnovení: rozdělaný kousek začne znovu"
+   }
+  },
+  "S07": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: hovor a zamčení displeje; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "S08": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "po vynechaných dnech série pokračuje, nezačne znovu (denni.js 'Série jen roste'): NEsplněno proti soupisu, patrně záměr (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: po 5 dnech pauzy bez výčitky, série se jen nepřičetla (autorský záměr „série jen roste“, soupis říká „začne znovu“)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po 2 vynechaných dnech \"Série: 3\", bez trestu (soupis čeká začátek znovu)"
+   }
+  },
+  "S09": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Haritala: Perseus', štítek počtu"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„3 kousky“ a aktivní „Zmapovat: Perseus“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Zmapovat: ...\" aktivní, štítek počtu"
+   }
+  },
+  "S10": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Gökyüzü bekler' a čas (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Další kousek dnes v 11:01.\" a \"za 43 min\" (rozdíl je z posunutého času testu)"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Obloha počká\" a čas"
+   }
+  },
+  "S11": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "vybráno bez kousku: hláška s časem (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Vybráno · další kousek za 43 min\""
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"Vybráno · další kousek za 43 min\""
+   }
+  },
+  "S12": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "Yeter po části: výsledek bez hvězd, ale postup 0: NEsplněno (Orion, Three Stars) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; po Stačí se částečný kousek neuložil, další kousek má znovu všechny hvězdy"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; po Stačí se nic neuloží a kousek začne celý znovu (chyba 2)"
+   }
+  },
+  "S13": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Bu grup henüz kapalı.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí do mapy: „Skupina je zatím zavřená.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"zavřená skupina\", Otevřít: Za světlo"
+   }
+  },
+  "S14": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "neaktivní tlačítko s důvodem (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "neaktivní výměna s důvodem „Chybí ti ještě 133 světla.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Chybí ti ještě 13 světla.\""
+   }
+  },
+  "S15": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Açık gruplardaki her şeyi haritaladın. Sonraki grubu aç.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: toast „Všechno z otevřených skupin máš zmapované. Otevři si další skupinu.“ (44)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav 8/8: \"Všechno z otevřených skupin máš zmapované. Otevři si další skupinu.\""
+   }
+  },
+  "S16": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'88’de 88' a nový cíl 'ikinci atlas, Messier kataloğu' (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atlas 88 z 88 (připravený stav)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav 88/88: \"88 z 88\", Messier"
+   }
+  },
+  "S17": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zamčená karta s vysvětlením (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zamčená karta: „Zmapuj celé souhvězdí aspoň na jednu hvězdičku…“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; vysvětlení u zamčené karty"
+   }
+  },
+  "S18": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "odemčená karta s příběhem (online)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "odemčená karta s příběhem a fotkou"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karta odemčená"
+   }
+  },
+  "S19": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "karty jiných obloh anglicky, ne prázdné (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: chybějící de překlad nasimulován (prázdná odpověď): text karty anglicky"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; neprošlo: karta jiné oblohy v jazyce bez překladu"
+   }
+  },
+  "S20": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "prázdné album s cestou ven (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Zatím je prázdná. Zmapuj první souhvězdí\" (připravený stav)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Zatím je prázdná...\" a Zmapovat: Kasiopeja"
+   }
+  },
+  "S21": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Böyle bir şey yok…' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Nic takového nemám. Zkus jiné jméno.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Nic takového nemám. Zkus jiné jméno.\""
+   }
+  },
+  "S22": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zen zapnutý: výsledek bez čísel (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Zen: výsledek bez čísel"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; Zen: výsledek bez čísel a hvězdiček"
+   }
+  },
+  "S23": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 3 přeskočeních jen každá 3. příležitost, ve výsledku 'Testi Ayarlar’dan kapatabilirsin.'; hráči, který přeskočí, se věta neukáže nikdy (chyba) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: 3. příležitost: „Kvíz vypneš v Nastavení.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; po 3 přeskočeních jen občas, \"Kvíz vypneš v Nastavení.\""
+   }
+  },
+  "S24": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Fiyat şu anda yüklenemiyor', tlačítko '– karşılığında satın al' neaktivní"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "release: „– | Cenu teď nejde načíst“, „Koupit za –“ disabled"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "\"– Cenu teď nejde načíst\", Koupit neaktivní"
+   }
+  },
+  "S25": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "koupě zamčená s důvodem (atrapa) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Čeká na kontrolu jmen“ u Solné mělčiny"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; atrapa: \"Čeká na kontrolu jmen\", koupě zamčená"
+   }
+  },
+  "S26": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "štítky Oynuyorsun, Satın alındı, Ücretsiz (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "štítky Hraješ, Zdarma, Koupeno"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Hraješ, Zdarma"
+   }
+  },
+  "S27": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "obnovení během ukázky: postup beze změny (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ukázka přerušená obnovením, postup IAU beze změny"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; obnovení v ukázce: postup hráče beze změny"
+   }
+  },
+  "S28": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "zablokovaný aratos-ovidius.json po přepnutí: spadne na IAU, nic se neztratí (mlčky) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; blokace oblohy/cina-ukazka: hra naběhla na základní obloze, postup zůstal"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; nezkoušeno: chybný soubor oblohy jsem neměla jak podstrčit"
+   }
+  },
+  "S29": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "v téže návštěvě se neptá, příště ano (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "klepnutí mimo kartu: souhlas false, hra běží; další návštěva se zeptala"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; zavřeno bez volby, hra pokračuje; opakování příště neověřeno"
+   }
+  },
+  "S30": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Reddet', hra pokračovala, světlo zůstalo"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Odmítnout“: hra pokračovala na mapu"
+   },
+   "tereza-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Odmítnout: reklamaOsobni false, hra běží"
+   }
+  },
+  "S31": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "?sit-reklama=skipped: hláška, bez světla (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: toast „Reklama nedoběhla…“, svetlo beze změny"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ?sit-reklama=skipped: \"Reklama nedoběhla, tak světlo navíc není. Světlo z tahu máš.\""
+   }
+  },
+  "S32": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "?sit-reklama=unavailable: hláška, nabídka zmizí (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: toast „Reklama se teď nenačetla. Světlo z tahu máš.“, nabídka zmizela (43)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ?sit-reklama=unavailable: \"Reklama se teď nenačetla. Světlo z tahu máš.\", nabídka zmizí"
+   }
+  },
+  "S33": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "po 'Şimdi değil' už jen přepínač (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Teď ne\", zap=false, odmitnuto"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Teď ne\", pak jen tichá nabídka ve 3. návštěvě"
+   }
+  },
+  "S34": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: zákaz v systémovém dialogu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "S35": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "offline tah i výsledek šly; Jasná noc se ve výsledku neobjevila"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: offline: #v-jasna skryté, online zpět"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; simulované offline: tah běží, Jasná noc zmizela"
+   }
+  },
+  "S36": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "offline: karta napíše 'ayrıntıları hâlâ yazıyorum', nenačtená fotka jako rozbitý obrázek: NEsplněno"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Podrobnosti k tomuto souhvězdí ještě píšu...\" (offline zavádějící text)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; simulované offline: karta píše \"Podrobnosti ... ještě píšu\" (drobná 9)"
+   }
+  },
+  "S37": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "offline: Gizlilik věta v pořádku, ale odkaz na Oblohy zmizí bez věty: NEsplněno"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; offline Oblohy: prázdný seznam bez vysvětlení"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; simulované offline: Oblohy prázdné bez vysvětlení (drobná 9)"
+   }
+  },
+  "S38": {
+   "fatma-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon: letadlový režim nativní appky od startu; v prohlížeči není co spustit"
+   },
+   "jaroslav-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   },
+   "tereza-b": {
+    "nasel": "neověřeno",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "jen telefon"
+   }
+  },
+  "S39": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "nečitelný JSON v postup se zálohou: začne nová hra bez hlášky, záloha nepoužita: NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; platný JSON se špatnou strukturou: hlášení a záloha OK; useknutý JSON: tiše nová hra od nuly, záloha se nepoužije (snímek 25)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; platný JSON ano; useknutý JSON = tichá nová hra, záloha ignorována (chyba 3)"
+   }
+  },
+  "S40": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "postup={x:1} bez zálohy: 'İlerleme yüklenemiyor' (nečitelný JSON ale bez hlášky) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Postup nejde načíst\" (připravený stav)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Postup nejde načíst / Začneš znovu od začátku...\""
+   }
+  },
+  "S41": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Kod okunamıyor. Eksiksiz olduğunu kontrol et ve tekrar dene.' (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "„Kód nejde přečíst. Zkontroluj, že je celý…“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Kód nejde přečíst. Zkontroluj, že je celý...\""
+   }
+  },
+  "S42": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Hareketi azalt: hláška drží do klepnutí; zkrácení oslavy jen z kódu (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; meta.nastaveni.pohyb=true; vizuální rozdíl neměřen"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; přepínač se uloží; klidnější animace ve skryté záložce neposoudím"
+   }
+  },
+  "S43": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "emulace prefers-reduced-motion (vlastní server vložil náhradu matchMedia): přepínač zapnutý od začátku (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: čistý start s reduced-motion: „Omezit pohyb“ zapnuté"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "neověřeno",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; emulace prefers-reduced-motion není k dispozici"
+   }
+  },
+  "S44": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "%130 bez závad, %160 na 360×640 uřízne HUD 'parç…': NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "160 % ve hře: záhlaví ořízne „kousek …“; menu a výsledek jinak bez posunu do stran"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 130/160 % bez uříznutí"
+   }
+  },
+  "S45": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "200 % na 320 px: v HUD zbude 'A', v menu uřízne '1 / 88', atlas 327/320: NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "200 %: svislá tlačítka po písmenech (29), useknuté názvy a popisky (20, 22, 23)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; kořenové písmo 200 %: hlavní tlačítko vidět"
+   }
+  },
+  "S46": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "ar: dir=rtl, mapa, listy, nastavení zrcadlené, šipky v dlaždicích obráceně (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "arabština: dir=rtl, nastavení zrcadlené"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; ar zrcadleně (nastavení a jazyky)"
+   }
+  },
+  "S47": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "všech 20 jazyků má 510 klíčů a v UI žádný holý klíč; v tr ale anglické názvy obchodu a oblohy a české zdroje: NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "20 jazyků, Nastavení: žádný holý klíč"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 20 jazyků má všech 510 klíčů; vizuálně jen cs, en, de, ar"
+   }
+  },
+  "S48": {
+   "fatma-b": {
+    "nasel": "ano",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "názvy a popisy obloh anglicky v turečtině"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "de: 8 prvků s lang=en v Oblohách"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; de: názvy a popisy obloh anglicky s lang=en"
+   }
+  },
+  "S49": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "320 px: nic se nepřekrývá, jen HUD uřízne podřádek (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: 320×640: mapa, tah, menu, nastavení, Za světlo, výsledek, karta bez překryvu a posunu do stran; záhlaví jen ořízne „kousek …“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 320 a 360 px bez překryvu hlavního tlačítka"
+   }
+  },
+  "S50": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "600 px v pořádku; na 840 a 1024 px boční list překryje světlo, profil i menu na mapě a ve výsledku (klepnutí na menu nic neudělá): NEsplněno (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "600×900 v pořádku; 840×700, 844×390, 1024×768: list mapy zakryje horní lištu (menu nedosažitelné)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 600, 840, 1024 px: list vedle oblohy"
+   }
+  },
+  "S51": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "360×560 i 740×360: hlavní tlačítko vidět (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ne",
+    "dukaz": "až podle soupisu; 844×390: tlačítko Zmapovat až na y=1280, mimo obraz"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 390×568 a 740×390: hlavní tlačítko vidět"
+   }
+  },
+  "S52": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "Güney: hláška '50,1° güney enlemi', první skupina jiná (Men, Hyi…) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: „Skupiny jsou teď pro tvou oblohu: 0° severní šířky.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ne",
+    "dokoncil": "neověřeno",
+    "dukaz": "až podle soupisu; jižní šířka smaže hotové souhvězdí (chyba 1)"
+   }
+  },
+  "S53": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "68°, červen: 'Bu gece burada hava kararmıyor, yıldızlar görünmeyecek.' (připravený stav) (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: 70°, 21. 6.: „Dnes se tu nesetmí, hvězdy vidět nebudou.“ (42)"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; 68°, červen: \"Dnes se tu nesetmí, hvězdy vidět nebudou.\""
+   }
+  },
+  "S54": {
+   "fatma-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "'Bugün dolunay…' a 'Bugün yeni ay…' v příslušné dny (až podle soupisu)"
+   },
+   "jaroslav-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; připravený stav: 7. 1.: „Dnes je nov. Obloha je nejtmavší.“"
+   },
+   "tereza-b": {
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; \"Měsíc ubývá, nov bude 7. ledna.\""
+   }
+  }
+ }
+}
