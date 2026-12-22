@@ -310,7 +310,7 @@ Stav kódu: `~/kod/mirasky` commit 3313b8e (21. 12. 2026). Sestaveno jen čtení
 | S45 | Písmo 200 % z telefonu | systém | systemovePismo :116 | totéž; hra sama nabízí nejvýš 160 % | S: kořenové písmo 200 %, viz Jak testovat |
 | S46 | Arabština (RTL) | jazyk ar | sit-sdk i18n.js | zrcadlené rozložení, šipky, listy | P |
 | S47 | 20 jazyků | jazyk hráče | texty/*.json | žádný klíč ani angličtina navíc | P |
-| S48 | Názvy a popisy obloh jen cs a en | Oblohy v jiném jazyce | obchod.js jazykTextu | anglický text s `lang=en` | S: posun času (návštěva 2) |
+| S48 | Názvy a popisy obloh jen cs a en | Oblohy v jiném jazyce | obchod.js jazykTextu | anglický text s `lang=en` | S: posun času (návštěva 2) | <!-- D4: podmínka už nenastává, názvy obloh jsou přeložené -->
 | S49 | Úzký displej 320–360 | šířka | hra.css | nic se nepřekrývá | P |
 | S50 | Tablet a šířka na počítači | 600, 840, 1024 px | hra.css | listy vedle oblohy | P |
 | S51 | Nízký displej a na šířku | výška pod 700 px | hra.css | hlavní tlačítko vidět | P |

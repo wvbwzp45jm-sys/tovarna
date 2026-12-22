@@ -94,4 +94,6 @@
 | 71 | drobná, jednou | Kenji B | Zen po Jasné noci ukáže „+119“. | S 55. | opravit |
 | 72 | drobná, jednou | Kenji B | Filtr „Rozdělaná“ prázdný, i když byl Perseus zpola hotový. | Zopakovat. | opravit |
 | 73 | drobná | Kenji B | ja: název obchodu „ひかりで“ zní useknutě, dvě slova pro „kousek“; web na Androidu píše „App Storeでの“ u nákupu. | Obchod podle platformy ve všech jazycích. | opravit |
-| 74 | – | Kenji B | S48 v soupisu je zastaralý, názvy obloh jsou přeložené. | | soupis |
+| 74 | – | Kenji B | S48 v soupisu je zastaralý, názvy obloh jsou přeložené. | | hotovo (soupis) |
+| 75 | drobná | Lukas A | de: popis oblohy Ptolemaios v seznamu končí uprostřed, „… im Almagest (2.“. Zkracuje se nejspíš na první tečce, „2. Jh.“. | Projít všechny popisy ve 20 jazycích. | opravit |
+| 76 | drobná, jednou | Lukas A | Popisek „Jungfrau“ na mapě uříznutý pravým okrajem při 360 px. | Popisky u kraje posunout dovnitř. | opravit |
