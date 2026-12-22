@@ -1015,3 +1015,8 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - mirasky 28471e9 až c2cf164 (316 testů, hra.js 285 397 B). Kopie dist/pruchod-d3. Texty: 20 jazyků × 5 šířek × 4 velikosti písma, 0 useknutých na startu, tahu, mapě, menu a výsledku; karty, Nastavení a obchod neměřené.
 - Změna: objekt Messier bez doloženého jména ukazuje v nelatinkových jazycích jen kód (dřív anglické jméno).
 - D3: Tereza A 18807, Fatma A 18808, Dewi A 18809. Otázky pro Vojtu: CHYBY.md 13, 15, 19, 31, 32, 33, 46.
+
+## 2026-12-22 7:30 · Opravy z dávky 3 hotové (mirasky b2efb2c až db6eb66, 331 testů)
+- Automat na texty: ~/kod/mirasky/skripty/mereni_textu.py (20 jazyků × 8 oken × 4 písma, všechny obrazovky). Zbývá 52 drobných zlomů slov, 0 useknutých ani přetékajících.
+- Kopie dist/pruchod-d4. D4: Jaroslav A 18810, Kenji B 18811, Lukas A 18812 (atrapa +100). Pak ut12-o2.
+- Žádost TestFlight odeslaná schvalovači 7:04, čeká na kód od Vojty.

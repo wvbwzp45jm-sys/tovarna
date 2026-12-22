@@ -62,22 +62,24 @@
 
 | # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
 |---|---|---|---|---|---|
-| 47 | drobná | Fatma A, Tereza A | 39 nedrží na 360×740: štítek „Jasná noc · +N světla navíc“ je schovaný pod tlačítky a list nejde posunout (2×). | | opravit |
-| 48 | drobná | Fatma A, Dewi A | tr a id, seznam Slavných nocí: Zdroje a licence mají české věty („staženo“, „dílo vlády USA, volné“), detail téže oblohy je turecky. | Projít všechny seznamy zdrojů ve všech jazycích. | opravit |
-| 49 | drobná | Fatma A | Moje noc a Slavné noci: záhlaví na 360 px usekne datum a čas. | Změřit i tyhle obrazovky ve 20 jazycích. | opravit |
-| 50 | drobná | Fatma A | Atlas Messier píše u M 40 „otevřená hvězdokupa“, je to dvojhvězda. | Věcná chyba, projít druh u všech 110 (M 24, M 40, M 73). | opravit |
-| 51 | drobná | Fatma A | Seznam nocí: štítek „Hraješ“ zúží text hrané noci asi na půlku. | | opravit |
+| 47 | drobná | Fatma A, Tereza A | 39 nedrží na 360×740: štítek „Jasná noc · +N světla navíc“ je schovaný pod tlačítky a list nejde posunout (2×). | | hotovo (db6eb66) |
+| 48 | drobná | Fatma A, Dewi A | tr a id, seznam Slavných nocí: Zdroje a licence mají české věty („staženo“, „dílo vlády USA, volné“), detail téže oblohy je turecky. | Projít všechny seznamy zdrojů ve všech jazycích. | hotovo (062b9fd) |
+| 49 | drobná | Fatma A | Moje noc a Slavné noci: záhlaví na 360 px usekne datum a čas. | Změřit i tyhle obrazovky ve 20 jazycích. | hotovo (da7ed86) |
+| 50 | drobná | Fatma A | Atlas Messier píše u M 40 „otevřená hvězdokupa“, je to dvojhvězda. | Věcná chyba, projít druh u všech 110 (M 24, M 40, M 73). | hotovo (b2efb2c, 0cd3407) |
+| 51 | drobná | Fatma A | Seznam nocí: štítek „Hraješ“ zúží text hrané noci asi na půlku. | | hotovo (da7ed86) |
 | 52 | – | Fatma A | Moje noc: v bezplatné obloze nejde vybrat město, jen šířka. | Záměr? | otázka |
-| 53 | vážná | Tereza A | Dlouhý kredit fotky vyčnívá z karty (Rajka i při 390 px a 100 %); při 160 % se karty posouvají do stran (cs, de, ru). | Změřit všech 88 karet a 110 Messierů ve 20 jazycích, stejný automat jako u bodu 43. | opravit |
-| 54 | vážná | Tereza A, Dewi A | Na šířku (844×390, 780×360, 640×360; kousek asi 27×53 px) je kousek tak malý, že se skoro nedá tahat. | Kousek má vyplnit volnou plochu; vzhled na výšku neměnit. | opravit |
-| 55 | drobná, jednou | Tereza A | Režim Zen nechává ve výsledku čísla („4 z 8“, „50 % · +1“, „dnes ještě 3×“). | Zopakovat. | opravit |
-| 56 | drobná | Tereza A | 160 %: nadpisy se lámou uprostřed slova (de, ru). | Dělit slovníkem prohlížeče nebo zmenšit. | opravit |
-| 57 | drobná, jednou | Tereza A | „Kopírovat kód“ bez potvrzení. | Zopakovat i s odmítnutou schránkou. | opravit |
+| 53 | vážná | Tereza A | Dlouhý kredit fotky vyčnívá z karty (Rajka i při 390 px a 100 %); při 160 % se karty posouvají do stran (cs, de, ru). | Změřit všech 88 karet a 110 Messierů ve 20 jazycích, stejný automat jako u bodu 43. | hotovo (b48336f) |
+| 54 | vážná | Tereza A, Dewi A | Na šířku (844×390, 780×360, 640×360; kousek asi 27×53 px) je kousek tak malý, že se skoro nedá tahat. | Kousek má vyplnit volnou plochu; vzhled na výšku neměnit. | hotovo (0743071) |
+| 55 | drobná, jednou | Tereza A | Režim Zen nechává ve výsledku čísla („4 z 8“, „50 % · +1“, „dnes ještě 3×“). | Zopakovat. | hotovo (db6eb66) |
+| 56 | drobná | Tereza A | 160 %: nadpisy se lámou uprostřed slova (de, ru). | Dělit slovníkem prohlížeče nebo zmenšit. | hotovo (b48336f) |
+| 57 | drobná, jednou | Tereza A | „Kopírovat kód“ bez potvrzení. | Zopakovat i s odmítnutou schránkou. | hotovo (db6eb66) |
 | 58 | – | Tereza A | Soupis říká, že spojená část kousku po obnovení zmizí; od opravy 1 zůstává. | Chyba soupisu. | hotovo (soupis) |
-| 59 | vážná | Dewi A | Mapa vyzve „vyber souhvězdí“, ale nenabídne žádné ani tlačítko Zmapovat, když z otevřené skupiny není nic výš než 10° (ráno, ruční šířka 5° j., 0°, 50° j.). Cesta zůstává přes denní souhvězdí a atlas. | Hráč nesmí zůstat bez volby: nabídnout nejbližší, které vyjde, s časem, nebo nejvyšší z otevřených. | opravit |
-| 60 | vážná (ja, zh) | Dewi A | Atlas: názvy svisle po znaku při 320 px a 130–160 %, ko a th při 160 %. | Stejná příčina jako 43, dodělat atlas. | opravit |
-| 61 | drobná | Dewi A | 41 a 8 nedrží při 200 %: štítek „Karta odemčená“ přes nadpis. 43 nedrží při 200 % a 320 px (ja nadpis mapy svisle). | Smaragd: zlomy při 200 % se nechávají jako známé omezení, překryv ale opravit. | opravit |
-| 62 | drobná | Dewi A | „Ukázat na obloze“ nechá Andromedu z půlky mimo obraz. | | opravit |
-| 63 | drobná | Dewi A | Po dílčím kousku nápověda slibuje sdílení, které v panelu není. | | opravit |
-| 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | opravit |
+| 59 | vážná | Dewi A | Mapa vyzve „vyber souhvězdí“, ale nenabídne žádné ani tlačítko Zmapovat, když z otevřené skupiny není nic výš než 10° (ráno, ruční šířka 5° j., 0°, 50° j.). Cesta zůstává přes denní souhvězdí a atlas. | Hráč nesmí zůstat bez volby: nabídnout nejbližší, které vyjde, s časem, nebo nejvyšší z otevřených. | hotovo (9af4253, b2efb2c) |
+| 60 | vážná (ja, zh) | Dewi A | Atlas: názvy svisle po znaku při 320 px a 130–160 %, ko a th při 160 %. | Stejná příčina jako 43, dodělat atlas. | hotovo (b48336f) |
+| 61 | drobná | Dewi A | 41 a 8 nedrží při 200 %: štítek „Karta odemčená“ přes nadpis. 43 nedrží při 200 % a 320 px (ja nadpis mapy svisle). | Smaragd: zlomy při 200 % se nechávají jako známé omezení, překryv ale opravit. | hotovo (b48336f) |
+| 62 | drobná | Dewi A | „Ukázat na obloze“ nechá Andromedu z půlky mimo obraz. | | hotovo (db6eb66) |
+| 63 | drobná | Dewi A | Po dílčím kousku nápověda slibuje sdílení, které v panelu není. | | hotovo (db6eb66, b2efb2c) |
+| 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | hotovo (9954068, b2efb2c) |
 | 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | otázka |
+| 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | otázka |
+| 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | opravit |
