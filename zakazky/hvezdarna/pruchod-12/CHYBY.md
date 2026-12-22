@@ -24,7 +24,7 @@
 | 16 | vážná | 1 | 840 a 1024 px: boční list na mapě a ve výsledku překryje světlo, profil i menu, klepnutí na menu nic neudělá (S50, Fatma B). | Stejná rodina jako 9, opravit spolu. | hotovo (eb23eac) |
 | 17 | drobná | 1 | tr hledání „Koç“ vrátí Coma Berenices, Beran až podle latinského jména. | Hledání musí brát domácí jména; ověřit po jmena-jazyky. | hotovo (0c42fd2), ověřit v D3 |
 | 18 | drobná | 1 | Chybový blok při nenačtených datech je česky v jiném jazyce a přijde až po 15–20 s. | Jazyk opravit, čas nechat. | hotovo (5d432b5) |
-| 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
+| 19 | drobná | 1 | Kdo přeskočí kvíz, nedozví se, že ho jde vypnout v Nastavení. | | hotovo (1ee8079) |
 | 20 | vážná | 1 | 200 %: „Kde jsou?“ a „Stačí“ se lámou po písmenech svisle přes půl oblohy. | S bodem 8. | hotovo (61bd421) |
 | 21 | drobná | 1 | „7 h 60 min“ místo 8 h. | S bodem 12. | hotovo (16b5550) |
 | 22 | drobná | 1 | Ořez „kousek …“ v záhlaví na 320 px a při 160 %. | S bodem 8. | hotovo (61bd421) |
@@ -42,8 +42,8 @@
 | 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | hotovo (e4d89e0) |
 | 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | hotovo (c8e85bb) |
 | 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | zamítnuto (Vojta 22. 12.: zůstane jen v Nastavení) |
-| 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
-| 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
+| 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | hotovo (e1c42d5) |
+| 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | hotovo (13dd493) |
 | 34 | vážná | Lukas B | de: hledání „Sti“ nabízí české aliasy (Štít, Štír) a „Triangulo estival“. | Hledat jen v jazyce hráče, latinsky a podle zkratky. | hotovo (4c3c819) |
 | 35 | drobná | Lukas B | 21 drží jen zčásti: Snímek noci má dlaždici „7 h“ a popisek „8 h 0 min“. | Stejné zaokrouhlení. | hotovo (c8e85bb) |
 | 36 | drobná | Lukas B | Dlaždice Přesnost: získané hvězdy šedé. | Barva získaných ze Smaragdu. | hotovo (ba2c722) |
@@ -82,23 +82,23 @@
 | 64 | drobná | Dewi A | Rovník se píše „0° severní šířky“. | „Rovník“. | hotovo (9954068, b2efb2c) |
 | 65 | – | Dewi A | Karta čínské oblohy (ukázka) má příběh anglicky. | Známé: příběhy placených obloh jen cs a en. | schváleno (Vojta 22. 12.), ut12-o2; 65 zvlášť pribehy-jazyky |
 | 66 | vážná? | vývojářka | První kousek Hydry má jen asi 6×10 px, i na výšku, protože celé souhvězdí zůstává v záběru (Vojta 19. 12.). | Ověřit v D4, jak se kreslí (přiblížení prsty?). Potom otázka. | schváleno a) (Vojta 22. 12.: „Přiblížit samo… nějakou hezkou animaci“), položka drobne-kousky |
-| 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | opravit |
+| 67 | drobná | vývojářka | Hláška „Všechno z otevřených skupin máš zmapované“ visí i přes další obrazovky. | Stejné pravidlo jako 12. | hotovo (8964f31, 347fe7d) |
 
 ## D4 (Jaroslav A, Kenji B, Lukas A), sestavení db6eb66
 
 | # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
 |---|---|---|---|---|---|
-| 68 | drobná | Kenji B | 70° s. š. v červnu: „nesetmí se“, ale dlaždice mapy píšou časy viditelnosti (2×). | | opravit |
-| 69 | drobná | Kenji B | Atlas nabízí zvěrokruh „za 50 světla“ bez podmínky, obchod žádá 3 hotová souhvězdí (2×). | Atlas řekne i podmínku. | opravit |
-| 70 | drobná | Kenji B | Po řetězu „další kousek“ mapa nezůstane na zmapovaném souhvězdí. | Zopakovat na čistém stavu. | opravit |
-| 71 | drobná, jednou | Kenji B | Zen po Jasné noci ukáže „+119“. | S 55. | opravit |
-| 72 | drobná, jednou | Kenji B | Filtr „Rozdělaná“ prázdný, i když byl Perseus zpola hotový. | Zopakovat. | opravit |
-| 73 | drobná | Kenji B | ja: název obchodu „ひかりで“ zní useknutě, dvě slova pro „kousek“; web na Androidu píše „App Storeでの“ u nákupu. | Obchod podle platformy ve všech jazycích. | opravit |
+| 68 | drobná | Kenji B | 70° s. š. v červnu: „nesetmí se“, ale dlaždice mapy píšou časy viditelnosti (2×). | | hotovo (e4d9a2f, 347fe7d) |
+| 69 | drobná | Kenji B | Atlas nabízí zvěrokruh „za 50 světla“ bez podmínky, obchod žádá 3 hotová souhvězdí (2×). | Atlas řekne i podmínku. | hotovo (f1149e8) |
+| 70 | drobná | Kenji B | Po řetězu „další kousek“ mapa nezůstane na zmapovaném souhvězdí. | Zopakovat na čistém stavu. | hotovo (24f854d; zopakováno) |
+| 71 | drobná, jednou | Kenji B | Zen po Jasné noci ukáže „+119“. | S 55. | hotovo (16275ea) |
+| 72 | drobná, jednou | Kenji B | Filtr „Rozdělaná“ prázdný, i když byl Perseus zpola hotový. | Zopakovat. | hotovo (deeb53e; zopakováno po „Začít s mou oblohou“) |
+| 73 | drobná | Kenji B | ja: název obchodu „ひかりで“ zní useknutě, dvě slova pro „kousek“; web na Androidu píše „App Storeでの“ u nákupu. | Obchod podle platformy ve všech jazycích. | hotovo (c30250d) |
 | 74 | – | Kenji B | S48 v soupisu je zastaralý, názvy obloh jsou přeložené. | | hotovo (soupis) |
-| 75 | drobná | Lukas A | de: popis oblohy Ptolemaios v seznamu končí uprostřed, „… im Almagest (2.“. Zkracuje se nejspíš na první tečce, „2. Jh.“. | Projít všechny popisy ve 20 jazycích. | opravit |
-| 76 | drobná, jednou | Lukas A | Popisek „Jungfrau“ na mapě uříznutý pravým okrajem při 360 px. | Popisky u kraje posunout dovnitř. | opravit |
-| 77 | drobná | Jaroslav A | „Celý obrys · bez svět…“ useknuté na 390 px (cs): 26/38 zčásti nedrží, automat ho minul. | Doplnit stav do automatu (denní souhvězdí, ukázka, Zmapovat znovu). | opravit |
-| 78 | drobná | Jaroslav A | „↑ 1 další“, i když je vidět všech 5 hvězd Kasiopeje (640×360). | | opravit |
-| 79 | drobná | Jaroslav A | 200 %: název useknutý na prvním tahu, hláška po reklamě přes dlaždici, popisky na mapě se překrývají. | Popisky na mapě řídit. | opravit |
-| 80 | drobná | Jaroslav A | Web a Android píšou v detailu oblohy „nákup přes App Store“. | S 73. | opravit |
-| 81 | drobná | Jaroslav A | Pod chybou „Hra se nespustila“ dál svítí „Načítám oblohu“. | | opravit |
+| 75 | drobná | Lukas A | de: popis oblohy Ptolemaios v seznamu končí uprostřed, „… im Almagest (2.“. Zkracuje se nejspíš na první tečce, „2. Jh.“. | Projít všechny popisy ve 20 jazycích. | hotovo (c30250d) |
+| 76 | drobná, jednou | Lukas A | Popisek „Jungfrau“ na mapě uříznutý pravým okrajem při 360 px. | Popisky u kraje posunout dovnitř. | hotovo (7c5587e; zopakováno na přiblížené mapě) |
+| 77 | drobná | Jaroslav A | „Celý obrys · bez svět…“ useknuté na 390 px (cs): 26/38 zčásti nedrží, automat ho minul. | Doplnit stav do automatu (denní souhvězdí, ukázka, Zmapovat znovu). | hotovo (403fd34, automat 7b6f027) |
+| 78 | drobná | Jaroslav A | „↑ 1 další“, i když je vidět všech 5 hvězd Kasiopeje (640×360). | | hotovo (d1e4f78, 347fe7d) |
+| 79 | drobná | Jaroslav A | 200 %: název useknutý na prvním tahu, hláška po reklamě přes dlaždici, popisky na mapě se překrývají. | Popisky na mapě řídit. | hotovo (403fd34, 16275ea, 7c5587e) |
+| 80 | drobná | Jaroslav A | Web a Android píšou v detailu oblohy „nákup přes App Store“. | S 73. | hotovo (c30250d) |
+| 81 | drobná | Jaroslav A | Pod chybou „Hra se nespustila“ dál svítí „Načítám oblohu“. | | hotovo (c900e85) |
