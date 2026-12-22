@@ -76,6 +76,7 @@ localStorage['sit:mirasky:postup']='{"a":1}';                 // se zálohou: hl
 localStorage.removeItem('sit:mirasky:zaloha');                 // navíc: „Postup nejde načíst“
 localStorage['sit:mirasky:postup']='{xx';                      // nečitelné: tiše nová hra (chyba)
 ```
+Od sestavení 73a3d7f už nečitelné uložení novou hru tiše nezaloží: se zálohou ji načte, bez zálohy zobrazí „Postup nejde načíst“ (Kenji A).
 
 ## Jasná noc: F44, S31, S32, S35 (2027-01-10T12:00, kousek Rak)
 ```js

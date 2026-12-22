@@ -53,3 +53,7 @@
 | 40 | drobná | Lukas B | Prázdný filtr „Rozdělaná“ píše „To tu nemám, zkus jiné jméno“; „2 Spieltag“; ve statistikách pro odeslání zbytky češtiny; M 56 prázdný rámeček místo fotky; šipka v menu přesahuje při 320 px/160 %. | M 56 bez fotky: rámeček nezobrazit. | opravit |
 | 41 | jednou | Lukas B | 200 %: štítek „Karta odemčená“ přes nadpis (8 drží do 160 %). | Zopakovat. | opravit |
 | 42 | drobná | překladatelka | hi: souhvězdí Indián má z Wikidat „हिन्दी तारामंडल“ (hindština), nejspíš chyba. ar: v detailu oblohy špatný tvar po malých číslech („5 شكلًا“). hi soukromi_3 tečky místo „।“. | Doložit a opravit. | opravit |
+| 43 | vážná | Kenji A | ja, 320 px, 160 %: nadpis mapy „次はどこへ?“ stojí svisle po jednom znaku (2×). Stejná rodina jako 8 a 20, jen na mapě. | Hlídat i ostatní nadpisy v ja, zh, ko, th. | opravit |
+| 44 | drobná | Kenji A | 200 %: „Mira…“ v záhlaví, šipka „ほ/か3個“ na dva řádky; 360 px oříznutý název v záhlaví. | S 26 a 38. | opravit |
+| 45 | drobná | Kenji A | M 24 v japonském atlasu anglicky. | Zkontrolovat všech 110 jmen ve 20 jazycích. | opravit |
+| 46 | drobná | Kenji A | Prach v mlhovině je ostrý obdélník. | Vzhled. | otázka |
