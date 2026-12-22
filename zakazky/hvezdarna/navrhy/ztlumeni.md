@@ -1,6 +1,6 @@
 # Ztlumení jedním klepnutím (Vojta schválil funkci 22. 12.; vzhled posoudil Design 22. 12. 7:55)
 
-STAV: výjimka ze Smaragdu čeká na Vojtovo ano (Design poslal Minii, termín 14:00). Připravit ano, do sestavení až po jeho ano.
+STAV: ZRUŠENO. Vojta 22. 12. (přes Minii): „nedávej ho tam, nech ho nastavení.“ Zvuk a vibrace zůstávají jen v Nastavení.
 
 Místo: první tlačítko v .pohled, nad plus, v téže kapsli (nejvýš 4 skla). Ne menu, ne horní kapsle. Na mapě být nemusí.
 - obnovPohled() celý #pohled skrývá (vypnuté „tlacitka“, začátek ukázky): podmínku rozdělit, ztlumení během tahu vždy, plus/minus/sever podle nastavení.
