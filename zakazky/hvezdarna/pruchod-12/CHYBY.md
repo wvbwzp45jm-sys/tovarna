@@ -110,4 +110,4 @@
 | 82 | drobná | ověření | „Rozkreslená“ prázdná při rozdělaném prvním kousku (zbytek 72). | | hotovo (e3057ec) |
 | 83 | drobná | ověření | „★★☆ 90 %“: procenta zaokrouhlená přes práh tří hvězd. | Procenta dolů. | hotovo (e3057ec) |
 | 84 | drobná | ověření | Hláška o kvízu překryje nápovědu nového stupně; „Všechno z otevřených skupin…“ v Za světlo zakryje tlačítko, dokud nezmizí. | Po TestFlightu s drobnými kousky. | hotovo (d40bf3c) |
-| 85 | – | ověření | Vícekouskové souhvězdí: výsledek ukáže ★★★ za poslední kousek, karta hned potom ★★ za celek. | Doporučení: při dokončení ukázat i celek. Mění výsledek, otázka po TestFlightu. | schváleno: jen za celek (Vojta 22. 12.), navrhy/hvezdicky-za-celek.md |
+| 85 | – | ověření | Vícekouskové souhvězdí: výsledek ukáže ★★★ za poslední kousek, karta hned potom ★★ za celek. | Doporučení: při dokončení ukázat i celek. Mění výsledek, otázka po TestFlightu. | schváleno: jen za celek (Vojta 22. 12.), navrhy/hvezdicky-za-celek.md; hotovo (2cf0e08) |
