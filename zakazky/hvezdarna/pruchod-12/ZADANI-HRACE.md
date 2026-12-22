@@ -4,7 +4,7 @@ Kontrola na sestavení, ne recenze. Česky a stručně. Hru neopravuj, do repa h
 
 ## Příprava
 1. Přečti svou personu v `~/kod/tovarna/pravidla/hraci/HRACI-12.md` (společné vlastnosti druhu + tvoje písmeno), „Technika“ a „Kontrola funkčnosti“ ve skillu `~/kod/tovarna/.claude/skills/uzivatelsky-test/SKILL.md` a v `SOUPIS.md` zatím JEN oddíl „Jak testovat“. Zbytek soupisu otevři až po části A.
-2. Hra: zamčená kopie `~/kod/mirasky/dist/pruchod-d1` (release a atrapa, commit v souboru COMMIT). Release pusť na svém portu, atrapu na portu +100: `python3 -I -m http.server <port> --bind 127.0.0.1 --directory <složka>` přes Bash s run_in_background. Kopii neměň.
+2. Hra: zamčená kopie z tvého zadání, `~/kod/mirasky/dist/pruchod-dN` (release a atrapa, commit v souboru COMMIT). Release pusť na svém portu, atrapu na portu +100: `python3 -I -m http.server <port> --bind 127.0.0.1 --directory <složka>` přes Bash s run_in_background. Kopii neměň.
 3. Prohlížeč: vestavěný (mcp__Claude_Browser__*). Otevři si vlastní záložku, u každého volání uváděj její tabId. Cizí záložky ani panel nezavírej, `tabs_close` jen na svou. Souběžně běží další hráči.
 4. Skrytá záložka nespouští requestAnimationFrame: hra pak stojí. Není to nález. Když `document.hidden`, nahraď ho hned po načtení časovačem (`window.requestAnimationFrame = f => setTimeout(() => f(performance.now()), 16)`), nebo hru spusť ve viditelném iframu stejného původu, a do záznamu to napiš.
 5. Šetři voláními: víc kroků v jednom browser_batch nebo javascript_tool, snímky v menším měřítku a jen jako důkaz.
@@ -18,6 +18,8 @@ Otevři `SOUPIS.md` a projdi všech 215 položek O, F a S. Co jsi viděl v čás
 - Položky T: všude „neověřeno“, důkaz „jen telefon“.
 - Položky S: použij simulaci ze soupisu, připravené uložení dělej na portu atrapy a napiš „připravený stav“.
 - „dokončil: ano“ smíš dát, jen když výsledek opravdu nastal (stav uložení, text z obrazovky nebo snímek). Z kódu se ano nedává. Co jsi nestihl nebo nešlo, je „neověřeno“ s důvodem. Nic si nedomýšlej.
+- Připravené stavy: hotové recepty jsou v `STAVY.md` (port v adresách změň na svůj). Když recept nesedí na novou verzi, oprav ho tam jednou větou, řádky ostatních nemaž.
+- Známé chyby: až po části A otevři `CHYBY.md`. U řádků se stavem „hotovo“ zkus chybu znovu vyvolat podle postupu a napiš do svého .md tabulku „Ověření oprav“ (číslo | drží / nedrží / nešlo ověřit | důkaz). Řádky „otázka“ a „jazyky“ znovu nepopisuj, stačí číslo.
 - Vývojářské menu (O43) až úplně nakonec.
 
 ## Výstup
