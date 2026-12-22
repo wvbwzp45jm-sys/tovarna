@@ -23,7 +23,7 @@
   "jaroslav-a": {
    "commit": "db6eb6667548942f26c360b716b9772ea3980971",
    "zacatek": "2026-12-22T07:28",
-   "konec": null
+   "konec": "2026-12-22T08:34"
   },
   "jaroslav-b": {
    "commit": "35d588b16b7ff53de6b8f94bb87af38944d5c48d",
@@ -3196,10 +3196,10 @@
     "dukaz": "release 18803: 7 klepnutí na 'Mirasky 1.0' v Titulcích otevřelo vývojářské menu (anglické), meta.ladeni.odemceno=true (až podle soupisu)"
    },
    "jaroslav-a": {
-    "nasel": "chybí",
-    "pochopil": "chybí",
-    "dokoncil": "chybí",
-    "dukaz": "chybí"
+    "nasel": "ne",
+    "pochopil": "ano",
+    "dokoncil": "ano",
+    "dukaz": "až podle soupisu; release: 7 klepnutí na verzi → „Developer“"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -10081,7 +10081,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; napodobená geolokace: „Teď přibližně 34° jižní šířky“, vypnutí"
+    "dukaz": "až podle soupisu; Velikost písma 160 %: změnilo se hned a zůstalo po obnovení (nastaveni.pismo 1.6)"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -10747,7 +10747,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; „Teď ne“ → „Hvězdy budou přibývat, i když nehraješ.“"
+    "dukaz": "až podle soupisu; volby „Obloha je připravená / Roj dnes v noci / Tmavá noc“, Roj vypnut → typy.roj=false"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -10969,7 +10969,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; „335 záznamů · 1 vzkaz“"
+    "dukaz": "až podle soupisu; vypnuto: „0 záznamů · 1 vzkaz“, zapnuto zpět"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -11339,7 +11339,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; vypnuto → 0 záznamů, zapnuto zpět"
+    "dukaz": "až podle soupisu; v úložišti klíče postup i zaloha; po poškození postupu načetla zálohu"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -11413,7 +11413,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; volby „Obloha je připravená / Roj dnes v noci / Tmavá noc“"
+    "dukaz": "až podle soupisu; atrapa: po odchodu ve 23:00 naplánováno 1 upozornění „obloha“ na další den 21:30 (meta.upozPlan)"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -14077,7 +14077,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; „Odmítnout“ → hra pokračovala dalším kouskem"
+    "dukaz": "až podle soupisu; souhlas zavřen křížkem: v téže návštěvě se neptal, v další znovu"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -14151,7 +14151,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; volby reklam: „Uložit volby“, „Odmítnout vše“"
+    "dukaz": "až podle soupisu; „Odmítnout“: meta.reklamaOsobni false, hra pokračovala, světlo 288 zůstalo"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -14373,7 +14373,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; „Roj dnes v noci“ vypnut → typy.roj=false"
+    "dukaz": "až podle soupisu; „Teď ne“, pak až ve 3. návštěvě nabídka přepínačem „Dej mi vědět…“"
    },
    "jaroslav-b": {
     "nasel": "ne",
@@ -15187,7 +15187,7 @@
     "nasel": "ne",
     "pochopil": "ano",
     "dokoncil": "ano",
-    "dukaz": "až podle soupisu; „Platí, když polohu vypneš nebo nepovolíš.“"
+    "dukaz": "až podle soupisu; 160 % de/ru: karty bez přetečení; ja 130/160 % na 320 px bez svislého textu"
    },
    "jaroslav-b": {
     "nasel": "ne",

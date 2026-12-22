@@ -97,3 +97,8 @@
 | 74 | – | Kenji B | S48 v soupisu je zastaralý, názvy obloh jsou přeložené. | | hotovo (soupis) |
 | 75 | drobná | Lukas A | de: popis oblohy Ptolemaios v seznamu končí uprostřed, „… im Almagest (2.“. Zkracuje se nejspíš na první tečce, „2. Jh.“. | Projít všechny popisy ve 20 jazycích. | opravit |
 | 76 | drobná, jednou | Lukas A | Popisek „Jungfrau“ na mapě uříznutý pravým okrajem při 360 px. | Popisky u kraje posunout dovnitř. | opravit |
+| 77 | drobná | Jaroslav A | „Celý obrys · bez svět…“ useknuté na 390 px (cs): 26/38 zčásti nedrží, automat ho minul. | Doplnit stav do automatu (denní souhvězdí, ukázka, Zmapovat znovu). | opravit |
+| 78 | drobná | Jaroslav A | „↑ 1 další“, i když je vidět všech 5 hvězd Kasiopeje (640×360). | | opravit |
+| 79 | drobná | Jaroslav A | 200 %: název useknutý na prvním tahu, hláška po reklamě přes dlaždici, popisky na mapě se překrývají. | Popisky na mapě řídit. | opravit |
+| 80 | drobná | Jaroslav A | Web a Android píšou v detailu oblohy „nákup přes App Store“. | S 73. | opravit |
+| 81 | drobná | Jaroslav A | Pod chybou „Hra se nespustila“ dál svítí „Načítám oblohu“. | | opravit |

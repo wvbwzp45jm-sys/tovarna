@@ -54,6 +54,8 @@ await U((s,m,d,T)=>{tier(s,2); s.start=T-240; s.zasobnik=3; s.posledni=T-10; s.s
 ```
 Ověřeno: po tahu přijde roj Ursid, „Přeskočit“, ve výsledku sáně (`#santa`), klepnutí dá +25 světla.
 
+Oprava (jaroslav-a, db6eb66, port 18910): Santa se ukáže jen u souhvězdí ze skupiny 2 a výš, proto v receptu dej `tier(s,3)` a dohraj skupiny 1 a 2 (`for(const id of [...s.tiery[0],...s.tiery[1]]) s.postup[id]=999`).
+
 ## S16, F58, F59, F61, O16 všech 88 a Messier
 ```js
 await U((s)=>{for(const k in s.postup) s.postup[k]=999; s.zasobnik=3},'2026-12-22T12:00')
