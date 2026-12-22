@@ -62,9 +62,15 @@
 
 | # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
 |---|---|---|---|---|---|
-| 47 | drobná | Fatma A | 39 nedrží na 360×740: štítek „Jasná noc · +N světla navíc“ je schovaný pod tlačítky a list nejde posunout (2×). | | opravit |
+| 47 | drobná | Fatma A, Tereza A | 39 nedrží na 360×740: štítek „Jasná noc · +N světla navíc“ je schovaný pod tlačítky a list nejde posunout (2×). | | opravit |
 | 48 | drobná | Fatma A | tr, seznam Slavných nocí: Zdroje a licence mají české věty („staženo“, „dílo vlády USA, volné“), detail téže oblohy je turecky. | Projít všechny seznamy zdrojů ve všech jazycích. | opravit |
 | 49 | drobná | Fatma A | Moje noc a Slavné noci: záhlaví na 360 px usekne datum a čas. | Změřit i tyhle obrazovky ve 20 jazycích. | opravit |
 | 50 | drobná | Fatma A | Atlas Messier píše u M 40 „otevřená hvězdokupa“, je to dvojhvězda. | Věcná chyba, projít druh u všech 110 (M 24, M 40, M 73). | opravit |
 | 51 | drobná | Fatma A | Seznam nocí: štítek „Hraješ“ zúží text hrané noci asi na půlku. | | opravit |
 | 52 | – | Fatma A | Moje noc: v bezplatné obloze nejde vybrat město, jen šířka. | Záměr? | otázka |
+| 53 | vážná | Tereza A | Dlouhý kredit fotky vyčnívá z karty (Rajka i při 390 px a 100 %); při 160 % se karty posouvají do stran (cs, de, ru). | Změřit všech 88 karet a 110 Messierů ve 20 jazycích, stejný automat jako u bodu 43. | opravit |
+| 54 | vážná | Tereza A | Na šířku (844×390) je kousek tak malý, že se skoro nedá tahat. | Kousek má vyplnit volnou plochu; vzhled na výšku neměnit. | opravit |
+| 55 | drobná, jednou | Tereza A | Režim Zen nechává ve výsledku čísla („4 z 8“, „50 % · +1“, „dnes ještě 3×“). | Zopakovat. | opravit |
+| 56 | drobná | Tereza A | 160 %: nadpisy se lámou uprostřed slova (de, ru). | Dělit slovníkem prohlížeče nebo zmenšit. | opravit |
+| 57 | drobná, jednou | Tereza A | „Kopírovat kód“ bez potvrzení. | Zopakovat i s odmítnutou schránkou. | opravit |
+| 58 | – | Tereza A | Soupis říká, že spojená část kousku po obnovení zmizí; od opravy 1 zůstává. | Chyba soupisu. | soupis |
