@@ -73,4 +73,4 @@
 | 55 | drobná, jednou | Tereza A | Režim Zen nechává ve výsledku čísla („4 z 8“, „50 % · +1“, „dnes ještě 3×“). | Zopakovat. | opravit |
 | 56 | drobná | Tereza A | 160 %: nadpisy se lámou uprostřed slova (de, ru). | Dělit slovníkem prohlížeče nebo zmenšit. | opravit |
 | 57 | drobná, jednou | Tereza A | „Kopírovat kód“ bez potvrzení. | Zopakovat i s odmítnutou schránkou. | opravit |
-| 58 | – | Tereza A | Soupis říká, že spojená část kousku po obnovení zmizí; od opravy 1 zůstává. | Chyba soupisu. | soupis |
+| 58 | – | Tereza A | Soupis říká, že spojená část kousku po obnovení zmizí; od opravy 1 zůstává. | Chyba soupisu. | hotovo (soupis) |
