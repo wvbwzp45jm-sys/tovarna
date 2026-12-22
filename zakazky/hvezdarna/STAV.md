@@ -1010,3 +1010,8 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - NEHOTOVÉ: dlouhé příběhy obrazců u placených obloh jsou jen cs a en, ostatním se ukáže angličtina. Před prodejem mimo cs/en rozhodnout.
 - Nativní části nejsou přestavěné (padá test_native_shoda), přestaví ut12-o1. hra.js 285 270 B z 286 720.
 - data/sestav.py při běhu zkracuje data/licence/CC-BY-4.0_ESO.txt: necommitovat, opravit v o1.
+
+## 2026-12-22 5:15 · Opravy z dávky 2 hotové, běží dávka 3
+- mirasky 28471e9 až c2cf164 (316 testů, hra.js 285 397 B). Kopie dist/pruchod-d3. Texty: 20 jazyků × 5 šířek × 4 velikosti písma, 0 useknutých na startu, tahu, mapě, menu a výsledku; karty, Nastavení a obchod neměřené.
+- Změna: objekt Messier bez doloženého jména ukazuje v nelatinkových jazycích jen kód (dřív anglické jméno).
+- D3: Tereza A 18807, Fatma A 18808, Dewi A 18809. Otázky pro Vojtu: CHYBY.md 13, 15, 19, 31, 32, 33, 46.

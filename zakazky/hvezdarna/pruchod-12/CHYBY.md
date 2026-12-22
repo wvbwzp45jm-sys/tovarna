@@ -33,27 +33,27 @@
 
 | # | Závažnost | Hráči | Co | Rozhodnutí vedoucí | Stav |
 |---|---|---|---|---|---|
-| 23 | drobná | Dewi B | id: „Foto malam“ píše „8 h“, čte se jako 8 dní; jednotka hodin je v kódu napevno (Fatma B totéž v tr). | Jednotku brát z jazyka. | opravit |
-| 24 | drobná | Dewi B | Zapnutí a vypnutí polohy telefonu přepíše ručně zvolenou jižní polokouli na sever. | Po vypnutí vrátit ruční volbu. | opravit |
-| 25 | drobná | Dewi B | 18 nedrží v indonéštině: chybový blok je anglicky a ukazuje výpis chyby. | Ověřit postup z dewi-b.md; výpis chyby do release nepatří. | opravit |
-| 26 | drobná | Dewi B | 22 nedrží: při 160 % (en) useknuté „piece 2 of…“; id na 412 px useknuté „Seluruh garis · tanpa …“. | | opravit |
-| 27 | drobná | Dewi B | Pod výsledkem tahu stojí stejná věta dvakrát. | | opravit |
-| 28 | drobná | Dewi B | Od 600 px text vybízí k vytažení panelu výsledku, ale panel vytáhnout nejde. | Na boční list jiná věta. | opravit |
-| 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | jazyky |
-| 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | opravit |
+| 23 | drobná | Dewi B | id: „Foto malam“ píše „8 h“, čte se jako 8 dní; jednotka hodin je v kódu napevno (Fatma B totéž v tr). | Jednotku brát z jazyka. | hotovo (c8e85bb) |
+| 24 | drobná | Dewi B | Zapnutí a vypnutí polohy telefonu přepíše ručně zvolenou jižní polokouli na sever. | Po vypnutí vrátit ruční volbu. | hotovo (ac4c0da) |
+| 25 | drobná | Dewi B | 18 nedrží v indonéštině: chybový blok je anglicky a ukazuje výpis chyby. | Ověřit postup z dewi-b.md; výpis chyby do release nepatří. | hotovo (c8e85bb) |
+| 26 | drobná | Dewi B | 22 nedrží: při 160 % (en) useknuté „piece 2 of…“; id na 412 px useknuté „Seluruh garis · tanpa …“. | | hotovo (ba2c722) |
+| 27 | drobná | Dewi B | Pod výsledkem tahu stojí stejná věta dvakrát. | | hotovo (c8e85bb) |
+| 28 | drobná | Dewi B | Od 600 px text vybízí k vytažení panelu výsledku, ale panel vytáhnout nejde. | Na boční list jiná věta. | hotovo (c8e85bb, e4d89e0) |
+| 29 | drobná | Dewi B | id: „kousek“ třemi různými slovy. | Sjednotit. | hotovo (e4d89e0) |
+| 30 | drobná, jednou | Dewi B | Filtr „Hotové“ po změně polokoule 2 ze 4; čísla světla po Jasné noci nesedí; „mulai hari ke-4“ dvakrát. | Nejdřív zopakovat. | hotovo (c8e85bb) |
 | 31 | – | Dewi B | Zvuk i vibrace jsou od začátku zapnuté, vypínají se až na třetí krok (hraje vedle spícího dítěte). | Záměr, k rozhodnutí. | otázka |
 | 32 | vážná | Lukas B | Karta píše „Tvůj rekord ★★★ 100 %“, i když souhvězdí bylo dokončené na 1★: rekord je nejlepší jediný kousek (hra.js 1345). | Mění význam rekordu. Doporučení: počítat celé souhvězdí. | otázka |
 | 33 | vážná pro Lukase | Lukas B | Odemčené souhvězdí s 1–2★ nejde zmapovat znovu, hra neřekne, co bylo nepřesné. Místo, kde by skončil. | Soupis F35 „zmapovat znovu lépe“ s tím počítá, hra to nabízí jen u zamčených. Doporučení: nabídnout „Zmapovat znovu“ bez světla u všech hotových. | otázka |
-| 34 | vážná | Lukas B | de: hledání „Sti“ nabízí české aliasy (Štít, Štír) a „Triangulo estival“. | Hledat jen v jazyce hráče, latinsky a podle zkratky. | opravit |
-| 35 | drobná | Lukas B | 21 drží jen zčásti: Snímek noci má dlaždici „7 h“ a popisek „8 h 0 min“. | Stejné zaokrouhlení. | opravit |
-| 36 | drobná | Lukas B | Dlaždice Přesnost: získané hvězdy šedé. | Barva získaných ze Smaragdu. | opravit |
-| 37 | drobná | Lukas B | Po ruční volbě polokoule text tvrdí „podle časové zóny telefonu“; hláška „50,1°“. | | opravit |
-| 38 | drobná | Lukas B | „Celý obrys · bez světla“ useknuté i na 430 px (de). Stejná rodina jako 26. | | opravit |
-| 39 | drobná | Lukas B | Řádek Jasné noci schovaný za tlačítkem Dobrou noc; dlaždice +160, řádek +80. | | opravit |
-| 40 | drobná | Lukas B | Prázdný filtr „Rozdělaná“ píše „To tu nemám, zkus jiné jméno“; „2 Spieltag“; ve statistikách pro odeslání zbytky češtiny; M 56 prázdný rámeček místo fotky; šipka v menu přesahuje při 320 px/160 %. | M 56 bez fotky: rámeček nezobrazit. | opravit |
-| 41 | jednou | Lukas B | 200 %: štítek „Karta odemčená“ přes nadpis (8 drží do 160 %). | Zopakovat. | opravit |
-| 42 | drobná | překladatelka | hi: souhvězdí Indián má z Wikidat „हिन्दी तारामंडल“ (hindština), nejspíš chyba. ar: v detailu oblohy špatný tvar po malých číslech („5 شكلًا“). hi soukromi_3 tečky místo „।“. | Doložit a opravit. | opravit |
-| 43 | vážná | Kenji A | ja, 320 px, 160 %: nadpis mapy „次はどこへ?“ stojí svisle po jednom znaku (2×). Stejná rodina jako 8 a 20, jen na mapě. | Hlídat i ostatní nadpisy v ja, zh, ko, th. | opravit |
-| 44 | drobná | Kenji A | 200 %: „Mira…“ v záhlaví, šipka „ほ/か3個“ na dva řádky; 360 px oříznutý název v záhlaví. | S 26 a 38. | opravit |
-| 45 | drobná | Kenji A | M 24 v japonském atlasu anglicky. | Zkontrolovat všech 110 jmen ve 20 jazycích. | opravit |
+| 34 | vážná | Lukas B | de: hledání „Sti“ nabízí české aliasy (Štít, Štír) a „Triangulo estival“. | Hledat jen v jazyce hráče, latinsky a podle zkratky. | hotovo (4c3c819) |
+| 35 | drobná | Lukas B | 21 drží jen zčásti: Snímek noci má dlaždici „7 h“ a popisek „8 h 0 min“. | Stejné zaokrouhlení. | hotovo (c8e85bb) |
+| 36 | drobná | Lukas B | Dlaždice Přesnost: získané hvězdy šedé. | Barva získaných ze Smaragdu. | hotovo (ba2c722) |
+| 37 | drobná | Lukas B | Po ruční volbě polokoule text tvrdí „podle časové zóny telefonu“; hláška „50,1°“. | | hotovo (ac4c0da) |
+| 38 | drobná | Lukas B | „Celý obrys · bez světla“ useknuté i na 430 px (de). Stejná rodina jako 26. | | hotovo (ba2c722) |
+| 39 | drobná | Lukas B | Řádek Jasné noci schovaný za tlačítkem Dobrou noc; dlaždice +160, řádek +80. | | hotovo (c8e85bb) |
+| 40 | drobná | Lukas B | Prázdný filtr „Rozdělaná“ píše „To tu nemám, zkus jiné jméno“; „2 Spieltag“; ve statistikách pro odeslání zbytky češtiny; M 56 prázdný rámeček místo fotky; šipka v menu přesahuje při 320 px/160 %. | M 56 bez fotky: rámeček nezobrazit. | hotovo (c8e85bb, ba62703, 7a35948, ba2c722) |
+| 41 | jednou | Lukas B | 200 %: štítek „Karta odemčená“ přes nadpis (8 drží do 160 %). | Zopakovat. | hotovo (ba2c722) |
+| 42 | drobná | překladatelka | hi: souhvězdí Indián má z Wikidat „हिन्दी तारामंडल“ (hindština), nejspíš chyba. ar: v detailu oblohy špatný tvar po malých číslech („5 شكلًا“). hi soukromi_3 tečky místo „।“. | Doložit a opravit. | hotovo (4c3c819, e4d89e0) |
+| 43 | vážná | Kenji A | ja, 320 px, 160 %: nadpis mapy „次はどこへ?“ stojí svisle po jednom znaku (2×). Stejná rodina jako 8 a 20, jen na mapě. | Hlídat i ostatní nadpisy v ja, zh, ko, th. | hotovo (ba2c722) |
+| 44 | drobná | Kenji A | 200 %: „Mira…“ v záhlaví, šipka „ほ/か3個“ na dva řádky; 360 px oříznutý název v záhlaví. | S 26 a 38. | hotovo (ba2c722) |
+| 45 | drobná | Kenji A | M 24 v japonském atlasu anglicky. | Zkontrolovat všech 110 jmen ve 20 jazycích. | hotovo (7a35948) |
 | 46 | drobná | Kenji A | Prach v mlhovině je ostrý obdélník. | Vzhled. | otázka |
