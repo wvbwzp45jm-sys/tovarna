@@ -1,7 +1,7 @@
 # Mirasky: živé zadání
 
 Píše jen hlavní Minie z toho, co řekne Vojta. Továrna a Výzkum podle něj pracují; když v něm něco nesedí nebo chybí, napíšou Minii a sami ho nemění.
-Naposledy: 22. 12. 2026 večer (verze 2).
+Naposledy: 23. 12. 2026 ráno (verze 3).
 
 Značky: **PLATÍ** = Vojta rozhodl, stavět · **ČEKÁ** = rozhodne Vojta, nestavět · **VÝZKUM** = nejdřív návrh s obrázky, nestavět.
 Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA-SVETLA.md a SMER.md. Když se liší od tohohle souboru, platí tenhle a rozpor nahlas Minii.
@@ -14,21 +14,23 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ:** prvních asi pět souhvězdí je extrémně jednoduchých a je vidět všechno. Pak obtížnost postupně roste a hráč víc odhaduje. Je to směr: která to budou a kolik jich bude v první návštěvě, se staví až po ranní volbě.
 - **PLATÍ:** kousek je hotový, až když jsou spojené všechny jeho čáry a žádná hvězda nezůstane sama.
 - **PLATÍ:** drobný kousek hra sama přiblíží plynulou animací.
-- **ČEKÁ (23. 12. ráno):** kousky jen ze slabých hvězd (zrušit / nepovinné / nechat) a Snímek noci (jen světlo / odhalí tvar / nechat).
+- **PLATÍ (23. 12.):** kreslí se pouze hvězdy a čáry daného souhvězdí, celé. Kousky ze slabých hvězd mimo obrazec z hlavní hry zmizí, souhvězdí končí poslední čárou. Vojta: „Kreslíš pouze hvězdy daného souhvězdí. Vše okolo už je feature navíc.“ Slabá souhvězdí se kreslí stejně, celá a čarami.
+- **PLATÍ (23. 12.):** Snímek noci dá jen světlo a snímek do alba, žádný kousek za hráče.
+- **VÝZKUM, funkce navíc „Okolí“:** po dokreslení může hráč jinou mechanikou než kreslením odkrývat, jaké hvězdy a jaká souhvězdí jsou v sousedství. Dobrovolné.
 - **VÝZKUM, hotový návrh:** pět stupňů obtížnosti (EKONOMIKA-SVETLA.md, oddíl 7). Vojta obrázek viděl, výslovně ho ještě neschválil.
 
 ## Výsledek a odměna
 - **PLATÍ:** hvězdičky a procenta jen za celé souhvězdí, až po dokreslení. Karta se odemyká podle celku. Hvězdičky jsou podle přesnosti, prohrát nejde a za vynechaný den není trest.
 - **PLATÍ:** další souhvězdí se vždy vybírá ze tří. (Výjimky navržené Továrnou: první návštěva, denní souhvězdí, ukázka placené oblohy, Messier. Vojta o nich ví, neodmítl je, výslovně je nepotvrdil.)
 - **PLATÍ, směr:** světlo má být výzva. Hráč má chtít tři hvězdičky a opakovat souhvězdí, protože opakováním se učí. Nahrazuje dřívější „Zmapovat znovu bez světla“, ale až se zavedou nové ceny.
-- **ČEKÁ (23. 12. ráno):** ceny mírnější / přísnější / nejpřísnější (jen ta drží 5–7 týdnů, při 5 minutách denně) a čekání 45 minut zrušit / nechat. Zrušení by změnilo Vojtovu volbu z 18. 12. (atlas za 5–7 týdnů). V TestFlightu je čekání vypnuté, zapne se jen v ostré verzi.
+- **PLATÍ (23. 12.):** ceny mírnější (varianta A v EKONOMIKA-SVETLA.md) a čekání 45 minut zrušené i v ostré verzi. Ruší tím volbu z 18. 12. (atlas za 5–7 týdnů).
 
 ## Meteory a animace
 - **PLATÍ:** meteory létají shora z jednoho místa různými směry, ne dole. Nakreslené souhvězdí zůstává ztlumeně vidět. Na konci animace s počtem a získaným světlem.
 - **PLATÍ:** animace se nepřeskakují, mají být krátké. Oslava celého souhvězdí se nezkracuje (4,6 s), dílčí kousek 1,2 s. „Rovnou hrát“ u kvízu zůstává.
 
 ## První návštěva a přizpůsobení
-- **ČEKÁ (23. 12. ráno):** pět souhvězdí / čtyři a cesta k Polárce / čtyři a malá Mlhovina. Na jižní polokouli Polárka vidět není, tam vždy pět souhvězdí po sobě. V každém případě držet pořadí prvních souhvězdí jako seznam, který jde měnit.
+- **ČEKÁ:** první návštěva. Vojta 23. 12.: uživatel z Argentiny nebo Austrálie Polárku nezná a nikdy ji neviděl. Návrh Minie: každý dostane orientaci podle svého nebe, na severu Polárku podle Velkého vozu, na jihu jižní pól podle Jižního kříže, a kde nic z toho není dobře vidět, pět souhvězdí po sobě. Nejdřív ověří a nakreslí Výzkum. Pořadí prvních souhvězdí držet jako seznam, který jde měnit.
 - **VÝZKUM, jeden celek:**
   1. Volba „kdo jsem“: astronom, nadšenec do hvězd, astrolog, nadšenec do horoskopů. Hra se podle ní trochu přizpůsobí.
   2. Datum narození, na začátku nebo po prvním souhvězdí.
@@ -44,15 +46,20 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **Hranice (Minie):** datum zůstává v telefonu, žádné zdravotní, finanční ani osudové předpovědi. Nic placeného bez Vojty.
 
 ## Ovládání a nabídka
+- **PLATÍ (23. 12.):** dalekohled se zapíná ikonou.
+- **VÝZKUM, dělá Design s Továrnou:** spodní tlačítka „Dalekohled“ a „Kde jsou?“ jsou podle Vojty „hrozně slabé“, navrhnout lepší. Nejvýš 3 varianty na opravdové obrazovce.
 - **PLATÍ:** zvuk a vibrace jen v Nastavení. Na telefonu na šířku zůstává hlavní tlačítko přilepené dole (výjimka jen pro Mirasky).
 - **PLATÍ:** čínská obloha je zdarma. Celé nebe = jen dnešních 5 placených obloh. Nákupy jsou zatím atrapa. Příběhy placených obloh se překládají do 18 jazyků (24. 12. ve 2:00).
 
 ## Pořadí
 Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start na dnešních kouscích.
-1. Po ranní volbě: rozdělení na kousky jedním tahem, vyměnitelný seznam prvních souhvězdí, ceny, opakování, obtížnost, první návštěva.
-2. Výzkum: astrologie s onboardingem, pak vize. Stavět až po Vojtově ano.
+1. Zrušit kousky slabých hvězd a kousek ze Snímku noci, rozdělení na kousky jedním tahem.
+2. Ceny, opakování a zrušení čekání, vyměnitelný seznam prvních souhvězdí.
+3. Po dalším Vojtově ano: nové spodní ovládání, první návštěva, stupně obtížnosti, Okolí.
+4. Výzkum: astrologie s onboardingem, pak vize. Stavět až po Vojtově ano.
 
 ## Změny
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
 - 22. 12. 2026: verze 2, doplněná dřívější platná pravidla a opravené pořadí podle kontroly Továrny.
 - 22. 12. 2026: třetí možnost cen a jižní polokoule (Výzkum).
+- 23. 12. 2026: verze 3, ranní volby Vojty (ceny A, bez čekání, jen hvězdy souhvězdí, Snímek noci, ikona dalekohledu).
