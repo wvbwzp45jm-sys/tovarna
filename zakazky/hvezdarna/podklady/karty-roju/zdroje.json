@@ -1,0 +1,288 @@
+{
+ "zdroje": {
+  "IMO": "Rendtel J. (ed.): 2027 Meteor Shower Calendar, IMO INFO(3-26), https://www.imo.net/files/meteor-shower/cal2027.pdf",
+  "IMO26": "Rendtel J. (ed.): 2026 Meteor Shower Calendar, IMO INFO(3-25), https://www.imo.net/files/meteor-shower/cal2026.pdf",
+  "AMS": "American Meteor Society, https://www.amsmeteors.org/calendar/",
+  "FAQ": "American Meteor Society, https://www.amsmeteors.org/faq/",
+  "NQ": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "NL": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/lyrids/",
+  "NE": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/eta-aquarids/",
+  "NP": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/perseids/",
+  "NO": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/orionids/",
+  "NLe": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/leonids/",
+  "NG": "NASA, https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+  "WR": "https://en.wikipedia.org/wiki/Radiant_(meteor_shower)",
+  "WU": "https://en.wikipedia.org/wiki/Ursids",
+  "W8": "https://en.wikipedia.org/wiki/8P/Tuttle",
+  "WQ": "https://en.wikipedia.org/wiki/Quadrantids",
+  "WL": "https://en.wikipedia.org/wiki/Lyrids",
+  "WT": "https://en.wikipedia.org/wiki/C/1861_G1_(Thatcher)",
+  "WC": "https://en.wikipedia.org/wiki/Alpha_Capricornids",
+  "W169": "https://en.wikipedia.org/wiki/169P/NEAT",
+  "WS": "https://en.wikipedia.org/wiki/Southern_Delta_Aquariids",
+  "W96": "https://en.wikipedia.org/wiki/96P/Machholz",
+  "WLe": "https://en.wikipedia.org/wiki/Leonids",
+  "WB": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Be%C4%8Dv%C3%A1%C5%99",
+  "EM": "eMeteorNews 2020, https://www.emeteornews.net/2020/12/17/ursids-urs015-major-or-minor-shower-another-outburst-in-2020",
+  "IP": "IPRMO, https://www.iprmo.org/meteor-info/12_ursids.html",
+  "WP": "https://en.wikipedia.org/wiki/Perseids",
+  "IN": "INAF, https://indico.ict.inaf.it/event/907/contributions/6211/contribution.pdf",
+  "VYP": "výpočet Výzkumu z hodnot IMO, ~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/ekonomika/roje_pocty.py"
+ },
+ "spolecne": {
+  "jak": [
+   "FAQ",
+   "NP"
+  ]
+ },
+ "roje": {
+  "URS": {
+   "odkud": [
+    "IMO",
+    "WU",
+    "WR"
+   ],
+   "puvod": [
+    "IMO",
+    "W8",
+    "FAQ"
+   ],
+   "kdy": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "EM",
+    "IP",
+    "IMO"
+   ]
+  },
+  "QUA": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NQ"
+   ],
+   "kdy": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "NQ",
+    "WQ"
+   ]
+  },
+  "LYR": {
+   "odkud": [
+    "IMO",
+    "WL",
+    "WR"
+   ],
+   "puvod": [
+    "WT",
+    "WL",
+    "NL"
+   ],
+   "kdy": [
+    "IMO26",
+    "AMS",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "WL",
+    "NL",
+    "IMO26"
+   ]
+  },
+  "ETA": {
+   "odkud": [
+    "NE",
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NE",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO",
+    "NE",
+    "AMS",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "NE",
+    "VYP"
+   ],
+   "zajimavost": [
+    "NE",
+    "NO"
+   ]
+  },
+  "SDA": {
+   "odkud": [
+    "IMO",
+    "WS",
+    "WR"
+   ],
+   "puvod": [
+    "WS",
+    "W96",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "IMO"
+   ]
+  },
+  "CAP": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "WC",
+    "W169",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "WC",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "IMO",
+    "WC",
+    "FAQ"
+   ]
+  },
+  "PER": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NP"
+   ],
+   "kdy": [
+    "IMO",
+    "NP",
+    "VYP"
+   ],
+   "kolik": [
+    "AMS",
+    "NP",
+    "VYP"
+   ],
+   "zajimavost": [
+    "IN",
+    "WP"
+   ]
+  },
+  "ORI": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NO",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO26",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "IMO26",
+    "AMS",
+    "NO",
+    "VYP"
+   ],
+   "zajimavost": [
+    "NO"
+   ]
+  },
+  "LEO": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NLe",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO",
+    "NLe",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "NLe",
+    "VYP"
+   ],
+   "zajimavost": [
+    "WLe",
+    "AMS"
+   ]
+  },
+  "GEM": {
+   "odkud": [
+    "IMO",
+    "WR"
+   ],
+   "puvod": [
+    "NG",
+    "IMO"
+   ],
+   "kdy": [
+    "IMO26",
+    "VYP"
+   ],
+   "kolik": [
+    "IMO",
+    "AMS",
+    "VYP"
+   ],
+   "zajimavost": [
+    "NG"
+   ]
+  }
+ }
+}

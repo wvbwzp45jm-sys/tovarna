@@ -1,0 +1,77 @@
+{
+ "spolecne": {
+  "jak": "Lehni si a dívej se na co nejvíc oblohy, dalekohled nepotřebuješ. Oči si na tmu zvykají 20 až 30 minut, telefon mezitím schovej. Měsíc a světla města většinu meteorů přezáří."
+ },
+ "roje": {
+  "URS": {
+   "odkud": "Ursidy zdánlivě vylétají z Malé medvědice, kousek od hvězdy Kochab. Ve skutečnosti letí vedle sebe a jejich dráhy se sbíhají jen pohledem, jako koleje v dálce. Tomu místu se říká radiant.",
+   "puvod": "Jsou to zrnka prachu z komety 8P/Tuttle, která oběhne Slunce za 13,6 roku a nechává za sebou prach. Země tím proudem projde každý rok kolem 22. prosince. Zrnka vletí do vzduchu rychlostí 33 km/s a shoří asi 100 km nad zemí.",
+   "kdy": "Nejlepší je noc z 22. na 23. prosince, hlavně k ránu. Ze severu je Malá medvědice nad obzorem celou noc. U rovníku je jen nízko a dál na jih Ursidy vidět nejsou.",
+   "kolik": "Pod tmavou oblohou jich čekej asi 5 za hodinu, ve městě sotva jednu. Je to tichý roj pro trpělivé.",
+   "zajimavost": "V roce 1945 je v nečekaném množství uviděli na Skalnatém plese astronom Antonín Bečvář a jeho kolegové. V nejsilnější chvíli jich létalo asi sto za hodinu. Další velký příval přišel roku 1986 a předpovídat je jde těžko."
+  },
+  "QUA": {
+   "odkud": "Kvadrantidy vylétají ze severu Pastýře, nedaleko oje Velkého vozu. Letí vedle sebe, jen se nám zdá, že se rozbíhají z jednoho bodu, z radiantu.",
+   "puvod": "Pocházejí z planetky 2003 EH1, možná vyhaslé komety, která oběhne Slunce za 5,5 roku. Země její proud prachu protne každý rok začátkem ledna. Země jím proletí napříč, a tak silná část trvá jen několik hodin.",
+   "kdy": "Dívej se v noci z 3. na 4. ledna, nejlíp po půlnoci a před svítáním, kdy je radiant vysoko. Teplé oblečení je nutnost. Roj patří severu, od rovníku je radiant nízko a z jihu není vidět skoro nic.",
+   "kolik": "Když vrchol připadne na tvou noc, uvidíš ze severu pod tmavou oblohou 25 až 50 meteorů za hodinu, z tropů nejvýš kolem 20. O den dřív nebo později jen pár.",
+   "zajimavost": "Jméno mají po souhvězdí, které už neexistuje. Zední kvadrant zavedl roku 1795 Lalande podle přístroje na měření hvězd a v moderním seznamu souhvězdí už není."
+  },
+  "LYR": {
+   "odkud": "Lyridy vylétají z místa u jasné Vegy, na hranici Lyry a Herkula. Jejich dráhy jsou rovnoběžné a z jednoho bodu se rozbíhají jen zdánlivě.",
+   "puvod": "Jsou to zrnka z komety Thatcher z roku 1861, která oběhne Slunce asi za 422 let. Kometa je daleko, její prach ale zůstal rozptýlený podél celé dráhy. Země jím proto projde každý duben.",
+   "kdy": "Nejlepší je noc z 22. na 23. dubna, od pozdního večera do svítání. Nejvýš je Vega k ránu. Ze severu je roj lepší. Z jihu je slabší a dívej se až dlouho po půlnoci, nejlíp před svítáním.",
+   "kolik": "Pod tmavou oblohou asi 10 za hodinu, z jižní polokoule kolem 5.",
+   "zajimavost": "Je to nejdéle zaznamenaný roj. Čínská kronika píše, že jedné noci roku 687 př. n. l. o půlnoci hvězdy padaly jako déšť. Občas překvapí i dnes: roku 1982 jich na chvíli létalo 90 za hodinu."
+  },
+  "ETA": {
+   "odkud": "Éta Aquaridy vylétají z Vodnáře, od hvězdy éta, podle které se jmenují. Letí rovnoběžně, sbíhají se jen pohledem.",
+   "puvod": "Jsou to zrnka z Halleyovy komety, která se vrací asi za 76 let. Její prach je ale podél dráhy pořád, a tak ho Země potká každý květen. Patří k nejrychlejším, do vzduchu vletí 66 km/s.",
+   "kdy": "Vstaň kolem 6. května dvě až tři hodiny před východem Slunce. Vodnář vychází až k ránu. Tenhle roj patří hlavně jihu a tropům. Z Evropy je radiant nízko.",
+   "kolik": "Z tropů a z jihu asi 25 za hodinu pod tmavou oblohou, ze střední Evropy nejvýš 5 až 10. Často za sebou nechají svítící stopu, která hned nezmizí.",
+   "zajimavost": "Halleyova kometa má roje dva. Druhý, Orionidy, přilétá v říjnu, když Země protne její prach podruhé."
+  },
+  "SDA": {
+   "odkud": "Jižní Delta Aquaridy vylétají z jihu Vodnáře, nedaleko hvězdy delta. Letí vedle sebe a z radiantu se rozbíhají jen zdánlivě.",
+   "puvod": "Jejich původ jistý není. Nejspíš jsou z komety 96P/Machholz, která oběhne Slunce za 5,3 roku. Ať už je prach odkudkoli, Země jím projde každý rok na konci července.",
+   "kdy": "Dívej se kolem 31. července, nejlíp kolem druhé hodiny po půlnoci. Vrchol je plochý, dobrá je i noc předtím a potom. Na jižní polokouli je radiant skoro nad hlavou, z Evropy jen nízko nad jihem.",
+   "kolik": "Z jihu a z tropů asi 15 za hodinu pod tmavou oblohou, ze střední Evropy kolem 5. Mnoho jich je slabých, proto hledej co nejtmavší oblohu. Kolem vrcholu se objeví i jasné.",
+   "zajimavost": "Ve stejné noci létají i pomalé Alfa Capricornidy. Poznáš je podle rychlosti: Aquaridy jsou skoro dvakrát rychlejší."
+  },
+  "CAP": {
+   "odkud": "Alfa Capricornidy vylétají z Kozoroha. Letí rovnoběžně a jen pohledem se zdá, že mají společný začátek.",
+   "puvod": "Jsou z komety 169P/NEAT, která oběhne Slunce za 4,2 roku. Země jejich proudem projde každý rok na přelomu července a srpna. Vletí do vzduchu jen 23 km/s, na meteory pomalu.",
+   "kdy": "Nejlepší je noc z 30. na 31. července kolem půlnoci, kdy je Kozoroh nejvýš. Roj je stejně dobrý ze severu i z jihu, jen v Evropě je Kozoroh níž.",
+   "kolik": "Jen 2 až 5 za hodinu. Kvůli počtu se na ně nechodí, čeká se na jeden pořádný.",
+   "zajimavost": "Občas mezi nimi zazáří bolid, mimořádně jasný meteor, a letí tak pomalu, že si ho stihneš prohlédnout. Na vesmírné poměry je to mladý roj, vznikl asi před 3 500 až 5 000 lety."
+  },
+  "PER": {
+   "odkud": "Perseidy vylétají ze severu Persea, u hranice s Kasiopejou. Jejich dráhy jsou rovnoběžné a sbíhají se jen pohledem, jako koleje v dálce.",
+   "puvod": "Jsou to zrnka z komety 109P/Swift–Tuttle, která oběhne Slunce za 133 let a naposledy tu byla roku 1992. Její prach zůstává podél dráhy a Země jím projde každý srpen.",
+   "kdy": "Dívej se v noci z 12. na 13. srpna. Ze severu můžeš začít kolem desáté večer, z tropů až po půlnoci. Nejvíc jich je před svítáním. Roj patří severu. Z tropů je slabší a z jihu Austrálie skoro není vidět.",
+   "kolik": "Ze severu pod tmavou oblohou asi 50 za hodinu, k ránu i víc, z tropů kolem 30. Bývají mezi nimi i jasné bolidy. Na okraji města kolem 20.",
+   "zajimavost": "Byl to první roj, u kterého se našla kometa. Giovanni Schiaparelli roku 1866 zjistil, že Perseidy a Swift–Tuttle mají skoro stejnou dráhu."
+  },
+  "ORI": {
+   "odkud": "Orionidy vylétají ze severu Oriona, od hranice s Blíženci. Letí vedle sebe, z jednoho bodu se rozbíhají jen zdánlivě.",
+   "puvod": "Jsou to zrnka z Halleyovy komety, stejně jako květnové Éta Aquaridy. Kometa se vrací asi za 76 let, její prach potkáš každý říjen. Do vzduchu vletí 66 km/s.",
+   "kdy": "Nejlepší je noc z 21. na 22. října po půlnoci, kdy Orion vystoupá výš. Vidět jsou ze severu i z jihu. Vrchol je plochý, dobrých nocí je několik za sebou.",
+   "kolik": "Pod tmavou oblohou asi 10 za hodinu, za dobrých let až 20. V letech 2006 až 2009 jich bylo dokonce několikrát víc než obvykle.",
+   "zajimavost": "Halleyovu kometu uvidíš na vlastní oči nejvýš jednou nebo dvakrát za život. Kousek z ní ale můžeš vidět shořet každý říjen."
+  },
+  "LEO": {
+   "odkud": "Leonidy vylétají z hlavy Lva, z oblouku hvězd nad Regulem. Letí rovnoběžně a sbíhají se jen pohledem.",
+   "puvod": "Jsou z komety 55P/Tempel–Tuttle, která oběhne Slunce za 33 let. Země jejím prachem projde každý listopad. Letí nám skoro naproti, proto jsou z celé desítky nejrychlejší: 71 km/s.",
+   "kdy": "Dívej se v noci ze 17. na 18. listopadu, ze severu od půlnoci, z tropů a z jihu až poslední dvě až tři hodiny před svítáním. Vidět jsou odevšad, na jihu je radiant níž.",
+   "kolik": "V běžném roce jen 5 až 10 za hodinu pod tmavou oblohou. Kometa se ke Slunci vrátí v květnu 2031.",
+   "zajimavost": "Jednou za desítky let přijde bouře. V listopadu 1833 jich nad Amerikou padalo odhadem přes 100 000 za hodinu a lidé tehdy začali meteory zkoumat jako tělesa z vesmíru."
+  },
+  "GEM": {
+   "odkud": "Geminidy vylétají z Blíženců, kousek od hvězdy Castor. Jejich dráhy jsou rovnoběžné, společný začátek je jen zdání.",
+   "puvod": "Většina rojů je z komet, tenhle je z planetky. Phaethon má asi 5 km a oběhne Slunce za 1,4 roku. Země jeho proudem projde každý prosinec. Letí 35 km/s, středně rychle.",
+   "kdy": "Dívej se v noci ze 13. na 14. prosince. Ze severu můžeš začít hned večer, nejlepší je to kolem druhé po půlnoci. Na jihu vyjdou Blíženci až kolem půlnoci a zůstanou nízko.",
+   "kolik": "Je to nejsilnější roj roku. Pod tmavou oblohou 60 až 90 za hodinu, z jihu asi 35, na okraji města kolem 20.",
+   "zajimavost": "Jejich zrnka jsou mnohem hutnější než prach z komet. Phaethon našla až roku 1983 družice IRAS, roj sám lidé znali už od poloviny 19. století."
+  }
+ }
+}

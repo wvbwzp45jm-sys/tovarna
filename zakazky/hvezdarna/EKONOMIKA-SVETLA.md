@@ -141,3 +141,25 @@ Strop 8 čar všude platí, nahrazuje „12, u prvních 15 nejvýš 8“ z oddí
 5. Na hranici 6., 16., 31. a 56. souhvězdí jednou větou říct, že další stojí víc.
 6. Nepsat „celkem −135“. Ukázat, co hráč získal a na co teď má.
 **Přiznaná slabina:** od 16. souhvězdí stojí nové víc, než dají i tři hvězdičky. Je to záměr kvůli opakování, umělým hráčům to ale vadilo.
+
+## 12. Noční fotka hvězd bez zámku na den a Mlhovina (23. 12. večer)
+Skript a výsledky: `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/ekonomika/nocni_fotka.py`, `vysledky-nocni-fotka.txt`.
+
+**Zrušení zámku ceny A nerozhodí.** Na 250 světla si hráč při 5 minutách denně stejně našetří až 9. až 22. den, při 20 minutách 3. až 9. den. S cenou 250 je zámek na 4. den skoro bez účinku.
+
+| Celá obloha, dní | bez fotky a Mlhoviny | dnes (fotka od 4., Mlhovina od 3. dne) | obojí bez zámku |
+|---|---|---|---|
+| 1★, 5 min | 45 | 34 | 33 |
+| 1★, 20 min | 17 | 15 | 15 |
+| 2★, 5 min | 26 | 23 | 22 |
+| 2★, 20 min | 9 | 8 | 8 |
+| 3★, 5 min | 21 | 19 | 19 |
+| 3★, 20 min | 7 | 7 | 6 |
+
+Horní odhad: hráč kupuje fotku hned, v Mlhovině najde vše a čas na ni se nepočítá. Fotka 90 světla ob noc, Mlhovina 120 ob den.
+**Oprava mého dřívějšího modelu:** ceny A jsem počítala bez Mlhoviny. Ta sama zkracuje oblohu slabšímu hráči ze 45 asi na 35 dní. Ceny kvůli tomu měnit nenavrhuji, Vojta chtěl mírnější tempo.
+
+**Chyba, která se zrušením zámku objeví:** `rytmus()` nepustí fotku dvakrát po sobě, dokud mezi nimi nebyla Mlhovina. Kdo Mlhovinu ještě nemá, vyfotí jednou a dál nic. Ověřeno na funkci hry: bez Mlhoviny 1 fotka za 30 dní, s ní 13. Kolem úplňku, kdy je Mlhovina vypnutá, fotka chybí asi 6 dní.
+**Návrh:** fotku povolit jednou za noc nezávisle na Mlhovině. I kdyby dala 120 světla každou noc (bez Mlhoviny), slabší hráč dokončí oblohu za 39 dní místo 45, ostatní nejvýš o 2 dny dřív.
+
+**Mlhovina:** zámek na 3. den zrušit a nechat podmínku postupu, která už v kódu je (3 dokončená souhvězdí v první skupině). Důvod zámku bylo rozložit novinky, dokud hráč čekal 45 minut. Zkrácení nejvýš o den. **Rozhodne Vojta,** 3. den je v ROZHODNUTI.md.

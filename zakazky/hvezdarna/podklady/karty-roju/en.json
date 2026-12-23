@@ -1,0 +1,77 @@
+{
+ "spolecne": {
+  "jak": "Lie down and take in as much sky as you can; you don't need a telescope. Your eyes need 20 to 30 minutes to adapt to the dark, so put the phone away. Moonlight and city lights drown out most meteors."
+ },
+ "roje": {
+  "URS": {
+   "odkud": "The Ursids seem to fly out of Ursa Minor, close to the star Kochab. In fact they travel side by side, and their paths only appear to meet, like railway tracks in the distance. That spot is called the radiant.",
+   "puvod": "They are grains of dust from comet 8P/Tuttle, which circles the Sun every 13.6 years and leaves dust behind. Earth crosses that stream every year around 22 December. The grains hit the air at 33 km/s and burn up about 100 km above the ground.",
+   "kdy": "The best night is 22 to 23 December, especially towards morning. From the north, Ursa Minor stays above the horizon all night. Near the equator it is very low, and farther south the Ursids cannot be seen.",
+   "kolik": "Under a dark sky expect about 5 an hour, in a city barely one. It is a quiet shower for patient watchers.",
+   "zajimavost": "In 1945 the astronomer Antonín Bečvář and his colleagues at Skalnaté Pleso saw a surprise outburst. At its height there were about a hundred an hour. Another big outburst came in 1986, and they are hard to predict."
+  },
+  "QUA": {
+   "odkud": "The Quadrantids fly out of northern Boötes, not far from the handle of the Big Dipper. They travel side by side and only seem to spread from one point, the radiant.",
+   "puvod": "They come from asteroid 2003 EH1, possibly a dead comet, which circles the Sun in 5.5 years. Earth cuts through its dust stream every year in early January. It crosses at a steep angle, so the strong part lasts only a few hours.",
+   "kdy": "Watch on the night of 3 to 4 January, best after midnight and before dawn, when the radiant is high. Warm clothes are a must. This is a northern shower: near the equator the radiant is low, and from the south almost nothing is visible.",
+   "kolik": "If the peak falls during your night, you will see 25 to 50 meteors an hour under a dark sky from the north, about 20 at most from the tropics. A day earlier or later, only a few.",
+   "zajimavost": "They are named after a constellation that no longer exists. Lalande introduced the Mural Quadrant in 1795 after an instrument for measuring stars, and it is not on the modern list of constellations."
+  },
+  "LYR": {
+   "odkud": "The Lyrids fly out of a spot near bright Vega, on the border of Lyra and Hercules. Their paths are parallel and only seem to spread from a single point.",
+   "puvod": "They are grains from comet Thatcher, seen in 1861, which takes about 422 years to circle the Sun. The comet is far away, but its dust is scattered along the whole orbit. That is why Earth meets it every April.",
+   "kdy": "The best night is 22 to 23 April, from late evening until dawn. Vega is highest towards morning. The north has the better view. From the south the shower is weaker: watch well after midnight, best before dawn.",
+   "kolik": "About 10 an hour under a dark sky, around 5 from the southern hemisphere.",
+   "zajimavost": "No shower has a longer written record. A Chinese chronicle says that one night in 687 BC, at midnight, stars fell like rain. They can still surprise: for a short time in 1982 there were 90 an hour."
+  },
+  "ETA": {
+   "odkud": "The Eta Aquariids fly out of Aquarius, near the star Eta that gave them their name. They travel in parallel and only seem to meet.",
+   "puvod": "They are grains from Halley's Comet, which returns about every 76 years. Its dust is always there along the orbit, so Earth meets it every May. They are among the fastest, hitting the air at 66 km/s.",
+   "kdy": "Around 6 May, get up two to three hours before sunrise. Aquarius rises only towards morning. This shower belongs mainly to the south and the tropics. From Europe the radiant is low.",
+   "kolik": "About 25 an hour under a dark sky from the tropics and the south, at most 5 to 10 from central Europe. They often leave a glowing trail that lingers for a moment.",
+   "zajimavost": "Halley's Comet has two showers. The other one, the Orionids, arrives in October, when Earth crosses its dust for the second time."
+  },
+  "SDA": {
+   "odkud": "The Southern Delta Aquariids fly out of southern Aquarius, not far from the star Delta. They travel side by side and only seem to spread from the radiant.",
+   "puvod": "Their origin is not certain. They most likely come from comet 96P/Machholz, which circles the Sun in 5.3 years. Wherever the dust is from, Earth passes through it every year at the end of July.",
+   "kdy": "Watch around 31 July, best at about two in the morning. The peak is broad, so the nights before and after are good too. In the southern hemisphere the radiant is almost overhead; from Europe it stays low in the south.",
+   "kolik": "About 15 an hour under a dark sky from the south and the tropics, around 5 from central Europe. Many are faint, so find the darkest sky you can. Around the peak there are bright ones too.",
+   "zajimavost": "The slow Alpha Capricornids fly on the same nights. Tell them apart by speed: the Aquariids are almost twice as fast."
+  },
+  "CAP": {
+   "odkud": "The Alpha Capricornids fly out of Capricornus. They travel in parallel and only seem to share a starting point.",
+   "puvod": "They come from comet 169P/NEAT, which circles the Sun in 4.2 years. Earth passes through their stream every year at the turn of July and August. They hit the air at just 23 km/s, which is slow for a meteor.",
+   "kdy": "The best night is 30 to 31 July around midnight, when Capricornus is highest. The shower is equally good from north and south, though from Europe Capricornus is lower.",
+   "kolik": "Only 2 to 5 an hour. Nobody watches them for the numbers; you wait for one good one.",
+   "zajimavost": "They can produce fireballs, exceptionally bright meteors, and move slowly enough for you to get a good look. By cosmic standards this is a young shower, formed about 3,500 to 5,000 years ago."
+  },
+  "PER": {
+   "odkud": "The Perseids fly out of northern Perseus, near the border with Cassiopeia. Their paths are parallel and only seem to meet, like railway tracks in the distance.",
+   "puvod": "They are grains from comet 109P/Swift–Tuttle, which circles the Sun in 133 years and last came by in 1992. Its dust stays along the orbit, and Earth passes through it every August.",
+   "kdy": "Watch on the night of 12 to 13 August. From the north you can start around ten in the evening, from the tropics only after midnight. Most come before dawn. This is a northern shower. It is weaker from the tropics and almost invisible from southern Australia.",
+   "kolik": "From the north about 50 an hour under a dark sky, more towards morning; from the tropics around 30. Some are bright fireballs. Around 20 from the edge of a city.",
+   "zajimavost": "This was the first shower to be matched with a comet. In 1866 Giovanni Schiaparelli found that the Perseids and Swift–Tuttle share almost the same orbit."
+  },
+  "ORI": {
+   "odkud": "The Orionids fly out of northern Orion, near the border with Gemini. They travel side by side and only seem to spread from one point.",
+   "puvod": "They are grains from Halley's Comet, just like the Eta Aquariids in May. The comet returns about every 76 years, but you can meet its dust every October. The grains hit the air at 66 km/s.",
+   "kdy": "The best night is 21 to 22 October after midnight, once Orion has climbed higher. They can be seen from both north and south. The peak is broad, with several good nights in a row.",
+   "kolik": "About 10 an hour under a dark sky, up to 20 in good years. From 2006 to 2009 there were even several times more than usual.",
+   "zajimavost": "You will see Halley's Comet with your own eyes once or twice in a lifetime at most. But you can watch a piece of it burn up every October."
+  },
+  "LEO": {
+   "odkud": "The Leonids fly out of the head of Leo, from the curve of stars above Regulus. They travel in parallel and only seem to meet.",
+   "puvod": "They come from comet 55P/Tempel–Tuttle, which circles the Sun in 33 years. Earth passes through its dust every November. They meet us almost head-on, which makes them the fastest of these ten: 71 km/s.",
+   "kdy": "Watch on the night of 17 to 18 November: from midnight in the north, in the last two to three hours before dawn in the tropics and the south. They can be seen from everywhere, though the radiant is lower in the south.",
+   "kolik": "In a normal year only 5 to 10 an hour under a dark sky. The comet returns to the Sun in May 2031.",
+   "zajimavost": "Once every few decades a storm comes. In November 1833 an estimated 100,000 or more an hour fell over America, and people began to study meteors as objects from space."
+  },
+  "GEM": {
+   "odkud": "The Geminids fly out of Gemini, close to the star Castor. Their paths are parallel, and the shared starting point is only an illusion.",
+   "puvod": "Most showers come from comets, this one from an asteroid. Phaethon is about 5 km across and circles the Sun in 1.4 years. Earth passes through its stream every December. The grains travel at a medium 35 km/s.",
+   "kdy": "Watch on the night of 13 to 14 December. From the north you can start in the evening, and it is best around two in the morning. In the south Gemini rises only around midnight and stays low.",
+   "kolik": "This is the strongest shower of the year: 60 to 90 an hour under a dark sky, about 35 from the south, around 20 from the edge of a city.",
+   "zajimavost": "Their grains are much denser than comet dust. The IRAS satellite found Phaethon only in 1983, while the shower itself had been known since the mid-1800s."
+  }
+ }
+}
