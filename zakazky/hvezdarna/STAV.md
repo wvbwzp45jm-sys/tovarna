@@ -1052,3 +1052,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12. 16:02: doladění hotové (3755e9b), opravené ztráty při návratu po 15 min během oslavy a roje, 79 OK i u mě. Práce bez čekání došla; dál Vojtova rozhodnutí do 28. 12. a připomínky z telefonu.
 - 23. 12. 16:07: běží navrhy/novy-uzivatel.md (Vojta přes Minii, hned). Po hotovém commitu poslat Minii hash a snímek, nahraje sama.
 - 23. 12. 16:20: Začít jako nový uživatel hotové (5c4086e, 80 OK i u mě), posláno Minii k nahrání. Před vydáním zavřít 7 klepnutí na verzi v ostré verzi (rozpor ROZHODNUTI 19. 12. × ZIVE-ZADANI 23. 12., platí živé zadání).
+- 23. 12. 17:4x: na pokyn Minie vypnutý spouštěč plánu (a6cf96a6), nic nečeká na čas kromě cina-plna. Na ni je jednorázové buzení 994e28ab (11. 1. 2027 1:02, jen v téhle relaci, po restartu obnovit). Spouštěč zapnout znovu, až Minie napíše Vojtovy volby: CronCreate, rozvrh a prompt výš (kolem řádku 765).
