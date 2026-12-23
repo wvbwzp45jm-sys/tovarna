@@ -22,8 +22,8 @@ Podle oddílu 8. Otevřené skupiny a rozdělaná souhvězdí zůstanou navždy 
 20 jazyků. Vzhled a všechny stavy: `navrhy/ceny-a-odmeny.md` (Design, 23. 12.), snímky a CSS v `navrhy/ceny-snimky/`. Smaragd se nemění.
 **Hlavní tlačítko, když hráč nemá na vybrané souhvězdí** (doplnění Továrny, v návrhu chybí mezistavy), první, co platí:
 1. je co zopakovat podle rozvrhu → „Zopakovat: … +částka“
-2. má na jiné z trojice → „Zmapovat: …“ to nejlevnější; spoření na vybrané zůstane označené
-3. zbývá opakování mimo rozvrh, které dnes ještě dá světlo → „Zopakovat: … +částka“ (0,10 R)
+2. zbývá opakování mimo rozvrh, které dnes ještě dá světlo → „Zopakovat: … +částka“ se skutečnou menší částkou (0,10 R)
+3. má na jiné z trojice → „Zmapovat: …“ to nejlevnější; spoření na vybrané zůstane označené (až třetí, aby jedním klepnutím neutratil, co našetřil; Design)
 4. pojistka, nejlevnější „Zdarma“
 Tlačítko nesmí nikdy zůstat bez akce, test na všechny čtyři.
 **Snímky pro Design po dokončení:** zdarma, našetřeno, hranice cen, 320 px při 200 %, jeden arabsky.
