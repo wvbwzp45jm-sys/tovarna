@@ -30,7 +30,7 @@ Astrologii udělat jako **jednu vrstvu s jedním vypínačem**. Kdo ji nechce, n
 | Co odejde z telefonu | nic | u Applu nic | znamení nebo datum, jazyk a IP adresa |
 | Obchody | nejjednodušší | **Google zakazuje v appkách, kam mají přístup lidé pod 18; hra je 13+** | souhlas s předáním AI, tlačítko „nahlásit“ |
 | Když text vyjde špatně | zachytí se před vydáním | nikdo ho předem neviděl | jde vypnout, hráč ho už mohl číst |
-| Stavba, AI minuty (odhad) | 90–150 | 120–180 a k tomu cesta 1 | 60–120 a server |
+| Stavba, AI minuty (odhad; cesta 1 Továrna, 2 a 3 Výzkum) | 85–120 | 120–180 a k tomu cesta 1 | 60–120 a server |
 
 **Doporučuji cestu 1.** AI texty napíše a druhá AI zkontroluje předem, telefon je jen skládá. Asi 160 celých vět, v 20 jazycích 3 200. **Nejsilnější důvod proti:** po čase se začnou opakovat. Proto týdně, ne denně, a poslední věta je vždy o skutečné obloze, která se mění.
 **Apple** nové appky na věštění přijímá, jen když jsou výrazně jiné. Horoskop proto nepatří do názvu, popisku ani na první snímky v obchodě.
@@ -100,5 +100,15 @@ Pět umělých hráčů prošlo obě pořadí na obrázcích (všechny hrál jed
 
 Třetí otázka je u vize (VIZE.md).
 
-## 7. Co ověřené není
-Kvalita textů ve 20 jazycích, výklady pro 49 dalších karet, chování konkurence (appky jsem neinstalovala), právní výklad. Pracnost je odhad Výzkumu, Továrna ji nepotvrdila.
+## 7. Pracnost (odhad Továrny 23. 12.)
+| Část | AI minuty | Na čem to stojí |
+|---|---|---|
+| Otázka, výběr z 12 znamení, vypínač | 35–50 | až po nových cenách a seznamu prvních souhvězdí |
+| „Podle tradice“ na 50 kartách, znamení v profilu | 70–110 | výklady se zdroji pro 49 karet dodá Výzkum, **v odhadu nejsou** |
+| Týdenní horoskop ze 160 celých vět | 85–120 | oddělit data planet od placené Moje noc, dopočítat znamení planet a otestovat hranice |
+| **Celkem** | **190–280** | s překlady a druhou kontrolou, souběžně kratší |
+
+Hindštinu, thajštinu a arabštinu má před vydáním přečíst rodilý mluvčí. Únik data a místa přenosovým kódem Továrna v kódu potvrdila, oprava je v plánu hned po cenách.
+
+## 8. Co ověřené není
+Kvalita textů ve 20 jazycích, výklady pro 49 dalších karet, chování konkurence (appky jsem neinstalovala), právní výklad. Pracnost je odhad, nic se nezkoušelo stavět.
