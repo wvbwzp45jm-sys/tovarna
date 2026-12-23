@@ -18,6 +18,8 @@ Stupně obtížnosti, Okolí, první návštěva, nové spodní ovládání, zm�
 ## Rozehrané hry
 Podle oddílu 8. Otevřené skupiny a rozdělaná souhvězdí zůstanou navždy bez ceny, nikdo nic neztratí, převod jednou a opakovaně bezpečný, předtím záloha. Funguje i přímý přechod z verze 98ca0b4 a starší.
 
+**Stav po f563a3f:** převod uložení je v hra/prevod.js (1. verze), test tempa dočasně 2–4 týdny. Nový převod navazuje jako další verze; musí jít i z nepřevedeného uložení. Na webu se převod stahuje zvlášť: při výpadku nesmí hra uložení přepsat a musí nabídnout Zkusit znovu, otestovat. Test tempa nastavit podle tabulky v oddílu 11.
+
 ## Texty a vzhled
 20 jazyků. Vzhled a všechny stavy: `navrhy/ceny-a-odmeny.md` (Design, 23. 12.), snímky a CSS v `navrhy/ceny-snimky/`. Smaragd se nemění.
 **Hlavní tlačítko, když hráč nemá na vybrané souhvězdí** (doplnění Továrny, v návrhu chybí mezistavy), první, co platí:

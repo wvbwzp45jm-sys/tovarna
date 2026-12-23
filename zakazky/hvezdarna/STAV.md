@@ -1044,3 +1044,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12.: Výzkum potvrdil ceny A i pro strop 8 čar. Zadání navrhy/svetlo-ceny.md, na řadě po kresli-vse. Vzhled cen navrhuje Design.
 - 23. 12.: Design poslal varianty spodního ovládání Minii (mirasky-ovladani-0 až -5.jpg). Čeká na Vojtu, nestavět.
 - 23. 12.: rozdělení na kousky hotové a ověřené (IAU 159 kousků, v rozmezí Výzkumu). Převod her: rozdělané se nedaruje, nakreslené čáry zůstanou.
+- 23. 12. 14:20: kresli-vse hotové (7b547d4, f563a3f), 76 souborů testů OK u mě znovu. Další: svetlo-ceny.md, nová vývojářka.
