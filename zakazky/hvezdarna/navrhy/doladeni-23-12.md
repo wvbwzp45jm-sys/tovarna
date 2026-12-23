@@ -13,3 +13,8 @@ Další snímky Design nepotřebuje. Na telefonu: chytání meteorů, plynulost 
 
 - Na šířku 640 × 360 při písmu 200 % se dlouhá nápověda překrývá se jménem nahoře (fr, de, ru, pl, nl), z měření 23. 12.
 - Pruh spoření při .velke-pismo: částku „70 / 160“ na vlastní řádek pod jméno, ať se „Andromeda“ nezlomí (Design 23. 12.).
+
+**Stav 23. 12. 16:02:** všechno výše hotové v mirasky 3755e9b, 79 OK. Při příští úpravě:
+- 640 × 360 při 200 %: nejdelší nápověda („Nové: souhvězdí je větší než displej…“) zasahuje přes spodek minimapy (es, fr, de, it, pl, nl).
+- „Dnes nad tebou · 6 z 8“ při .velke-pismo stejné pravidlo jako pruh spoření.
+- Ve hře neviděno: odchod z oslavy přes menu, překryv kruhů v roji.
