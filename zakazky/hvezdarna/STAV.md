@@ -1053,3 +1053,13 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12. 16:07: běží navrhy/novy-uzivatel.md (Vojta přes Minii, hned). Po hotovém commitu poslat Minii hash a snímek, nahraje sama.
 - 23. 12. 16:20: Začít jako nový uživatel hotové (5c4086e, 80 OK i u mě), posláno Minii k nahrání. Před vydáním zavřít 7 klepnutí na verzi v ostré verzi (rozpor ROZHODNUTI 19. 12. × ZIVE-ZADANI 23. 12., platí živé zadání).
 - 23. 12. 17:4x: na pokyn Minie vypnutý spouštěč plánu (a6cf96a6), nic nečeká na čas kromě cina-plna. Na ni je jednorázové buzení 994e28ab (11. 1. 2027 1:02, jen v téhle relaci, po restartu obnovit). Spouštěč zapnout znovu, až Minie napíše Vojtovy volby: CronCreate, rozvrh a prompt výš (kolem řádku 765).
+
+## 23. 12. večer: zkouška z telefonu a karty rojů (Továrna, 97fc902, 7d8d784, 2a6078f)
+Zadání: ZIVE-ZADANI.md verze 4, oddíl Meteory a animace.
+- **Zvuk na iPhonu (97fc902):** zvuk se po zaseknutí sám obnoví (po dotyku i po návratu do hry), hudba je hlasitější. Developer → Sound ukazuje stav a má zkušební tón. Na iPhonu ani v simulátoru **neověřeno**, skutečná příčina ticha není jistá.
+- **Meteory:** nejvýš jednou za večer (poledne až poledne), po prvním celém dokresleném souhvězdí, jen v době roje. Letí až za okraj displeje.
+- **Noční fotka hvězd:** nový název a popis ve 20 jazycích, bez zámku na 4. den, cena 250. Od 7d8d784 jde nastavit každý večer jednou i bez Mlhoviny a nevyzvednutou fotku nová nepřepíše. V uložené hře se dál jmenuje `montaz`.
+- **Karty 10 rojů (2a6078f):** `hra/rojkarta.js` (líný modul), texty `hra/roje-karty/<jazyk>.json`. Otevře je tlačítko roje nahoře (meteory pod kartou stojí) a řádek v Atlasu, kde jsou teď všechny roje podle data. Jazyk bez textů dostane angličtinu.
+- **Maxima rojů podle IMO 2027** v `data/sestav.py` (`IMO_2027`). Jižní Delta Aquaridy a Alfa Capricornidy jsou o 3 dny později než dřív.
+- **Překlady karet rojů (13008e8):** všech 20 jazyků, 81 testů OK, stažení odhadem 30,3 MB. Rodilý mluvčí je nečetl, nejméně jistá je thajština a vietnamština.
+- **K opravě v datech hry:** jména rojů nejsou jednotná. nl má Kvadrantidy jako „Boötiden“, pt-BR jednotné číslo, zh-Hans dvě jména Vodnáře (水瓶座 a 宝瓶座), ko a vi míchají tvary.
