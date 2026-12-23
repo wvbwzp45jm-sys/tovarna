@@ -1051,3 +1051,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12. 15:50: příběhy ve 20 jazycích ve hře (5e570aa), vzkazy vývojářům mimo přenosový kód (e167886), 78 OK i u mě. V TestFlightu je 20261223.1538 z 4a1b0aa, novější commity vezme noc. Čínská obloha zdarma je mimo cs a en dál anglicky. Běží doladění (vývojářka a3f59e1d2477b68cd).
 - 23. 12. 16:02: doladění hotové (3755e9b), opravené ztráty při návratu po 15 min během oslavy a roje, 79 OK i u mě. Práce bez čekání došla; dál Vojtova rozhodnutí do 28. 12. a připomínky z telefonu.
 - 23. 12. 16:07: běží navrhy/novy-uzivatel.md (Vojta přes Minii, hned). Po hotovém commitu poslat Minii hash a snímek, nahraje sama.
+- 23. 12. 16:20: Začít jako nový uživatel hotové (5c4086e, 80 OK i u mě), posláno Minii k nahrání. Před vydáním zavřít 7 klepnutí na verzi v ostré verzi (rozpor ROZHODNUTI 19. 12. × ZIVE-ZADANI 23. 12., platí živé zadání).

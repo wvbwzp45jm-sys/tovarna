@@ -46,6 +46,7 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **Hranice (Minie):** datum zůstává v telefonu, žádné zdravotní, finanční ani osudové předpovědi. Nic placeného bez Vojty.
 
 ## Ovládání a nabídka
+- **PLATÍ (23. 12.):** v Nastavení → Developer (jen mimo ostrou verzi) možnost začít jako nový uživatel: smaže postup, nastavení i všechno ostatní a appka začne od první obrazovky. Návrh Minie: předtím uložit zálohu a nabídnout „Vrátit můj postup“.
 - **PLATÍ (23. 12.):** dalekohled se zapíná ikonou.
 - **VÝZKUM, dělá Design s Továrnou:** spodní tlačítka „Dalekohled“ a „Kde jsou?“ jsou podle Vojty „hrozně slabé“, navrhnout lepší. Nejvýš 3 varianty na opravdové obrazovce.
 - **PLATÍ:** zvuk a vibrace jen v Nastavení. Na telefonu na šířku zůstává hlavní tlačítko přilepené dole (výjimka jen pro Mirasky).
@@ -63,3 +64,4 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 - 22. 12. 2026: verze 2, doplněná dřívější platná pravidla a opravené pořadí podle kontroly Továrny.
 - 22. 12. 2026: třetí možnost cen a jižní polokoule (Výzkum).
 - 23. 12. 2026: verze 3, ranní volby Vojty (ceny A, bez čekání, jen hvězdy souhvězdí, Snímek noci, ikona dalekohledu).
+- 23. 12. 2026 odpoledne: Developer, začít jako nový uživatel (Vojta).
