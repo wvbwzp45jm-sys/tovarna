@@ -18,3 +18,9 @@ Jiný agent: význam proti cs, jména, čísla, světové strany, přirozenost. 
 ### pl, ru, tr, id, vi, ar (23. 12., 78 oprav)
 Pravidla pro dávku 2: lyra jako nástroj ≠ „Lutnia“ / „Çalgı“ (název souhvězdí v závorce); vi Kentaur = Bán Nhân Mã; ar Giganti الغيغانتس, Fasti فاستي, Hipparchos أبرخش, Albireo منقار الدجاجة; pl „nebeský“ ne „niebieski“; ve vi a ar v „najdi“ jméno postavy v závorce.
 Nejisté: ar برايسيبوا, تارازد, سيجينوس, الغيغانتس; pl Hegezjanaks; ru Каффальджидма, Сегинус. Latinka v závorkách v arabštině: zkontrolovat ve hře.
+### ja, ko, zh-Hans, zh-Hant, hi, th (23. 12., 86 míst a jména sjednocená v celé obloze)
+Pravidla pro dávku 2: Hyginus 希吉努斯 / ไฮจินัส; zh-Hant 刻甫斯, 海克力斯; hi सेफ़ियस; ko 케페우스(세페우스자리); ja lyra 琴（こと座）; th Země เทพีแห่งแผ่นดิน; v hi, ko, zh, th jednou na kartu název souhvězdí v závorce.
+Nejisté: Hégésianax, Kéteus, Protrygetér, v zh Hyrieus a Hippé; Aratos v hi a th jinak v základní hře (एरेटस, อราตัส) a jinak v placené obloze (अराटोस, อาราตุส); ko 파스티. V hi a th hlavně rodilý mluvčí.
+
+## Zapojení do hry (až po svetlo-ceny, jiná vývojářka mění stejné výstupy)
+Zároveň opravit data/oblohy/preklady: hi नमक की पाँचा → नमक का पाँचा (svet-1 i svet-ukazka), hi कन्या (डाइक) → कन्या (डिके), zh-Hant 赫拉克勒斯 → 海克力斯, Hyginus v popisech zh-Hans, zh-Hant, th podle pravidel výš. Japonské 渡し守のランプ nechat, příběh to vysvětluje. Pak prohlédnout ve hře arabštinu (latinka v závorkách) a jeden asijský jazyk.
