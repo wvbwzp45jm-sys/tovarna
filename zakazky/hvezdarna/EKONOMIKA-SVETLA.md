@@ -1,6 +1,6 @@
 # Mirasky: světlo, opakování a obtížnost jako jeden celek
 
-Výzkum, 22. 12. 2026 večer, zadání Vojty přes Minii. **Stav: návrh, čeká na Vojtovu volbu (oddíl 9). Do té doby nestavět.**
+Výzkum, 22. 12. 2026 večer, zadání Vojty přes Minii. **Stav 23. 12. odpoledne: Vojta schválil ceny A, konec čekání, konec kousků ze slabých hvězd a Snímek jen za světlo. Vzorec i ceny lze stavět (oddíl 11). Stupně obtížnosti (7) a první pětice (6) schválené nejsou.**
 Model, výsledky, maketa a persony: `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/ekonomika/` (`model2.py`, `vysledky2.txt`, `hraj.py`, `PERSONY.md`). Obrázek stupňů: `stupne-labut.png` tamtéž.
 Čísla jsou ze simulace. Jak rychle a přesně lidé kreslí a jak se zlepšují, jsou **předpoklady**, nikdo to nezměřil.
 
@@ -111,12 +111,33 @@ Kandidáti jinde (skript `prvnich5.py`): v červnu v Praze Lyra, Panna, Cefeus, 
 **Testy:** součet za kousky = odměna souhvězdí; opakování dvakrát týž den dá světlo jednou; doplatek za hvězdičky jen jednou; pojistka 1× denně i po změně hodin; převod uložení nic nevezme; parita jadro.py a jadro.js.
 **Odhad stavby:** 60–90 AI minut bez překladů (úsudek). Přeložit přes 20 jazyků. Vzhled výběru s cenami a výsledku přes Design systém.
 
-## 9. Otázky pro Vojtu
-1. **Tempo:** a) doporučené ceny *(doporučuji, tři hvězdičky na začátku zaplatí další souhvězdí)*, b) přísnější, víc opakování, c) nejpřísnější, jediné drží 5–7 týdnů z 18. 12.
-2. **Slabé hvězdy bez čar:** a) zrušit jako kousky *(doporučuji)*, b) nechat nepovinné.
-3. **Čekání 45 min:** a) zrušit, brzdí světlo *(doporučuji)*, b) nechat, pak se ceny přepočítají.
+## 9. Rozhodnuto (Vojta 23. 12. ráno)
+Ceny mírnější, tedy násobky z oddílu 3. Čekání 45 minut zrušit i v ostré verzi. Slabé hvězdy zrušit jako kousky. Ruší se tím tempo 5–7 týdnů z 18. 12.
 
 ## 10. Persony a co není ověřené
 Tereza, Jaroslav a Kenji hráli textovou maketu **předchozí, dražší verze** (jeden agent, bez skutečného kreslení). Vytkli: nové souhvězdí prodělá i se 3★, slabšího to trestá, Kenji naopak neměl nedostatek nikdy, není vidět, kolik chybí do další hvězdičky. Podle toho jsem zlevnila začátek (3★ teď zaplatí stejně velké souhvězdí až do 15.), zvedla odměnu za 1★ a 2★ a první volby omezila na malá souhvězdí. Od 16. souhvězdí 3★ na stejně velké nestačí, to je záměr kvůli opakování.
 Kenjiho „další kousek za 45 minut“ mizí, ale sám řekl, že kvůli světlu by se nevrátil. Důvod k návratu mají dát stupně a splatná opakování, to je hypotéza.
 **Konečná čísla persony ještě nehrály.** Je to v plánu dnešního nočního testu.
+
+## 11. Kontrola před stavbou (23. 12. odpoledne)
+**Ceny A drží při každém rozumném dělení.** Odměna je za souhvězdí, počet kousků mění jen čas kreslení (`kontrola_a.py`, `vysledky-kontrola-a.txt`):
+| Dělení | Kousků | 1★, 5 / 20 min | 2★, 5 / 20 min | 3★, 5 / 20 min |
+|---|---|---|---|---|
+| nejvýš 12 čar | 147 | 43 / 16 dní | 24 / 8 | 20 / 6 |
+| **nejvýš 8 čar všude (volba Továrny)** | 162 | 45 / 17 | 26 / 9 | 22 / 7 |
+| nejvýš 5 čar všude (krajní případ) | 197 | 51 / 19 | 32 / 10 | 26 / 7 |
+
+Strop 8 čar všude platí, nahrazuje „12, u prvních 15 nejvýš 8“ z oddílu 8. Skutečnou tabulku stačí porovnat: v rozmezí 140–200 kousků se ceny nemění.
+
+**Zaokrouhlení:** základ 0,30 R za kousek `j` z `k` = `round(Z × j / k) − round(Z × (j−1) / k)`, kde `Z = round(0,30 × R)`. Součet pak vždy sedí a každý kousek dá aspoň 1 světlo. (Oddíl 3 mluví o dělení podle čar; tohle je jednodušší a stačí.) Na konci se připíše `round(podíl × R) − Z`.
+
+**Když chybí stupně obtížnosti:** nejsou schválené, takže příplatek 10 % za stupeň nechat v parametrech a násobit nulou, dokud nepřijdou. Ceny podle pořadí na nich nezávisí. Bez stupňů a bez příplatku vychází 1★ 49 / 17 dní, 2★ 27 / 9, 3★ 23 / 7, tedy skoro stejně.
+
+**Z nočního testu person, doplnit do stavby:**
+1. Vybrané souhvězdí, na které hráč šetří, zůstane v nabídce tří, dokud ho nekoupí nebo nevymění. Nejmenší zůstává také.
+2. U opakování ukázat částku za výsledek, jaký hráč u souhvězdí má, ne nejvyšší možnou.
+3. Seznam „Je čas zopakovat“: nejvýš tři položky.
+4. Procenta zobrazovat zaokrouhlená dolů, ať 89,6 % nevypadá jako 90 % bez třetí hvězdičky.
+5. Na hranici 6., 16., 31. a 56. souhvězdí jednou větou říct, že další stojí víc.
+6. Nepsat „celkem −135“. Ukázat, co hráč získal a na co teď má.
+**Přiznaná slabina:** od 16. souhvězdí stojí nové víc, než dají i tři hvězdičky. Je to záměr kvůli opakování, umělým hráčům to ale vadilo.
