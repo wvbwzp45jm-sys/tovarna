@@ -105,3 +105,6 @@ Nejisté:
 - zh as-Súfí 苏菲 / 蘇菲 zůstalo podle hry, čte se i jako jméno Sophie.
 - Popisky v preklady: Prokyón hi प्रोसायन → प्रोसियॉन, th โปรซิออน → โพรซิออน. Základní data: zh-Hant Ara 天坛座 → 天壇座 (najít zdroj, ne jen výstup).
 - th cra/najdi: doplnit „na východ“ a „severně od té hvězdy“ podle češtiny. th boo, cas, oph: ověřit holeň.
+
+## Zároveň se zapojením: vzkazy vývojářům v přenosovém kódu
+Kód nese i texty vzkazů, které hráč napsal; hra u nich slibuje „Zůstane jen v telefonu“. Z kódu je vynechat (i ze zálohy v něm). Při načtení zůstanou vzkazy telefonu, kam se načítá. Samostatný commit, test jako u Moje noc.
