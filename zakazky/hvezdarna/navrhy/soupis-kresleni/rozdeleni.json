@@ -1,0 +1,5927 @@
+{
+ "pravidlo": "kousek = jeden tah, nejvýš 8 čar, každá čára právě jednou; čísla v tazich jsou pořadí hvězdy v souhvezdi[].hv",
+ "strop": 8,
+ "zdroj": "data/kousky.py",
+ "oblohy": [
+  {
+   "id": "iau",
+   "nazev": "Dnešní obloha (IAU)",
+   "soucty": {
+    "souhvezdi": 88,
+    "hvezd": 699,
+    "car": 657,
+    "kousku": 159,
+    "nejvicCar": 8,
+    "kouskuSJednouCarou": 6,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 43,
+     "2": 31,
+     "3": 6,
+     "4": 5,
+     "5": 2,
+     "6": 1
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "And",
+     "jmeno": "Andromeda",
+     "hvezd": 14,
+     "car": 13,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      4,
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       4,
+       5,
+       7,
+       8
+      ],
+      [
+       6,
+       5,
+       9,
+       10
+      ],
+      [
+       11,
+       9,
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "id": "Ant",
+     "jmeno": "Vývěva",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Aps",
+     "jmeno": "Rajka",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Aql",
+     "jmeno": "Orel",
+     "hvezd": 9,
+     "car": 8,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      4
+     ],
+     "novychHvezd": [
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       6,
+       5,
+       3,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "Aqr",
+     "jmeno": "Vodnář",
+     "hvezd": 11,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      6,
+      4
+     ],
+     "novychHvezd": [
+      7,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       7,
+       8
+      ],
+      [
+       6,
+       5,
+       4,
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "id": "Ara",
+     "jmeno": "Oltář",
+     "hvezd": 8,
+     "car": 8,
+     "kousku": 3,
+     "carVKousku": [
+      3,
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      1
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       7,
+       5
+      ],
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       3,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Ari",
+     "jmeno": "Beran",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Aur",
+     "jmeno": "Vozka",
+     "hvezd": 8,
+     "car": 8,
+     "kousku": 1,
+     "carVKousku": [
+      8
+     ],
+     "novychHvezd": [
+      8
+     ],
+     "tahy": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0,
+       7,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Boo",
+     "jmeno": "Pastýř",
+     "hvezd": 9,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       5,
+       4,
+       3,
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       8,
+       7,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "CMa",
+     "jmeno": "Velký pes",
+     "hvezd": 12,
+     "car": 13,
+     "kousku": 2,
+     "carVKousku": [
+      7,
+      6
+     ],
+     "novychHvezd": [
+      7,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       0,
+       3,
+       11,
+       9,
+       10
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "id": "CMi",
+     "jmeno": "Malý pes",
+     "hvezd": 2,
+     "car": 1,
+     "kousku": 1,
+     "carVKousku": [
+      1
+     ],
+     "novychHvezd": [
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "CVn",
+     "jmeno": "Honicí psi",
+     "hvezd": 2,
+     "car": 1,
+     "kousku": 1,
+     "carVKousku": [
+      1
+     ],
+     "novychHvezd": [
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "Cae",
+     "jmeno": "Rydlo",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Cam",
+     "jmeno": "Žirafa",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Cap",
+     "jmeno": "Kozoroh",
+     "hvezd": 9,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      4
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       1,
+       8,
+       7,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Car",
+     "jmeno": "Lodní kýl",
+     "hvezd": 11,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "id": "Cas",
+     "jmeno": "Kasiopeja",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "Cen",
+     "jmeno": "Kentaur",
+     "hvezd": 19,
+     "car": 18,
+     "kousku": 4,
+     "carVKousku": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "novychHvezd": [
+      5,
+      5,
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       4,
+       5,
+       6,
+       7,
+       8,
+       10
+      ],
+      [
+       9,
+       8,
+       11,
+       12,
+       13,
+       15
+      ],
+      [
+       14,
+       13,
+       16,
+       17,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "Cep",
+     "jmeno": "Cefeus",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Cet",
+     "jmeno": "Velryba",
+     "hvezd": 13,
+     "car": 14,
+     "kousku": 2,
+     "carVKousku": [
+      7,
+      7
+     ],
+     "novychHvezd": [
+      7,
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       4,
+       3,
+       2,
+       1,
+       0,
+       5,
+       6
+      ],
+      [
+       6,
+       7,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Cha",
+     "jmeno": "Chameleon",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       3,
+       2,
+       1,
+       0,
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Cir",
+     "jmeno": "Kružítko",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Cnc",
+     "jmeno": "Rak",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "Col",
+     "jmeno": "Holubice",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      3
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       5,
+       6
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Com",
+     "jmeno": "Vlasy Bereniky",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "CrA",
+     "jmeno": "Jižní koruna",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "CrB",
+     "jmeno": "Severní koruna",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Crt",
+     "jmeno": "Pohár",
+     "hvezd": 8,
+     "car": 8,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      5
+     ],
+     "novychHvezd": [
+      4,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       5
+      ],
+      [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Cru",
+     "jmeno": "Jižní kříž",
+     "hvezd": 4,
+     "car": 2,
+     "kousku": 2,
+     "carVKousku": [
+      1,
+      1
+     ],
+     "novychHvezd": [
+      2,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Crv",
+     "jmeno": "Havran",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "Cyg",
+     "jmeno": "Labuť",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       5
+      ],
+      [
+       4,
+       3,
+       2,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Del",
+     "jmeno": "Delfín",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "Dor",
+     "jmeno": "Mečoun",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      3
+     ],
+     "novychHvezd": [
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       5
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Dra",
+     "jmeno": "Drak",
+     "hvezd": 16,
+     "car": 16,
+     "kousku": 2,
+     "carVKousku": [
+      8,
+      8
+     ],
+     "novychHvezd": [
+      8,
+      8
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       0,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "Equ",
+     "jmeno": "Koníček",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Eri",
+     "jmeno": "Eridanus",
+     "hvezd": 31,
+     "car": 30,
+     "kousku": 4,
+     "carVKousku": [
+      8,
+      8,
+      7,
+      7
+     ],
+     "novychHvezd": [
+      9,
+      8,
+      7,
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      [
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      [
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23
+      ],
+      [
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ]
+     ]
+    },
+    {
+     "id": "For",
+     "jmeno": "Pec",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Gem",
+     "jmeno": "Blíženci",
+     "hvezd": 18,
+     "car": 17,
+     "kousku": 5,
+     "carVKousku": [
+      4,
+      3,
+      4,
+      4,
+      2
+     ],
+     "novychHvezd": [
+      5,
+      3,
+      4,
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       5,
+       6,
+       7
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       8,
+       5,
+       9,
+       10,
+       12
+      ],
+      [
+       11,
+       10,
+       13,
+       16,
+       17
+      ],
+      [
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "Gru",
+     "jmeno": "Jeřáb",
+     "hvezd": 9,
+     "car": 8,
+     "kousku": 3,
+     "carVKousku": [
+      3,
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       5,
+       6
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       5,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "Her",
+     "jmeno": "Herkules",
+     "hvezd": 13,
+     "car": 13,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      4,
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      4,
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       1,
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       7,
+       4,
+       5,
+       6
+      ],
+      [
+       4,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Hor",
+     "jmeno": "Hodiny",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      8
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Hya",
+     "jmeno": "Hydra",
+     "hvezd": 17,
+     "car": 17,
+     "kousku": 3,
+     "carVKousku": [
+      5,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      5,
+      6,
+      6
+     ],
+     "tahy": [
+      [
+       2,
+       1,
+       0,
+       4,
+       3,
+       2
+      ],
+      [
+       0,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "id": "Hyi",
+     "jmeno": "Malý vodní had",
+     "hvezd": 4,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Ind",
+     "jmeno": "Indián",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "LMi",
+     "jmeno": "Malý lev",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Lac",
+     "jmeno": "Ještěrka",
+     "hvezd": 9,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      6
+     ],
+     "novychHvezd": [
+      4,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       2,
+       5,
+       8,
+       7,
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Leo",
+     "jmeno": "Lev",
+     "hvezd": 12,
+     "car": 12,
+     "kousku": 3,
+     "carVKousku": [
+      4,
+      5,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      4,
+      3
+     ],
+     "tahy": [
+      [
+       6,
+       5,
+       7,
+       8,
+       9
+      ],
+      [
+       5,
+       4,
+       3,
+       11,
+       10,
+       7
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Lep",
+     "jmeno": "Zajíc",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       3,
+       2,
+       4,
+       5
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Lib",
+     "jmeno": "Váhy",
+     "hvezd": 7,
+     "car": 7,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Lup",
+     "jmeno": "Vlk",
+     "hvezd": 11,
+     "car": 11,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      6
+     ],
+     "novychHvezd": [
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       8,
+       9,
+       10
+      ],
+      [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "Lyn",
+     "jmeno": "Rys",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      8
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Lyr",
+     "jmeno": "Lyra",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       4,
+       3,
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "Men",
+     "jmeno": "Tabulová hora",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Mic",
+     "jmeno": "Mikroskop",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Mon",
+     "jmeno": "Jednorožec",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      3
+     ],
+     "tahy": [
+      [
+       5,
+       4,
+       3,
+       6,
+       7
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Mus",
+     "jmeno": "Moucha",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      3
+     ],
+     "novychHvezd": [
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       2,
+       1,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Nor",
+     "jmeno": "Pravítko",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Oct",
+     "jmeno": "Oktant",
+     "hvezd": 3,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       1,
+       0,
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "Oph",
+     "jmeno": "Hadonoš",
+     "hvezd": 8,
+     "car": 8,
+     "kousku": 1,
+     "carVKousku": [
+      8
+     ],
+     "novychHvezd": [
+      8
+     ],
+     "tahy": [
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0,
+       7,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Ori",
+     "jmeno": "Orion",
+     "hvezd": 21,
+     "car": 23,
+     "kousku": 4,
+     "carVKousku": [
+      7,
+      5,
+      5,
+      6
+     ],
+     "novychHvezd": [
+      8,
+      5,
+      3,
+      5
+     ],
+     "tahy": [
+      [
+       16,
+       15,
+       14,
+       13,
+       17,
+       18,
+       19,
+       20
+      ],
+      [
+       13,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       3,
+       12,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       6,
+       7,
+       8,
+       11,
+       10,
+       9,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "Pav",
+     "jmeno": "Páv",
+     "hvezd": 10,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       6,
+       7,
+       8,
+       9,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Peg",
+     "jmeno": "Pegas",
+     "hvezd": 9,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      4
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       4
+      ],
+      [
+       2,
+       4,
+       6,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "Per",
+     "jmeno": "Perseus",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Phe",
+     "jmeno": "Fénix",
+     "hvezd": 7,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       1,
+       0,
+       6,
+       5,
+       4,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Pic",
+     "jmeno": "Malíř",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "PsA",
+     "jmeno": "Jižní ryba",
+     "hvezd": 10,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       0,
+       9,
+       8,
+       7,
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Psc",
+     "jmeno": "Ryby",
+     "hvezd": 17,
+     "car": 18,
+     "kousku": 3,
+     "carVKousku": [
+      6,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      6,
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       0,
+       3,
+       4,
+       5
+      ],
+      [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       10,
+       16,
+       15,
+       14,
+       13,
+       12,
+       11
+      ]
+     ]
+    },
+    {
+     "id": "Pup",
+     "jmeno": "Lodní záď",
+     "hvezd": 9,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      4
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       0,
+       8,
+       7,
+       6,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Pyx",
+     "jmeno": "Kompas",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Ret",
+     "jmeno": "Síť",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       4,
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "Scl",
+     "jmeno": "Sochař",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Sco",
+     "jmeno": "Štír",
+     "hvezd": 15,
+     "car": 14,
+     "kousku": 3,
+     "carVKousku": [
+      2,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      3,
+      6,
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       2,
+       1,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      [
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "id": "Sct",
+     "jmeno": "Štít",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      1
+     ],
+     "novychHvezd": [
+      3,
+      1
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Ser",
+     "jmeno": "Had",
+     "hvezd": 12,
+     "car": 12,
+     "kousku": 2,
+     "carVKousku": [
+      6,
+      6
+     ],
+     "novychHvezd": [
+      7,
+      5
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       2,
+       1,
+       0,
+       11,
+       10
+      ],
+      [
+       10,
+       9,
+       8,
+       5,
+       6,
+       7,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "Sex",
+     "jmeno": "Sextant",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Sge",
+     "jmeno": "Šíp",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      1
+     ],
+     "novychHvezd": [
+      3,
+      1
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Sgr",
+     "jmeno": "Střelec",
+     "hvezd": 21,
+     "car": 21,
+     "kousku": 6,
+     "carVKousku": [
+      4,
+      4,
+      3,
+      5,
+      2,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      4,
+      2,
+      5,
+      2,
+      3
+     ],
+     "tahy": [
+      [
+       12,
+       11,
+       10,
+       9,
+       13
+      ],
+      [
+       9,
+       8,
+       14,
+       16,
+       17
+      ],
+      [
+       8,
+       7,
+       15,
+       14
+      ],
+      [
+       7,
+       6,
+       5,
+       4,
+       3,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       18,
+       17,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "id": "Tau",
+     "jmeno": "Býk",
+     "hvezd": 8,
+     "car": 7,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       2,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "Tel",
+     "jmeno": "Dalekohled",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "TrA",
+     "jmeno": "Jižní trojúhelník",
+     "hvezd": 4,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Tri",
+     "jmeno": "Trojúhelník",
+     "hvezd": 3,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       2,
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Tuc",
+     "jmeno": "Tukan",
+     "hvezd": 6,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       5,
+       4,
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "UMa",
+     "jmeno": "Velká medvědice",
+     "hvezd": 19,
+     "car": 20,
+     "kousku": 5,
+     "carVKousku": [
+      4,
+      4,
+      5,
+      3,
+      4
+     ],
+     "novychHvezd": [
+      5,
+      4,
+      5,
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       12
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       4,
+       11,
+       15,
+       16,
+       17,
+       18
+      ],
+      [
+       5,
+       8,
+       9,
+       10
+      ],
+      [
+       11,
+       12,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "UMi",
+     "jmeno": "Malá medvědice",
+     "hvezd": 7,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "Vel",
+     "jmeno": "Plachty",
+     "hvezd": 11,
+     "car": 11,
+     "kousku": 2,
+     "carVKousku": [
+      6,
+      5
+     ],
+     "novychHvezd": [
+      7,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       0,
+       10,
+       9,
+       8,
+       7,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "Vir",
+     "jmeno": "Panna",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "Vol",
+     "jmeno": "Létající ryba",
+     "hvezd": 6,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       5,
+       4,
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "Vul",
+     "jmeno": "Lištička",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aratos-ovidius",
+   "nazev": "Řecké mýty I",
+   "soucty": {
+    "souhvezdi": 12,
+    "hvezd": 147,
+    "car": 148,
+    "kousku": 32,
+    "nejvicCar": 8,
+    "kouskuSJednouCarou": 0,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 3,
+     "2": 4,
+     "4": 4,
+     "5": 1
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "medvedice-kallisto",
+     "jmeno": "Velká medvědice (Kallistó)",
+     "hvezd": 19,
+     "car": 20,
+     "kousku": 5,
+     "carVKousku": [
+      4,
+      4,
+      5,
+      3,
+      4
+     ],
+     "novychHvezd": [
+      5,
+      4,
+      5,
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       12
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       4,
+       11,
+       15,
+       16,
+       17,
+       18
+      ],
+      [
+       5,
+       8,
+       9,
+       10
+      ],
+      [
+       11,
+       12,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "kassiopeia",
+     "jmeno": "Kasiopeja",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "perseus",
+     "jmeno": "Perseus",
+     "hvezd": 9,
+     "car": 8,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      4
+     ],
+     "novychHvezd": [
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       8
+      ],
+      [
+       2,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "andromeda",
+     "jmeno": "Andromeda",
+     "hvezd": 14,
+     "car": 13,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      4,
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       4,
+       5,
+       7,
+       8
+      ],
+      [
+       6,
+       5,
+       9,
+       10
+      ],
+      [
+       11,
+       9,
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "id": "pegasos",
+     "jmeno": "Pegas",
+     "hvezd": 9,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      4
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       4
+      ],
+      [
+       2,
+       4,
+       6,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "orion-lovec",
+     "jmeno": "Orion",
+     "hvezd": 21,
+     "car": 23,
+     "kousku": 4,
+     "carVKousku": [
+      7,
+      5,
+      5,
+      6
+     ],
+     "novychHvezd": [
+      8,
+      5,
+      3,
+      5
+     ],
+     "tahy": [
+      [
+       16,
+       15,
+       14,
+       13,
+       17,
+       18,
+       19,
+       20
+      ],
+      [
+       13,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       3,
+       12,
+       0,
+       6,
+       5,
+       4
+      ],
+      [
+       6,
+       7,
+       8,
+       11,
+       10,
+       9,
+       8
+      ]
+     ]
+    },
+    {
+     "id": "arktofylax",
+     "jmeno": "Strážce medvědice (Bootés)",
+     "hvezd": 9,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       5,
+       4,
+       3,
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       8,
+       7,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "panna-dike",
+     "jmeno": "Panna (Díké)",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "engonasin",
+     "jmeno": "Klečící (Héraklés)",
+     "hvezd": 14,
+     "car": 14,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      4,
+      3,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       1,
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       7,
+       4,
+       5,
+       6
+      ],
+      [
+       4,
+       1,
+       2,
+       3,
+       13
+      ]
+     ]
+    },
+    {
+     "id": "ofiuchos",
+     "jmeno": "Hadonoš s hadem",
+     "hvezd": 21,
+     "car": 21,
+     "kousku": 4,
+     "carVKousku": [
+      5,
+      4,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      6,
+      3,
+      7,
+      5
+     ],
+     "tahy": [
+      [
+       3,
+       2,
+       1,
+       0,
+       7,
+       6
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       20
+      ],
+      [
+       12,
+       11,
+       10,
+       9,
+       8,
+       19,
+       18
+      ],
+      [
+       18,
+       17,
+       16,
+       13,
+       14,
+       15,
+       13
+      ]
+     ]
+    },
+    {
+     "id": "drak",
+     "jmeno": "Drak",
+     "hvezd": 16,
+     "car": 16,
+     "kousku": 2,
+     "carVKousku": [
+      8,
+      8
+     ],
+     "novychHvezd": [
+      8,
+      8
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       0,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "kefeus",
+     "jmeno": "Kéfeus",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cina-ukazka",
+   "nazev": "Čínská obloha (ukázka)",
+   "soucty": {
+    "souhvezdi": 6,
+    "hvezd": 32,
+    "car": 28,
+    "kousku": 9,
+    "nejvicCar": 6,
+    "kouskuSJednouCarou": 0,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 4,
+     "2": 1,
+     "3": 1
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "beidou",
+     "jmeno": "Severní naběračka",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "shen",
+     "jmeno": "Tři hvězdy",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 3,
+     "carVKousku": [
+      2,
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       6
+      ],
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "xin",
+     "jmeno": "Srdce",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "zhinu",
+     "jmeno": "Tkadlena",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "hegu",
+     "jmeno": "Buben u řeky",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "hushi",
+     "jmeno": "Luk a šíp",
+     "hvezd": 9,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       8,
+       7,
+       6
+      ],
+      [
+       2,
+       3,
+       4,
+       5,
+       1,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ptolemaios",
+   "nazev": "Ptolemaiovo nebe",
+   "soucty": {
+    "souhvezdi": 48,
+    "hvezd": 725,
+    "car": 687,
+    "kousku": 150,
+    "nejvicCar": 8,
+    "kouskuSJednouCarou": 1,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 10,
+     "2": 9,
+     "3": 8,
+     "4": 12,
+     "5": 6,
+     "6": 1,
+     "7": 2
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "umi",
+     "jmeno": "Malá medvědice",
+     "hvezd": 7,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       6,
+       5,
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "uma",
+     "jmeno": "Velká medvědice",
+     "hvezd": 22,
+     "car": 22,
+     "kousku": 4,
+     "carVKousku": [
+      5,
+      4,
+      6,
+      7
+     ],
+     "novychHvezd": [
+      6,
+      4,
+      5,
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       8,
+       11
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       8,
+       9,
+       10,
+       11,
+       19,
+       20,
+       21
+      ],
+      [
+       12,
+       13,
+       5,
+       14,
+       15,
+       16,
+       17,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "dra",
+     "jmeno": "Drak",
+     "hvezd": 24,
+     "car": 23,
+     "kousku": 4,
+     "carVKousku": [
+      5,
+      5,
+      5,
+      8
+     ],
+     "novychHvezd": [
+      6,
+      5,
+      5,
+      8
+     ],
+     "tahy": [
+      [
+       12,
+       11,
+       10,
+       13,
+       14,
+       15
+      ],
+      [
+       10,
+       9,
+       8,
+       5,
+       6,
+       7
+      ],
+      [
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       13,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23
+      ]
+     ]
+    },
+    {
+     "id": "cep",
+     "jmeno": "Kéfeus",
+     "hvezd": 11,
+     "car": 10,
+     "kousku": 3,
+     "carVKousku": [
+      2,
+      4,
+      4
+     ],
+     "novychHvezd": [
+      3,
+      4,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       3,
+       8,
+       9,
+       10
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "boo",
+     "jmeno": "Pastýř",
+     "hvezd": 22,
+     "car": 21,
+     "kousku": 4,
+     "carVKousku": [
+      6,
+      5,
+      4,
+      6
+     ],
+     "novychHvezd": [
+      7,
+      5,
+      4,
+      6
+     ],
+     "tahy": [
+      [
+       12,
+       11,
+       10,
+       9,
+       19,
+       20,
+       21
+      ],
+      [
+       9,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      [
+       6,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "crb",
+     "jmeno": "Severní koruna",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "her",
+     "jmeno": "Klečící",
+     "hvezd": 24,
+     "car": 23,
+     "kousku": 4,
+     "carVKousku": [
+      6,
+      5,
+      5,
+      7
+     ],
+     "novychHvezd": [
+      7,
+      5,
+      5,
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       11,
+       10,
+       9,
+       8,
+       7
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      [
+       12,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23
+      ]
+     ]
+    },
+    {
+     "id": "lyr",
+     "jmeno": "Lyra",
+     "hvezd": 10,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      4
+     ],
+     "novychHvezd": [
+      6,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       3,
+       6,
+       7,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "id": "cyg",
+     "jmeno": "Pták",
+     "hvezd": 15,
+     "car": 14,
+     "kousku": 3,
+     "carVKousku": [
+      6,
+      4,
+      4
+     ],
+     "novychHvezd": [
+      7,
+      4,
+      4
+     ],
+     "tahy": [
+      [
+       12,
+       11,
+       10,
+       9,
+       8,
+       13,
+       14
+      ],
+      [
+       8,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "id": "cas",
+     "jmeno": "Kasiopeja",
+     "hvezd": 10,
+     "car": 9,
+     "kousku": 3,
+     "carVKousku": [
+      3,
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       7
+      ],
+      [
+       2,
+       3,
+       8,
+       9
+      ],
+      [
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "per",
+     "jmeno": "Perseus",
+     "hvezd": 23,
+     "car": 22,
+     "kousku": 5,
+     "carVKousku": [
+      3,
+      6,
+      5,
+      5,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      6,
+      5,
+      5,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       4,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      [
+       8,
+       17,
+       18,
+       19,
+       20,
+       21
+      ],
+      [
+       11,
+       10,
+       9,
+       22
+      ]
+     ]
+    },
+    {
+     "id": "aur",
+     "jmeno": "Vozka",
+     "hvezd": 11,
+     "car": 10,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      5
+     ],
+     "novychHvezd": [
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       2,
+       6,
+       7,
+       8,
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "id": "oph",
+     "jmeno": "Hadonoš",
+     "hvezd": 18,
+     "car": 17,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      5,
+      5,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      5,
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       16,
+       15,
+       14,
+       17
+      ],
+      [
+       14,
+       13,
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       9,
+       8,
+       7,
+       6,
+       5,
+       3
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "ser",
+     "jmeno": "Had",
+     "hvezd": 17,
+     "car": 16,
+     "kousku": 4,
+     "carVKousku": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "novychHvezd": [
+      3,
+      3,
+      5,
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       5
+      ],
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       3,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ]
+     ]
+    },
+    {
+     "id": "sge",
+     "jmeno": "Šíp",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "aql",
+     "jmeno": "Orel",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "del",
+     "jmeno": "Delfín",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      4
+     ],
+     "novychHvezd": [
+      3,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "equ",
+     "jmeno": "Předek koně",
+     "hvezd": 4,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "peg",
+     "jmeno": "Kůň",
+     "hvezd": 15,
+     "car": 15,
+     "kousku": 2,
+     "carVKousku": [
+      8,
+      7
+     ],
+     "novychHvezd": [
+      9,
+      6
+     ],
+     "tahy": [
+      [
+       8,
+       7,
+       6,
+       5,
+       4,
+       0,
+       3,
+       10,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       11,
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "id": "and",
+     "jmeno": "Andromeda",
+     "hvezd": 22,
+     "car": 21,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      8,
+      6,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      8,
+      6,
+      4
+     ],
+     "tahy": [
+      [
+       8,
+       7,
+       6,
+       9
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       12,
+       11,
+       10
+      ],
+      [
+       0,
+       1,
+       13,
+       18,
+       19,
+       20,
+       21
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17
+      ]
+     ]
+    },
+    {
+     "id": "tri",
+     "jmeno": "Trojúhelník",
+     "hvezd": 4,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "ari",
+     "jmeno": "Beran",
+     "hvezd": 13,
+     "car": 12,
+     "kousku": 2,
+     "carVKousku": [
+      6,
+      6
+     ],
+     "novychHvezd": [
+      7,
+      6
+     ],
+     "tahy": [
+      [
+       9,
+       8,
+       7,
+       6,
+       10,
+       11,
+       12
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "tau",
+     "jmeno": "Býk",
+     "hvezd": 19,
+     "car": 18,
+     "kousku": 5,
+     "carVKousku": [
+      3,
+      2,
+      5,
+      3,
+      5
+     ],
+     "novychHvezd": [
+      4,
+      2,
+      5,
+      3,
+      5
+     ],
+     "tahy": [
+      [
+       16,
+       15,
+       14,
+       18
+      ],
+      [
+       14,
+       13,
+       17
+      ],
+      [
+       13,
+       12,
+       11,
+       10,
+       9,
+       7
+      ],
+      [
+       6,
+       5,
+       7,
+       8
+      ],
+      [
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "gem",
+     "jmeno": "Blíženci",
+     "hvezd": 16,
+     "car": 15,
+     "kousku": 5,
+     "carVKousku": [
+      3,
+      3,
+      2,
+      4,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      2,
+      4,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       11
+      ],
+      [
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       3,
+       6,
+       12
+      ],
+      [
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       9,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "cnc",
+     "jmeno": "Rak",
+     "hvezd": 8,
+     "car": 8,
+     "kousku": 4,
+     "carVKousku": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2,
+      2,
+      1
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       5
+      ],
+      [
+       1,
+       2,
+       7
+      ],
+      [
+       2,
+       3,
+       6
+      ],
+      [
+       3,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "leo",
+     "jmeno": "Lev",
+     "hvezd": 18,
+     "car": 17,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      2,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      4,
+      2,
+      6,
+      6
+     ],
+     "tahy": [
+      [
+       16,
+       15,
+       14,
+       17
+      ],
+      [
+       14,
+       12,
+       13
+      ],
+      [
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "vir",
+     "jmeno": "Panna",
+     "hvezd": 14,
+     "car": 13,
+     "kousku": 2,
+     "carVKousku": [
+      5,
+      8
+     ],
+     "novychHvezd": [
+      6,
+      8
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       3,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ]
+    },
+    {
+     "id": "lib",
+     "jmeno": "Klepeta",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       4,
+       5
+      ],
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "sco",
+     "jmeno": "Štír",
+     "hvezd": 19,
+     "car": 18,
+     "kousku": 3,
+     "carVKousku": [
+      5,
+      6,
+      7
+     ],
+     "novychHvezd": [
+      6,
+      6,
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       4,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "sgr",
+     "jmeno": "Střelec",
+     "hvezd": 20,
+     "car": 19,
+     "kousku": 5,
+     "carVKousku": [
+      3,
+      3,
+      3,
+      5,
+      5
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      3,
+      5,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       7
+      ],
+      [
+       2,
+       3,
+       4,
+       5
+      ],
+      [
+       6,
+       5,
+       8,
+       19
+      ],
+      [
+       8,
+       9,
+       15,
+       16,
+       17,
+       18
+      ],
+      [
+       9,
+       10,
+       11,
+       12,
+       13,
+       14
+      ]
+     ]
+    },
+    {
+     "id": "cap",
+     "jmeno": "Kozoroh",
+     "hvezd": 13,
+     "car": 12,
+     "kousku": 2,
+     "carVKousku": [
+      8,
+      4
+     ],
+     "novychHvezd": [
+      9,
+      4
+     ],
+     "tahy": [
+      [
+       8,
+       7,
+       6,
+       5,
+       4,
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "aqr",
+     "jmeno": "Vodnář",
+     "hvezd": 28,
+     "car": 27,
+     "kousku": 6,
+     "carVKousku": [
+      2,
+      5,
+      5,
+      6,
+      5,
+      4
+     ],
+     "novychHvezd": [
+      3,
+      5,
+      5,
+      6,
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       13,
+       12,
+       14
+      ],
+      [
+       12,
+       11,
+       15,
+       16,
+       17,
+       18
+      ],
+      [
+       11,
+       10,
+       9,
+       8,
+       7,
+       6
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       10,
+       22,
+       23,
+       24,
+       25,
+       26
+      ],
+      [
+       21,
+       20,
+       19,
+       18,
+       27
+      ]
+     ]
+    },
+    {
+     "id": "psc",
+     "jmeno": "Ryby",
+     "hvezd": 24,
+     "car": 23,
+     "kousku": 4,
+     "carVKousku": [
+      5,
+      6,
+      6,
+      6
+     ],
+     "novychHvezd": [
+      6,
+      6,
+      6,
+      6
+     ],
+     "tahy": [
+      [
+       20,
+       19,
+       18,
+       21,
+       22,
+       23
+      ],
+      [
+       18,
+       17,
+       16,
+       15,
+       14,
+       13,
+       12
+      ],
+      [
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "cet",
+     "jmeno": "Ketos",
+     "hvezd": 16,
+     "car": 15,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      3,
+      5,
+      4
+     ],
+     "novychHvezd": [
+      4,
+      3,
+      5,
+      4
+     ],
+     "tahy": [
+      [
+       4,
+       3,
+       5,
+       11
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       8,
+       12,
+       13,
+       14,
+       15
+      ]
+     ]
+    },
+    {
+     "id": "ori",
+     "jmeno": "Orion",
+     "hvezd": 29,
+     "car": 28,
+     "kousku": 5,
+     "carVKousku": [
+      6,
+      6,
+      5,
+      7,
+      4
+     ],
+     "novychHvezd": [
+      7,
+      6,
+      5,
+      7,
+      4
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       2,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       10,
+       20,
+       21,
+       22,
+       23,
+       28
+      ],
+      [
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ],
+      [
+       23,
+       24,
+       25,
+       26,
+       27
+      ]
+     ]
+    },
+    {
+     "id": "eri",
+     "jmeno": "Řeka",
+     "hvezd": 31,
+     "car": 30,
+     "kousku": 5,
+     "carVKousku": [
+      7,
+      6,
+      6,
+      6,
+      5
+     ],
+     "novychHvezd": [
+      8,
+      6,
+      6,
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       7,
+       6,
+       8,
+       15,
+       16,
+       17,
+       18,
+       19
+      ],
+      [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ],
+      [
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      [
+       15,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      [
+       25,
+       26,
+       27,
+       28,
+       29,
+       30
+      ]
+     ]
+    },
+    {
+     "id": "lep",
+     "jmeno": "Zajíc",
+     "hvezd": 12,
+     "car": 12,
+     "kousku": 4,
+     "carVKousku": [
+      3,
+      2,
+      5,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2,
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       7,
+       6,
+       8,
+       11
+      ],
+      [
+       6,
+       4,
+       5
+      ],
+      [
+       4,
+       0,
+       1,
+       2,
+       3,
+       0
+      ],
+      [
+       8,
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "id": "cma",
+     "jmeno": "Pes",
+     "hvezd": 11,
+     "car": 10,
+     "kousku": 3,
+     "carVKousku": [
+      4,
+      3,
+      3
+     ],
+     "novychHvezd": [
+      5,
+      3,
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       3,
+       5,
+       6,
+       10
+      ],
+      [
+       6,
+       7,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "id": "cmi",
+     "jmeno": "Prokyon",
+     "hvezd": 2,
+     "car": 1,
+     "kousku": 1,
+     "carVKousku": [
+      1
+     ],
+     "novychHvezd": [
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "argo",
+     "jmeno": "Argó",
+     "hvezd": 39,
+     "car": 40,
+     "kousku": 7,
+     "carVKousku": [
+      6,
+      6,
+      5,
+      5,
+      6,
+      7,
+      5
+     ],
+     "novychHvezd": [
+      7,
+      6,
+      5,
+      4,
+      6,
+      6,
+      5
+     ],
+     "tahy": [
+      [
+       11,
+       0,
+       10,
+       9,
+       8,
+       12,
+       13
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      [
+       4,
+       20,
+       19,
+       21,
+       22,
+       28
+      ],
+      [
+       8,
+       7,
+       6,
+       14,
+       37,
+       38
+      ],
+      [
+       14,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       19,
+       18,
+       17,
+       16,
+       15,
+       14,
+       35,
+       36
+      ],
+      [
+       26,
+       25,
+       24,
+       23,
+       22,
+       27
+      ]
+     ]
+    },
+    {
+     "id": "hya",
+     "jmeno": "Hydra",
+     "hvezd": 23,
+     "car": 22,
+     "kousku": 3,
+     "carVKousku": [
+      7,
+      8,
+      7
+     ],
+     "novychHvezd": [
+      8,
+      8,
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      [
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22
+      ]
+     ]
+    },
+    {
+     "id": "crt",
+     "jmeno": "Pohár",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "crv",
+     "jmeno": "Havran",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 3,
+     "carVKousku": [
+      2,
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       5
+      ],
+      [
+       1,
+       2,
+       6
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "cen",
+     "jmeno": "Kentaur",
+     "hvezd": 34,
+     "car": 35,
+     "kousku": 7,
+     "carVKousku": [
+      3,
+      5,
+      6,
+      6,
+      5,
+      5,
+      5
+     ],
+     "novychHvezd": [
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       4,
+       5,
+       6,
+       16,
+       15
+      ],
+      [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       8
+      ],
+      [
+       8,
+       12,
+       13,
+       14,
+       15,
+       17,
+       26
+      ],
+      [
+       17,
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      [
+       25,
+       24,
+       23,
+       22,
+       30,
+       31
+      ],
+      [
+       29,
+       28,
+       27,
+       26,
+       32,
+       33
+      ]
+     ]
+    },
+    {
+     "id": "lup",
+     "jmeno": "Šelma",
+     "hvezd": 13,
+     "car": 12,
+     "kousku": 3,
+     "carVKousku": [
+      3,
+      4,
+      5
+     ],
+     "novychHvezd": [
+      4,
+      4,
+      5
+     ],
+     "tahy": [
+      [
+       10,
+       9,
+       11,
+       12
+      ],
+      [
+       9,
+       8,
+       7,
+       1,
+       0
+      ],
+      [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "id": "ara",
+     "jmeno": "Oltář",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "cra",
+     "jmeno": "Jižní koruna",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 1,
+     "carVKousku": [
+      4
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "psa",
+     "jmeno": "Jižní ryba",
+     "hvezd": 10,
+     "car": 9,
+     "kousku": 2,
+     "carVKousku": [
+      4,
+      5
+     ],
+     "novychHvezd": [
+      5,
+      5
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "svet-1",
+   "nazev": "Hvězdy Solné mělčiny",
+   "soucty": {
+    "souhvezdi": 12,
+    "hvezd": 71,
+    "car": 61,
+    "kousku": 20,
+    "nejvicCar": 6,
+    "kouskuSJednouCarou": 1,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 5,
+     "2": 6,
+     "3": 1
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "dulbet",
+     "jmeno": "Brodařova lampa",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "stomvel",
+     "jmeno": "Brodařská hůl",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "rugdal",
+     "jmeno": "Solné hrablo",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       4
+      ],
+      [
+       3,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "melsud",
+     "jmeno": "Nůše",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 3,
+     "carVKousku": [
+      2,
+      2,
+      1
+     ],
+     "novychHvezd": [
+      3,
+      2,
+      1
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       5
+      ],
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "nyrbol",
+     "jmeno": "Rákos",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       4,
+       5
+      ],
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "bramdet",
+     "jmeno": "Solná pec",
+     "hvezd": 6,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       3,
+       2,
+       1,
+       0,
+       5,
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "rodvem",
+     "jmeno": "Brodní kameny",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "sedvul",
+     "jmeno": "Solný krab",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       4,
+       5
+      ],
+      [
+       2,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "kelbod",
+     "jmeno": "Soumar",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      2
+     ],
+     "novychHvezd": [
+      4,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       5
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "gyltem",
+     "jmeno": "Lelek",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "tolgad",
+     "jmeno": "Plochý člun",
+     "hvezd": 6,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "id": "stavlum",
+     "jmeno": "Měch na vodu",
+     "hvezd": 6,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       5,
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "svet-ukazka",
+   "nazev": "Ukázka: Solná mělčina",
+   "soucty": {
+    "souhvezdi": 5,
+    "hvezd": 28,
+    "car": 27,
+    "kousku": 7,
+    "nejvicCar": 6,
+    "kouskuSJednouCarou": 0,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 3,
+     "2": 2
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "dulbet",
+     "jmeno": "Brodařova lampa",
+     "hvezd": 6,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      6
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "id": "kesbyl",
+     "jmeno": "Rákos",
+     "hvezd": 7,
+     "car": 6,
+     "kousku": 2,
+     "carVKousku": [
+      3,
+      3
+     ],
+     "novychHvezd": [
+      4,
+      3
+     ],
+     "tahy": [
+      [
+       5,
+       4,
+       3,
+       6
+      ],
+      [
+       3,
+       2,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "vagdul",
+     "jmeno": "Nůše",
+     "hvezd": 5,
+     "car": 6,
+     "kousku": 1,
+     "carVKousku": [
+      6
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       2,
+       4,
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "sebrud",
+     "jmeno": "Solné hrablo",
+     "hvezd": 5,
+     "car": 4,
+     "kousku": 2,
+     "carVKousku": [
+      2,
+      2
+     ],
+     "novychHvezd": [
+      3,
+      2
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "strelm",
+     "jmeno": "Brodařská hůl",
+     "hvezd": 5,
+     "car": 5,
+     "kousku": 1,
+     "carVKousku": [
+      5
+     ],
+     "novychHvezd": [
+      5
+     ],
+     "tahy": [
+      [
+       2,
+       1,
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vzor-test",
+   "nazev": "Vzorová obloha (test)",
+   "soucty": {
+    "souhvezdi": 3,
+    "hvezd": 13,
+    "car": 12,
+    "kousku": 3,
+    "nejvicCar": 7,
+    "kouskuSJednouCarou": 0,
+    "souhvezdiPodlePoctuKousku": {
+     "1": 3
+    }
+   },
+   "souhvezdi": [
+    {
+     "id": "velky-vuz",
+     "jmeno": "Velký vůz",
+     "hvezd": 7,
+     "car": 7,
+     "kousku": 1,
+     "carVKousku": [
+      7
+     ],
+     "novychHvezd": [
+      7
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2,
+       3,
+       6,
+       5,
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "pas",
+     "jmeno": "Orionův pás",
+     "hvezd": 3,
+     "car": 2,
+     "kousku": 1,
+     "carVKousku": [
+      2
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "letni-trojuhelnik",
+     "jmeno": "Letní trojúhelník",
+     "hvezd": 3,
+     "car": 3,
+     "kousku": 1,
+     "carVKousku": [
+      3
+     ],
+     "novychHvezd": [
+      3
+     ],
+     "tahy": [
+      [
+       2,
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
