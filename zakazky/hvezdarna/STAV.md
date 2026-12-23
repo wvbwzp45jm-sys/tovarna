@@ -1046,3 +1046,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12.: rozdělení na kousky hotové a ověřené (IAU 159 kousků, v rozmezí Výzkumu). Převod her: rozdělané se nedaruje, nakreslené čáry zůstanou.
 - 23. 12. 14:20: kresli-vse hotové (7b547d4, f563a3f), 76 souborů testů OK u mě znovu. Další: svetlo-ceny.md, nová vývojářka.
 - 23. 12. 14:50: příběhy všech placených obloh přeložené a zkontrolované (5b82e1a, b4411b7), zapojení po cenách a přenosovém kódu. TestFlight 20261223.1419 = f563a3f.
+- 23. 12. 15:02: ceny a konec čekání hotové (493c15c, 77 souborů testů OK i u mě). Dodělává se: vždy tři v nabídce i u prvních pěti, skrytá koupě dalekohledu do Vojtova rozhodnutí, přenosový kód. Pak hlásit Minii pro TestFlight.
