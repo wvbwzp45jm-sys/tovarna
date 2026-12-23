@@ -9,7 +9,7 @@ Začít až po commitu kresli-vse. Čísla: EKONOMIKA-SVETLA.md oddíly 3, 8 a 1
 4. Výsledek a výběr podle bodů 4 až 6 oddílu 11.
 5. Čekání 45 minut pryč i v MIRASKY_RELEASE=1. Projít všechno, co na něm stojí: zásobník, „Dobrou noc“, odpočet, upozornění na připravený kousek, texty nápovědy, případná odměna za reklamu. Nejdřív soupis, pak úprava.
 6. Skupiny se nekupují, určují jen pořadí. Dnešní pravidla Snímku noci, montáže a ostatního, co stojí na skupinách, nesmí tiše zmizet.
-7. Vylepšení dalekohledu z nabídky pryč, zaplacené světlo vrátit přesně podle toho, co hráč zaplatil (60 × 1,8^stupeň, stejné zaokrouhlení). Ukázat jednou, proč světla přibylo.
+7. (Čeká na Vojtu přes Minii: zrušit, nebo jiný účinek. Do té doby nestavět, jen soupis.) Doporučeno: vylepšení dalekohledu z nabídky pryč, zaplacené světlo vrátit přesně podle toho, co hráč zaplatil (60 × 1,8^stupeň, stejné zaokrouhlení). Ukázat jednou, proč světla přibylo.
 8. Prvních pět souhvězdí: samostatný seznam, který jde měnit. Obsah zatím podle dnešního pořadí. Pětici z oddílu 6 ani novou první návštěvu nestavět.
 
 ## Nestavět

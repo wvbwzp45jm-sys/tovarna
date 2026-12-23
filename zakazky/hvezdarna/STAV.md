@@ -1042,3 +1042,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12. 7:48: na přání Vojty malá verze do TestFlightu, mirasky 98ca0b4 (nahrání spouští Minie). Po 14:00 prohlédnout ve hře.
 - 23. 12. 14:10 po převozu: spouštěč běží, repa v pořádku, ranní verze 98ca0b4 prohlédnutá ve hře (jeden kruh, tlačítka při oslavě schovaná). Zadání navrhy/kresli-vse.md má vývojářka a2049e8bb324e6a22, pak doladeni-23-12.md. Náhled mirasky-snimek (18795) schválený.
 - 23. 12.: Výzkum potvrdil ceny A i pro strop 8 čar. Zadání navrhy/svetlo-ceny.md, na řadě po kresli-vse. Vzhled cen navrhuje Design.
+- 23. 12.: Design poslal varianty spodního ovládání Minii (mirasky-ovladani-0 až -5.jpg). Čeká na Vojtu, nestavět.
