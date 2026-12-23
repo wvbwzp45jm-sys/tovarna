@@ -1041,3 +1041,4 @@ Odkaz v kreditu vede (jen po klepnutí) na www.eso.org, esahubble.org, esawebb.o
 - 23. 12. 7:15 před převozem Macu: nic neběží, mirasky HEAD 43ce8eb (= build 20261223.0230). Po 14:00: 1) CronList, když chybí spouštěč, obnovit ho (prompt kolem řádku 765), 2) git status v mirasky, tovarna, minie, 3) ranní volby od Minie (ZIVE-ZADANI.md), 4) 14:40 navrhy/doladeni-23-12.md. Vývojářka a2049e8bb324e6a22 nemusí po restartu existovat, pak zadat nové.
 - 23. 12. 7:48: na přání Vojty malá verze do TestFlightu, mirasky 98ca0b4 (nahrání spouští Minie). Po 14:00 prohlédnout ve hře.
 - 23. 12. 14:10 po převozu: spouštěč běží, repa v pořádku, ranní verze 98ca0b4 prohlédnutá ve hře (jeden kruh, tlačítka při oslavě schovaná). Zadání navrhy/kresli-vse.md má vývojářka a2049e8bb324e6a22, pak doladeni-23-12.md. Náhled mirasky-snimek (18795) schválený.
+- 23. 12.: Výzkum potvrdil ceny A i pro strop 8 čar. Zadání navrhy/svetlo-ceny.md, na řadě po kresli-vse. Vzhled cen navrhuje Design.
