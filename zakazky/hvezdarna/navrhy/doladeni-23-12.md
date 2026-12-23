@@ -12,3 +12,4 @@ Další snímky Design nepotřebuje. Na telefonu: chytání meteorů, plynulost 
 **Stav 23. 12. 7:48:** body 2, 3 (od konce tahu přes oslavu a roj; při přiblížení drobného kousku a návrat 120 ms ještě ne) a 4 hotové v mirasky 98ca0b4, testy OK, očima ve hře neověřeno. Zbývá 0 (hra.js 5 B rezervy), 1, zbytek 3 a 5.
 
 - Na šířku 640 × 360 při písmu 200 % se dlouhá nápověda překrývá se jménem nahoře (fr, de, ru, pl, nl), z měření 23. 12.
+- Pruh spoření při .velke-pismo: částku „70 / 160“ na vlastní řádek pod jméno, ať se „Andromeda“ nezlomí (Design 23. 12.).
