@@ -28,7 +28,7 @@ K = {
 ("IMO WU WR", "IMO W8 FAQ", "IMO AMS VYP", "IMO AMS VYP", "EM IP IMO")),
 "QUA": ((
 "Kvadrantidy vylétají ze severu Pastýře, nedaleko oje Velkého vozu. Letí vedle sebe, jen se nám zdá, že se rozbíhají z jednoho bodu, z radiantu.",
-"Pocházejí z planetky 2003 EH1, možná vyhaslé komety, která oběhne Slunce za 5,5 roku. Země její proud prachu protne každý rok začátkem ledna. Země jím proletí napříč, a tak silná část trvá jen několik hodin.",
+"Pocházejí z planetky 2003 EH1, možná vyhaslé komety, která oběhne Slunce za 5,5 roku. Země její proud prachu protne každý rok začátkem ledna. Proletí jím napříč, a tak silná část trvá jen několik hodin.",
 "Dívej se v noci z 3. na 4. ledna, nejlíp po půlnoci a před svítáním, kdy je radiant vysoko. Teplé oblečení je nutnost. Roj patří severu, od rovníku je radiant nízko a z jihu není vidět skoro nic.",
 "Když vrchol připadne na tvou noc, uvidíš ze severu pod tmavou oblohou 25 až 50 meteorů za hodinu, z tropů nejvýš kolem 20. O den dřív nebo později jen pár.",
 "Jméno mají po souhvězdí, které už neexistuje. Zední kvadrant zavedl roku 1795 Lalande podle přístroje na měření hvězd a v moderním seznamu souhvězdí už není."),
