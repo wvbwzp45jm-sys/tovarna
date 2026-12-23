@@ -26,6 +26,12 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ (23. 12.):** ceny mírnější (varianta A v EKONOMIKA-SVETLA.md) a čekání 45 minut zrušené i v ostré verzi. Ruší tím volbu z 18. 12. (atlas za 5–7 týdnů).
 
 ## Meteory a animace
+- **PLATÍ (Vojta 23. 12. večer, zkouška na telefonu, build 20261223.1615), posláno továrnám:**
+  - Meteory po každém souhvězdí vypadají divně, mají být náhodné nebo výjimečné. Příčina: v okně roje (±2 dny od maxima) je dostane každá návštěva (`aktivniRoj` → `plan.roj`). Nejvýš jednou za večer, po prvním celém dokresleném souhvězdí (návrh Minie, Vojta nic nenamítl).
+  - Každý roj má mít vlastní kartu s vysvětlením, jak funguje. Tlačítko roje nahoře ji má otevřít.
+  - Meteory se nesmí zastavit na konci dráhy, mají letět až mimo displej. Příčina: `poloha()` v roj.js drží p na 1 a meteor pak 1,5 s dohasíná na místě.
+  - Vojta: „Dává smysl dalekohled až od 4. dne, když jsme změnili mechaniky času a světla?“ Jde o řádek „Montáž dalekohledu, 250 světla, od 4. dne“ (`montaz.odDne`), který odemkne Expozici. SCHVÁLENO, Vojta 23. 12. „Ano“, nový název „Noční fotka hvězd“: zámek na den zrušit, cenu 250 nechat (Výzkum přepočítá dopad na ceny A) a přejmenovat podle toho, co opravdu dělá. Zkontrolovat i Mlhovinu od 3. dne (`mlhovina.odDne`).
+  - Vojta: „Zvuk a hudba tam je nebo ne? Nic neslyším.“ Hudba i zvuky mají být v appce zapnuté, tichý režim iPhonu je umlčí (audioSession „ambient“). Vojta: „Tichý režim nemám“, takže CHYBA, opravit a ověřit na iOS. Podezření Minie z kódu, neověřeno: 1) `Z.odemkni()` visí jen na `pointerdown`, což iOS u dotyku nemusí uznat jako gesto (zkusit i `pointerup`/`touchend`/`click`), a odmítnuté `resume()` se tiše zahodí; 2) `odemkni()` řeší jen stav „suspended“, ne iOS stav „interrupted“ po zamčení nebo hovoru. Do Developeru přidat stav zvuku a tlačítko na zkušební tón.
 - **PLATÍ:** meteory létají shora z jednoho místa různými směry, ne dole. Nakreslené souhvězdí zůstává ztlumeně vidět. Na konci animace s počtem a získaným světlem.
 - **PLATÍ:** animace se nepřeskakují, mají být krátké. Oslava celého souhvězdí se nezkracuje (4,6 s), dílčí kousek 1,2 s. „Rovnou hrát“ u kvízu zůstává.
 
@@ -65,3 +71,4 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 - 22. 12. 2026: třetí možnost cen a jižní polokoule (Výzkum).
 - 23. 12. 2026: verze 3, ranní volby Vojty (ceny A, bez čekání, jen hvězdy souhvězdí, Snímek noci, ikona dalekohledu).
 - 23. 12. 2026 odpoledne: Developer, začít jako nový uživatel (Vojta).
+- 23. 12. 2026 večer: verze 4, zkouška na telefonu: meteory jednou za večer a až mimo displej, karty rojů, Noční fotka hvězd bez zámku na den, chyba zvuku na iPhonu.
