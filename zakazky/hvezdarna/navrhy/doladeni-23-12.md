@@ -8,3 +8,5 @@
 5. Ověřit návrat po víc než 15 minutách během oslavy a roje.
 
 Další snímky Design nepotřebuje. Na telefonu: chytání meteorů, plynulost přiblížení, viditelnost prstence pod prstem.
+
+**Stav 23. 12. 7:48:** body 2, 3 (od konce tahu přes oslavu a roj; při přiblížení drobného kousku a návrat 120 ms ještě ne) a 4 hotové v mirasky 98ca0b4, testy OK, očima ve hře neověřeno. Zbývá 0 (hra.js 5 B rezervy), 1, zbytek 3 a 5.
