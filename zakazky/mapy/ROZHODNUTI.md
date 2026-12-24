@@ -74,6 +74,8 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 „Mapemo - ano beru 1. Atlas jj, s hranicemi, klidně když už máš souseda tak to tam nějak propiš když děláš tu zemi. A přidej města - top 15 měst každé země.“
 - **Vzhled 1 Vytištěný atlas** podle `~/minie/projekty/tovarna/nahledy/mapemo-vzhled/NAVRH.md` a první návštěva podle Výzkumu. Pravidlo „žádná politická mapa v pozadí“ tím končí, mapa jen podle ROZHODNUTI-HRANIC.
 - **Nakreslení sousedi při kreslení:** jen ti, které hráč už má, tlumeně, v jejich barvě, se jménem. Podobu dodá Design.
-  - *Návrh Továrny:* Obkreslit, S body a Míň bodů: soused až k hranici. Dva body a Bez bodů: soused se směrem ke společné hranici rozplyne do papíru (napoví, kde leží, ne kudy vede čára), po vyhodnocení se dokreslí až k ní. Hodnocení se nemění, tři hvězdy tak dál znamenají zpaměti. Ověřit hráči: s rozplynutím, s plnou hranicí a bez sousedů.
+  - *Podoba podle Designu (NAVRH.md, první oddíl):* soused se k nakreslované zemi rozplyne do papíru ve všech stupních a na společné hranici není čára, takže řešení neprozradí. Na výsledku až po hranici. Hodnocení se nemění. Ověřit hráči: s rozplynutím, s plnou hranicí a bez sousedů.
 - **Města:** 15 největších měst každé země, vrstva Města, po 5, 10, 15. Kde se nevejdou, míň a napsat kde. Výběr, polohy a jména dodá Výzkum. Test: každé město uvnitř své země podle našich hranic.
 - Pořadí: 1) rozdělaná verze, 2) vzhled a první návštěva, 3) sousedi, 4) města. Každá část zvlášť do TestFlightu.
+- **Města, podoba podle Designu:** kolo 5 měst, patnáct ve třech kolech; města blíž než vzdálenost trefy (5 % velikosti země) nikdy ve stejném kole; `jmenaMest` z makety `mesta.js` pustit jako test přes všechny země a jazyky; skutečné místo fialové, text o červeném kroužku změnit; souřadnice z makety do hry nebrat.
+- **Společné obrazovky** stavět z dnešních tříd Smaragdu 2.4.7 podle PLATFORMA.md, nová podoba (`navrhy-ds/smaragd-2.5.md`) čeká na Vojtu.
