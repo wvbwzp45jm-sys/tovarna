@@ -57,7 +57,12 @@ Referenční výsledky pro 13 míst a 12 měsíců jsou v `prvni-navsteva.json`,
 
 - Na všechny tři přidat: „Najdeš ho i venku, bez kompasu.“ Polárku před tahem nepopisovat, jinak hráč míří na popisek a pravidlo přeskočí (24. 12., 4 ze 4).
 - Tolerance: tah do 8° od cíle se uzná, dál „zkus to znovu“ bez ztráty. Bez hvězdiček, ty jsou jen za celé souhvězdí. U jižního pólu prázdný kroužek a slovo „přibližně“.
-- **Canopus a Achernar zatím nestavět.** Umělí hráči ho v nočním testu dokončili 4 ze 6. Výzkum ho rozdělí na dva tahy a vyzkouší znovu. Do té doby na těch místech pět lehkých souhvězdí. Jejich pořadí je v tabulce v poli `poradi_bez_canopu`.
+- **Canopus a Achernar: stavět, na dva tahy.** Vzor `mirasky-nebe-2/index.html?misto=canopus` ve Výzkumu. Tři umělí hráči ho dokončili bez pomoci, nejvýš s jedním špatným tahem (24. 12.; všechny hrál jeden model).
+  1. „Spoj Canopus s Achernarem.“ 2. „Od Achernaru táhni stejně daleko k naznačenému rohu.“ Zvednutí prstu mezi tahy není chyba. Uznává se vzdálenost od rohu, ne od pólu: roh leží od skutečného pólu 6,7°.
+  3. Po tahu: „Přibližně tady je jižní pól. Jasná hvězda tam není. **Venku ho hledej na opačné straně, než je Orion a Sirius.**“ Poslední věta je nová a nevyzkoušená: bez ní hráči nevěděli, na kterou stranu trojúhelník patří.
+  4. Klepnutí místo tahu musí odpovědět: „Táhni prstem od jedné hvězdy k druhé.“
+  5. Rozdělaný krok uložit, po návratu zůstane první strana hotová. Při písmu 200 % má být na konci vidět i obzor.
+  - Než je postavená, platí pět lehkých souhvězdí z pole `poradi_bez_canopu`. Potom pole `poradi`.
 
 ## 4. Kukátko
 1. **Kde:** dobrovolné tlačítko „Podívat se kolem“ na výsledku dokresleného souhvězdí a na jeho kartě. Zpět jde kdykoli.
@@ -69,4 +74,9 @@ Referenční výsledky pro 13 míst a 12 měsíců jsou v `prvni-navsteva.json`,
 7. **Odměna:** žádné světlo. Nalezený soused zůstane ztlumeně na mapě a má přednost v nabídce tří, když už je mezi dalšími dvanácti. Nejvýš jeden takový v trojici, ať nevytlačí nejmenší ani ten, na který hráč šetří.
 8. **Už dokreslený soused** se v Kukátku ukáže plně a počítá se jako nalezený.
 
-**Neověřeno:** opravené Kukátko ještě nikdo nehrál. V noci v něm byly dvě vady (Sirius a šipka).
+**Ověřeno 24. 12. na umělých hráčích** (`mirasky-nebe-2/index.html?okoli=kukatko`): našli 6, 6 a 4 ze 6 sousedů, šipka nikoho nespletla. Opravit proti prototypu:
+- **Nalezené sousedy hned ukládat.** Po novém načtení spadlo počítadlo ze 4 na 0 a hráč skončil.
+- Dva sousedé v jednom tahu: ukázat obě jména, druhá věta nesmí přepsat první.
+- Šipka nesmí ukazovat na už nalezeného souseda ani zakrývat jeho jméno.
+- Jméno nesmí ležet na cizím obrazci, hlavně při písmu 200 %.
+**Neověřeno:** skutečný telefon a prst, čtečka, skuteční lidé.
