@@ -1,0 +1,15 @@
+# Mirasky 24. 12., balík C: první návštěva podle vlastního nebe
+
+Zdroj: ZIVE-ZADANI.md verze 5, volba 1; NAVRH-NEBE-A-OKOLI.md oddíl 1 (přečíst celý, i co je neověřené). Obrázky `navrhy/nebe-a-okoli/orientace-*.png`. Až po balíku B.
+
+- **Pořadí:** dvě lehká souhvězdí, orientace, souhvězdí vedle pólu, jedno navíc. Do 15° od rovníku pět souhvězdí po sobě, bez orientace.
+- **Výběr cesty** podle pravidla v návrhu: hlavní (hvězdy ve 20–22 h aspoň 20°), náhradní (15°), jinak pět souhvězdí. Kde se do 22 h nesetmí, první tmavá hodina, a hra ji napíše.
+- **Místo:** hra dnes zná jen šířku z časového pásma, polohu nežádá. Zůstává to tak. Argentina má pásmo pro celou zemi, Ushuaia vlastní: ověřit, jakou šířku která zóna dostane, a co udělá zóna bez známého místa.
+- **Prvních pět** jako seznam, který jde měnit (`ceny.prvnich.seznam`), spočítaný jednou při prvním spuštění a uložený. Výběr podle EKONOMIKA-SVETLA.md oddíl 6. Seznam a orientace jsou společné pro ceny i stupeň 1.
+- **Orientace není kreslení souhvězdí:** hráč prodlouží čáru k pólu, tah se uzná v okolí skutečného místa, hra říká „přibližně“. Prohrát nejde. Jižní pól je prázdný kroužek, žádná vymyšlená hvězda. Světlo ani hvězdičky nedává, do postupu 88 se nepočítá.
+- Věta vždy: „Pod tímhle místem je sever (jih). Najdeš ho i bez kompasu.“
+- U slabých souhvězdí na jihu přiznat, že z města venku nemusí být vidět.
+- **Rozehraná hra** návštěvu nedostane, prvních pět se nikomu nemění.
+- Čísla polohy pólu a odchylek mít v testu z výpočtu, ne opsaná.
+
+Hotovo: testy pro Prahu, Dillí, Mexiko, Singapur, Buenos Aires, Ushuaiu, Sydney, São Paulo ve všech 12 měsících. Tři umělí hráči: Praha, Buenos Aires, Sydney (podle ZIVE-ZADANI i Argentina a Austrálie). Vzhled orientace potvrdí Design.

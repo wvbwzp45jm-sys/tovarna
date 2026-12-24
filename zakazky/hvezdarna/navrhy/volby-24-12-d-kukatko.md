@@ -1,0 +1,13 @@
+# Mirasky 24. 12., balík D: Okolí (Kukátko)
+
+Zdroj: ZIVE-ZADANI.md verze 5, volba 2; NAVRH-NEBE-A-OKOLI.md oddíl 2, možnost 1. Obrázek `navrhy/nebe-a-okoli/okoli.png` vlevo. Až po balíku C. Nový líný modul `hra/okoli.js`.
+
+- Dobrovolné tlačítko na výsledku celého souhvězdí. Kdykoli jde odejít, prohrát nejde, nic se nekreslí.
+- Kroužek stojí uprostřed, prst posouvá oblohu pod ním. Uvnitř jsou hvězdy jasné, mimo tlumené.
+- Když je v kroužku kus souseda, rozsvítí se jeho tvar, jméno a nejjasnější hvězda. Dole „Sousedé: 1 z 5“.
+- **Bez světla.** Nalezený soused zůstane ztlumeně na mapě a přijde do nabídky tří, když je mezi dalšími dvanácti. Cena se nemění.
+- Souseda nesmí jít nabídnout dřív, než dovolí pravidla výběru (rozdělané a šetřené souhvězdí mají přednost).
+- Klávesnice (šipky posouvají), čtečka ohlásí nalezeného, omezený pohyb bez dojezdů.
+- Zavírání, Zpět a uložení nálezů i při odchodu uprostřed.
+
+Hotovo: testy sousedů pro všech 88 souhvězdí i okraje oblohy (póly, 0 h rektascenze), tři umělí hráči. Vzhled potvrdí Design.
