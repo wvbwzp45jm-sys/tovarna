@@ -1,6 +1,6 @@
 # Mirasky 1.0 do App Storu: co udělá Továrna (24. 12. 2026)
 
-Zdroj: Minie 24. 12.; `~/kod/studio/produkty/hvezdarna/KROKY-APPLE.md` (C1 až C5, R1 až R12). Termíny Vojta ještě nepotvrdil: hra hotová pá 8. 1., odeslání 13. 1., vydání 27. 1. **Začít až po balíku pro TestFlight (A2).** Projekt Xcode, pluginy a nahrávací skript jen připravit, nezapínat; vše jedním kódem schvalovače.
+Zdroj: Minie 24. 12.; `~/kod/studio/produkty/hvezdarna/KROKY-APPLE.md` (C1 až C5, R1 až R12). Termíny (Minie 24. 12., Vojta: dřív než 27. 1.): hra hotová 31. 12., odeslání 7. 1., vydání nejdřív 12. 1., spíš 20. 1. **Začít až po balíku pro TestFlight (A2).** Projekt Xcode, pluginy a nahrávací skript jen připravit, nezapínat; vše jedním kódem schvalovače.
 
 ## V1: jen kód hry (bez schvalovače, po stupních)
 | Co | Zjištění v kódu | Úprava |

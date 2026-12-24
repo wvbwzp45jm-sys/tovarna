@@ -239,7 +239,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 ## 4. Kde jsme: Mirasky a Mapemo
 
 ✓ = v kódu, ◐ = částečně, ✗ = chybí. Soubory jsou v oddílu 2, tady jen jiné. ✓ neznamená ověřeno na telefonu.
-**Termíny jsou jen odhad:** „další“ = příští TestFlight Mapema s Evropou, „nativní“ = jedna společná nativní verze (odhad první lednový týden), „vydání“ = datum nemá. Mirasky 1.0: v podkladech odeslání 13. 1. a vydání 27. 1., Vojta to podle nich ještě nepotvrdil.
+**Termíny jsou jen odhad:** „další“ = příští TestFlight Mapema s Evropou, „nativní“ = jedna společná nativní verze (odhad první lednový týden), „vydání“ = datum nemá. Mirasky 1.0 podle Minie z 24. 12.: hra hotová 31. 12., odeslání 7. 1., vydání nejdřív 12. 1., spíš 20. 1. (Vojta: dřív než 27. 1.).
 
 | Funkce | Mirasky | Mapemo | Mapemo do kdy |
 |---|---|---|---|
