@@ -1,6 +1,8 @@
 # Mirasky: spodní ovládání při kreslení (Design systém, 24. 12. 2026)
 
 Schválil Vojta 24. 12. přes Minii: varianta 1, kulatá ikona v rohu u palce. Snímky: `~/minie/data/hlaseni/mirasky-ovladani-1.jpg` a `-6-a-nebo-b.jpg`.
+**ROZHODNUTO, Vojta 24. 12. přes Minii: ikona dalekohledu v téhle verzi není.** Dole je jen „Celé souhvězdí“ po posunutí nebe, tedy kruh 64 px. Všechno o dalekohledu níž (vzhled, stavy, ikona) je uschované pro pozdější novou funkci, teď nestavět.
+
 Smaragd se nemění. Schválené odchylky jen pro Mirasky: kulaté tlačítko v rohu, limetka jako stav „zapnuto“ a dvě ikony ve vlastní sadě hry (jako `sever`).
 
 ## Co je dole
@@ -71,10 +73,7 @@ Smaragd se nemění. Schválené odchylky jen pro Mirasky: kulaté tlačítko v 
 ## Texty, které přestanou platit
 `novy_stupen_4` a `novy_stupen_5` říkají, že slabé hvězdy ukáže jen dalekohled. Se stále viditelnými hvězdami je to nepravda, přepsat nebo zrušit ve všech jazycích.
 
-## Otevřené: má dalekohled při kreslení zůstat?
-Když jsou spojované hvězdy vidět vždy, dalekohled ke kreslení nepomáhá. Ve stupních 4 a 5 by v kroužku ukázal jen slabší hvězdy okolo (5,0 až 6,0 mag). Ptá se Design systém přes Minii. Tlačítko postavte, ale jeho zobrazení řiďte jednou podmínkou, ať jde vypnout jedním řádkem. Do TestFlightu až po odpovědi.
-
 ## Snímky ke kontrole
-390 px: výchozí, dalekohled zapnutý při tahu, po posunutí nebe. 320 px při 200 % německy se Stačí a oběma ikonami. Na šířku. Arabsky.
+390 px: výchozí (dole nic) a po posunutí nebe. 320 px při 200 % německy se Stačí a „Celé souhvězdí“. Na šířku. Arabsky.
 
 Rozměry kapsle, ikony a barvy jsou z makety vyzkoušené 23. 12. v běžící hře. Prahy gest, souběh se Stačí a CSS výš v téhle podobě vyzkoušené nejsou.

@@ -16,3 +16,10 @@ Nový líný modul `hra/znameni.js`, texty `hra/znameni/<jazyk>.json` mimo hlavn
 - Žádné upozornění na horoskop.
 
 Vzhled od Designu. Tři umělí hráči: kdo horoskopy čte, kdo je odmítá, astronom.
+
+## Vzhled (24. 12.)
+`navrhy/znameni-a-horoskop.md`, snímky `znameni-snimky/`. Platí celý. Navíc:
+- Kdo zvolil hvězdy nebo kreslení, má v profilu jen řádek „Co tě na obloze láká?“, který otázku otevře znovu. Slova znamení ani horoskop v něm nejsou.
+- Vysvětlivka týdne je nahoře pod datem (místo README, které ji má dole).
+- Chybějící texty (Tvoje znamení, Teď na obloze, Karta souhvězdí, Změnit znamení, Na skutečné obloze, Den, Měsíc) dodá Výzkum. Němčinu ze snímků nepřebírat.
+- „Měsíc“ je jednou část data a jednou těleso, v překladech dva různé klíče.
