@@ -26,3 +26,10 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 ## 24. 12. 2026 · Společná hvězdička
 - **Rozhodl:** Vojta (přes Minii). Design ji přidá do sady ikon Smaragdu a napíše odkud. Mapemo ji použije rovnou (zatím kopie z Mirasek uvnitř hry).
 - Vzhled A a cenu Vojta viděl, zatím bez odpovědi. Staví se A.
+
+## 24. 12. 2026 · Vzhled A, atlas celého světa, hranice (Vojta přes Minii)
+- **Vzhled A Školní atlas** potvrzený. **Cíl: atlas celého světa.** První TestFlight 26. 12. zůstává na 37 tvarech, všechno odemčené.
+- **Hranice:** podle evropských školních atlasů. Ukrajina i s Krymem, Tchaj-wan samostatný stát, žádné ruské mapy, v Číně se nevydává. Natural Earth má Krym ve výchozí vrstvě jako ruský: opravit nebo jiná vrstva, k tomu test na Krym a Tchaj-wan, zkontrolovat obrysy sousedů i náhledy. Ostatní sporné oblasti sepíše Výzkum a rozhodne Vojta, do té doby ve hře nejsou.
+- **Obsah:** světadíly a v nich vrstvy (země, řeky, města, později hory, jezera, ostrovy, kraje). Začít nespornými zeměmi Evropy.
+- **Placení, zatímní směr:** vlastní světadíl zdarma (země a k nim řeky nebo města), další světadíly a vrstvy placené. Návrhy A a B z CENA.md neplatí. Připravit jen přepínatelné zámky podle světadílu a vrstvy, ceny, nákupy ani reklamu nestavět.
+- Ikona 2 a hvězdička ze Smaragdu 2.4.7 vyřešené s Designem.
