@@ -60,3 +60,4 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - Stejná otázka platí i pro **reklamu v Mapemu**: pravidla Apple a Google pro dětské hry se týkají i AdMobu. Zeptat se Vydavatelství a Vojty, než se nativní verze Mapema pustí ke schválení.
 - **Poloha ověřená** (support.google.com/analytics/answer/12017362): po vypnutí podrobné polohy zmizí město, souřadnice a model telefonu; země a oblast v seznamu odstraněných nejsou, proto text přiznává obojí. Volbu vypnout ve všech regionech před spuštěním. Vypínač: „Pomáhat zlepšovat hru“ (Design, minie 30aa3f2).
 - **Pokusy Mirasky 1.1 (Vydavatelství):** pořadí v „Kam teď?“, čas otázky na upozornění, věta u Dobrou noc, pořadí na kartě. Jen vzhled, text a pořadí, nikdy obtížnost ani ekonomika.
+- **Konečný návrh znění** (minie d2cbc4f, souhlas.js; čeká na Vojtu): vypínač „Měření hry“ / "Game stats". Místo: a) na úvodu po „Dnes hotovo“, b) po prvním celém souhvězdí.
