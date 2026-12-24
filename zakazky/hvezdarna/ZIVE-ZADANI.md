@@ -1,10 +1,23 @@
 # Mirasky: živé zadání
 
 Píše jen hlavní Minie z toho, co řekne Vojta. Továrna a Výzkum podle něj pracují; když v něm něco nesedí nebo chybí, napíšou Minii a sami ho nemění.
-Naposledy: 23. 12. 2026 ráno (verze 3).
+Naposledy: 24. 12. 2026 (verze 5).
 
 Značky: **PLATÍ** = Vojta rozhodl, stavět · **ČEKÁ** = rozhodne Vojta, nestavět · **VÝZKUM** = nejdřív návrh s obrázky, nestavět.
 Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA-SVETLA.md a SMER.md. Když se liší od tohohle souboru, platí tenhle a rozpor nahlas Minii.
+
+## Deset voleb, Vojta 24. 12. „Ano“ (přednost před vším níže)
+Všechno **PLATÍ**:
+1. **První návštěva:** každý hledá svůj pól podle svého nebe, na severu Polárku, na jihu jižní pól. U rovníku pět souhvězdí po sobě.
+2. **Okolí po dokreslení:** Kukátko. Dobrovolné, jiná mechanika než kreslení.
+3. **Obtížnost:** pět stupňů podle EKONOMIKA-SVETLA.md, oddíl 7.
+4. **Spojované hvězdy** jsou vidět vždy, slabší jen méně jasně.
+5. **Spodní ovládání:** při kreslení dole nic. Dalekohled je jen kulatá ikona v rohu u palce, „Kde jsou?“ mizí, „celé souhvězdí“ se ukáže jen po posunutí nebe.
+6. **Vylepšení dalekohledu** se ruší a zaplacené světlo se hráči vrátí.
+7. **Vize i s astrologií** (VIZE.md) je směr hry.
+8. **Otázka „Co tě na obloze láká?“** až po prvním souhvězdí, jde přeskočit.
+9. **Horoskop:** hotové, předem napsané věty, jednou týdně, zdarma, bez serveru a AI. Datum zůstává v telefonu.
+10. **Mlhovina** se ukáže podle postupu, po třech dokreslených souhvězdích, ne od 3. dne.
 
 ## Kam hra míří
 Člověk se naučí poznat souhvězdí na skutečném nebi, uvidí, jak se liší po světě a jak se měnila v historii. Astrologie je nenásilná vrstva navíc pro toho, koho zajímá. (Vojta 22. 12.; celou vizi připraví Výzkum ke schválení.)
@@ -16,8 +29,8 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ:** drobný kousek hra sama přiblíží plynulou animací.
 - **PLATÍ (23. 12.):** kreslí se pouze hvězdy a čáry daného souhvězdí, celé. Kousky ze slabých hvězd mimo obrazec z hlavní hry zmizí, souhvězdí končí poslední čárou. Vojta: „Kreslíš pouze hvězdy daného souhvězdí. Vše okolo už je feature navíc.“ Slabá souhvězdí se kreslí stejně, celá a čarami.
 - **PLATÍ (23. 12.):** Snímek noci dá jen světlo a snímek do alba, žádný kousek za hráče.
-- **VÝZKUM, funkce navíc „Okolí“:** po dokreslení může hráč jinou mechanikou než kreslením odkrývat, jaké hvězdy a jaká souhvězdí jsou v sousedství. Dobrovolné.
-- **VÝZKUM, hotový návrh:** pět stupňů obtížnosti (EKONOMIKA-SVETLA.md, oddíl 7). Vojta obrázek viděl, výslovně ho ještě neschválil.
+- **PLATÍ (24. 12., Kukátko), funkce navíc „Okolí“:** po dokreslení může hráč jinou mechanikou než kreslením odkrývat, jaké hvězdy a jaká souhvězdí jsou v sousedství. Dobrovolné.
+- **PLATÍ (24. 12.):** pět stupňů obtížnosti (EKONOMIKA-SVETLA.md, oddíl 7).
 
 ## Výsledek a odměna
 - **PLATÍ:** hvězdičky a procenta jen za celé souhvězdí, až po dokreslení. Karta se odemyká podle celku. Hvězdičky jsou podle přesnosti, prohrát nejde a za vynechaný den není trest.
@@ -36,7 +49,7 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **PLATÍ:** animace se nepřeskakují, mají být krátké. Oslava celého souhvězdí se nezkracuje (4,6 s), dílčí kousek 1,2 s. „Rovnou hrát“ u kvízu zůstává.
 
 ## První návštěva a přizpůsobení
-- **ČEKÁ:** první návštěva. Vojta 23. 12.: uživatel z Argentiny nebo Austrálie Polárku nezná a nikdy ji neviděl. Návrh Minie: každý dostane orientaci podle svého nebe, na severu Polárku podle Velkého vozu, na jihu jižní pól podle Jižního kříže, a kde nic z toho není dobře vidět, pět souhvězdí po sobě. Nejdřív ověří a nakreslí Výzkum. Pořadí prvních souhvězdí držet jako seznam, který jde měnit.
+- **PLATÍ (24. 12., volba 1):** první návštěva podle vlastního nebe. Vojta 23. 12.: uživatel z Argentiny nebo Austrálie Polárku nezná a nikdy ji neviděl. Návrh Minie: každý dostane orientaci podle svého nebe, na severu Polárku podle Velkého vozu, na jihu jižní pól podle Jižního kříže, a kde nic z toho není dobře vidět, pět souhvězdí po sobě. Nejdřív ověří a nakreslí Výzkum. Pořadí prvních souhvězdí držet jako seznam, který jde měnit.
 - **VÝZKUM, jeden celek:**
   1. Volba „kdo jsem“: astronom, nadšenec do hvězd, astrolog, nadšenec do horoskopů. Hra se podle ní trochu přizpůsobí.
   2. Datum narození, na začátku nebo po prvním souhvězdí.
@@ -54,7 +67,7 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 ## Ovládání a nabídka
 - **PLATÍ (23. 12.):** v Nastavení → Developer (jen mimo ostrou verzi) možnost začít jako nový uživatel: smaže postup, nastavení i všechno ostatní a appka začne od první obrazovky. Návrh Minie: předtím uložit zálohu a nabídnout „Vrátit můj postup“.
 - **PLATÍ (23. 12.):** dalekohled se zapíná ikonou.
-- **VÝZKUM, dělá Design s Továrnou:** spodní tlačítka „Dalekohled“ a „Kde jsou?“ jsou podle Vojty „hrozně slabé“, navrhnout lepší. Nejvýš 3 varianty na opravdové obrazovce.
+- **PLATÍ (24. 12., volba 5), návrh hotový:** spodní tlačítka „Dalekohled“ a „Kde jsou?“ jsou podle Vojty „hrozně slabé“, navrhnout lepší. Nejvýš 3 varianty na opravdové obrazovce.
 - **PLATÍ:** zvuk a vibrace jen v Nastavení. Na telefonu na šířku zůstává hlavní tlačítko přilepené dole (výjimka jen pro Mirasky).
 - **PLATÍ:** čínská obloha je zdarma. Celé nebe = jen dnešních 5 placených obloh. Nákupy jsou zatím atrapa. Příběhy placených obloh se překládají do 18 jazyků (24. 12. ve 2:00).
 
@@ -62,8 +75,8 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start na dnešních kouscích.
 1. Zrušit kousky slabých hvězd a kousek ze Snímku noci, rozdělení na kousky jedním tahem.
 2. Ceny, opakování a zrušení čekání, vyměnitelný seznam prvních souhvězdí.
-3. Po dalším Vojtově ano: nové spodní ovládání, první návštěva, stupně obtížnosti, Okolí.
-4. Výzkum: astrologie s onboardingem, pak vize. Stavět až po Vojtově ano.
+3. Schváleno 24. 12., stavět v tomhle pořadí: spojované hvězdy vždy vidět a spodní ovládání, zrušení vylepšení a vrácení světla, Mlhovina podle postupu, pět stupňů obtížnosti, první návštěva, Okolí (Kukátko).
+4. Potom otázka po prvním souhvězdí, znamení v profilu a týdenní horoskop. Texty připraví Výzkum, vždy „podle tradice“, bez zdravotních, finančních a osudových předpovědí.
 
 ## Změny
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
@@ -72,3 +85,4 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 - 23. 12. 2026: verze 3, ranní volby Vojty (ceny A, bez čekání, jen hvězdy souhvězdí, Snímek noci, ikona dalekohledu).
 - 23. 12. 2026 odpoledne: Developer, začít jako nový uživatel (Vojta).
 - 23. 12. 2026 večer: verze 4, zkouška na telefonu: meteory jednou za večer a až mimo displej, karty rojů, Noční fotka hvězd bez zámku na den, chyba zvuku na iPhonu.
+- 24. 12. 2026: verze 5, Vojtovo „Ano“ ke všem deseti doporučením (volby 1–9 a Mlhovina).
