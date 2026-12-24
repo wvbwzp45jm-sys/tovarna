@@ -62,3 +62,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - Výzkum: vzory karet s foto.otisk v bb2606d, převzít při dalším kole karet (spolu s posledním commitem měst). Soubory karet měst podle českého jména v mesta.json.
 - **Města v main: `af29c45`** (24. 12.), 48 zemí, 691 měst, vse.sh 8 z 8 v čisté kopii (node 14+139, native 14, hranice 20), nativní soubory beze změny. Hash předán Minii.
 - **Karty kompletní** (`~/kod/mapy-karty`, `ee58492`, nad af29c45), vse.sh 8 z 8, KARTY vypnuté, mimo main. Do main až s texty Evropy, předtím hráč s kartami zapnutými. Volba stupně při kreslení přijde s nimi.
+- **Nativní verze** (`~/kod/mapy-platforma`, nativni `1977f21`, nad af29c45, bez reklamy; s reklamou tag `nativni-s-reklamou`): vse.sh prošlo i vlastním spuštěním. Nákupy, upozornění, hodnocení vypnuté, světlá úvodní obrazovka. Swift ani Gradle nepřeložený. Čeká na Vojtovu výjimku a jeden kód.

@@ -107,6 +107,16 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - Vzor: E/`app/zamky.js`.
 - Hotovo, když: přepnutí zámku nikde jinde nemění kód a rozehraný obsah zůstane hratelný (test).
 
+**D5 Měření** · vydání, za vypínačem `MERENI`, výchozí vypnuto (Vojta 24. 12. na návrh Firebase se souhlasem hráče: „Ano připrav“)
+- **Nejdřív souhlas.** Bez Ano se knihovna nespustí a nic neodejde. Ano a Ne jsou stejně výrazné, zavření je Ne. Jen od 16 let. Vypínač „Měření hry“ v Nastavení, odvolání smaže i číslo instalace.
+- Souhlas s reklamou není souhlas s měřením. Dvě otázky nikdy po sobě, reklama a měření nikdy ve stejné návštěvě.
+- Jediné místo, odkud se posílá, s pevným seznamem událostí. Nikdy jméno, poloha z telefonu, datum narození, volný text ani reklamní identifikátor.
+- **A/B testy jen na vzhled, text a pořadí,** nikdy obtížnost, ceny ani odměny. Varianta drží, bez sítě a souhlasu platí výchozí, start na server nečeká.
+- Developer: poslední události, stav souhlasu, ruční varianta.
+- Vzor: `~/kod/mirasky-mereni` větev `mereni` (`hra/mereni.js`), zadání `zakazky/mereni/ZADANI.md`, texty `~/kod/studio/SOUKROMI-MERENI.md`.
+- Hotovo, když: síťový záznam ukáže, že nic neodejde při prvním spuštění, po Ne ani po vypnutí, a sedí štítky v obchodech, `PrivacyInfo` i zásady.
+- Appky, které hrají hlavně děti: knihovny pro reklamu ani měření nedávat, dokud to neprověří Vydavatelství.
+
 ### E. Postup a data
 
 **E1 Ukládání a záloha** · TF1
@@ -258,10 +268,11 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | C1 Nastavení | ✓ | ◐ `app/nastaveni.js`: chybí pohyb, písmo, upozornění, reklama, vzkaz, licence, verze | postupně s funkcemi |
 | C2 Developer | ◐ chybí kopie stavu | ◐ `app/vyvojar.js`: chybí stavy obchodu a reklamy; ostrá verze ho vypne, ale soubor v balíku zůstane | další, ostrý balík do vydání |
 | C3 Verze a hash | ◐ jen „1.0 · debug“ | ✗ | další |
-| D1 Reklamy | ◐ hotové s testovacími ID, vlastní ID prázdná (`hra/vydani.json`) | ✗ jen přepínač `app/prepinace.js` | nativní |
+| D1 Reklamy | ◐ hotové s testovacími ID, vlastní ID prázdná (`hra/vydani.json`) | ✗ připravená reklama vyňatá (tag `nativni-s-reklamou`), návrh výjimky čeká na Vojtu | nativní |
 | D2 Souhlasy | ◐ chybí adresa zásad | ◐ `PrivacyInfo.xcprivacy` a věta v Nastavení, souhlas není | nativní |
 | D3 Nákupy | ◐ iPhone v kódu, nákup na telefonu neověřený; Android ne | ✗ jen přepínač | nativní, ceny po Vojtovi |
 | D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ◐ `app/zamky.js` jen v E/ | další |
+| D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | Mirasky 1.1 |
 | E1 Ukládání | ✓ sit-sdk + `hra/hra.js` | ✓ `app/ulozeni.js` | |
 | E2 Přenos | ✓ `hra/prenos.js` | ✗ | vydání |
 | E3 Offline | ✓ | ✓ vše v balíku; režim letadlo na telefonu neověřen | |
