@@ -1,0 +1,3 @@
+window.tahni=(body,typ='touch')=>{const c=document.getElementById('m-platno'),r=c.getBoundingClientRect(),V=mapemo.papir.pohled();const ev=(t,p)=>c.dispatchEvent(new PointerEvent(t,{pointerId:1,isPrimary:true,pointerType:typ,bubbles:true,cancelable:true,clientX:r.left+p[0]*V.k+V.x,clientY:r.top+p[1]*V.k+V.y}));ev('pointerdown',body[0]);for(const p of body)ev('pointermove',p);ev('pointerup',body.at(-1));};
+window.cara=(chyba=4,kus=null,o=35)=>{const T=mapemo.H.o,t=T.uz?[...T.tvar,T.tvar[0]]:T.tvar,q=kus===null?null:T.useky[kus];return t.map((p,i)=>{const u=q?(i-q.a)/(q.b-q.a):-1;return u>0&&u<1?[p[0]-o*Math.sin(Math.PI*u),p[1]+o*Math.sin(Math.PI*u)]:[p[0]+chyba*Math.sin(i/9),p[1]+chyba*Math.cos(i/7)]})};
+window.cekej=(ms)=>new Promise(r=>setTimeout(r,ms));
