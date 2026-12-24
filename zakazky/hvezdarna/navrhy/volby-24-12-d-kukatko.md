@@ -17,7 +17,7 @@ Hotovo: testy sousedů pro všech 88 souhvězdí i okraje oblohy (póly, 0 h rek
 Vzhled: `navrhy/orientace-a-kukatko.md` oddíl 2. Platí celý, kromě:
 - **Počet sousedů** je ze `sousede.json` (šest), ne z makety.
 - **Pomoc po 5 s je duch prstu, ne šipka** (Design, konec `orientace-a-kukatko.md`): ukazuje, **kam táhnout prstem**, ne kde soused leží. `.sipka-mimo` tu nepoužívat, jinde znamená „leží tam“.
-- **Nalezeno:** hvězda na čáře souseda v kroužku 0,4 s, až po prvním posunu nebe. Klepnutí na jasnou hvězdu souseda ho najde také. **Dva v jednom tahu: ukázat obě jména**, druhé nesmí přepsat první (Výzkum 267b094, mění návrh Designu „ten blíž středu“; svítit může ten blíž středu, dole jsou obě).
+- **Nalezeno:** hvězda na čáře souseda v kroužku 0,4 s, až po prvním posunu nebe. Klepnutí na jasnou hvězdu souseda ho najde také. **Dva v jednom tahu: ukázat obě jména**, druhé nesmí přepsat první (Výzkum 267b094). Svítí **oba**, jména pod sebou, první ten blíž středu, bez řádku o hvězdě; místo pro dva řádky je stálé (Design, konec `orientace-a-kukatko.md`).
 - **Nález uložit hned.** Po novém načtení musí sedět počet i jména, test na to. V prototypu spadl ze 4 na 0 a hráč skončil.
 - Nápověda tahu nesmí vést k už nalezenému sousedovi ani zakrývat jeho jméno. Jméno neleží na cizím obrazci, hlavně při 200 %.
 - „Další soused“ pro čtečku a ovládání bez tahu podle podkladu Výzkumu.

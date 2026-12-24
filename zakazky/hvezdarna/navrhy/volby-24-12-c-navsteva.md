@@ -22,7 +22,7 @@ Vzhled: `navrhy/orientace-a-kukatko.md` oddíl 1, snímky `orientace-okoli-snimk
 - **Cíl před zásahem bez popisku** „Polárka“ / „Jižní pól“ a text ho nejmenuje. V testu Výzkumu 4 ze 4 hráčů mířili na popisek a pravidlo přeskočili. Kroužek a tečky zůstávají, popisek se ukáže po zásahu. Text před tahem je z podkladu Výzkumu, věta po zásahu z návrhu Designu.
 - **Uznat** konec tahu do 8° od cíle nebo do 44 px, podle toho, co je větší. Hvězdičky žádné.
 - „Ukaž mi“ podle Designu (druhý nezdar nebo 10 s klidu). Světlo tím nikdo neztrácí, žádné se nedává.
-- **Canopus a Achernar na dva tahy** (podklad oddíl 3, bod 1 až 5): Canopus k Achernaru, pak od Achernaru k rohu. Neplatí tedy věta Designu, že se druhá strana dokreslí sama. Kroužek rohu je vidět od začátku druhého tahu. Zvednutí prstu mezi tahy není chyba, první strana se hned uloží.
+- **Canopus a Achernar na dva tahy** (podklad oddíl 3, bod 1 až 5): Canopus k Achernaru, pak od Achernaru k rohu. Neplatí tedy věta Designu, že se druhá strana dokreslí sama. Kroužek rohu je vidět od začátku druhého tahu. Vzhled obou tahů, třetí strany a dvou vět po zásahu: konec `orientace-a-kukatko.md`, má přednost před tabulkou v oddílu 1. Zvednutí prstu mezi tahy není chyba, první strana se hned uloží.
   - Uznává se vzdálenost od rohu, ne od pólu. Hra říká „přibližně“.
   - Po zásahu navíc „Venku ho hledej na opačné straně, než je Orion a Sirius.“ Test: platí ve všech místech a měsících, kde se cesta nabízí.
   - Klepnutí místo tahu odpoví „Táhni prstem od jedné hvězdy k druhé.“ Platí i pro sever a Kříž.

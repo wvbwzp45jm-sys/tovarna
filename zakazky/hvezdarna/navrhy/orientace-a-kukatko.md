@@ -77,3 +77,17 @@ Obě obrazovky 390 px a 320 px při 200 % německy, Kasiopeja, na šířku, jede
 - **Nápověda v Kukátku po 5 s ukazuje tah prstu, ne polohu souseda.** Proto ne `.sipka-mimo` u okraje (ta jinde znamená „leží tam“), ale duch prstu jako v první návštěvě: limetková tečka 8 px vyjede ze středu kroužku směrem tahu o 60 % poloměru, 1,2 s, dvakrát, a zmizí při doteku. S omezeným pohybem stojící tečka a šipka od ní ve směru tahu.
 - Sousedů je šest: „Sousedé: 1 z 6“.
 - Nález: hvězda na čáře souseda v kroužku 0,4 s, nebo klepnutí na jeho jasnou hvězdu. Až po prvním posunu nebe.
+
+## Změny po testu Výzkumu 267b094 (24. 12.), platí před textem výš
+**Canopus a Achernar na dva tahy**
+- 1. tah: limetkový kroužek u Canopu, bílý u Achernaru, mezi nimi tečky. Plná vodicí čára 45 % z tabulky odpadá, hráč by neměl co kreslit. Roh zatím není vidět.
+- 2. tah: první strana zůstane plnou limetkou, limetkový kroužek se přesune k Achernaru, bílý prázdný se objeví v rohu, mezi nimi tečky.
+- Po zásahu: třetí stranu (roh–Canopus) ukázat jen tečkovaně 35 %. Není limetková, hráč ji nekreslil.
+- „Venku ho hledej na opačné straně, než je Orion a Sirius.“ je druhý odstavec `.slabe` pod hlavní větou. Záběr s jeho výškou počítá už při kreslení, ať se nebe po zásahu nehne.
+- Při `.velke-pismo` obě věty najednou zakryjí obzor. Proto po sobě: hlavní věta a „Pokračovat“, pak na stejném místě druhá věta a „Pokračovat“.
+
+**Dva sousedi jedním tahem**
+- Rozsvítit oba, ne jen toho blíž středu: limetka znamená „nalezeno“ a dole jsou obě jména. Každý má bílý kroužek u své jasné hvězdy a zešedne, až sám odjede z kroužku.
+- Dole dvě jména pod sebou, každé vlastní řádek `h2`, první ten blíž středu. Řádek o hvězdě se u dvou vynechá. Bez spojky „a“, nemusí se překládat.
+- Místo dole počítat na dva řádky vždy, kroužek pak velikost nemění.
+- Čtečka: „Býk. Blíženci. Sousedé 3 z 6.“
