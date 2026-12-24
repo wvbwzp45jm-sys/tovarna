@@ -1069,3 +1069,9 @@ Zadání: ZIVE-ZADANI.md verze 4, oddíl Meteory a animace.
 - **Oprava:** `hra/prepnuti.js` (`naDisk` zapíše a ověří čtením, `prepniOblohu` pak teprve načítá znovu). Stejně opravena ukázka balíčku, Restart onboarding a Reset save. **Pravidlo:** před `location.reload()` vždy `naDisk`, hlídá `testy/test_prepnuti.py`.
 - Každý nezdar řekne „Teď se to nenačetlo“, po přepnutí hláška „Čínská obloha (ukázka) · Hraješ“ pod HUD.
 - 82 testů OK. Na iPhonu **neověřeno**; Restart onboarding, Reset save a ukázka po opravě v prohlížeči nezkoušené.
+
+## 24. 12.: deset voleb, balík A (vývojářka, 73a4243)
+- a29dd9e hvězdy kresleného souhvězdí vidět vždy (nejmíň 2,5 px, krytí 0,55, `parametry.json` `hvezda`), 42e23b0 konec vylepšení dalekohledu a vrácené světlo (značka `stav.vraceno`), 73a4243 Mlhovina po třech celých souhvězdích (`mlhovina.odSouhvezdi`).
+- 84 testů OK, hra.js 285 804 B. V prohlížeči ověřeno na 320 px. Na iPhonu ne, překlady nečetl rodilý mluvčí.
+- Vada do A2: `.toast.nahore` při dvouřádkovém HUD zakrývá jméno souhvězdí.
+- Další v pořadí: `navrhy/volby-24-12-a2-ovladani-ceny.md` (běží), pak b-stupne, c-navsteva, d-kukatko, e-znameni.
