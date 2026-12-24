@@ -18,3 +18,7 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 - Ikona 1 s úpravou: moře `--srst-svetla`, země `--papir`, čára 62, jednodušší bota (`~/minie/data/hlaseni/mapemo-ikona-uprava.png`). **Vybírá Vojta, do té doby zůstává zástupná.**
 - Hvězdička do sady Smaragdu čeká na Vojtu, zatím kopie z Mirasek uvnitř hry.
 - **Dluh vůči Designu:** snímky atlasu, kreslení a výsledku na 390 px a na 320 px při písmu 200 % s dlouhými texty; velký světlý papír ve tmě ať zkusí hráč.
+
+## 24. 12. 2026 · Ikona č. 2 Inkoust bledne
+- **Rozhodl:** Vojta („Chceme 2.“). Ruší návrh ikony 1 i její úpravu. Blednoucí konec zesílený z 20 na 38 %, aby držel ve 29 px; čitelnost doladit s Designem. Zdroj `~/kod/mapy/navrhy/skripty/ikona_final.py`.
+- Změna ikon mění otisk nativních souborů v režimu obchod: otisky v návrhu skriptu spočítat až nakonec.
