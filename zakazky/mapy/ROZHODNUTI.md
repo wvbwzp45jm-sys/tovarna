@@ -95,3 +95,9 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 
 ## Data měst od Výzkumu, 24. 12.
 `~/kod/vyzkum/prilezitosti/slepe-mapy/mesta/` (MESTA.md, mesta.json): 41 zemí, 586 měst, 15 na zemi; Lucembursko, Kosovo, Černá Hora a Island 10, Kypr 6. **Odchylka od doslovných „15 největších“:** města, která by na telefonu splynula, nahrazuje další v pořadí. Přijato: chybějící ostrovy tenkým obrysem, Kanáry, Madeira a Azory nahradit, města nezamykat, počet obyvatel neukazovat. Neověřeno proti tištěnému školnímu atlasu, hlavně Kosovo. Staví se v `~/kod/mapy-mesta`. Mimo Evropu je ve hře 5 států (Austrálie, Brazílie, Jihoafrická republika, Mexiko, Mongolsko), data vyžádaná.
+
+## Karty schválené, 24. 12. (Vojta přes Minii)
+„Platí karty podle návrhu, s fotkou jen u hlavních měst?“ – „Ano“.
+- **Výjimka z platformy: F5 Karty**, 24. 12. 2026. Z měst mají fotku jen hlavní. Důvod: velikost balíku a shánění licencí. Zapsáno i v PLATFORMA.md.
+- Karta nahradí detail tvaru, konečné zadání pošle Design. První verze vzhledu vyjde s dnešním detailem.
+- Pořadí: Evropa, vzhled se sousedy, města, karty.

@@ -16,7 +16,7 @@ Zkratky cest: **M/** = `~/kod/mirasky/`, **P/** = `~/kod/mapy/`, **E/** = `~/kod
 
 | Datum | Appka | Výjimka | Důvod | Vojtova slova |
 |---|---|---|---|---|
-| | | zatím žádná | | |
+| 24. 12. 2026 | Mapemo | F5 Karty: fotku mají z měst jen hlavní města, ostatní města kartu bez fotky | velikost balíku (asi 20 MB) a shánění fotek s volnou licencí | „Ano“ na otázku „Platí karty podle návrhu, s fotkou jen u hlavních měst?“ |
 
 ## 2. Funkce
 
