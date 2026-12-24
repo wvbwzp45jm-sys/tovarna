@@ -117,3 +117,6 @@ Texty změřené na čtyřech vzorech Výzkumu, fotky na stropu 85 kB (tvar) a 3
 | dalších 381 měst bez fotky | 0,8 MB | 3,4 MB |
 | **obě vlny i se hrou** | **9,8 MB** | **14,9 MB** |
 Vejde se s velkou rezervou, nic se nemusí stahovat.
+
+## Města: 46 zemí, 661 měst (Výzkum eec6baf, 24. 12.)
+Přibyly Austrálie, Brazílie, JAR, Mexiko, Mongolsko, po 15. Portugalsko má zase 15. Kuba a Madagaskar vyžádané. Hlavní město JAR: Pretorie. Slabší: Mongolsko podle sčítání 2010, JAR počty za okresy, tvar Čingis neověřený.
