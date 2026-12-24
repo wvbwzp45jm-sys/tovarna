@@ -41,3 +41,6 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **Kandidát pro první TestFlight:** `~/kod/mapy` e17c2ec, testy a pět umělých hráčů, otisky ve sprava/ sedí. Neposláno, čeká na Vojtovu appku u Applu.
 - **Krok H hotový v `~/kod/mapy-evropa` větev evropa (`e8eb825`):** 63 tvarů, světadíly a vrstvy, Spojené království ze dvou částí, Rusko, `app/zamky.js` vše otevřené. Testy 8 z 8. Běží hráčka a kontrola zeměpisu. Do main spojit až po nahrání prvního TestFlightu.
 - **První TestFlight nahraný:** `e17c2ec`, build 20261224.1322, Xcode i podpis prošly. **Pravidlo:** rutina ve 3:45 nahraje každý nový commit v `~/kod/mapy` main, proto tam jen hotové a otestované věci; rozdělané v `~/kod/mapy-evropa`. Změna projektu Xcode, nativních souborů nebo balíčků = nový kód od Vojty, Minii říct předem.
+- **Společné funkce, část 1 hotová** v `~/kod/mapy-platforma` větev platforma (`13a3504`): písmo, omezený pohyb, verze a hash v Nastavení, zprávy, statistiky, licence, chyby, zkušební obchod a reklama, ostrý balík bez Developeru. vse.sh 8 z 8. Sloučení s Evropou: konflikt jen v textech (nechat oba bloky).
+- **Část 2 (nativní, jedna verze = jeden kód od Vojty)** se staví tamtéž, do main až po dohodě s Minií.
+- **Evropa:** bez Hotovo `0fe9d2e`, opravuje se hladká spojená kresba, pak hráči ev3 (cs) a ev4 (en-US).
