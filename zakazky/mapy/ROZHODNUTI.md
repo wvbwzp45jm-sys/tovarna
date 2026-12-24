@@ -69,3 +69,11 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 - **Návrh výjimky z platformy, rozhodne Vojta:** Mapemo bez reklamního proužku, jen dobrovolný „List navíc“ (jeden tvar denně napořád, souhlas až po prvním klepnutí). Důvod: papír je celý vzhled hry, výdělek z proužku zanedbatelný. Dokud neodpoví, platí seznam (proužek připravit vypnutý).
 - **Mapa v pozadí, odpověď Výzkumu 24. 12.:** návrh vyhovuje, ale mění dosavadní pravidlo, proto ho musí schválit Vojta spolu s první návštěvou. Podklady: ONBOARDING.md, oddíl „Mapa v pozadí“. Kreslit z podrobných obrysů (`data/evropa/obrysy.json`), ne z `tvary.json` (sousedi nenavazují); starší tvary jsou v `data/zdroj/obrysy.json`, nic se nedoplňuje. Ostrovy, které nejsou státem, na mapu nedávat (překryly by se). Ostatní pevnina bez jmen a bez ťuknutí, sporné ostrůvky vynechat, další světadíly až s čárkovanými úseky.
 - **Oblasti Evropy pro atlas** (Výzkum, čeká na Vojtovo OK ke vzhledu): `~/kod/vyzkum/prilezitosti/slepe-mapy/vzhled/OBLASTI.md`, šest oblastí po 5 až 8 zemích, 41 zemí.
+
+## Vojta vybral vzhled 1, 24. 12. (přes Minii)
+„Mapemo - ano beru 1. Atlas jj, s hranicemi, klidně když už máš souseda tak to tam nějak propiš když děláš tu zemi. A přidej města - top 15 měst každé země.“
+- **Vzhled 1 Vytištěný atlas** podle `~/minie/projekty/tovarna/nahledy/mapemo-vzhled/NAVRH.md` a první návštěva podle Výzkumu. Pravidlo „žádná politická mapa v pozadí“ tím končí, mapa jen podle ROZHODNUTI-HRANIC.
+- **Nakreslení sousedi při kreslení:** jen ti, které hráč už má, tlumeně, v jejich barvě, se jménem. Podobu dodá Design.
+  - *Návrh Továrny:* Obkreslit, S body a Míň bodů: soused až k hranici. Dva body a Bez bodů: soused se směrem ke společné hranici rozplyne do papíru (napoví, kde leží, ne kudy vede čára), po vyhodnocení se dokreslí až k ní. Hodnocení se nemění, tři hvězdy tak dál znamenají zpaměti. Ověřit hráči: s rozplynutím, s plnou hranicí a bez sousedů.
+- **Města:** 15 největších měst každé země, vrstva Města, po 5, 10, 15. Kde se nevejdou, míň a napsat kde. Výběr, polohy a jména dodá Výzkum. Test: každé město uvnitř své země podle našich hranic.
+- Pořadí: 1) rozdělaná verze, 2) vzhled a první návštěva, 3) sousedi, 4) města. Každá část zvlášť do TestFlightu.
