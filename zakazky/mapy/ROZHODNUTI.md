@@ -92,3 +92,6 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 | **Evropa celá** | | | **asi 38 MB, před zabalením textů** |
 | města celého světa | asi 2 800 | 35 kB | 98 MB, nevejde se |
 **Návrh:** Evropa celá v balíku, strop 50 MB vyjde a hra nepotřebuje server. Města první vlny s fotkou jen hlavní (41 × 35 kB = 1,4 MB), ostatní text a mapka, fotky přibývají. Stahování řešit až s dalšími světadíly, chce hosting a svolení Vojty; text a mapka zůstanou vždy v balíku, fotka se stáhne po klepnutí.
+
+## Data měst od Výzkumu, 24. 12.
+`~/kod/vyzkum/prilezitosti/slepe-mapy/mesta/` (MESTA.md, mesta.json): 41 zemí, 586 měst, 15 na zemi; Lucembursko, Kosovo, Černá Hora a Island 10, Kypr 6. **Odchylka od doslovných „15 největších“:** města, která by na telefonu splynula, nahrazuje další v pořadí. Přijato: chybějící ostrovy tenkým obrysem, Kanáry, Madeira a Azory nahradit, města nezamykat, počet obyvatel neukazovat. Neověřeno proti tištěnému školnímu atlasu, hlavně Kosovo. Staví se v `~/kod/mapy-mesta`. Mimo Evropu je ve hře 5 států (Austrálie, Brazílie, Jihoafrická republika, Mexiko, Mongolsko), data vyžádaná.
