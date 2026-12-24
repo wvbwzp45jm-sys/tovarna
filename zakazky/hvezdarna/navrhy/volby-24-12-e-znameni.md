@@ -21,5 +21,5 @@ Vzhled od Designu. Tři umělí hráči: kdo horoskopy čte, kdo je odmítá, as
 `navrhy/znameni-a-horoskop.md`, snímky `znameni-snimky/`. Platí celý. Navíc:
 - Kdo zvolil hvězdy nebo kreslení, má v profilu jen řádek „Co tě na obloze láká?“, který otázku otevře znovu. Slova znamení ani horoskop v něm nejsou.
 - Vysvětlivka týdne je nahoře pod datem (místo README, které ji má dole).
-- Chybějící texty (Tvoje znamení, Teď na obloze, Karta souhvězdí, Změnit znamení, Na skutečné obloze, Den, Měsíc) dodá Výzkum. Němčinu ze snímků nepřebírat.
-- „Měsíc“ je jednou část data a jednou těleso, v překladech dva různé klíče.
+- Texty jen z aktuálních `cs.json` a `en.json` (7e526ec), sedm popisků je v oddílu `otazka`. Na snímcích jsou staré věty a pracovní němčina, nepřebírat.
+- Překládat až po Vojtově ano k tónu horoskopu. Překladatelkám napsat, že `datum_mesic` je kalendářní měsíc, ne těleso.
