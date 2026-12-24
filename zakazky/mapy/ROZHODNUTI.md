@@ -33,3 +33,9 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 - **Obsah:** světadíly a v nich vrstvy (země, řeky, města, později hory, jezera, ostrovy, kraje). Začít nespornými zeměmi Evropy.
 - **Placení, zatímní směr:** vlastní světadíl zdarma (země a k nim řeky nebo města), další světadíly a vrstvy placené. Návrhy A a B z CENA.md neplatí. Připravit jen přepínatelné zámky podle světadílu a vrstvy, ceny, nákupy ani reklamu nestavět.
 - Ikona 2 a hvězdička ze Smaragdu 2.4.7 vyřešené s Designem.
+
+## Hranice Evropy: posudek Výzkumu 24. 12., čeká na potvrzení Vojty
+Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md` a `EVROPA.md`.
+- Sedm čekajících zemí doporučuje pustit (Estonsko, Bělorusko, Slovinsko, Bosna a Hercegovina, Černá Hora, Severní Makedonie, Albánie), Chorvatsko po opravě kapsy u Dunaje (Karapandža). Jednotné kreslení v tištěných atlasech Výzkum nedoložil.
+- Návrh: Kosovo samostatně a Srbsko bez něj, plná čára. Moldavsko i s Podněstřím. Kypr jeden ostrov bez vnitřní čáry. Turecko i s Hatay. Rusko zatím ne.
+- Do Vojtova OK má všechno `ceka: true`. Další světadíly: opravit i Golany a Východní Jeruzalém, Somaliland, Západní Saharu; bude potřeba čárkovaný úsek, který se nehodnotí.
