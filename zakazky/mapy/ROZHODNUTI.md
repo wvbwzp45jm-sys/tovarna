@@ -20,7 +20,7 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 - **Dluh vůči Designu:** snímky atlasu, kreslení a výsledku na 390 px a na 320 px při písmu 200 % s dlouhými texty; velký světlý papír ve tmě ať zkusí hráč.
 
 ## 24. 12. 2026 · Ikona č. 2 Inkoust bledne
-- **Rozhodl:** Vojta („Chceme 2.“). Ruší návrh ikony 1 i její úpravu. Blednoucí konec zesílený z 20 na 38 %, aby držel ve 29 px; čitelnost doladit s Designem. Zdroj `~/kod/mapy/navrhy/skripty/ikona_final.py`.
+- **Rozhodl:** Vojta („Chceme 2.“). Ruší návrh ikony 1 i její úpravu. Podoba načisto podle Designu: řeka končí uvnitř plochy, nejslabší místo 55 %, v tmavém režimu stejný obrázek. Design chce snímek plochy telefonu (světlá, tmavá, tónovaná). Zdroj `~/kod/mapy/navrhy/skripty/ikona_final.py`.
 - Změna ikon mění otisk nativních souborů v režimu obchod: otisky v návrhu skriptu spočítat až nakonec.
 
 ## 24. 12. 2026 · Společná hvězdička
