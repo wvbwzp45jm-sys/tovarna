@@ -48,3 +48,15 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md` a `EV
 - Ve sporných státech se hra nevydává: seznam zemí pro obchody doplnit před vydáním.
 - Upřesnění Výzkumu: Kaliningrad k Rusku patří, jižní Kurily nekreslit. Evropa na Rusko nečeká. Vypínání tvarů podle země nestavět; místo toho jeden seznam 17 zemí a území, kde se nevydává, a při vydání vypnout automatické přidávání nových zemí. Krok H potřebuje čárkovaný úsek, který se nehodnotí (Evropy se netýká). Asi 24 malých států jen ťukat na mapě. Tabulka: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md`.
 - **Rusko: varianta A** (celý obrys v jednom tvaru), rozhodla Minie 24. 12., Vojta to vidí a může změnit. Kaliningrad zmínit v textu pomůcky.
+
+## Vojta po vyzkoušení na iPhonu, 24. 12. (přes Minii)
+„A Mapemo funguje, už jsem si ho zkusil. … nechci klikat na žádnej done, když to dokreslím. … když to celý spojím, tak by mě to mělo automatizovaně jako vyhodnotit. A zároveň chtělo by to trošku hezčí design, takže prožeň to výzkumem, udělej onboarding, prostě všechny věci, co máme v Mirasky.“
+- **Vyhodnocení bez Hotovo** (do verze s Evropou), návrh Továrny:
+  - *Obrys:* čára se vrátila k začátku a hráč má za sebou aspoň 70 % délky a u stupňů s kroužky všechny kroužky. Spoj se potvrdí zvukem a po 0,7 s se vyhodnotí. Dotyk papíru nebo Vrátit tah to zruší. Průchod kolem začátku dřív nic nespustí.
+  - *Řeka a jeden kus:* zvednutí prstu v koncovém kroužku (z obou stran). Ve stupni bez bodů: po zvednutí prstu 2 s klid a rozumná délka, odpočet je vidět, dotyk ho zruší.
+  - *Dvě části:* až po obou.
+  - *Cesta ven:* zvednutý prst a nespojená čára, po 3 s klidu se ukáže nenápadné „Vyhodnotit takhle“. Nikdo nezůstane viset.
+  - *Města:* položení špendlíku se vyhodnotí 0,7 s po zvednutí prstu, dotyk ho posune.
+- Reklama patří mezi společné funkce, dřívější „bez reklam“ u Mapema neplatí. Ceník neschválený. Nákupy a reklama vypnuté přepínačem, nativní změny do jedné verze (jeden kód od Vojty).
+- Onboarding a vzhled čekají na Výzkum a Design.
+- Seznam společných funkcí: `~/kod/tovarna/PLATFORMA.md`.
