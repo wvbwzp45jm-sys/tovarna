@@ -25,12 +25,13 @@ def navsteva(la, lo, tz, rok, m, d):
     if la <= -15: cesta = "kriz" if V["Kříž sám"] >= HLAVNI else "canopus" if V["Achernar a Canopus"] >= NAHRADNI else None
     leh = sorted((i for i in PRIPUSTNA if A[i] >= LEHKE), key=lambda i: (lehkost(i)[3] > 4.2, skore(i)))    # nejdřív ta, která jsou venku vidět i u města
     polni = {True: "UMi", False: "Hyi"}[la > 0]; ma = cesta and A[polni] >= U_POLU
+    bez = leh[:5]    # pět lehkých, když se cesta k pólu nestaví
     leh = [i for i in leh if i != polni or not ma]
     vod = {"kasiopeja": "Cas", "kriz": "Cru"}.get(cesta)
     if vod in SV and A[vod] >= NAHRADNI: leh = [vod] + [i for i in leh if i != vod]    # hráč nejdřív nakreslí to, podle čeho pak hledá pól
     if cesta: s = leh[:2] + ["POL"] + ([polni] if ma else leh[2:3]) + (leh[2:3] if ma else leh[3:4])
     else: s = leh[:5]
-    return dict(cesta=cesta, poradi=s, hodina=hod[-1][0] if tma else None, tma=tma, vysky={k: round(v) for k, v in V.items()})
+    return dict(cesta=cesta, poradi=s, **(dict(poradi_bez_canopu=bez) if cesta == "canopus" else {}), hodina=hod[-1][0] if tma else None, tma=tma, vysky={k: round(v) for k, v in V.items()})
 def sousede(nejvys=6):
     vc = {i: [PO.v3(H["ra"][k], H["dec"][k]) for k in SO[i]["hv"]] for i in SO}; o = {}
     for i in SO:
@@ -42,7 +43,7 @@ if __name__ == "__main__":
     kam = sys.argv[1]; T = []
     for jm, la, lo, tz in PO.MISTA:
         for m in range(1, 13): T.append(dict(misto=jm, sirka=la, delka=lo, pasmo=tz, datum=f"2027-{m:02d}-21", **navsteva(la, lo, tz, 2027, m, 21)))
-    json.dump(dict(_popis="Referenční výsledky pro test hry. cesta: vuz, kasiopeja, kriz, canopus, null = pět souhvězdí. POL = krok orientace. hodina = poslední hodina, pro kterou se počítalo; null = netmí se.", pripady=T), open(kam + "/prvni-navsteva.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(dict(_popis="Referenční výsledky pro test hry. cesta: vuz, kasiopeja, kriz, canopus, null = pět souhvězdí. POL = krok orientace. poradi_bez_canopu = platí, dokud se cesta přes Canopus nestaví. hodina = poslední hodina, pro kterou se počítalo; null = netmí se.", pripady=T), open(kam + "/prvni-navsteva.json", "w"), ensure_ascii=False, indent=1)
     s = sousede(); json.dump(dict(_popis="Pět nejbližších souhvězdí podle nejmenšího úhlu mezi hvězdami na čarách; šesté je z dalších pěti do 25° to s nejjasnější hvězdou.", sousede=s), open(kam + "/sousede.json", "w"), ensure_ascii=False, indent=1)
     for jm, *_ in PO.MISTA: print(f"{jm:13s}", " ".join(f"{(x['cesta'] or '-')[:4]:4s}" for x in T if x["misto"] == jm))
     print(collections.Counter(len(x["poradi"]) for x in T), "míst bez tmy", [(x["misto"], x["datum"][5:7]) for x in T if not x["tma"]])

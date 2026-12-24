@@ -1,5 +1,5 @@
 {
- "_popis": "Referenční výsledky pro test hry. cesta: vuz, kasiopeja, kriz, canopus, null = pět souhvězdí. POL = krok orientace. hodina = poslední hodina, pro kterou se počítalo; null = netmí se.",
+ "_popis": "Referenční výsledky pro test hry. cesta: vuz, kasiopeja, kriz, canopus, null = pět souhvězdí. POL = krok orientace. poradi_bez_canopu = platí, dokud se cesta přes Canopus nestaví. hodina = poslední hodina, pro kterou se počítalo; null = netmí se.",
  "pripady": [
   {
    "misto": "Praha",
@@ -2607,6 +2607,13 @@
     "Hyi",
     "Vol"
    ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Vol",
+    "Lep"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -2847,6 +2854,13 @@
     "Hyi",
     "Phe"
    ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Del",
+    "Ret",
+    "Phe",
+    "Tuc"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -2871,6 +2885,13 @@
     "Hyi",
     "Tuc"
    ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Vol"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -2894,6 +2915,13 @@
     "POL",
     "Hyi",
     "Tuc"
+   ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Vol"
    ],
    "hodina": 22,
    "tma": true,
@@ -3111,6 +3139,13 @@
     "Hyi",
     "Aps"
    ],
+   "poradi_bez_canopu": [
+    "TrA",
+    "Hyi",
+    "Del",
+    "Aps",
+    "Ret"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -3134,6 +3169,13 @@
     "POL",
     "Hyi",
     "Phe"
+   ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Aps",
+    "Ret",
+    "Phe",
+    "Tuc"
    ],
    "hodina": 22,
    "tma": true,
@@ -3159,6 +3201,13 @@
     "Hyi",
     "Tuc"
    ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Vol"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -3182,6 +3231,13 @@
     "POL",
     "Hyi",
     "Tuc"
+   ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Vol"
    ],
    "hodina": 22,
    "tma": true,
@@ -3399,6 +3455,13 @@
     "Hyi",
     "Aps"
    ],
+   "poradi_bez_canopu": [
+    "TrA",
+    "Hyi",
+    "Del",
+    "Aps",
+    "Ret"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -3423,6 +3486,13 @@
     "Hyi",
     "Phe"
    ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Aps",
+    "Ret",
+    "Phe",
+    "Tuc"
+   ],
    "hodina": 22,
    "tma": true,
    "vysky": {
@@ -3446,6 +3516,13 @@
     "POL",
     "Hyi",
     "Tuc"
+   ],
+   "poradi_bez_canopu": [
+    "Hyi",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Vol"
    ],
    "hodina": 22,
    "tma": true,

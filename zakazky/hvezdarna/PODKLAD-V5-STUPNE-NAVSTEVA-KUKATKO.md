@@ -20,7 +20,7 @@ Výzkum → Továrna, 24. 12. 2026. Doplňuje živé zadání v5 (volby 1–6 a 
 - **Ústupek:** po 2 nových souhvězdích za sebou pod 1★ se další nová kreslí o stupeň níž, nejvýš o 4. Po 2 nových za sebou na 3★ se stupeň vrací. Cena zůstává podle pořadí. Hráči se nic nehlásí.
 - **Opakování v čase:** stupeň prvního dokreslení plus počet úspěšných opakování v čase (`stav.opak[id].k`), nejvýš 5. Opakování mimo čas je ve stupni prvního dokreslení. K záznamu je potřeba přidat stupeň prvního dokreslení; u starých uložení 1.
 - **Přepínač „Vždy s čarami“** v přístupnosti: vodítko jako ve stupni 1, odměna stejná.
-- **Věta při prvním výskytu** (jednou): 2 „Od teď svítí jen nejbližší čára.“ · 3 „Čáry si teď najdeš sám. Když se zasekneš, chvilku počkej.“ · 4 „Hvězdy teď svítí jako na skutečném nebi.“ · 5 „Víc hvězd, větší nebe. Oblohu posuneš dvěma prsty.“
+- **Věta při prvním výskytu** (jednou): 2 „Od teď svítí jen nejbližší čára.“ · 3 „Čáry teď vznikají až tvým tahem. Když se zasekneš, chvilku počkej.“ · 4 „Hvězdy teď svítí jako na skutečném nebi.“ · 5 „Víc hvězd, větší nebe. Oblohu posuneš dvěma prsty.“
 - **Překážky** (letadlo, mraky, mlha) v zadání stupňů nejsou. Návrh: nechat, jen je navázat na nový stupeň, a v prvních pěti souhvězdích žádné. Mrak nejvýš 5 s jako dnes, ať volba 4 platí.
 
 **Testy:** stupeň na hranicích 4/5, 14/15, 29/30, 54/55; ústupek a návrat; opakování ve stupni 5 už neroste; rozdělané souhvězdí přes hranici nezmění stupeň; staré uložení se načte.
@@ -56,8 +56,8 @@ Referenční výsledky pro 13 míst a 12 měsíců jsou v `prvni-navsteva.json`,
 | Jižní kříž | „Prodluž delší osu od Acruxu, čtyři a půl délky.“ | „Přibližně tady je jižní pól. Pod ním je jih.“ |
 
 - Na všechny tři přidat: „Najdeš ho i venku, bez kompasu.“ Polárku před tahem nepopisovat, jinak hráč míří na popisek a pravidlo přeskočí (24. 12., 4 ze 4).
-- Tolerance, návrh: 3★ do 4° od cíle, 2★ do 8°, dál „zkus to znovu“ bez ztráty. U jižního pólu prázdný kroužek a slovo „přibližně“.
-- **Canopus a Achernar zatím nestavět.** Umělí hráči ho v nočním testu dokončili 4 ze 6. Výzkum ho rozdělí na dva tahy a vyzkouší znovu. Do té doby na těch místech pět lehkých souhvězdí.
+- Tolerance: tah do 8° od cíle se uzná, dál „zkus to znovu“ bez ztráty. Bez hvězdiček, ty jsou jen za celé souhvězdí. U jižního pólu prázdný kroužek a slovo „přibližně“.
+- **Canopus a Achernar zatím nestavět.** Umělí hráči ho v nočním testu dokončili 4 ze 6. Výzkum ho rozdělí na dva tahy a vyzkouší znovu. Do té doby na těch místech pět lehkých souhvězdí. Jejich pořadí je v tabulce v poli `poradi_bez_canopu`.
 
 ## 4. Kukátko
 1. **Kde:** dobrovolné tlačítko „Podívat se kolem“ na výsledku dokresleného souhvězdí a na jeho kartě. Zpět jde kdykoli.
