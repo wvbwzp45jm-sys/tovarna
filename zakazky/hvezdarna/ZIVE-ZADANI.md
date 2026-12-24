@@ -24,7 +24,7 @@ Všechno **PLATÍ**:
 
 ## Kreslení
 - **PLATÍ:** hráč nakreslí každé souhvězdí celé, klidně po kouscích. Každý kousek má vyznačený start, ze kterého jde nakreslit rozumně, nejlépe jedním tahem. Dráha se může objevovat až při kreslení.
-- **PLATÍ:** prvních asi pět souhvězdí je extrémně jednoduchých a je vidět všechno. Pak obtížnost postupně roste a hráč víc odhaduje. Je to směr: která to budou a kolik jich bude v první návštěvě, se staví až po ranní volbě.
+- **PLATÍ:** prvních asi pět souhvězdí je extrémně jednoduchých a je vidět všechno. Pak obtížnost postupně roste a hráč víc odhaduje. Která to budou, určuje volba 1 a stupně obtížnosti.
 - **PLATÍ:** kousek je hotový, až když jsou spojené všechny jeho čáry a žádná hvězda nezůstane sama.
 - **PLATÍ:** drobný kousek hra sama přiblíží plynulou animací.
 - **PLATÍ (23. 12.):** kreslí se pouze hvězdy a čáry daného souhvězdí, celé. Kousky ze slabých hvězd mimo obrazec z hlavní hry zmizí, souhvězdí končí poslední čárou. Vojta: „Kreslíš pouze hvězdy daného souhvězdí. Vše okolo už je feature navíc.“ Slabá souhvězdí se kreslí stejně, celá a čarami.
@@ -43,7 +43,7 @@ Všechno **PLATÍ**:
   - Meteory po každém souhvězdí vypadají divně, mají být náhodné nebo výjimečné. Příčina: v okně roje (±2 dny od maxima) je dostane každá návštěva (`aktivniRoj` → `plan.roj`). Nejvýš jednou za večer, po prvním celém dokresleném souhvězdí (návrh Minie, Vojta nic nenamítl).
   - Každý roj má mít vlastní kartu s vysvětlením, jak funguje. Tlačítko roje nahoře ji má otevřít.
   - Meteory se nesmí zastavit na konci dráhy, mají letět až mimo displej. Příčina: `poloha()` v roj.js drží p na 1 a meteor pak 1,5 s dohasíná na místě.
-  - Vojta: „Dává smysl dalekohled až od 4. dne, když jsme změnili mechaniky času a světla?“ Jde o řádek „Montáž dalekohledu, 250 světla, od 4. dne“ (`montaz.odDne`), který odemkne Expozici. SCHVÁLENO, Vojta 23. 12. „Ano“, nový název „Noční fotka hvězd“: zámek na den zrušit, cenu 250 nechat (Výzkum přepočítá dopad na ceny A) a přejmenovat podle toho, co opravdu dělá. Zkontrolovat i Mlhovinu od 3. dne (`mlhovina.odDne`).
+  - Vojta: „Dává smysl dalekohled až od 4. dne, když jsme změnili mechaniky času a světla?“ Jde o řádek „Montáž dalekohledu, 250 světla, od 4. dne“ (`montaz.odDne`), který odemkne Expozici. SCHVÁLENO, Vojta 23. 12. „Ano“, nový název „Noční fotka hvězd“: zámek na den zrušit, cenu 250 nechat (Výzkum přepočítá dopad na ceny A) a přejmenovat podle toho, co opravdu dělá. Mlhovina: platí volba 10.
   - Vojta: „Zvuk a hudba tam je nebo ne? Nic neslyším.“ Hudba i zvuky mají být v appce zapnuté, tichý režim iPhonu je umlčí (audioSession „ambient“). Vojta: „Tichý režim nemám“, takže CHYBA, opravit a ověřit na iOS. Podezření Minie z kódu, neověřeno: 1) `Z.odemkni()` visí jen na `pointerdown`, což iOS u dotyku nemusí uznat jako gesto (zkusit i `pointerup`/`touchend`/`click`), a odmítnuté `resume()` se tiše zahodí; 2) `odemkni()` řeší jen stav „suspended“, ne iOS stav „interrupted“ po zamčení nebo hovoru. Do Developeru přidat stav zvuku a tlačítko na zkušební tón.
 - **PLATÍ:** meteory létají shora z jednoho místa různými směry, ne dole. Nakreslené souhvězdí zůstává ztlumeně vidět. Na konci animace s počtem a získaným světlem.
 - **PLATÍ:** animace se nepřeskakují, mají být krátké. Oslava celého souhvězdí se nezkracuje (4,6 s), dílčí kousek 1,2 s. „Rovnou hrát“ u kvízu zůstává.
