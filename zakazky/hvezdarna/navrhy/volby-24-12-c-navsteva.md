@@ -16,3 +16,10 @@ Zdroj: ZIVE-ZADANI.md verze 5, volba 1; NAVRH-NEBE-A-OKOLI.md oddíl 1 (přečí
 - Čísla polohy pólu a odchylek mít v testu z výpočtu, ne opsaná.
 
 Hotovo: testy pro Prahu, Dillí, Mexiko, Singapur, Buenos Aires, Ushuaiu, Sydney, São Paulo ve všech 12 měsících. Tři umělí hráči: Praha, Buenos Aires, Sydney (podle ZIVE-ZADANI i Argentina a Austrálie). Vzhled orientace potvrdí Design.
+
+## Vzhled a kde se podklady rozcházejí (24. 12. dopoledne)
+Vzhled: `navrhy/orientace-a-kukatko.md` oddíl 1, snímky `orientace-okoli-snimky/`. Platí celý, kromě:
+- **Cíl před zásahem bez popisku** „Polárka“ / „Jižní pól“ a text ho nejmenuje. V testu Výzkumu 4 ze 4 hráčů mířili na popisek a pravidlo přeskočili. Kroužek a tečky zůstávají, popisek se ukáže po zásahu. Text před tahem je z podkladu Výzkumu, věta po zásahu z návrhu Designu.
+- **Uznat** konec tahu do 8° od cíle nebo do 44 px, podle toho, co je větší. Hvězdičky žádné.
+- „Ukaž mi“ podle Designu (druhý nezdar nebo 10 s klidu). Světlo tím nikdo neztrácí, žádné se nedává.
+- Canopus a Achernar zatím nestavět.

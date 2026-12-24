@@ -12,3 +12,11 @@ Zdroj: ZIVE-ZADANI.md verze 5, volba 2; NAVRH-NEBE-A-OKOLI.md oddíl 2, možnost
 - Zavírání, Zpět a uložení nálezů i při odchodu uprostřed.
 
 Hotovo: testy sousedů pro všech 88 souhvězdí i okraje oblohy (póly, 0 h rektascenze), tři umělí hráči. Vzhled potvrdí Design.
+
+## Vzhled a kde se podklady rozcházejí (24. 12. dopoledne)
+Vzhled: `navrhy/orientace-a-kukatko.md` oddíl 2. Platí celý, kromě:
+- **Počet sousedů** je ze `sousede.json` (šest), ne z makety.
+- **Šipka pomoci** po 5 s a ukazuje, **kam táhnout prstem**, ne kde soused leží. V prototypu to bylo opačně a mátlo to.
+- **Nalezeno:** hvězda na čáře souseda v kroužku 0,4 s, až po prvním posunu nebe. Klepnutí na jasnou hvězdu souseda ho najde také. Dva naráz: ten blíž středu.
+- „Další soused“ pro čtečku a ovládání bez tahu podle podkladu Výzkumu.
+- Vstup je řádek „Co je vedle?“ na výsledku, stejný řádek i na kartě souhvězdí.
