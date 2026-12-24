@@ -122,3 +122,6 @@ Vejde se s velkou rezervou, nic se nemusí stahovat.
 Přibyly Austrálie, Brazílie, JAR, Mexiko, Mongolsko, po 15. Portugalsko má zase 15. Kuba a Madagaskar vyžádané. Hlavní město JAR: Pretorie. Slabší: Mongolsko podle sčítání 2010, JAR počty za okresy, tvar Čingis neověřený.
 - Kuba a Madagaskar dodané (Výzkum 78cd717): 48 zemí, 691 měst. Do hry jde až verze s opravami po kontrole zeměpisu. Krátké karty i pro prvních pět měst sedmi neevropských zemí (35 karet, 7 fotek), po Evropě.
 - **Konečná data měst: Výzkum ce62081**, 48 zemí, 691 měst, opravy po kontrole zeměpisu zapracované. Karty: první vydání 303, nejvýš 111 fotek; další vlna 451 měst.
+
+## Bez reklamy v prvním vydání (návrh 24. 12. 2026, konečné slovo má Vojta)
+Vydavatelství doporučuje první Mapemo bez AdMobu: hrají školáci, souhlas v EU nejde splnit s jistotou, výdělek 5 až 100 Kč měsíčně. Knihovna v appce nesmí být ani vypnutá, „List navíc“ odpadá. Stav s reklamou: větev nativni, tag `nativni-s-reklamou` v ~/kod/mapy-platforma. Důvody: `~/kod/studio/produkty/mapy/REKLAMA.md`. Měření v Mapemu také ne, viz `zakazky/mereni/ZADANI.md`.
