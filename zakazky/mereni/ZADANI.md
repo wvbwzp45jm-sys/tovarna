@@ -1,0 +1,28 @@
+# Měření přes Firebase: společná funkce platformy (24. 12. 2026)
+
+Vojta: „Chci měřit vše co jde, abys to mohl zkoumat, ab testovat a řešit všexhno kolem toho“, na návrh Firebase se souhlasem hráče: „Ano připrav“. Zadání od Minie (24. 12.).
+
+## Co má být
+1. Google Analytics for Firebase, Crashlytics, Remote Config, A/B testy; iPhone i Android, stejně v Miraskách i Mapemu, za přepínačem `MERENI` (výchozí false).
+2. Bez výslovného Ano se SDK nespustí a nic neodejde. Vypnout jde kdykoli v Nastavení a tím měření přestane. Nesmí následovat dvě podobné otázky po sobě (reklamy). Vzhled s Designem, snímek variant Minii.
+3. Bez reklamního identifikátoru, jména, polohy, data narození a volného textu. `analytika.js` v sit-sdk je jediné místo, odkud se posílá.
+4. Varianta A/B se přidělí jednou a drží. Bez sítě a bez souhlasu výchozí. Hra při startu na server nečeká.
+5. Developer: poslední události, stav souhlasu, ruční přepnutí varianty.
+6. PLATFORMA.md a tabulka, kde jsme.
+
+## Hranice
+- Účty zakládá Vojta, konfigurační soubory nejsou: zástupné hodnoty, testy bez sítě.
+- Nativní soubory a balíčky = nová žádost schvalovači. Mapemo spojit s větví `nativni` (jeden kód).
+- Mirasky 1.0 jen když bude vše ověřené do **3. 1. 2027**, jinak 1.1. Vydání se neposouvá. Přednost mají chyby z Vojtova hraní.
+- Seznam událostí a prvních testů dodá Vydavatelství.
+- Nic nestahovat bez svolení (balíčky Firebase), žádný xcodebuild ani gradle mimo noc.
+
+## Zjištěno v kódu 24. 12.
+- **Mirasky** analytiku ze sit-sdk už volají (`hra/hra.js`, `an()`), 10 událostí, fronta 500 v zařízení, odesílání napevno vypnuté.
+- **Mapemo sit-sdk nepoužívá** (spouští AdMob při startu, přebírá Zpět). `src/analytika.js` ale nic neimportuje, jde převzít samotný soubor při sestavení, beze změny a bez zbytku SDK.
+- **Chyba k opravě:** `stavSouhlasu()` v analytika.js odvozuje souhlas s měřením ze souhlasu s reklamou (UMP). Měření potřebuje vlastní souhlas, s výchozím „ne“.
+- sit-sdk se mění jen se souhlasem Minie: změna v klonu na vlastní větvi, sloučit až po jejím OK.
+- PrivacyInfo.xcprivacy v obou hrách dnes tvrdí, že se nic nesbírá; spolu s měřením se mění i štítky v obchodech a zásady soukromí.
+
+## Návrh pořadí otázek
+Otázka na měření na konci první návštěvy. Okno Googlu o reklamách až těsně před první reklamou, ta je v obou hrách nejdřív od druhé návštěvy. Hráč tak nedostane dvě otázky po sobě. Události před souhlasem se zpětně neposílají.
