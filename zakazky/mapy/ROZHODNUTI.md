@@ -94,7 +94,7 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 **Návrh:** Evropa celá v balíku, strop 50 MB vyjde a hra nepotřebuje server. Města první vlny s fotkou jen hlavní (41 × 35 kB = 1,4 MB), ostatní text a mapka, fotky přibývají. Stahování řešit až s dalšími světadíly, chce hosting a svolení Vojty; text a mapka zůstanou vždy v balíku, fotka se stáhne po klepnutí.
 
 ## Data měst od Výzkumu, 24. 12.
-`~/kod/vyzkum/prilezitosti/slepe-mapy/mesta/` (MESTA.md, mesta.json): 41 zemí, 586 měst, 15 na zemi; Lucembursko, Kosovo, Černá Hora a Island 10, Kypr 6. **Odchylka od doslovných „15 největších“:** města, která by na telefonu splynula, nahrazuje další v pořadí. Přijato: chybějící ostrovy tenkým obrysem, Kanáry, Madeira a Azory nahradit, města nezamykat, počet obyvatel neukazovat. Neověřeno proti tištěnému školnímu atlasu, hlavně Kosovo. Staví se v `~/kod/mapy-mesta`. Mimo Evropu je ve hře 5 států (Austrálie, Brazílie, Jihoafrická republika, Mexiko, Mongolsko), data vyžádaná.
+`~/kod/vyzkum/prilezitosti/slepe-mapy/mesta/` (MESTA.md, mesta.json): 41 zemí, 586 měst, 15 na zemi; Lucembursko, Kosovo, Černá Hora a Island 10, Kypr 6. **Odchylka od doslovných „15 největších“:** města, která by na telefonu splynula, nahrazuje další v pořadí. Přijato: chybějící ostrovy tenkým obrysem, Kanáry, Madeira a Azory nahradit, města nezamykat, počet obyvatel neukazovat. Neověřeno proti tištěnému školnímu atlasu, hlavně Kosovo. Staví se v `~/kod/mapy-mesta`. Mimo Evropu je ve hře 7 států (Austrálie, Brazílie, Jihoafrická republika, Kuba, Madagaskar, Mexiko, Mongolsko), data vyžádaná.
 
 ## Karty schválené, 24. 12. (Vojta přes Minii)
 „Platí karty podle návrhu, s fotkou jen u hlavních měst?“ – „Ano“.
@@ -105,3 +105,15 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 ## Sousedi při kreslení po umělé hráčce, 24. 12.
 Rozplynutí nechá v mapě „negativ“ země: obtažením mlhy ze snímku vyšlo 79 až 89 % (2★), s plnou hranicí 89 až 98 % (3★). Orientačně, hráčka obrysy už předtím viděla. **Nově:** Obkreslit, S body a Míň bodů s rozplynutím, Dva body a Bez bodů jen jména sousedů, barvy až na výsledku.
 Otevřené, zatím neměnit: hodnocení je mírné k malé kresbě (70 % velikosti = 78 %, 2★).
+
+## Velikost karet podle skutečných vzorů, 24. 12. (nahrazuje první odhad)
+Texty změřené na čtyřech vzorech Výzkumu, fotky na stropu 85 kB (tvar) a 35 kB (hlavní město), ostatní jazyky odhadem 1,4× kvůli nelatinkovým písmům, hra bez karet 1,5 MB. Nezabaleno, bez nativních knihoven (reklama).
+| | 2 jazyky | 20 jazyků |
+|---|---|---|
+| fotky, 104 kusů | 6,8 MB | 6,8 MB |
+| texty 63 tvarů | 0,2 MB | 1,3 MB |
+| texty 205 měst | 0,4 MB | 1,9 MB |
+| **první vydání i se hrou** | **8,9 MB** | **11,4 MB** |
+| dalších 381 měst bez fotky | 0,8 MB | 3,4 MB |
+| **obě vlny i se hrou** | **9,8 MB** | **14,9 MB** |
+Vejde se s velkou rezervou, nic se nemusí stahovat.
