@@ -63,3 +63,7 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **Města v main: `af29c45`** (24. 12.), 48 zemí, 691 měst, vse.sh 8 z 8 v čisté kopii (node 14+139, native 14, hranice 20), nativní soubory beze změny. Hash předán Minii.
 - **Karty kompletní** (`~/kod/mapy-karty`, `ee58492`, nad af29c45), vse.sh 8 z 8, KARTY vypnuté, mimo main. Do main až s texty Evropy, předtím hráč s kartami zapnutými. Volba stupně při kreslení přijde s nimi.
 - **Nativní verze** (`~/kod/mapy-platforma`, nativni `1977f21`, nad af29c45, bez reklamy; s reklamou tag `nativni-s-reklamou`): vse.sh prošlo i vlastním spuštěním. Nákupy, upozornění, hodnocení vypnuté, světlá úvodní obrazovka. Swift ani Gradle nepřeložený. Čeká na Vojtovu výjimku a jeden kód.
+
+## Karty: skutečná sada (24. 12. 2026 večer)
+- Větev `karty` v ~/kod/mapy-karty, `bf2866c`: 303 karet a 99 fotek z ~/kod/vyzkum 5843991. KARTY=false, mimo main. Obchodní verze s vypnutými kartami je nenese (1,5 MB), vývojářská má 7,9 MB.
+- Před zapnutím: rozhodnout o doložení (tvrzení jen z Wikipedie, vyzkum BEZ-DRUHEHO-ZDROJE.md), Vojtovo OK k podobě karty, přečtení textů, umělý hráč, celý průchod na finální sadě, sloučení s aktuálním main.
