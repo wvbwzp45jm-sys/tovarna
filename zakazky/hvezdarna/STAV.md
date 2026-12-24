@@ -1063,3 +1063,9 @@ Zadání: ZIVE-ZADANI.md verze 4, oddíl Meteory a animace.
 - **Maxima rojů podle IMO 2027** v `data/sestav.py` (`IMO_2027`). Jižní Delta Aquaridy a Alfa Capricornidy jsou o 3 dny později než dřív.
 - **Překlady karet rojů (13008e8):** všech 20 jazyků, 81 testů OK, stažení odhadem 30,3 MB. Rodilý mluvčí je nečetl, nejméně jistá je thajština a vietnamština.
 - **K opravě v datech hry:** jména rojů nejsou jednotná. nl má Kvadrantidy jako „Boötiden“, pt-BR jednotné číslo, zh-Hans dvě jména Vodnáře (水瓶座 a 宝瓶座), ko a vi míchají tvary.
+
+## 24. 12. ráno: klepnutí na čínskou oblohu nic neudělalo (Továrna, a082c3e)
+- **Příčina:** sdk zapisuje se zpožděním a po klíčích, v appce každý přes most. Hra načetla stránku znovu hned po `uloz()`, zapsala se jen `zaloha`, `postup` s novou oblohou ne. S prázdnou hrou a na webu to nebylo vidět. Zopakováno na release sestavení s napodobeným mostem Capacitoru.
+- **Oprava:** `hra/prepnuti.js` (`naDisk` zapíše a ověří čtením, `prepniOblohu` pak teprve načítá znovu). Stejně opravena ukázka balíčku, Restart onboarding a Reset save. **Pravidlo:** před `location.reload()` vždy `naDisk`, hlídá `testy/test_prepnuti.py`.
+- Každý nezdar řekne „Teď se to nenačetlo“, po přepnutí hláška „Čínská obloha (ukázka) · Hraješ“ pod HUD.
+- 82 testů OK. Na iPhonu **neověřeno**; Restart onboarding, Reset save a ukázka po opravě v prohlížeči nezkoušené.
