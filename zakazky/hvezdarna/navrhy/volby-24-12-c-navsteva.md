@@ -22,4 +22,4 @@ Vzhled: `navrhy/orientace-a-kukatko.md` oddíl 1, snímky `orientace-okoli-snimk
 - **Cíl před zásahem bez popisku** „Polárka“ / „Jižní pól“ a text ho nejmenuje. V testu Výzkumu 4 ze 4 hráčů mířili na popisek a pravidlo přeskočili. Kroužek a tečky zůstávají, popisek se ukáže po zásahu. Text před tahem je z podkladu Výzkumu, věta po zásahu z návrhu Designu.
 - **Uznat** konec tahu do 8° od cíle nebo do 44 px, podle toho, co je větší. Hvězdičky žádné.
 - „Ukaž mi“ podle Designu (druhý nezdar nebo 10 s klidu). Světlo tím nikdo neztrácí, žádné se nedává.
-- Canopus a Achernar zatím nestavět.
+- Canopus a Achernar zatím nestavět. Test na těch 11 místech a měsících čeká pole `poradi_bez_canopu` z `prvni-navsteva.json`.
