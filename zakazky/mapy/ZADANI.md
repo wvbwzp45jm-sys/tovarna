@@ -39,7 +39,7 @@ Student 13+ před písemkou až v etapě 4, doma se ověřit nedá.
 | | Co | Stav |
 |---|---|---|
 | 1 | Jádro bez obrazovky: data 40 tvarů, hodnocení, procvičení, opakování, testy | hotovo 24. 12. |
-| 1b | Holá verze na telefonu: 3 tvary včetně Česka, Vojta i Anna po 10 minutách. Projde, když oba chtějí další pokus a s hvězdičkami souhlasí aspoň v 8 z 10 kreseb | na řadě, čeká na jejich čas |
+| 1b | Holá verze na telefonu: 3 tvary včetně Česka, Vojta i Anna po 10 minutách. Projde, když oba chtějí další pokus a s hvězdičkami souhlasí aspoň v 8 z 10 kreseb | postavená 24. 12. (~/kod/mapy d556634, `hra/`, sestavuje `hra/sestav.py`): Česko, Vltava, Itálie; čeká na Vojtu a Annu |
 | 2 | Vzhled ve třech variantách podle Smaragdu → Vojta | až po 1b |
 | 3 | Hratelná verze s 8 tvary → dva týdny doma, začít až po svátcích | |
 
@@ -58,7 +58,8 @@ Student 13+ před písemkou až v etapě 4, doma se ověřit nedá.
 ## Co ukázala stavba jádra
 - **Obsah a dávka nejdou k sobě.** Při dávce tří tvarů denně a 85% úspěšnosti hráč projde 19 tvarů za čtvrt roku a všech 40 skoro za rok (při 95 % za čtyři měsíce). První verze s 8 tvary na týden doma bohatě stačí. Počítáno s náhodnou úspěšností bez učení, skutečný hráč bude rychlejší.
 - Bez brzdy nových tvarů roste fronta až na 57 položek, proto hra nový tvar nabídne, jen když se dnešní opakování vejde do dávky.
-- Skoro rovné řeky (Amazonka, Pád, Temže) jsou slabé hádanky: rovná čára na nich dostane až 2★. Do domácího testu nepůjdou a z obsahu navrhuji Pád, Temži a Amazonku vyřadit.
+- Skoro rovné řeky (Amazonka, Pád, Temže) jsou slabé hádanky: rovná čára na nich dostane až 2★. Do domácího testu nepůjdou a z obsahu jsou vyřazené (Minie, 24. 12.).
+- **K rozhodnutí po 1b:** Česko „S body“ nakreslené šesti rovnými čarami dostane 89 % a 2★. Jestli to Vojtovi nebo Anně nebude sedět, zpřísnit strop za chybějící ohyby.
 - Řeky Natural Earth jsou o 2–25 % kratší než ve skutečnosti (chybí meandry). Tvar pro prst sedí, délku v km z dat neukazovat.
 - Lesotho uvnitř Jihoafrické republiky se nekreslí.
 
