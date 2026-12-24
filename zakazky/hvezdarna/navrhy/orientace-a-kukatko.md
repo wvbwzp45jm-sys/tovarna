@@ -71,3 +71,9 @@ V arabštině se zrcadlí HUD a texty, **nebe nikdy**.
 
 ## Snímky ke kontrole
 Obě obrazovky 390 px a 320 px při 200 % německy, Kasiopeja, na šířku, jeden stav arabsky, výsledek s „Co je vedle?“ i pruhem šetření.
+
+## Změny po nočním testu (Továrna a Design systém, 24. 12.), platí před textem výš
+- **Popisek cíle až po zásahu.** Při kreslení jen bílý kroužek a tečky, věta cíl nejmenuje: „Prodluž čáru od Velkého vozu až do kroužku.“
+- **Nápověda v Kukátku po 5 s ukazuje tah prstu, ne polohu souseda.** Proto ne `.sipka-mimo` u okraje (ta jinde znamená „leží tam“), ale duch prstu jako v první návštěvě: limetková tečka 8 px vyjede ze středu kroužku směrem tahu o 60 % poloměru, 1,2 s, dvakrát, a zmizí při doteku. S omezeným pohybem stojící tečka a šipka od ní ve směru tahu.
+- Sousedů je šest: „Sousedé: 1 z 6“.
+- Nález: hvězda na čáře souseda v kroužku 0,4 s, nebo klepnutí na jeho jasnou hvězdu. Až po prvním posunu nebe.
