@@ -1092,3 +1092,6 @@ Vojta: 1.0 s nákupy i reklamou, vydat dřív; „Jak se ti hraje?“ jen v Nast
 | nákupy, reklama, Xcode | a359ef7741fb83ac8 | ~/kod/mirasky-prace/obchod (větev xcode-1-0 až po schválení) |
 
 Přenos do hlavního repa dělá jen Továrna (fetch z kopie a cherry-pick), pořadí stupně → obchod → návštěva → Kukátko, po každém celá sada. Potom ověření v prohlížeči a umělí hráči (Praha, Buenos Aires, Sydney).
+- **Přechod z TestFlightu:** nahraný je eaef74f (build 20261224.0829), stejná kopie je v `~/kod/mirasky/dist/overeni-a2`. Před předáním spojené verze: uložení z ní (rozdělané i dokončené souhvězdí, koupená obloha, čínská obloha, Mlhovina, Noční fotka, světlo) načíst novou verzí na stejné adrese, porovnat postup, světlo, rekordy a nákupy, a přidat je do `testy/stara_ulozeni.json`.
+- Reklama potvrzená Minií: tichý řádek v 1. návštěvě (snímek pro Vojtu), 320 × 50 na kartě do 1.0; bez reklamy nesmí zůstat prázdné místo.
+- Kontrola jmen svet-1 pro 1.1: `~/minie/data/hlaseni/mirasky-kontrola-jmen.md`.
