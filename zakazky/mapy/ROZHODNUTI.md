@@ -12,3 +12,9 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 
 ## 24. 12. 2026 · Celá appka hned, jméno Mapemo
 - **Rozhodl:** Vojta (přes Minii). Ruší pořadí 1b → vzhled → dva týdny doma. Tři volby (první země, města jen navíc, blednutí) podle Výzkumu, Vojta je může změnit.
+
+## 24. 12. 2026 · Připomínky Designu (nejde o Vojtovo rozhodnutí)
+- Směr A ano. List bez stínu, kroužek pro navázání oranžový s obrysem inkoustu, „Vrátit tah“ místo „Zpět“, barvy papíru jen uvnitř listu, list jako skutečné tlačítko.
+- Ikona 1 s úpravou: moře `--srst-svetla`, země `--papir`, čára 62, jednodušší bota (`~/minie/data/hlaseni/mapemo-ikona-uprava.png`). **Vybírá Vojta, do té doby zůstává zástupná.**
+- Hvězdička do sady Smaragdu čeká na Vojtu, zatím kopie z Mirasek uvnitř hry.
+- **Dluh vůči Designu:** snímky atlasu, kreslení a výsledku na 390 px a na 320 px při písmu 200 % s dlouhými texty; velký světlý papír ve tmě ať zkusí hráč.
