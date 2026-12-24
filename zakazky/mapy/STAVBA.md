@@ -38,3 +38,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **Krok G hotový (`ef9ac85`):** 20 zemí, 12 připravených (Francie, Belgie, Nizozemsko, Lucembursko, Dánsko = Jutsko, Norsko, Lotyšsko, Litva, Ukrajina, Řecko, Irsko, Spojené království), 8 s `ceka: true` čeká na Výzkum a Vojtu. Krok H musí `ceka` respektovat, rozdělit kódy FR, NL, GR, GB a přidat do `testy/vse.sh` `hranice_test.py` a `evropa_test.mjs`.
 - **Evropa kompletní (`d92466e`):** 25 zemí, nic nečeká, testy ve `vse.sh`. Rusko má varianty v `navrhy/rusko/` (`7d873b9`), doporučená A (celé, bez Kaliningradu), čeká na výběr.
 - **Krok H se staví v `~/kod/mapy-evropa`, větev `evropa`.** `~/kod/mapy` main zůstává na 37 tvarech pro první TestFlight; spojit až po jeho nahrání.
+- **Kandidát pro první TestFlight:** `~/kod/mapy` e17c2ec, testy a pět umělých hráčů, otisky ve sprava/ sedí. Neposláno, čeká na Vojtovu appku u Applu.
