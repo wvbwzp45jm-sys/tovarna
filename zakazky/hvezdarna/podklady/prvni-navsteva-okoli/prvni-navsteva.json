@@ -1,0 +1,3749 @@
+{
+ "_popis": "Referenční výsledky pro test hry. cesta: vuz, kasiopeja, kriz, canopus, null = pět souhvězdí. POL = krok orientace. hodina = poslední hodina, pro kterou se počítalo; null = netmí se.",
+ "pripady": [
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-01-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 47,
+    "Kasiopeja": 56,
+    "Kříž a Ukazatele": -60,
+    "Kříž sám": -47,
+    "Achernar a Canopus": -21
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-02-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 63,
+    "Kasiopeja": 42,
+    "Kříž a Ukazatele": -46,
+    "Kříž sám": -34,
+    "Achernar a Canopus": -30
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-03-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Per",
+    "POL",
+    "UMi",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 75,
+    "Kasiopeja": 31,
+    "Kříž a Ukazatele": -35,
+    "Kříž sám": -27,
+    "Achernar a Canopus": -42
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-04-21",
+   "cesta": "vuz",
+   "poradi": [
+    "CrB",
+    "Cnc",
+    "POL",
+    "UMi",
+    "Boo"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 78,
+    "Kasiopeja": 19,
+    "Kříž a Ukazatele": -30,
+    "Kříž sám": -25,
+    "Achernar a Canopus": -65
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-05-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Vir",
+    "CrB",
+    "POL",
+    "UMi",
+    "Boo"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 71,
+    "Kasiopeja": 17,
+    "Kříž a Ukazatele": -23,
+    "Kříž sám": -23,
+    "Achernar a Canopus": -80
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-06-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Cep",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 23,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 48,
+    "Kasiopeja": 24,
+    "Kříž a Ukazatele": -31,
+    "Kříž sám": -31,
+    "Achernar a Canopus": -68
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-07-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 23,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 34,
+    "Kasiopeja": 33,
+    "Kříž a Ukazatele": -40,
+    "Kříž sám": -40,
+    "Achernar a Canopus": -85
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-08-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 28,
+    "Kasiopeja": 38,
+    "Kříž a Ukazatele": -46,
+    "Kříž sám": -46,
+    "Achernar a Canopus": -84
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-09-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 28,
+    "Kasiopeja": 50,
+    "Kříž a Ukazatele": -46,
+    "Kříž sám": -46,
+    "Achernar a Canopus": -66
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-10-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 20,
+    "Kasiopeja": 63,
+    "Kříž a Ukazatele": -61,
+    "Kříž sám": -61,
+    "Achernar a Canopus": -49
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-11-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 23,
+    "Kasiopeja": 75,
+    "Kříž a Ukazatele": -80,
+    "Kříž sám": -76,
+    "Achernar a Canopus": -27
+   }
+  },
+  {
+   "misto": "Praha",
+   "sirka": 50.08,
+   "delka": 14.42,
+   "pasmo": "Europe/Prague",
+   "datum": "2027-12-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 33,
+    "Kasiopeja": 72,
+    "Kříž a Ukazatele": -75,
+    "Kříž sám": -62,
+    "Achernar a Canopus": -21
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-01-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 42,
+    "Kasiopeja": 49,
+    "Kříž a Ukazatele": -53,
+    "Kříž sám": -39,
+    "Achernar a Canopus": -13
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-02-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 57,
+    "Kasiopeja": 34,
+    "Kříž a Ukazatele": -38,
+    "Kříž sám": -25,
+    "Achernar a Canopus": -23
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-03-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Per",
+    "POL",
+    "UMi",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 62,
+    "Kasiopeja": 28,
+    "Kříž a Ukazatele": -32,
+    "Kříž sám": -22,
+    "Achernar a Canopus": -29
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-04-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Vir",
+    "CrB",
+    "POL",
+    "UMi",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 69,
+    "Kasiopeja": 13,
+    "Kříž a Ukazatele": -21,
+    "Kříž sám": -15,
+    "Achernar a Canopus": -52
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-05-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Vir",
+    "CrB",
+    "POL",
+    "UMi",
+    "Boo"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 62,
+    "Kasiopeja": 7,
+    "Kříž a Ukazatele": -14,
+    "Kříž sám": -14,
+    "Achernar a Canopus": -72
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-06-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Vir",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 49,
+    "Kasiopeja": 12,
+    "Kříž a Ukazatele": -18,
+    "Kříž sám": -18,
+    "Achernar a Canopus": -68
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-07-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Cep",
+    "POL",
+    "UMi",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 33,
+    "Kasiopeja": 20,
+    "Kříž a Ukazatele": -27,
+    "Kříž sám": -27,
+    "Achernar a Canopus": -72
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-08-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 25,
+    "Kasiopeja": 31,
+    "Kříž a Ukazatele": -33,
+    "Kříž sám": -33,
+    "Achernar a Canopus": -76
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-09-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 19,
+    "Kasiopeja": 44,
+    "Kříž a Ukazatele": -40,
+    "Kříž sám": -40,
+    "Achernar a Canopus": -60
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-10-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 10,
+    "Kasiopeja": 56,
+    "Kříž a Ukazatele": -55,
+    "Kříž sám": -55,
+    "Achernar a Canopus": -42
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-11-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 15,
+    "Kasiopeja": 66,
+    "Kříž a Ukazatele": -70,
+    "Kříž sám": -67,
+    "Achernar a Canopus": -19
+   }
+  },
+  {
+   "misto": "New York",
+   "sirka": 40.71,
+   "delka": -74.0,
+   "pasmo": "America/New_York",
+   "datum": "2027-12-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 26,
+    "Kasiopeja": 64,
+    "Kříž a Ukazatele": -66,
+    "Kříž sám": -54,
+    "Achernar a Canopus": -13
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-01-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 40,
+    "Kasiopeja": 44,
+    "Kříž a Ukazatele": -47,
+    "Kříž sám": -33,
+    "Achernar a Canopus": -9
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-02-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 54,
+    "Kasiopeja": 28,
+    "Kříž a Ukazatele": -32,
+    "Kříž sám": -20,
+    "Achernar a Canopus": -21
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-03-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Vir",
+    "Per",
+    "POL",
+    "UMi",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 63,
+    "Kasiopeja": 17,
+    "Kříž a Ukazatele": -21,
+    "Kříž sám": -12,
+    "Achernar a Canopus": -34
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-04-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Vir",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 64,
+    "Kasiopeja": 7,
+    "Kříž a Ukazatele": -11,
+    "Kříž sám": -9,
+    "Achernar a Canopus": -50
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-05-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 62,
+    "Kasiopeja": 4,
+    "Kříž a Ukazatele": -9,
+    "Kříž sám": -9,
+    "Achernar a Canopus": -64
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-06-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Vir",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 50,
+    "Kasiopeja": 12,
+    "Kříž a Ukazatele": -11,
+    "Kříž sám": -11,
+    "Achernar a Canopus": -62
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-07-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Vir",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 35,
+    "Kasiopeja": 22,
+    "Kříž a Ukazatele": -19,
+    "Kříž sám": -19,
+    "Achernar a Canopus": -62
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-08-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 20,
+    "Kasiopeja": 34,
+    "Kříž a Ukazatele": -30,
+    "Kříž sám": -30,
+    "Achernar a Canopus": -64
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-09-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 8,
+    "Kasiopeja": 47,
+    "Kříž a Ukazatele": -46,
+    "Kříž sám": -46,
+    "Achernar a Canopus": -46
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-10-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 3,
+    "Kasiopeja": 58,
+    "Kříž a Ukazatele": -60,
+    "Kříž sám": -60,
+    "Achernar a Canopus": -28
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-11-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 11,
+    "Kasiopeja": 62,
+    "Kříž a Ukazatele": -65,
+    "Kříž sám": -62,
+    "Achernar a Canopus": -13
+   }
+  },
+  {
+   "misto": "Tokio",
+   "sirka": 35.68,
+   "delka": 139.7,
+   "pasmo": "Asia/Tokyo",
+   "datum": "2027-12-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "UMi",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 24,
+    "Kasiopeja": 59,
+    "Kříž a Ukazatele": -60,
+    "Kříž sám": -49,
+    "Achernar a Canopus": -7
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-01-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "Ari",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 29,
+    "Kasiopeja": 43,
+    "Kříž a Ukazatele": -46,
+    "Kříž sám": -33,
+    "Achernar a Canopus": 0
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-02-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "UMi",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 44,
+    "Kasiopeja": 27,
+    "Kříž a Ukazatele": -31,
+    "Kříž sám": -18,
+    "Achernar a Canopus": -10
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-03-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lep",
+    "Per",
+    "POL",
+    "UMi",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 54,
+    "Kasiopeja": 14,
+    "Kříž a Ukazatele": -18,
+    "Kříž sám": -8,
+    "Achernar a Canopus": -23
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-04-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Vir",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 57,
+    "Kasiopeja": 3,
+    "Kříž a Ukazatele": -7,
+    "Kříž sám": -2,
+    "Achernar a Canopus": -40
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-05-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Vir",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 56,
+    "Kasiopeja": -4,
+    "Kříž a Ukazatele": -3,
+    "Kříž sám": -2,
+    "Achernar a Canopus": -54
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-06-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 42,
+    "Kasiopeja": 3,
+    "Kříž a Ukazatele": -5,
+    "Kříž sám": -5,
+    "Achernar a Canopus": -55
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-07-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lyr",
+    "Vir",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 27,
+    "Kasiopeja": 12,
+    "Kříž a Ukazatele": -14,
+    "Kříž sám": -14,
+    "Achernar a Canopus": -59
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-08-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 19,
+    "Kasiopeja": 24,
+    "Kříž a Ukazatele": -20,
+    "Kříž sám": -20,
+    "Achernar a Canopus": -62
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-09-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 5,
+    "Kasiopeja": 37,
+    "Kříž a Ukazatele": -35,
+    "Kříž sám": -35,
+    "Achernar a Canopus": -47
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-10-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -3,
+    "Kasiopeja": 49,
+    "Kříž a Ukazatele": -50,
+    "Kříž sám": -50,
+    "Achernar a Canopus": -29
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-11-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 1,
+    "Kasiopeja": 55,
+    "Kříž a Ukazatele": -59,
+    "Kříž sám": -59,
+    "Achernar a Canopus": -12
+   }
+  },
+  {
+   "misto": "Dillí",
+   "sirka": 28.6,
+   "delka": 77.2,
+   "pasmo": "Asia/Kolkata",
+   "datum": "2027-12-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "Lep",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 13,
+    "Kasiopeja": 55,
+    "Kříž a Ukazatele": -56,
+    "Kříž sám": -48,
+    "Achernar a Canopus": 0
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-01-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lep",
+    "POL",
+    "Ari",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 20,
+    "Kasiopeja": 37,
+    "Kříž a Ukazatele": -39,
+    "Kříž sám": -27,
+    "Achernar a Canopus": 8
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-02-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Lep",
+    "Ari",
+    "POL",
+    "Per",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 34,
+    "Kasiopeja": 21,
+    "Kříž a Ukazatele": -25,
+    "Kříž sám": -11,
+    "Achernar a Canopus": -1
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-03-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Lep",
+    "POL",
+    "UMi",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 44,
+    "Kasiopeja": 8,
+    "Kříž a Ukazatele": -12,
+    "Kříž sám": 0,
+    "Achernar a Canopus": -14
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-04-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Vir",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 48,
+    "Kasiopeja": -4,
+    "Kříž a Ukazatele": 1,
+    "Kříž sám": 7,
+    "Achernar a Canopus": -30
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-05-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Vir",
+    "POL",
+    "UMi",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 48,
+    "Kasiopeja": -12,
+    "Kříž a Ukazatele": 7,
+    "Kříž sám": 7,
+    "Achernar a Canopus": -45
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-06-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 41,
+    "Kasiopeja": -7,
+    "Kříž a Ukazatele": 7,
+    "Kříž sám": 7,
+    "Achernar a Canopus": -47
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-07-21",
+   "cesta": "vuz",
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 29,
+    "Kasiopeja": 2,
+    "Kříž a Ukazatele": 1,
+    "Kříž sám": 1,
+    "Achernar a Canopus": -48
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-08-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 13,
+    "Kasiopeja": 14,
+    "Kříž a Ukazatele": -10,
+    "Kříž sám": -10,
+    "Achernar a Canopus": -55
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-09-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -2,
+    "Kasiopeja": 28,
+    "Kříž a Ukazatele": -26,
+    "Kříž sám": -26,
+    "Achernar a Canopus": -42
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-10-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "UMi",
+    "Cep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -12,
+    "Kasiopeja": 39,
+    "Kříž a Ukazatele": -40,
+    "Kříž sám": -40,
+    "Achernar a Canopus": -24
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-11-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "POL",
+    "Cep",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -8,
+    "Kasiopeja": 45,
+    "Kříž a Ukazatele": -50,
+    "Kříž sám": -50,
+    "Achernar a Canopus": -6
+   }
+  },
+  {
+   "misto": "Mexiko",
+   "sirka": 19.4,
+   "delka": -99.1,
+   "pasmo": "America/Mexico_City",
+   "datum": "2027-12-21",
+   "cesta": "kasiopeja",
+   "poradi": [
+    "Cas",
+    "Cep",
+    "POL",
+    "Lep",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 4,
+    "Kasiopeja": 45,
+    "Kříž a Ukazatele": -48,
+    "Kříž sám": -41,
+    "Achernar a Canopus": 8
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-01-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Lep",
+    "Ari",
+    "Per",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 17,
+    "Kasiopeja": 30,
+    "Kříž a Ukazatele": -32,
+    "Kříž sám": -20,
+    "Achernar a Canopus": 14
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-02-21",
+   "cesta": null,
+   "poradi": [
+    "Lep",
+    "Ari",
+    "Per",
+    "Aur",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 31,
+    "Kasiopeja": 15,
+    "Kříž a Ukazatele": -18,
+    "Kříž sám": -5,
+    "Achernar a Canopus": 3
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-03-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Lep",
+    "Aur",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 40,
+    "Kasiopeja": 1,
+    "Kříž a Ukazatele": -5,
+    "Kříž sám": 7,
+    "Achernar a Canopus": -11
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-04-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "CrB",
+    "Cnc",
+    "Boo"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 42,
+    "Kasiopeja": -11,
+    "Kříž a Ukazatele": 7,
+    "Kříž sám": 13,
+    "Achernar a Canopus": -28
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-05-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "CrB",
+    "Cnc",
+    "Oph"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 42,
+    "Kasiopeja": -19,
+    "Kříž a Ukazatele": 12,
+    "Kříž sám": 13,
+    "Achernar a Canopus": -41
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-06-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "Vir",
+    "CrB",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 34,
+    "Kasiopeja": -11,
+    "Kříž a Ukazatele": 12,
+    "Kříž sám": 12,
+    "Achernar a Canopus": -41
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-07-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "Vir",
+    "Del",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 22,
+    "Kasiopeja": -2,
+    "Kříž a Ukazatele": 5,
+    "Kříž sám": 5,
+    "Achernar a Canopus": -41
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-08-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 6,
+    "Kasiopeja": 11,
+    "Kříž a Ukazatele": -7,
+    "Kříž sám": -7,
+    "Achernar a Canopus": -48
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -9,
+    "Kasiopeja": 24,
+    "Kříž a Ukazatele": -23,
+    "Kříž sám": -23,
+    "Achernar a Canopus": -35
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-10-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Lyr",
+    "Cep",
+    "Del",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -18,
+    "Kasiopeja": 35,
+    "Kříž a Ukazatele": -37,
+    "Kříž sám": -37,
+    "Achernar a Canopus": -17
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-11-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Cep",
+    "Del",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -12,
+    "Kasiopeja": 40,
+    "Kříž a Ukazatele": -45,
+    "Kříž sám": -45,
+    "Achernar a Canopus": 1
+   }
+  },
+  {
+   "misto": "Bangkok",
+   "sirka": 13.75,
+   "delka": 100.5,
+   "pasmo": "Asia/Bangkok",
+   "datum": "2027-12-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Lep",
+    "Ari",
+    "Per",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 1,
+    "Kasiopeja": 40,
+    "Kříž a Ukazatele": -42,
+    "Kříž sám": -34,
+    "Achernar a Canopus": 15
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-01-21",
+   "cesta": null,
+   "poradi": [
+    "Phe",
+    "Lep",
+    "Ari",
+    "Per",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 1,
+    "Kasiopeja": 24,
+    "Kříž a Ukazatele": -25,
+    "Kříž sám": -15,
+    "Achernar a Canopus": 25
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-02-21",
+   "cesta": null,
+   "poradi": [
+    "Lep",
+    "Ari",
+    "Per",
+    "Aur",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 15,
+    "Kasiopeja": 10,
+    "Kříž a Ukazatele": -13,
+    "Kříž sám": 0,
+    "Achernar a Canopus": 19
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-03-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Lep",
+    "Aur",
+    "Cnc",
+    "Pup"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 25,
+    "Kasiopeja": -4,
+    "Kříž a Ukazatele": 0,
+    "Kříž sám": 14,
+    "Achernar a Canopus": 5
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-04-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Lep",
+    "Cnc",
+    "Pup"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 30,
+    "Kasiopeja": -18,
+    "Kříž a Ukazatele": 14,
+    "Kříž sám": 23,
+    "Achernar a Canopus": -11
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-05-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "CrB",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 30,
+    "Kasiopeja": -28,
+    "Kříž a Ukazatele": 24,
+    "Kříž sám": 25,
+    "Achernar a Canopus": -25
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-06-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "CrB",
+    "Oph"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 26,
+    "Kasiopeja": -26,
+    "Kříž a Ukazatele": 25,
+    "Kříž sám": 25,
+    "Achernar a Canopus": -32
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-07-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Lyr",
+    "Vir",
+    "Del",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 16,
+    "Kasiopeja": -17,
+    "Kříž a Ukazatele": 20,
+    "Kříž sám": 20,
+    "Achernar a Canopus": -30
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-08-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Vir",
+    "Del",
+    "CrB",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 2,
+    "Kasiopeja": -5,
+    "Kříž a Ukazatele": 9,
+    "Kříž sám": 9,
+    "Achernar a Canopus": -35
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -14,
+    "Kasiopeja": 8,
+    "Kříž a Ukazatele": -6,
+    "Kříž sám": -6,
+    "Achernar a Canopus": -30
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-10-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "Phe",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -27,
+    "Kasiopeja": 20,
+    "Kříž a Ukazatele": -21,
+    "Kříž sám": -21,
+    "Achernar a Canopus": -14
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-11-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Del",
+    "Phe",
+    "Sge",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -28,
+    "Kasiopeja": 27,
+    "Kříž a Ukazatele": -31,
+    "Kříž sám": -31,
+    "Achernar a Canopus": 4
+   }
+  },
+  {
+   "misto": "Singapur",
+   "sirka": 1.35,
+   "delka": 103.8,
+   "pasmo": "Asia/Singapore",
+   "datum": "2027-12-21",
+   "cesta": null,
+   "poradi": [
+    "Cas",
+    "Phe",
+    "Lep",
+    "Ari",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -16,
+    "Kasiopeja": 28,
+    "Kříž a Ukazatele": -30,
+    "Kříž sám": -27,
+    "Achernar a Canopus": 21
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-01-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Phe",
+    "Lep",
+    "Ari",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 2,
+    "Kasiopeja": 9,
+    "Kříž a Ukazatele": -12,
+    "Kříž sám": 1,
+    "Achernar a Canopus": 31
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-02-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Lep",
+    "Aur",
+    "Cnc",
+    "Dor"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 14,
+    "Kasiopeja": -6,
+    "Kříž a Ukazatele": 2,
+    "Kříž sám": 16,
+    "Achernar a Canopus": 17
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-03-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "Lep",
+    "Aur"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 21,
+    "Kasiopeja": -20,
+    "Kříž a Ukazatele": 15,
+    "Kříž sám": 27,
+    "Achernar a Canopus": 2
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-04-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "Cnc",
+    "Pup"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 22,
+    "Kasiopeja": -32,
+    "Kříž a Ukazatele": 28,
+    "Kříž sám": 33,
+    "Achernar a Canopus": -13
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-05-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "CrB",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 21,
+    "Kasiopeja": -37,
+    "Kříž a Ukazatele": 32,
+    "Kříž sám": 33,
+    "Achernar a Canopus": -24
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-06-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Crv",
+    "Lyr",
+    "Vir",
+    "Cru"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 14,
+    "Kasiopeja": -28,
+    "Kříž a Ukazatele": 30,
+    "Kříž sám": 30,
+    "Achernar a Canopus": -24
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-07-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Crv",
+    "Lyr",
+    "Vir",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 2,
+    "Kasiopeja": -18,
+    "Kříž a Ukazatele": 21,
+    "Kříž sám": 21,
+    "Achernar a Canopus": -24
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-08-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge",
+    "Cyg"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -14,
+    "Kasiopeja": -4,
+    "Kříž a Ukazatele": 7,
+    "Kříž sám": 7,
+    "Achernar a Canopus": -27
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "Phe",
+    "Tuc",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -29,
+    "Kasiopeja": 8,
+    "Kříž a Ukazatele": -9,
+    "Kříž sám": -9,
+    "Achernar a Canopus": -14
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-10-21",
+   "cesta": null,
+   "poradi": [
+    "Del",
+    "Phe",
+    "Tuc",
+    "Sge",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -38,
+    "Kasiopeja": 17,
+    "Kříž a Ukazatele": -20,
+    "Kříž sám": -20,
+    "Achernar a Canopus": 2
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-11-21",
+   "cesta": null,
+   "poradi": [
+    "Del",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -28,
+    "Kasiopeja": 20,
+    "Kříž a Ukazatele": -24,
+    "Kříž sám": -24,
+    "Achernar a Canopus": 21
+   }
+  },
+  {
+   "misto": "Jakarta",
+   "sirka": -6.2,
+   "delka": 106.8,
+   "pasmo": "Asia/Jakarta",
+   "datum": "2027-12-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Phe",
+    "Lep",
+    "Ari",
+    "Per"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -13,
+    "Kasiopeja": 20,
+    "Kříž a Ukazatele": -21,
+    "Kříž sám": -13,
+    "Achernar a Canopus": 31
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-01-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Phe",
+    "Vol",
+    "Lep",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -4,
+    "Kasiopeja": 5,
+    "Kříž a Ukazatele": -7,
+    "Kříž sám": 4,
+    "Achernar a Canopus": 38
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-02-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Vol",
+    "Lep",
+    "Aur",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 8,
+    "Kasiopeja": -9,
+    "Kříž a Ukazatele": 6,
+    "Kříž sám": 19,
+    "Achernar a Canopus": 23
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-03-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "Vol",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 15,
+    "Kasiopeja": -23,
+    "Kříž a Ukazatele": 19,
+    "Kříž sám": 32,
+    "Achernar a Canopus": 9
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-04-21",
+   "cesta": null,
+   "poradi": [
+    "Crv",
+    "Vir",
+    "Cru",
+    "Vol",
+    "Cnc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 16,
+    "Kasiopeja": -36,
+    "Kříž a Ukazatele": 32,
+    "Kříž sám": 39,
+    "Achernar a Canopus": -7
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-05-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Crv",
+    "Vir",
+    "Cru",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 16,
+    "Kasiopeja": -44,
+    "Kříž a Ukazatele": 37,
+    "Kříž sám": 39,
+    "Achernar a Canopus": -17
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-06-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Crv",
+    "Vir",
+    "Cru",
+    "CrB"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 9,
+    "Kasiopeja": -35,
+    "Kříž a Ukazatele": 37,
+    "Kříž sám": 37,
+    "Achernar a Canopus": -18
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-07-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Crv",
+    "Lyr",
+    "Vir",
+    "Cru"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -2,
+    "Kasiopeja": -24,
+    "Kříž a Ukazatele": 28,
+    "Kříž sám": 28,
+    "Achernar a Canopus": -17
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-08-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Lyr",
+    "Del",
+    "CrB",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -17,
+    "Kasiopeja": -11,
+    "Kříž a Ukazatele": 13,
+    "Kříž sám": 13,
+    "Achernar a Canopus": -22
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "Lyr",
+    "Del",
+    "Phe",
+    "Tuc",
+    "Sge"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -33,
+    "Kasiopeja": 2,
+    "Kříž a Ukazatele": -2,
+    "Kříž sám": -2,
+    "Achernar a Canopus": -11
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-10-21",
+   "cesta": null,
+   "poradi": [
+    "Del",
+    "Phe",
+    "Tuc",
+    "Sge",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -44,
+    "Kasiopeja": 11,
+    "Kříž a Ukazatele": -14,
+    "Kříž sám": -14,
+    "Achernar a Canopus": 5
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-11-21",
+   "cesta": null,
+   "poradi": [
+    "Del",
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Lep"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -35,
+    "Kasiopeja": 14,
+    "Kříž a Ukazatele": -19,
+    "Kříž sám": -19,
+    "Achernar a Canopus": 23
+   }
+  },
+  {
+   "misto": "Lima",
+   "sirka": -12.05,
+   "delka": -77.0,
+   "pasmo": "America/Lima",
+   "datum": "2027-12-21",
+   "cesta": null,
+   "poradi": [
+    "Ret",
+    "Phe",
+    "Tuc",
+    "Lep",
+    "Ari"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -19,
+    "Kasiopeja": 14,
+    "Kříž a Ukazatele": -16,
+    "Kříž sám": -9,
+    "Achernar a Canopus": 38
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-01-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Vol"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -14,
+    "Kasiopeja": -5,
+    "Kříž a Ukazatele": 3,
+    "Kříž sám": 14,
+    "Achernar a Canopus": 48
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-02-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Crv",
+    "POL",
+    "Hyi",
+    "Ret"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -3,
+    "Kasiopeja": -19,
+    "Kříž a Ukazatele": 16,
+    "Kříž sám": 29,
+    "Achernar a Canopus": 33
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-03-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Crv",
+    "POL",
+    "Hyi",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 3,
+    "Kasiopeja": -33,
+    "Kříž a Ukazatele": 29,
+    "Kříž sám": 43,
+    "Achernar a Canopus": 18
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-04-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 5,
+    "Kasiopeja": -47,
+    "Kříž a Ukazatele": 43,
+    "Kříž sám": 50,
+    "Achernar a Canopus": 3
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-05-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": 4,
+    "Kasiopeja": -55,
+    "Kříž a Ukazatele": 48,
+    "Kříž sám": 50,
+    "Achernar a Canopus": -6
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-06-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -2,
+    "Kasiopeja": -45,
+    "Kříž a Ukazatele": 48,
+    "Kříž sám": 48,
+    "Achernar a Canopus": -7
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-07-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Lyr"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -13,
+    "Kasiopeja": -34,
+    "Kříž a Ukazatele": 38,
+    "Kříž sám": 38,
+    "Achernar a Canopus": -7
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-08-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Lyr"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -27,
+    "Kasiopeja": -21,
+    "Kříž a Ukazatele": 23,
+    "Kříž sám": 23,
+    "Achernar a Canopus": -11
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Del",
+    "Aps",
+    "Phe",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -43,
+    "Kasiopeja": -9,
+    "Kříž a Ukazatele": 8,
+    "Kříž sám": 8,
+    "Achernar a Canopus": -1
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-10-21",
+   "cesta": null,
+   "poradi": [
+    "Hyi",
+    "Del",
+    "Ret",
+    "Phe",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -55,
+    "Kasiopeja": 0,
+    "Kříž a Ukazatele": -3,
+    "Kříž sám": -3,
+    "Achernar a Canopus": 14
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-11-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Del",
+    "Ret",
+    "POL",
+    "Hyi",
+    "Phe"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -44,
+    "Kasiopeja": 3,
+    "Kříž a Ukazatele": -7,
+    "Kříž sám": -7,
+    "Achernar a Canopus": 32
+   }
+  },
+  {
+   "misto": "São Paulo",
+   "sirka": -23.55,
+   "delka": -46.6,
+   "pasmo": "America/Sao_Paulo",
+   "datum": "2027-12-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -29,
+    "Kasiopeja": 3,
+    "Kříž a Ukazatele": -4,
+    "Kříž sám": 1,
+    "Achernar a Canopus": 48
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-01-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -29,
+    "Kasiopeja": -15,
+    "Kříž a Ukazatele": 9,
+    "Kříž sám": 18,
+    "Achernar a Canopus": 56
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-02-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Ret",
+    "POL",
+    "Hyi",
+    "Vol"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -17,
+    "Kasiopeja": -29,
+    "Kříž a Ukazatele": 19,
+    "Kříž sám": 31,
+    "Achernar a Canopus": 40
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-03-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Crv",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -9,
+    "Kasiopeja": -35,
+    "Kříž a Ukazatele": 31,
+    "Kříž sám": 45,
+    "Achernar a Canopus": 33
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-04-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -6,
+    "Kasiopeja": -57,
+    "Kříž a Ukazatele": 53,
+    "Kříž sám": 61,
+    "Achernar a Canopus": 12
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-05-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -6,
+    "Kasiopeja": -64,
+    "Kříž a Ukazatele": 59,
+    "Kříž sám": 60,
+    "Achernar a Canopus": 3
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-06-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -12,
+    "Kasiopeja": -54,
+    "Kříž a Ukazatele": 57,
+    "Kříž sám": 57,
+    "Achernar a Canopus": 3
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-07-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -23,
+    "Kasiopeja": -42,
+    "Kříž a Ukazatele": 46,
+    "Kříž sám": 46,
+    "Achernar a Canopus": 2
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-08-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -36,
+    "Kasiopeja": -29,
+    "Kříž a Ukazatele": 30,
+    "Kříž sám": 30,
+    "Achernar a Canopus": -1
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-09-21",
+   "cesta": null,
+   "poradi": [
+    "TrA",
+    "Hyi",
+    "Del",
+    "Aps",
+    "Ret"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -53,
+    "Kasiopeja": -17,
+    "Kříž a Ukazatele": 16,
+    "Kříž sám": 16,
+    "Achernar a Canopus": 9
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-10-21",
+   "cesta": "canopus",
+   "poradi": [
+    "TrA",
+    "Del",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -60,
+    "Kasiopeja": -13,
+    "Kříž a Ukazatele": 11,
+    "Kříž sám": 11,
+    "Achernar a Canopus": 16
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-11-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Aps",
+    "Ret",
+    "POL",
+    "Hyi",
+    "Phe"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -59,
+    "Kasiopeja": -8,
+    "Kříž a Ukazatele": 1,
+    "Kříž sám": 1,
+    "Achernar a Canopus": 32
+   }
+  },
+  {
+   "misto": "Sydney",
+   "sirka": -33.87,
+   "delka": 151.2,
+   "pasmo": "Australia/Sydney",
+   "datum": "2027-12-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -44,
+    "Kasiopeja": -8,
+    "Kříž a Ukazatele": 5,
+    "Kříž sám": 7,
+    "Achernar a Canopus": 50
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-01-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -29,
+    "Kasiopeja": -16,
+    "Kříž a Ukazatele": 10,
+    "Kříž sám": 19,
+    "Achernar a Canopus": 56
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-02-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Ret",
+    "POL",
+    "Hyi",
+    "Vol"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -17,
+    "Kasiopeja": -30,
+    "Kříž a Ukazatele": 20,
+    "Kříž sám": 32,
+    "Achernar a Canopus": 40
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-03-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "Crv",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -9,
+    "Kasiopeja": -36,
+    "Kříž a Ukazatele": 33,
+    "Kříž sám": 46,
+    "Achernar a Canopus": 33
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-04-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -6,
+    "Kasiopeja": -51,
+    "Kříž a Ukazatele": 47,
+    "Kříž sám": 59,
+    "Achernar a Canopus": 18
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-05-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -6,
+    "Kasiopeja": -63,
+    "Kříž a Ukazatele": 60,
+    "Kříž sám": 61,
+    "Achernar a Canopus": 7
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-06-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -9,
+    "Kasiopeja": -60,
+    "Kříž a Ukazatele": 60,
+    "Kříž sám": 61,
+    "Achernar a Canopus": 4
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-07-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Crv",
+    "Vir"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -18,
+    "Kasiopeja": -49,
+    "Kříž a Ukazatele": 53,
+    "Kříž sám": 53,
+    "Achernar a Canopus": 4
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-08-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -30,
+    "Kasiopeja": -36,
+    "Kříž a Ukazatele": 38,
+    "Kříž sám": 38,
+    "Achernar a Canopus": -1
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-09-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Del"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -45,
+    "Kasiopeja": -23,
+    "Kříž a Ukazatele": 23,
+    "Kříž sám": 23,
+    "Achernar a Canopus": 4
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-10-21",
+   "cesta": "canopus",
+   "poradi": [
+    "TrA",
+    "Del",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -61,
+    "Kasiopeja": -14,
+    "Kříž a Ukazatele": 11,
+    "Kříž sám": 11,
+    "Achernar a Canopus": 17
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-11-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Aps",
+    "Ret",
+    "POL",
+    "Hyi",
+    "Phe"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -59,
+    "Kasiopeja": -9,
+    "Kříž a Ukazatele": 2,
+    "Kříž sám": 2,
+    "Achernar a Canopus": 33
+   }
+  },
+  {
+   "misto": "Buenos Aires",
+   "sirka": -34.6,
+   "delka": -58.4,
+   "pasmo": "America/Argentina/Buenos_Aires",
+   "datum": "2027-12-21",
+   "cesta": "canopus",
+   "poradi": [
+    "Ret",
+    "Phe",
+    "POL",
+    "Hyi",
+    "Tuc"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -44,
+    "Kasiopeja": -8,
+    "Kříž a Ukazatele": 6,
+    "Kříž sám": 7,
+    "Achernar a Canopus": 51
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-01-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 0,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -38,
+    "Kasiopeja": -47,
+    "Kříž a Ukazatele": 34,
+    "Kříž sám": 43,
+    "Achernar a Canopus": 51
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-02-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -38,
+    "Kasiopeja": -47,
+    "Kříž a Ukazatele": 35,
+    "Kříž sám": 43,
+    "Achernar a Canopus": 51
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-03-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -31,
+    "Kasiopeja": -53,
+    "Kříž a Ukazatele": 44,
+    "Kříž sám": 56,
+    "Achernar a Canopus": 45
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-04-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -27,
+    "Kasiopeja": -60,
+    "Kříž a Ukazatele": 57,
+    "Kříž sám": 71,
+    "Achernar a Canopus": 38
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-05-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -27,
+    "Kasiopeja": -75,
+    "Kříž a Ukazatele": 71,
+    "Kříž sám": 82,
+    "Achernar a Canopus": 29
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-06-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -28,
+    "Kasiopeja": -80,
+    "Kříž a Ukazatele": 79,
+    "Kříž sám": 82,
+    "Achernar a Canopus": 23
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-07-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -33,
+    "Kasiopeja": -69,
+    "Kříž a Ukazatele": 72,
+    "Kříž sám": 72,
+    "Achernar a Canopus": 24
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-08-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Crv"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -43,
+    "Kasiopeja": -56,
+    "Kříž a Ukazatele": 57,
+    "Kříž sám": 57,
+    "Achernar a Canopus": 20
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-09-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -62,
+    "Kasiopeja": -44,
+    "Kříž a Ukazatele": 37,
+    "Kříž sám": 37,
+    "Achernar a Canopus": 21
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-10-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 22,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -85,
+    "Kasiopeja": -35,
+    "Kříž a Ukazatele": 25,
+    "Kříž sám": 25,
+    "Achernar a Canopus": 29
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-11-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 23,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -70,
+    "Kasiopeja": -29,
+    "Kříž a Ukazatele": 23,
+    "Kříž sám": 23,
+    "Achernar a Canopus": 49
+   }
+  },
+  {
+   "misto": "Ushuaia",
+   "sirka": -54.8,
+   "delka": -68.3,
+   "pasmo": "America/Argentina/Ushuaia",
+   "datum": "2027-12-21",
+   "cesta": "kriz",
+   "poradi": [
+    "Cru",
+    "TrA",
+    "POL",
+    "Hyi",
+    "Aps"
+   ],
+   "hodina": 0,
+   "tma": true,
+   "vysky": {
+    "Velký vůz": -50,
+    "Kasiopeja": -35,
+    "Kříž a Ukazatele": 28,
+    "Kříž sám": 32,
+    "Achernar a Canopus": 66
+   }
+  }
+ ]
+}

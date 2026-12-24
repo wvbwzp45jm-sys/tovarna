@@ -1,0 +1,2293 @@
+{
+ "_popis": "Pět nejbližších souhvězdí podle nejmenšího úhlu mezi hvězdami na čarách; šesté je z dalších pěti do 25° to s nejjasnější hvězdou.",
+ "sousede": {
+  "And": [
+   {
+    "id": "Peg",
+    "uhel": 0.0
+   },
+   {
+    "id": "Lac",
+    "uhel": 4.4
+   },
+   {
+    "id": "Psc",
+    "uhel": 5.5
+   },
+   {
+    "id": "Tri",
+    "uhel": 7.4
+   },
+   {
+    "id": "Cas",
+    "uhel": 11.7
+   },
+   {
+    "id": "Cyg",
+    "uhel": 24.9
+   }
+  ],
+  "Ant": [
+   {
+    "id": "Vel",
+    "uhel": 4.5
+   },
+   {
+    "id": "Hya",
+    "uhel": 9.1
+   },
+   {
+    "id": "Pyx",
+    "uhel": 9.8
+   },
+   {
+    "id": "Crt",
+    "uhel": 12.9
+   },
+   {
+    "id": "Cen",
+    "uhel": 16.1
+   },
+   {
+    "id": "Car",
+    "uhel": 23.4
+   }
+  ],
+  "Aps": [
+   {
+    "id": "Oct",
+    "uhel": 4.7
+   },
+   {
+    "id": "Cha",
+    "uhel": 6.9
+   },
+   {
+    "id": "TrA",
+    "uhel": 8.5
+   },
+   {
+    "id": "Mus",
+    "uhel": 9.9
+   },
+   {
+    "id": "Pav",
+    "uhel": 9.9
+   },
+   {
+    "id": "Car",
+    "uhel": 18.8
+   }
+  ],
+  "Aql": [
+   {
+    "id": "Sct",
+    "uhel": 3.7
+   },
+   {
+    "id": "Sge",
+    "uhel": 7.0
+   },
+   {
+    "id": "Ser",
+    "uhel": 7.4
+   },
+   {
+    "id": "Vul",
+    "uhel": 8.0
+   },
+   {
+    "id": "Del",
+    "uhel": 10.6
+   },
+   {
+    "id": "Lyr",
+    "uhel": 18.9
+   }
+  ],
+  "Aqr": [
+   {
+    "id": "Cap",
+    "uhel": 5.2
+   },
+   {
+    "id": "Peg",
+    "uhel": 6.6
+   },
+   {
+    "id": "Psc",
+    "uhel": 8.0
+   },
+   {
+    "id": "PsA",
+    "uhel": 8.8
+   },
+   {
+    "id": "Scl",
+    "uhel": 11.3
+   },
+   {
+    "id": "Aql",
+    "uhel": 20.6
+   }
+  ],
+  "Ara": [
+   {
+    "id": "Tel",
+    "uhel": 3.7
+   },
+   {
+    "id": "Pav",
+    "uhel": 4.4
+   },
+   {
+    "id": "Nor",
+    "uhel": 6.8
+   },
+   {
+    "id": "Sco",
+    "uhel": 6.9
+   },
+   {
+    "id": "TrA",
+    "uhel": 7.9
+   },
+   {
+    "id": "Cen",
+    "uhel": 16.2
+   }
+  ],
+  "Ari": [
+   {
+    "id": "Psc",
+    "uhel": 6.6
+   },
+   {
+    "id": "Tri",
+    "uhel": 6.9
+   },
+   {
+    "id": "Tau",
+    "uhel": 11.2
+   },
+   {
+    "id": "Cet",
+    "uhel": 11.2
+   },
+   {
+    "id": "Per",
+    "uhel": 14.2
+   },
+   {
+    "id": "And",
+    "uhel": 15.9
+   }
+  ],
+  "Aur": [
+   {
+    "id": "Tau",
+    "uhel": 0.0
+   },
+   {
+    "id": "Cam",
+    "uhel": 8.4
+   },
+   {
+    "id": "Gem",
+    "uhel": 10.0
+   },
+   {
+    "id": "Ori",
+    "uhel": 10.5
+   },
+   {
+    "id": "Per",
+    "uhel": 12.2
+   },
+   {
+    "id": "Lyn",
+    "uhel": 14.4
+   }
+  ],
+  "Boo": [
+   {
+    "id": "CrB",
+    "uhel": 4.2
+   },
+   {
+    "id": "UMa",
+    "uhel": 4.8
+   },
+   {
+    "id": "Dra",
+    "uhel": 11.0
+   },
+   {
+    "id": "Her",
+    "uhel": 15.3
+   },
+   {
+    "id": "Com",
+    "uhel": 15.7
+   },
+   {
+    "id": "Vir",
+    "uhel": 22.2
+   }
+  ],
+  "CMa": [
+   {
+    "id": "Pup",
+    "uhel": 2.6
+   },
+   {
+    "id": "Lep",
+    "uhel": 7.4
+   },
+   {
+    "id": "Mon",
+    "uhel": 8.0
+   },
+   {
+    "id": "Col",
+    "uhel": 9.0
+   },
+   {
+    "id": "Ori",
+    "uhel": 11.9
+   },
+   {
+    "id": "Car",
+    "uhel": 24.4
+   }
+  ],
+  "CMi": [
+   {
+    "id": "Gem",
+    "uhel": 8.5
+   },
+   {
+    "id": "Mon",
+    "uhel": 8.9
+   },
+   {
+    "id": "Cnc",
+    "uhel": 10.0
+   },
+   {
+    "id": "Hya",
+    "uhel": 14.5
+   },
+   {
+    "id": "Ori",
+    "uhel": 19.4
+   },
+   {
+    "id": "CMa",
+    "uhel": 20.6
+   }
+  ],
+  "CVn": [
+   {
+    "id": "UMa",
+    "uhel": 10.6
+   },
+   {
+    "id": "Com",
+    "uhel": 10.9
+   },
+   {
+    "id": "Boo",
+    "uhel": 16.7
+   },
+   {
+    "id": "LMi",
+    "uhel": 21.0
+   },
+   {
+    "id": "Dra",
+    "uhel": 26.5
+   },
+   {
+    "id": "Leo",
+    "uhel": 26.8
+   }
+  ],
+  "Cae": [
+   {
+    "id": "Hor",
+    "uhel": 4.0
+   },
+   {
+    "id": "Eri",
+    "uhel": 4.8
+   },
+   {
+    "id": "Dor",
+    "uhel": 7.0
+   },
+   {
+    "id": "Col",
+    "uhel": 7.5
+   },
+   {
+    "id": "Pic",
+    "uhel": 14.1
+   },
+   {
+    "id": "Car",
+    "uhel": 20.0
+   }
+  ],
+  "Cam": [
+   {
+    "id": "Per",
+    "uhel": 6.4
+   },
+   {
+    "id": "Aur",
+    "uhel": 8.4
+   },
+   {
+    "id": "Lyn",
+    "uhel": 9.7
+   },
+   {
+    "id": "Cas",
+    "uhel": 11.7
+   },
+   {
+    "id": "Cep",
+    "uhel": 16.9
+   },
+   {
+    "id": "UMa",
+    "uhel": 23.9
+   }
+  ],
+  "Cap": [
+   {
+    "id": "Aqr",
+    "uhel": 5.2
+   },
+   {
+    "id": "Mic",
+    "uhel": 5.7
+   },
+   {
+    "id": "PsA",
+    "uhel": 9.7
+   },
+   {
+    "id": "Sgr",
+    "uhel": 10.0
+   },
+   {
+    "id": "Aql",
+    "uhel": 11.8
+   },
+   {
+    "id": "Gru",
+    "uhel": 16.1
+   }
+  ],
+  "Car": [
+   {
+    "id": "Pup",
+    "uhel": 3.0
+   },
+   {
+    "id": "Vol",
+    "uhel": 3.5
+   },
+   {
+    "id": "Vel",
+    "uhel": 4.3
+   },
+   {
+    "id": "Pic",
+    "uhel": 5.9
+   },
+   {
+    "id": "Cen",
+    "uhel": 6.0
+   },
+   {
+    "id": "Cru",
+    "uhel": 11.5
+   }
+  ],
+  "Cas": [
+   {
+    "id": "Cep",
+    "uhel": 11.4
+   },
+   {
+    "id": "Cam",
+    "uhel": 11.7
+   },
+   {
+    "id": "And",
+    "uhel": 11.7
+   },
+   {
+    "id": "Per",
+    "uhel": 13.6
+   },
+   {
+    "id": "Lac",
+    "uhel": 16.3
+   },
+   {
+    "id": "UMi",
+    "uhel": 25.6
+   }
+  ],
+  "Cen": [
+   {
+    "id": "Lup",
+    "uhel": 1.0
+   },
+   {
+    "id": "Mus",
+    "uhel": 3.9
+   },
+   {
+    "id": "Cir",
+    "uhel": 4.2
+   },
+   {
+    "id": "Cru",
+    "uhel": 4.3
+   },
+   {
+    "id": "Car",
+    "uhel": 6.0
+   },
+   {
+    "id": "TrA",
+    "uhel": 8.4
+   }
+  ],
+  "Cep": [
+   {
+    "id": "Lac",
+    "uhel": 6.2
+   },
+   {
+    "id": "Dra",
+    "uhel": 8.4
+   },
+   {
+    "id": "Cas",
+    "uhel": 11.4
+   },
+   {
+    "id": "UMi",
+    "uhel": 11.8
+   },
+   {
+    "id": "Cam",
+    "uhel": 16.9
+   },
+   {
+    "id": "Cyg",
+    "uhel": 18.1
+   }
+  ],
+  "Cet": [
+   {
+    "id": "Tau",
+    "uhel": 6.2
+   },
+   {
+    "id": "Psc",
+    "uhel": 7.2
+   },
+   {
+    "id": "For",
+    "uhel": 8.3
+   },
+   {
+    "id": "Eri",
+    "uhel": 10.1
+   },
+   {
+    "id": "Scl",
+    "uhel": 10.4
+   },
+   {
+    "id": "Ari",
+    "uhel": 11.2
+   }
+  ],
+  "Cha": [
+   {
+    "id": "Vol",
+    "uhel": 4.9
+   },
+   {
+    "id": "Oct",
+    "uhel": 6.3
+   },
+   {
+    "id": "Aps",
+    "uhel": 6.9
+   },
+   {
+    "id": "Mus",
+    "uhel": 7.2
+   },
+   {
+    "id": "Men",
+    "uhel": 8.0
+   },
+   {
+    "id": "Car",
+    "uhel": 8.2
+   }
+  ],
+  "Cir": [
+   {
+    "id": "Cen",
+    "uhel": 4.2
+   },
+   {
+    "id": "TrA",
+    "uhel": 5.1
+   },
+   {
+    "id": "Lup",
+    "uhel": 6.7
+   },
+   {
+    "id": "Ara",
+    "uhel": 11.0
+   },
+   {
+    "id": "Mus",
+    "uhel": 11.2
+   },
+   {
+    "id": "Cru",
+    "uhel": 14.2
+   }
+  ],
+  "Cnc": [
+   {
+    "id": "Hya",
+    "uhel": 6.0
+   },
+   {
+    "id": "Lyn",
+    "uhel": 9.2
+   },
+   {
+    "id": "CMi",
+    "uhel": 10.0
+   },
+   {
+    "id": "Leo",
+    "uhel": 10.7
+   },
+   {
+    "id": "Mon",
+    "uhel": 12.3
+   },
+   {
+    "id": "Gem",
+    "uhel": 13.5
+   }
+  ],
+  "Col": [
+   {
+    "id": "Pup",
+    "uhel": 7.1
+   },
+   {
+    "id": "Cae",
+    "uhel": 7.5
+   },
+   {
+    "id": "Pic",
+    "uhel": 8.5
+   },
+   {
+    "id": "CMa",
+    "uhel": 9.0
+   },
+   {
+    "id": "Eri",
+    "uhel": 9.8
+   },
+   {
+    "id": "Car",
+    "uhel": 10.7
+   }
+  ],
+  "Com": [
+   {
+    "id": "CVn",
+    "uhel": 10.9
+   },
+   {
+    "id": "Vir",
+    "uhel": 14.6
+   },
+   {
+    "id": "UMa",
+    "uhel": 15.2
+   },
+   {
+    "id": "Boo",
+    "uhel": 15.7
+   },
+   {
+    "id": "Leo",
+    "uhel": 16.3
+   },
+   {
+    "id": "LMi",
+    "uhel": 20.8
+   }
+  ],
+  "CrA": [
+   {
+    "id": "Sgr",
+    "uhel": 2.9
+   },
+   {
+    "id": "Tel",
+    "uhel": 7.6
+   },
+   {
+    "id": "Ara",
+    "uhel": 12.6
+   },
+   {
+    "id": "Sco",
+    "uhel": 14.2
+   },
+   {
+    "id": "Ind",
+    "uhel": 17.4
+   },
+   {
+    "id": "Pav",
+    "uhel": 19.7
+   }
+  ],
+  "CrB": [
+   {
+    "id": "Boo",
+    "uhel": 4.2
+   },
+   {
+    "id": "Ser",
+    "uhel": 7.9
+   },
+   {
+    "id": "Her",
+    "uhel": 8.7
+   },
+   {
+    "id": "Oph",
+    "uhel": 22.5
+   },
+   {
+    "id": "UMa",
+    "uhel": 26.7
+   },
+   {
+    "id": "Dra",
+    "uhel": 27.6
+   }
+  ],
+  "Crt": [
+   {
+    "id": "Hya",
+    "uhel": 3.2
+   },
+   {
+    "id": "Crv",
+    "uhel": 4.7
+   },
+   {
+    "id": "Ant",
+    "uhel": 12.9
+   },
+   {
+    "id": "Leo",
+    "uhel": 16.3
+   },
+   {
+    "id": "Sex",
+    "uhel": 16.9
+   },
+   {
+    "id": "Vir",
+    "uhel": 18.2
+   }
+  ],
+  "Cru": [
+   {
+    "id": "Cen",
+    "uhel": 4.3
+   },
+   {
+    "id": "Mus",
+    "uhel": 4.9
+   },
+   {
+    "id": "Car",
+    "uhel": 11.5
+   },
+   {
+    "id": "Cir",
+    "uhel": 14.2
+   },
+   {
+    "id": "Vel",
+    "uhel": 15.8
+   },
+   {
+    "id": "TrA",
+    "uhel": 18.0
+   }
+  ],
+  "Crv": [
+   {
+    "id": "Crt",
+    "uhel": 4.7
+   },
+   {
+    "id": "Hya",
+    "uhel": 9.8
+   },
+   {
+    "id": "Vir",
+    "uhel": 14.5
+   },
+   {
+    "id": "Cen",
+    "uhel": 16.6
+   },
+   {
+    "id": "Ant",
+    "uhel": 19.7
+   },
+   {
+    "id": "Leo",
+    "uhel": 27.2
+   }
+  ],
+  "Cyg": [
+   {
+    "id": "Vul",
+    "uhel": 3.3
+   },
+   {
+    "id": "Lyr",
+    "uhel": 8.3
+   },
+   {
+    "id": "Sge",
+    "uhel": 10.2
+   },
+   {
+    "id": "Peg",
+    "uhel": 12.5
+   },
+   {
+    "id": "Dra",
+    "uhel": 14.4
+   },
+   {
+    "id": "Aql",
+    "uhel": 15.3
+   }
+  ],
+  "Del": [
+   {
+    "id": "Equ",
+    "uhel": 8.2
+   },
+   {
+    "id": "Sge",
+    "uhel": 10.4
+   },
+   {
+    "id": "Aql",
+    "uhel": 10.6
+   },
+   {
+    "id": "Vul",
+    "uhel": 13.6
+   },
+   {
+    "id": "Cyg",
+    "uhel": 15.3
+   },
+   {
+    "id": "Peg",
+    "uhel": 15.3
+   }
+  ],
+  "Dor": [
+   {
+    "id": "Ret",
+    "uhel": 4.9
+   },
+   {
+    "id": "Pic",
+    "uhel": 6.2
+   },
+   {
+    "id": "Men",
+    "uhel": 6.8
+   },
+   {
+    "id": "Cae",
+    "uhel": 7.0
+   },
+   {
+    "id": "Vol",
+    "uhel": 9.1
+   },
+   {
+    "id": "Car",
+    "uhel": 11.1
+   }
+  ],
+  "Dra": [
+   {
+    "id": "Her",
+    "uhel": 6.2
+   },
+   {
+    "id": "UMi",
+    "uhel": 6.8
+   },
+   {
+    "id": "UMa",
+    "uhel": 8.1
+   },
+   {
+    "id": "Cep",
+    "uhel": 8.4
+   },
+   {
+    "id": "Boo",
+    "uhel": 11.0
+   },
+   {
+    "id": "Lyr",
+    "uhel": 14.5
+   }
+  ],
+  "Equ": [
+   {
+    "id": "Peg",
+    "uhel": 6.1
+   },
+   {
+    "id": "Del",
+    "uhel": 8.2
+   },
+   {
+    "id": "Aqr",
+    "uhel": 11.5
+   },
+   {
+    "id": "Aql",
+    "uhel": 17.2
+   },
+   {
+    "id": "Sge",
+    "uhel": 19.6
+   },
+   {
+    "id": "Cyg",
+    "uhel": 20.1
+   }
+  ],
+  "Eri": [
+   {
+    "id": "Hor",
+    "uhel": 3.4
+   },
+   {
+    "id": "Ori",
+    "uhel": 3.5
+   },
+   {
+    "id": "Phe",
+    "uhel": 4.5
+   },
+   {
+    "id": "Cae",
+    "uhel": 4.8
+   },
+   {
+    "id": "Hyi",
+    "uhel": 5.1
+   },
+   {
+    "id": "Cet",
+    "uhel": 10.1
+   }
+  ],
+  "For": [
+   {
+    "id": "Eri",
+    "uhel": 5.8
+   },
+   {
+    "id": "Cet",
+    "uhel": 8.3
+   },
+   {
+    "id": "Scl",
+    "uhel": 14.4
+   },
+   {
+    "id": "Phe",
+    "uhel": 15.8
+   },
+   {
+    "id": "Hor",
+    "uhel": 17.5
+   },
+   {
+    "id": "Dor",
+    "uhel": 24.8
+   }
+  ],
+  "Gem": [
+   {
+    "id": "Ori",
+    "uhel": 3.1
+   },
+   {
+    "id": "Mon",
+    "uhel": 6.3
+   },
+   {
+    "id": "Tau",
+    "uhel": 6.5
+   },
+   {
+    "id": "CMi",
+    "uhel": 8.5
+   },
+   {
+    "id": "Aur",
+    "uhel": 10.0
+   },
+   {
+    "id": "UMa",
+    "uhel": 22.7
+   }
+  ],
+  "Gru": [
+   {
+    "id": "PsA",
+    "uhel": 4.7
+   },
+   {
+    "id": "Tuc",
+    "uhel": 6.0
+   },
+   {
+    "id": "Mic",
+    "uhel": 7.3
+   },
+   {
+    "id": "Scl",
+    "uhel": 7.5
+   },
+   {
+    "id": "Ind",
+    "uhel": 8.2
+   },
+   {
+    "id": "Eri",
+    "uhel": 22.6
+   }
+  ],
+  "Her": [
+   {
+    "id": "Dra",
+    "uhel": 6.2
+   },
+   {
+    "id": "Lyr",
+    "uhel": 8.2
+   },
+   {
+    "id": "CrB",
+    "uhel": 8.7
+   },
+   {
+    "id": "Ser",
+    "uhel": 9.9
+   },
+   {
+    "id": "Oph",
+    "uhel": 13.1
+   },
+   {
+    "id": "Boo",
+    "uhel": 15.3
+   }
+  ],
+  "Hor": [
+   {
+    "id": "Eri",
+    "uhel": 3.4
+   },
+   {
+    "id": "Cae",
+    "uhel": 4.0
+   },
+   {
+    "id": "Hyi",
+    "uhel": 4.6
+   },
+   {
+    "id": "Ret",
+    "uhel": 4.9
+   },
+   {
+    "id": "Dor",
+    "uhel": 9.2
+   },
+   {
+    "id": "Phe",
+    "uhel": 11.0
+   }
+  ],
+  "Hya": [
+   {
+    "id": "Crt",
+    "uhel": 3.2
+   },
+   {
+    "id": "Cnc",
+    "uhel": 6.0
+   },
+   {
+    "id": "Sex",
+    "uhel": 6.2
+   },
+   {
+    "id": "Ant",
+    "uhel": 9.1
+   },
+   {
+    "id": "Cen",
+    "uhel": 9.7
+   },
+   {
+    "id": "Vir",
+    "uhel": 12.1
+   }
+  ],
+  "Hyi": [
+   {
+    "id": "Men",
+    "uhel": 4.6
+   },
+   {
+    "id": "Hor",
+    "uhel": 4.6
+   },
+   {
+    "id": "Eri",
+    "uhel": 5.1
+   },
+   {
+    "id": "Oct",
+    "uhel": 6.1
+   },
+   {
+    "id": "Ret",
+    "uhel": 7.3
+   },
+   {
+    "id": "Phe",
+    "uhel": 9.1
+   }
+  ],
+  "Ind": [
+   {
+    "id": "Tuc",
+    "uhel": 4.0
+   },
+   {
+    "id": "Pav",
+    "uhel": 4.3
+   },
+   {
+    "id": "Gru",
+    "uhel": 8.2
+   },
+   {
+    "id": "Sgr",
+    "uhel": 9.3
+   },
+   {
+    "id": "Mic",
+    "uhel": 10.1
+   },
+   {
+    "id": "PsA",
+    "uhel": 19.1
+   }
+  ],
+  "LMi": [
+   {
+    "id": "UMa",
+    "uhel": 4.9
+   },
+   {
+    "id": "Lyn",
+    "uhel": 9.6
+   },
+   {
+    "id": "Leo",
+    "uhel": 9.8
+   },
+   {
+    "id": "Cnc",
+    "uhel": 18.3
+   },
+   {
+    "id": "Com",
+    "uhel": 20.8
+   },
+   {
+    "id": "CVn",
+    "uhel": 21.0
+   }
+  ],
+  "Lac": [
+   {
+    "id": "And",
+    "uhel": 4.4
+   },
+   {
+    "id": "Peg",
+    "uhel": 4.7
+   },
+   {
+    "id": "Cep",
+    "uhel": 6.2
+   },
+   {
+    "id": "Cyg",
+    "uhel": 15.0
+   },
+   {
+    "id": "Cas",
+    "uhel": 16.3
+   },
+   {
+    "id": "Dra",
+    "uhel": 25.2
+   }
+  ],
+  "Leo": [
+   {
+    "id": "LMi",
+    "uhel": 9.8
+   },
+   {
+    "id": "Hya",
+    "uhel": 10.1
+   },
+   {
+    "id": "Cnc",
+    "uhel": 10.7
+   },
+   {
+    "id": "Lyn",
+    "uhel": 10.8
+   },
+   {
+    "id": "UMa",
+    "uhel": 11.0
+   },
+   {
+    "id": "Vir",
+    "uhel": 19.9
+   }
+  ],
+  "Lep": [
+   {
+    "id": "Ori",
+    "uhel": 5.0
+   },
+   {
+    "id": "CMa",
+    "uhel": 7.4
+   },
+   {
+    "id": "Mon",
+    "uhel": 9.1
+   },
+   {
+    "id": "Eri",
+    "uhel": 10.6
+   },
+   {
+    "id": "Col",
+    "uhel": 12.8
+   },
+   {
+    "id": "Hor",
+    "uhel": 22.6
+   }
+  ],
+  "Lib": [
+   {
+    "id": "Sco",
+    "uhel": 4.1
+   },
+   {
+    "id": "Lup",
+    "uhel": 4.7
+   },
+   {
+    "id": "Ser",
+    "uhel": 10.1
+   },
+   {
+    "id": "Oph",
+    "uhel": 12.2
+   },
+   {
+    "id": "Hya",
+    "uhel": 13.0
+   },
+   {
+    "id": "Cen",
+    "uhel": 14.7
+   }
+  ],
+  "Lup": [
+   {
+    "id": "Cen",
+    "uhel": 1.0
+   },
+   {
+    "id": "Lib",
+    "uhel": 4.7
+   },
+   {
+    "id": "Cir",
+    "uhel": 6.7
+   },
+   {
+    "id": "Sco",
+    "uhel": 7.7
+   },
+   {
+    "id": "Nor",
+    "uhel": 8.3
+   },
+   {
+    "id": "Cru",
+    "uhel": 20.7
+   }
+  ],
+  "Lyn": [
+   {
+    "id": "UMa",
+    "uhel": 5.4
+   },
+   {
+    "id": "Cnc",
+    "uhel": 9.2
+   },
+   {
+    "id": "LMi",
+    "uhel": 9.6
+   },
+   {
+    "id": "Cam",
+    "uhel": 9.7
+   },
+   {
+    "id": "Leo",
+    "uhel": 10.8
+   },
+   {
+    "id": "Aur",
+    "uhel": 14.4
+   }
+  ],
+  "Lyr": [
+   {
+    "id": "Her",
+    "uhel": 8.2
+   },
+   {
+    "id": "Cyg",
+    "uhel": 8.3
+   },
+   {
+    "id": "Vul",
+    "uhel": 10.3
+   },
+   {
+    "id": "Dra",
+    "uhel": 14.5
+   },
+   {
+    "id": "Sge",
+    "uhel": 17.3
+   },
+   {
+    "id": "Aql",
+    "uhel": 18.9
+   }
+  ],
+  "Men": [
+   {
+    "id": "Hyi",
+    "uhel": 4.6
+   },
+   {
+    "id": "Vol",
+    "uhel": 6.1
+   },
+   {
+    "id": "Dor",
+    "uhel": 6.8
+   },
+   {
+    "id": "Cha",
+    "uhel": 8.0
+   },
+   {
+    "id": "Ret",
+    "uhel": 9.7
+   },
+   {
+    "id": "Car",
+    "uhel": 14.4
+   }
+  ],
+  "Mic": [
+   {
+    "id": "Cap",
+    "uhel": 5.7
+   },
+   {
+    "id": "PsA",
+    "uhel": 5.8
+   },
+   {
+    "id": "Gru",
+    "uhel": 7.3
+   },
+   {
+    "id": "Ind",
+    "uhel": 10.1
+   },
+   {
+    "id": "Sgr",
+    "uhel": 10.4
+   },
+   {
+    "id": "Pav",
+    "uhel": 18.3
+   }
+  ],
+  "Mon": [
+   {
+    "id": "Gem",
+    "uhel": 6.3
+   },
+   {
+    "id": "Ori",
+    "uhel": 7.3
+   },
+   {
+    "id": "CMa",
+    "uhel": 8.0
+   },
+   {
+    "id": "CMi",
+    "uhel": 8.9
+   },
+   {
+    "id": "Lep",
+    "uhel": 9.1
+   },
+   {
+    "id": "Eri",
+    "uhel": 16.7
+   }
+  ],
+  "Mus": [
+   {
+    "id": "Cen",
+    "uhel": 3.9
+   },
+   {
+    "id": "Cru",
+    "uhel": 4.9
+   },
+   {
+    "id": "Car",
+    "uhel": 6.9
+   },
+   {
+    "id": "Cha",
+    "uhel": 7.2
+   },
+   {
+    "id": "Aps",
+    "uhel": 9.9
+   },
+   {
+    "id": "TrA",
+    "uhel": 11.8
+   }
+  ],
+  "Nor": [
+   {
+    "id": "Ara",
+    "uhel": 6.8
+   },
+   {
+    "id": "Sco",
+    "uhel": 7.1
+   },
+   {
+    "id": "Lup",
+    "uhel": 8.3
+   },
+   {
+    "id": "Cir",
+    "uhel": 11.6
+   },
+   {
+    "id": "Cen",
+    "uhel": 13.2
+   },
+   {
+    "id": "Sgr",
+    "uhel": 23.0
+   }
+  ],
+  "Oct": [
+   {
+    "id": "Aps",
+    "uhel": 4.7
+   },
+   {
+    "id": "Hyi",
+    "uhel": 6.1
+   },
+   {
+    "id": "Cha",
+    "uhel": 6.3
+   },
+   {
+    "id": "Pav",
+    "uhel": 7.8
+   },
+   {
+    "id": "Mus",
+    "uhel": 12.7
+   },
+   {
+    "id": "Car",
+    "uhel": 18.0
+   }
+  ],
+  "Oph": [
+   {
+    "id": "Ser",
+    "uhel": 3.8
+   },
+   {
+    "id": "Sco",
+    "uhel": 12.0
+   },
+   {
+    "id": "Lib",
+    "uhel": 12.2
+   },
+   {
+    "id": "Her",
+    "uhel": 13.1
+   },
+   {
+    "id": "Sct",
+    "uhel": 16.8
+   },
+   {
+    "id": "Aql",
+    "uhel": 22.1
+   }
+  ],
+  "Ori": [
+   {
+    "id": "Gem",
+    "uhel": 3.1
+   },
+   {
+    "id": "Eri",
+    "uhel": 3.5
+   },
+   {
+    "id": "Tau",
+    "uhel": 4.0
+   },
+   {
+    "id": "Lep",
+    "uhel": 5.0
+   },
+   {
+    "id": "Mon",
+    "uhel": 7.3
+   },
+   {
+    "id": "CMa",
+    "uhel": 11.9
+   }
+  ],
+  "Pav": [
+   {
+    "id": "Ind",
+    "uhel": 4.3
+   },
+   {
+    "id": "Ara",
+    "uhel": 4.4
+   },
+   {
+    "id": "Tuc",
+    "uhel": 6.4
+   },
+   {
+    "id": "TrA",
+    "uhel": 7.0
+   },
+   {
+    "id": "Oct",
+    "uhel": 7.8
+   },
+   {
+    "id": "Sgr",
+    "uhel": 15.6
+   }
+  ],
+  "Peg": [
+   {
+    "id": "And",
+    "uhel": 0.0
+   },
+   {
+    "id": "Lac",
+    "uhel": 4.7
+   },
+   {
+    "id": "Equ",
+    "uhel": 6.1
+   },
+   {
+    "id": "Aqr",
+    "uhel": 6.6
+   },
+   {
+    "id": "Psc",
+    "uhel": 9.0
+   },
+   {
+    "id": "Cyg",
+    "uhel": 12.5
+   }
+  ],
+  "Per": [
+   {
+    "id": "Cam",
+    "uhel": 6.4
+   },
+   {
+    "id": "And",
+    "uhel": 12.1
+   },
+   {
+    "id": "Aur",
+    "uhel": 12.2
+   },
+   {
+    "id": "Tri",
+    "uhel": 12.3
+   },
+   {
+    "id": "Cas",
+    "uhel": 13.6
+   },
+   {
+    "id": "Ori",
+    "uhel": 23.0
+   }
+  ],
+  "Phe": [
+   {
+    "id": "Eri",
+    "uhel": 4.5
+   },
+   {
+    "id": "Tuc",
+    "uhel": 5.7
+   },
+   {
+    "id": "Hyi",
+    "uhel": 9.1
+   },
+   {
+    "id": "Gru",
+    "uhel": 10.3
+   },
+   {
+    "id": "Scl",
+    "uhel": 10.4
+   },
+   {
+    "id": "PsA",
+    "uhel": 19.3
+   }
+  ],
+  "Pic": [
+   {
+    "id": "Car",
+    "uhel": 5.9
+   },
+   {
+    "id": "Dor",
+    "uhel": 6.2
+   },
+   {
+    "id": "Vol",
+    "uhel": 6.7
+   },
+   {
+    "id": "Col",
+    "uhel": 8.5
+   },
+   {
+    "id": "Pup",
+    "uhel": 9.9
+   },
+   {
+    "id": "Vel",
+    "uhel": 16.7
+   }
+  ],
+  "PsA": [
+   {
+    "id": "Gru",
+    "uhel": 4.7
+   },
+   {
+    "id": "Scl",
+    "uhel": 4.8
+   },
+   {
+    "id": "Mic",
+    "uhel": 5.8
+   },
+   {
+    "id": "Aqr",
+    "uhel": 8.8
+   },
+   {
+    "id": "Cap",
+    "uhel": 9.7
+   },
+   {
+    "id": "Sgr",
+    "uhel": 21.8
+   }
+  ],
+  "Psc": [
+   {
+    "id": "And",
+    "uhel": 5.5
+   },
+   {
+    "id": "Ari",
+    "uhel": 6.6
+   },
+   {
+    "id": "Cet",
+    "uhel": 7.2
+   },
+   {
+    "id": "Tri",
+    "uhel": 7.7
+   },
+   {
+    "id": "Aqr",
+    "uhel": 8.0
+   },
+   {
+    "id": "Eri",
+    "uhel": 17.9
+   }
+  ],
+  "Pup": [
+   {
+    "id": "CMa",
+    "uhel": 2.6
+   },
+   {
+    "id": "Car",
+    "uhel": 3.0
+   },
+   {
+    "id": "Vel",
+    "uhel": 7.0
+   },
+   {
+    "id": "Col",
+    "uhel": 7.1
+   },
+   {
+    "id": "Pyx",
+    "uhel": 8.6
+   },
+   {
+    "id": "Pic",
+    "uhel": 9.9
+   }
+  ],
+  "Pyx": [
+   {
+    "id": "Vel",
+    "uhel": 7.4
+   },
+   {
+    "id": "Pup",
+    "uhel": 8.6
+   },
+   {
+    "id": "Ant",
+    "uhel": 9.8
+   },
+   {
+    "id": "CMa",
+    "uhel": 17.1
+   },
+   {
+    "id": "Hya",
+    "uhel": 19.1
+   },
+   {
+    "id": "Car",
+    "uhel": 19.3
+   }
+  ],
+  "Ret": [
+   {
+    "id": "Dor",
+    "uhel": 4.9
+   },
+   {
+    "id": "Hor",
+    "uhel": 4.9
+   },
+   {
+    "id": "Hyi",
+    "uhel": 7.3
+   },
+   {
+    "id": "Men",
+    "uhel": 9.7
+   },
+   {
+    "id": "Pic",
+    "uhel": 12.8
+   },
+   {
+    "id": "Car",
+    "uhel": 18.8
+   }
+  ],
+  "Scl": [
+   {
+    "id": "PsA",
+    "uhel": 4.8
+   },
+   {
+    "id": "Gru",
+    "uhel": 7.5
+   },
+   {
+    "id": "Cet",
+    "uhel": 10.4
+   },
+   {
+    "id": "Phe",
+    "uhel": 10.4
+   },
+   {
+    "id": "Aqr",
+    "uhel": 11.3
+   },
+   {
+    "id": "Eri",
+    "uhel": 23.4
+   }
+  ],
+  "Sco": [
+   {
+    "id": "Lib",
+    "uhel": 4.1
+   },
+   {
+    "id": "Tel",
+    "uhel": 6.7
+   },
+   {
+    "id": "Sgr",
+    "uhel": 6.8
+   },
+   {
+    "id": "Ara",
+    "uhel": 6.9
+   },
+   {
+    "id": "Nor",
+    "uhel": 7.1
+   },
+   {
+    "id": "Pav",
+    "uhel": 19.7
+   }
+  ],
+  "Sct": [
+   {
+    "id": "Aql",
+    "uhel": 3.7
+   },
+   {
+    "id": "Ser",
+    "uhel": 6.1
+   },
+   {
+    "id": "Sgr",
+    "uhel": 9.4
+   },
+   {
+    "id": "Oph",
+    "uhel": 16.8
+   },
+   {
+    "id": "CrA",
+    "uhel": 23.5
+   },
+   {
+    "id": "Cap",
+    "uhel": 23.8
+   }
+  ],
+  "Ser": [
+   {
+    "id": "Oph",
+    "uhel": 3.8
+   },
+   {
+    "id": "Sct",
+    "uhel": 6.1
+   },
+   {
+    "id": "Aql",
+    "uhel": 7.4
+   },
+   {
+    "id": "CrB",
+    "uhel": 7.9
+   },
+   {
+    "id": "Her",
+    "uhel": 9.9
+   },
+   {
+    "id": "Boo",
+    "uhel": 16.9
+   }
+  ],
+  "Sex": [
+   {
+    "id": "Hya",
+    "uhel": 6.2
+   },
+   {
+    "id": "Leo",
+    "uhel": 12.2
+   },
+   {
+    "id": "Crt",
+    "uhel": 16.9
+   },
+   {
+    "id": "Ant",
+    "uhel": 19.8
+   },
+   {
+    "id": "Cnc",
+    "uhel": 21.1
+   },
+   {
+    "id": "Pyx",
+    "uhel": 24.5
+   }
+  ],
+  "Sge": [
+   {
+    "id": "Vul",
+    "uhel": 4.7
+   },
+   {
+    "id": "Aql",
+    "uhel": 7.0
+   },
+   {
+    "id": "Cyg",
+    "uhel": 10.2
+   },
+   {
+    "id": "Del",
+    "uhel": 10.4
+   },
+   {
+    "id": "Ser",
+    "uhel": 17.2
+   },
+   {
+    "id": "Lyr",
+    "uhel": 17.3
+   }
+  ],
+  "Sgr": [
+   {
+    "id": "CrA",
+    "uhel": 2.9
+   },
+   {
+    "id": "Sco",
+    "uhel": 6.8
+   },
+   {
+    "id": "Ind",
+    "uhel": 9.3
+   },
+   {
+    "id": "Tel",
+    "uhel": 9.3
+   },
+   {
+    "id": "Sct",
+    "uhel": 9.4
+   },
+   {
+    "id": "Aql",
+    "uhel": 11.3
+   }
+  ],
+  "Tau": [
+   {
+    "id": "Aur",
+    "uhel": 0.0
+   },
+   {
+    "id": "Ori",
+    "uhel": 4.0
+   },
+   {
+    "id": "Cet",
+    "uhel": 6.2
+   },
+   {
+    "id": "Gem",
+    "uhel": 6.5
+   },
+   {
+    "id": "Ari",
+    "uhel": 11.2
+   },
+   {
+    "id": "Eri",
+    "uhel": 18.1
+   }
+  ],
+  "Tel": [
+   {
+    "id": "Ara",
+    "uhel": 3.7
+   },
+   {
+    "id": "Sco",
+    "uhel": 6.7
+   },
+   {
+    "id": "CrA",
+    "uhel": 7.6
+   },
+   {
+    "id": "Sgr",
+    "uhel": 9.3
+   },
+   {
+    "id": "Pav",
+    "uhel": 12.4
+   },
+   {
+    "id": "TrA",
+    "uhel": 23.4
+   }
+  ],
+  "TrA": [
+   {
+    "id": "Cir",
+    "uhel": 5.1
+   },
+   {
+    "id": "Pav",
+    "uhel": 7.0
+   },
+   {
+    "id": "Ara",
+    "uhel": 7.9
+   },
+   {
+    "id": "Cen",
+    "uhel": 8.4
+   },
+   {
+    "id": "Aps",
+    "uhel": 8.5
+   },
+   {
+    "id": "Lup",
+    "uhel": 12.7
+   }
+  ],
+  "Tri": [
+   {
+    "id": "Ari",
+    "uhel": 6.9
+   },
+   {
+    "id": "And",
+    "uhel": 7.4
+   },
+   {
+    "id": "Psc",
+    "uhel": 7.7
+   },
+   {
+    "id": "Per",
+    "uhel": 12.3
+   },
+   {
+    "id": "Cet",
+    "uhel": 22.7
+   },
+   {
+    "id": "Peg",
+    "uhel": 22.8
+   }
+  ],
+  "Tuc": [
+   {
+    "id": "Ind",
+    "uhel": 4.0
+   },
+   {
+    "id": "Phe",
+    "uhel": 5.7
+   },
+   {
+    "id": "Gru",
+    "uhel": 6.0
+   },
+   {
+    "id": "Pav",
+    "uhel": 6.4
+   },
+   {
+    "id": "Eri",
+    "uhel": 10.0
+   },
+   {
+    "id": "Hyi",
+    "uhel": 10.2
+   }
+  ],
+  "UMa": [
+   {
+    "id": "Boo",
+    "uhel": 4.8
+   },
+   {
+    "id": "LMi",
+    "uhel": 4.9
+   },
+   {
+    "id": "Lyn",
+    "uhel": 5.4
+   },
+   {
+    "id": "Dra",
+    "uhel": 8.1
+   },
+   {
+    "id": "CVn",
+    "uhel": 10.6
+   },
+   {
+    "id": "Gem",
+    "uhel": 22.7
+   }
+  ],
+  "UMi": [
+   {
+    "id": "Dra",
+    "uhel": 6.8
+   },
+   {
+    "id": "Cep",
+    "uhel": 11.8
+   },
+   {
+    "id": "Cam",
+    "uhel": 18.0
+   },
+   {
+    "id": "Boo",
+    "uhel": 20.9
+   },
+   {
+    "id": "UMa",
+    "uhel": 20.9
+   },
+   {
+    "id": "Cas",
+    "uhel": 25.6
+   }
+  ],
+  "Vel": [
+   {
+    "id": "Car",
+    "uhel": 4.3
+   },
+   {
+    "id": "Ant",
+    "uhel": 4.5
+   },
+   {
+    "id": "Pup",
+    "uhel": 7.0
+   },
+   {
+    "id": "Cen",
+    "uhel": 7.3
+   },
+   {
+    "id": "Pyx",
+    "uhel": 7.4
+   },
+   {
+    "id": "Cru",
+    "uhel": 15.8
+   }
+  ],
+  "Vir": [
+   {
+    "id": "Hya",
+    "uhel": 12.1
+   },
+   {
+    "id": "Crv",
+    "uhel": 14.5
+   },
+   {
+    "id": "Com",
+    "uhel": 14.6
+   },
+   {
+    "id": "Crt",
+    "uhel": 18.2
+   },
+   {
+    "id": "Leo",
+    "uhel": 19.9
+   },
+   {
+    "id": "Boo",
+    "uhel": 22.2
+   }
+  ],
+  "Vol": [
+   {
+    "id": "Car",
+    "uhel": 3.5
+   },
+   {
+    "id": "Cha",
+    "uhel": 4.9
+   },
+   {
+    "id": "Men",
+    "uhel": 6.1
+   },
+   {
+    "id": "Pic",
+    "uhel": 6.7
+   },
+   {
+    "id": "Dor",
+    "uhel": 9.1
+   },
+   {
+    "id": "Cen",
+    "uhel": 16.4
+   }
+  ],
+  "Vul": [
+   {
+    "id": "Cyg",
+    "uhel": 3.3
+   },
+   {
+    "id": "Sge",
+    "uhel": 4.7
+   },
+   {
+    "id": "Aql",
+    "uhel": 8.0
+   },
+   {
+    "id": "Lyr",
+    "uhel": 10.3
+   },
+   {
+    "id": "Del",
+    "uhel": 13.6
+   },
+   {
+    "id": "Ser",
+    "uhel": 17.9
+   }
+  ]
+ }
+}
