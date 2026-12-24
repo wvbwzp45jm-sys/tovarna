@@ -60,3 +60,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **f807ad8 v TestFlightu jako build 20261224.1613** (24. 12.), Vojta zkouší, jestli se tvar vyhodnotí včas. Města: hráčka Jarmila 8/10, opravuje se ťuknutí na číslo, pak hash Minii.
 - **Karty spojené s městy** (`~/kod/mapy-karty`, `9c158c7`, základ mesta 189eca8), vse.sh 8 z 8, KARTY vypnuté, konečné fotky vzorů s otiskem. Zbývá: odemčené karty v souhrnu kola, převzít poslední commit měst.
 - Výzkum: vzory karet s foto.otisk v bb2606d, převzít při dalším kole karet (spolu s posledním commitem měst). Soubory karet měst podle českého jména v mesta.json.
+- **Města v main: `af29c45`** (24. 12.), 48 zemí, 691 měst, vse.sh 8 z 8 v čisté kopii (node 14+139, native 14, hranice 20), nativní soubory beze změny. Hash předán Minii.
