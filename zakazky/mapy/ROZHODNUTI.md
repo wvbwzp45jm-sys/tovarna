@@ -101,3 +101,7 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 - **Výjimka z platformy: F5 Karty**, 24. 12. 2026. Z měst mají fotku jen hlavní. Důvod: velikost balíku a shánění licencí. Zapsáno i v PLATFORMA.md.
 - Karta nahradí detail tvaru, konečné zadání pošle Design. První verze vzhledu vyjde s dnešním detailem.
 - Pořadí: Evropa, vzhled se sousedy, města, karty.
+
+## Sousedi při kreslení po umělé hráčce, 24. 12.
+Rozplynutí nechá v mapě „negativ“ země: obtažením mlhy ze snímku vyšlo 79 až 89 % (2★), s plnou hranicí 89 až 98 % (3★). Orientačně, hráčka obrysy už předtím viděla. **Nově:** Obkreslit, S body a Míň bodů s rozplynutím, Dva body a Bez bodů jen jména sousedů, barvy až na výsledku.
+Otevřené, zatím neměnit: hodnocení je mírné k malé kresbě (70 % velikosti = 78 %, 2★).
