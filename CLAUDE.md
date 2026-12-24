@@ -12,6 +12,7 @@ Píšeme česky a stručně, Vojta čte na mobilu. Pravidla Minie (`~/minie/CLAU
 4. **Před každou zakázkou** si vedoucí, designér a recenzent přečtou `PLAYBOOK.md` a `VKUS.md`.
 5. **Po každé zakázce** retrospektiva (skill `retrospektiva`) a z ní změny playbooku, pravidel a kontrol.
 6. **Štíhle:** volej jen role, které fáze potřebuje. Víc agentů neznamená víc hotového a každý stojí limity účtu.
+7. **Každá nová appka a hra vychází z `PLATFORMA.md`** (Vojta, 24. 12.): onboarding, zvuk, Developer, reklamy, nákupy a další společné funkce se dodávají od začátku. Odlišnost musí mít důvod a schvaluje ji jen Vojta, relace ji smí jen navrhnout. Zapisuje se do ROZHODNUTI.md zakázky a do tabulky v PLATFORMA.md.
 
 ## Role (`.claude/agents/`)
 
