@@ -60,3 +60,10 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md` a `EV
 - Reklama patří mezi společné funkce, dřívější „bez reklam“ u Mapema neplatí. Ceník neschválený. Nákupy a reklama vypnuté přepínačem, nativní změny do jedné verze (jeden kód od Vojty).
 - Onboarding a vzhled čekají na Výzkum a Design.
 - Seznam společných funkcí: `~/kod/tovarna/PLATFORMA.md`.
+
+## První návštěva a reklama, návrh Výzkumu 24. 12. (Vojta ještě neviděl)
+Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.jpg`, `platby/DOPORUCENI.md` (Reklama), `vzhled/VZHLED.md` (připravuje Design).
+- **Hned do verze s Evropou:** přitažení konce, rozsvícení začátku od 70 %, „Spojit za mě“ v první návštěvě, první tvar vždy země (jinak Itálie).
+- **Čeká na Vojtu:** kroky 1 až 6, mapa jako výsledek, záchranný kousek, odchod s připomínkou.
+- **Mapa v pozadí** se kříží s pravidlem „žádná politická mapa v pozadí“. Návrh Továrny: jen naše zkontrolované tvary, ostatní pevnina bez hranic, moře beze jmen. Ptám se Výzkumu.
+- **Návrh výjimky z platformy, rozhodne Vojta:** Mapemo bez reklamního proužku, jen dobrovolný „List navíc“ (jeden tvar denně napořád, souhlas až po prvním klepnutí). Důvod: papír je celý vzhled hry, výdělek z proužku zanedbatelný. Dokud neodpoví, platí seznam (proužek připravit vypnutý).
