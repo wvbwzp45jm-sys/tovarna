@@ -1,0 +1,377 @@
+{
+ "otazka": {
+  "nadpis": "Co tě na obloze láká?",
+  "podnadpis": "Podle toho vyberu, co ti budu vyprávět. Kreslení je pro všechny stejné.",
+  "hvezdy": "Hvězdy a vesmír",
+  "znameni": "Znamení a horoskop",
+  "oboji": "Obojí",
+  "preskocit": "Chci jen kreslit",
+  "pozdeji": "Změníš to kdykoli v profilu.",
+  "vyber": "Které znamení je tvoje?",
+  "neznam": "Neznám ho",
+  "datum": "Kdy máš narozeniny?",
+  "datum_proc": "Stačí den a měsíc. Zůstanou jen v tomhle telefonu.",
+  "hrana": "Jsi na hranici dvou znamení. Které bereš za své?",
+  "zadne": "Teď ne",
+  "nadpis_tydne": "Tvůj týden podle tradice",
+  "vysvetleni": "Horoskop vychází ze staré tradice, není to předpověď. Polohy planet jsou skutečné, věty k nim jsou napsané pro tuhle hru.",
+  "vypnout": "Znamení a horoskop"
+ },
+ "znameni": [
+  {
+   "id": "Ari",
+   "nazev": "Beran",
+   "tradice": "Podle tradice je Beran znamení ohně a vládne mu Mars. Otevírá zvěrokruh i jaro na severu, proto se spojuje s chutí začínat.",
+   "slunce_znameni": "21. 3.–19. 4.",
+   "slunce_souhvezdi": "20. 4.–14. 5."
+  },
+  {
+   "id": "Tau",
+   "nazev": "Býk",
+   "tradice": "Podle tradice je Býk znamení země a vládne mu Venuše. Stojí uprostřed severního jara a spojuje se s růstem a stálostí.",
+   "slunce_znameni": "20. 4.–20. 5.",
+   "slunce_souhvezdi": "15. 5.–21. 6."
+  },
+  {
+   "id": "Gem",
+   "nazev": "Blíženci",
+   "tradice": "Podle tradice jsou Blíženci znamení vzduchu a vládne jim Merkur. Spojují se se zvědavostí, řečí a se dvěma pohledy na jednu věc.",
+   "slunce_znameni": "21. 5.–20. 6.",
+   "slunce_souhvezdi": "22. 6.–21. 7."
+  },
+  {
+   "id": "Cnc",
+   "nazev": "Rak",
+   "tradice": "Podle tradice je Rak znamení vody a vládne mu Měsíc. Otevírá severní léto a spojuje se s domovem a s péčí o blízké.",
+   "slunce_znameni": "21. 6.–22. 7.",
+   "slunce_souhvezdi": "22. 7.–11. 8."
+  },
+  {
+   "id": "Leo",
+   "nazev": "Lev",
+   "tradice": "Podle tradice je Lev znamení ohně a vládne mu Slunce. Stojí uprostřed severního léta a spojuje se s teplem, hrou a velkorysostí.",
+   "slunce_znameni": "23. 7.–22. 8.",
+   "slunce_souhvezdi": "12. 8.–17. 9."
+  },
+  {
+   "id": "Vir",
+   "nazev": "Panna",
+   "tradice": "Podle tradice je Panna znamení země a vládne jí Merkur. Patří ke sklizni na severu, proto se spojuje s pečlivostí a citem pro detail.",
+   "slunce_znameni": "23. 8.–22. 9.",
+   "slunce_souhvezdi": "18. 9.–31. 10."
+  },
+  {
+   "id": "Lib",
+   "nazev": "Váhy",
+   "tradice": "Podle tradice jsou Váhy znamení vzduchu a vládne jim Venuše. Začínají, když jsou den a noc skoro stejně dlouhé, proto se spojují s rovnováhou.",
+   "slunce_znameni": "23. 9.–22. 10.",
+   "slunce_souhvezdi": "1. 11.–23. 11."
+  },
+  {
+   "id": "Sco",
+   "nazev": "Štír",
+   "tradice": "Podle tradice je Štír znamení vody a ve starém pojetí mu vládne Mars. Stojí uprostřed severního podzimu a spojuje se s hloubkou a vytrvalostí.",
+   "slunce_znameni": "23. 10.–21. 11.",
+   "slunce_souhvezdi": "24. 11.–30. 11."
+  },
+  {
+   "id": "Sgr",
+   "nazev": "Střelec",
+   "tradice": "Podle tradice je Střelec znamení ohně a vládne mu Jupiter. Spojuje se s cestami, dalekým cílem a dobrou náladou.",
+   "slunce_znameni": "22. 11.–21. 12.",
+   "slunce_souhvezdi": "19. 12.–20. 1."
+  },
+  {
+   "id": "Cap",
+   "nazev": "Kozoroh",
+   "tradice": "Podle tradice je Kozoroh znamení země a vládne mu Saturn. Otevírá severní zimu a spojuje se s trpělivým stoupáním.",
+   "slunce_znameni": "22. 12.–19. 1.",
+   "slunce_souhvezdi": "21. 1.–16. 2."
+  },
+  {
+   "id": "Aqr",
+   "nazev": "Vodnář",
+   "tradice": "Podle tradice je Vodnář znamení vzduchu a ve starém pojetí mu vládne Saturn. Spojuje se s nápady, které slouží víc lidem.",
+   "slunce_znameni": "20. 1.–18. 2.",
+   "slunce_souhvezdi": "17. 2.–12. 3."
+  },
+  {
+   "id": "Psc",
+   "nazev": "Ryby",
+   "tradice": "Podle tradice jsou Ryby znamení vody a ve starém pojetí jim vládne Jupiter. Zvěrokruh uzavírají a spojují se s představivostí.",
+   "slunce_znameni": "19. 2.–20. 3.",
+   "slunce_souhvezdi": "13. 3.–19. 4."
+  }
+ ],
+ "rozdil": "Slunce je ve znamení asi {znameni}, ve skutečném souhvězdí {souhvezdi}. Znamení a souhvězdí se za dva tisíce let rozešla.",
+ "hranice": "Pokud máš narozeniny první nebo poslední den znamení, může ti patřit i to sousední. Záleží na roce.",
+ "poloha": {
+  "0": "{planeta} je tento týden ve tvém znamení.",
+  "jinak": "{planeta} je tento týden {ve_znameni}, {vzt}."
+ },
+ "planety": {
+  "Slunce": "Slunce",
+  "Merkur": "Merkur",
+  "Venuše": "Venuše",
+  "Mars": "Mars",
+  "Jupiter": "Jupiter",
+  "Saturn": "Saturn"
+ },
+ "ve_znameni": [
+  "ve znamení Berana",
+  "ve znamení Býka",
+  "ve znamení Blíženců",
+  "ve znamení Raka",
+  "ve znamení Lva",
+  "ve znamení Panny",
+  "ve znamení Vah",
+  "ve znamení Štíra",
+  "ve znamení Střelce",
+  "ve znamení Kozoroha",
+  "ve znamení Vodnáře",
+  "ve znamení Ryb"
+ ],
+ "vzdalenost": [
+  "v tvém znamení",
+  "hned vedle tvého znamení",
+  "dvě znamení od tvého",
+  "čtvrt kruhu od tvého znamení",
+  "třetinu kruhu od tvého znamení",
+  "pět znamení od tvého",
+  "přesně naproti tvému znamení"
+ ],
+ "vety": {
+  "Slunce": [
+   [
+    "Čte se to jako tvůj čas v roce, kdy je dobré začít s něčím vlastním.",
+    "Tradice u toho mluví o chuti dělat věci víc po svém."
+   ],
+   [
+    "Sousední znamení se podle staré nauky navzájem nevidí. Čte se to jako klidnější týden bez spěchu.",
+    "Dá se to číst jako čas na úklid a drobné resty."
+   ],
+   [
+    "Taková vzdálenost se čte jako přátelská. Spojuje se s chutí ozvat se lidem kolem.",
+    "Tradice v tom vidí lehkost a malé dobré nápady."
+   ],
+   [
+    "Čtvrtina kruhu se čte jako napětí, které člověka rozhýbe.",
+    "Dá se to číst jako dvě přání, která táhnou každé jinam. Stačí si jedno vybrat."
+   ],
+   [
+    "Třetina kruhu spojuje znamení stejného živlu. Čte se to jako týden, kdy jdou věci lehčeji.",
+    "Tradice to spojuje s radostí z toho, co už umíš."
+   ],
+   [
+    "Znamení v téhle vzdálenosti se podle staré nauky navzájem nevidí. Čte se to jako pozvání zkusit něco nezvyklého.",
+    "Dá se to číst jako drobné úpravy: přesunout, opravit, zjednodušit."
+   ],
+   [
+    "Protější znamení se berou jako zrcadlo. Čte se to jako chvíle podívat se na sebe očima druhých.",
+    "Od tvých narozenin uběhlo asi půl roku. Dá se to číst jako chvíle ohlédnout se, co se změnilo."
+   ]
+  ],
+  "Merkur": [
+   [
+    "Merkur se spojuje se slovy. Čte se to jako týden, kdy se dobře píše i vysvětluje.",
+    "Tradice u toho mluví o zvědavosti a rychlých nápadech. Vyplatí se je zapsat."
+   ],
+   [
+    "Čte se to jako tiché přemýšlení, které ještě nepotřebuje posluchače.",
+    "Dá se to číst jako hledání správného slova. Přijde, když na něj netlačíš."
+   ],
+   [
+    "Tradice v tom vidí lehké rozhovory a dobré otázky.",
+    "Čte se to jako vhodná chvíle něco se naučit od někoho blízkého."
+   ],
+   [
+    "Čte se to jako různé názory u jednoho stolu. Pomáhá nejdřív poslouchat.",
+    "Dá se to číst jako myšlenky, které se perou. Procházka je srovná líp než debata."
+   ],
+   [
+    "Tradice to spojuje s porozuměním, na které stačí pár slov.",
+    "Čte se to jako dobrý čas na knihu, hádanku nebo dlouhý rozhovor."
+   ],
+   [
+    "Čte se to jako týden, kdy se vyplatí přečíst zprávu dvakrát.",
+    "Dá se to číst jako úhel pohledu, který tě ještě nenapadl."
+   ],
+   [
+    "Tradice v tom vidí rozhovor dvou stran, kde má každá kus pravdy.",
+    "Čte se to jako pozvánka zeptat se, místo hádat, co si druhý myslí."
+   ]
+  ],
+  "Venuše": [
+   [
+    "Venuše se spojuje s krásou a náklonností. Čte se to jako týden pro hezké drobnosti.",
+    "Tradice u toho mluví o vlídnosti, i k sobě."
+   ],
+   [
+    "Čte se to jako tichá náklonnost, která nepotřebuje velká slova.",
+    "Dá se to číst jako radost z obyčejných věcí, které člověk běžně přehlédne."
+   ],
+   [
+    "Tradice v tom vidí příjemnou společnost a smysl pro krásu.",
+    "Čte se to jako dobrá chvíle udělat někomu malou radost."
+   ],
+   [
+    "Čte se to jako rozdíl ve vkusu, ne v přátelství. Každému se může líbit něco jiného.",
+    "Dá se to číst jako přání, která si zaslouží zaznít nahlas."
+   ],
+   [
+    "Tradice to spojuje se souladem a s chutí něco krásného vytvořit.",
+    "Čte se to jako týden pro hudbu, barvy a dobré jídlo s někým."
+   ],
+   [
+    "Čte se to jako překvapivá sympatie k něčemu, co ti dřív nic neříkalo.",
+    "Dá se to číst jako krása, kterou je potřeba chvíli hledat."
+   ],
+   [
+    "Tradice to čte jako pozvánku víc naslouchat druhým.",
+    "Dá se to číst jako rovnováha mezi tím, co dáváš, a tím, co si necháš dát."
+   ]
+  ],
+  "Mars": [
+   [
+    "Mars se spojuje s odvahou. Čte se to jako týden, kdy se lehčeji začíná.",
+    "Tradice u toho mluví o síle, které prospěje jasný cíl."
+   ],
+   [
+    "Čte se to jako energie, která se teprve sbírá.",
+    "Dá se to číst jako práce v zákulisí. Není vidět, ale počítá se."
+   ],
+   [
+    "Tradice v tom vidí chuť hýbat se a zkoušet věci společně.",
+    "Čte se to jako dobrý čas dokončit něco, co dlouho čeká."
+   ],
+   [
+    "Čte se to jako netrpělivost. Pomáhá zpomalit o jeden nádech.",
+    "Dá se to číst jako síla, která potřebuje pohyb víc než hádku."
+   ],
+   [
+    "Tradice to spojuje s odvahou, která nikoho nepřemáhá.",
+    "Čte se to jako týden, kdy má práce rukama dobrý rytmus."
+   ],
+   [
+    "Čte se to jako úsilí nezvyklým směrem. Malé kroky stačí.",
+    "Dá se to číst jako změna postupu, když starý přestal fungovat."
+   ],
+   [
+    "Tradice v tom vidí soupeře, od kterého se dá něco naučit.",
+    "Čte se to jako chvíle pro férovou domluvu místo přetahování."
+   ]
+  ],
+  "Jupiter": [
+   [
+    "Jupiter se spojuje s růstem a velkorysostí. Čte se to jako chuť myslet ve velkém.",
+    "Tradice u toho mluví o dobré náladě, která se ráda sdílí."
+   ],
+   [
+    "Čte se to jako růst, který zatím není vidět, podobně jako u semínka.",
+    "Dá se to číst jako vděčnost za to, co už máš po ruce."
+   ],
+   [
+    "Tradice v tom vidí otevřené dveře a zvědavost.",
+    "Čte se to jako dobrý čas na plány, zatím jen tužkou."
+   ],
+   [
+    "Čte se to jako sklon brát si toho moc najednou. Méně bývá víc.",
+    "Dá se to číst jako velké sliby. Hezčí jsou malé a splněné."
+   ],
+   [
+    "Tradice to spojuje s důvěrou a širším rozhledem.",
+    "Čte se to jako týden, kdy se dobře učí i učí druhé."
+   ],
+   [
+    "Čte se to jako příležitost, která vypadá jinak, než člověk čekal.",
+    "Dá se to číst jako cesta oklikou, která stojí za to kvůli výhledu."
+   ],
+   [
+    "Tradice v tom vidí radost z úspěchu druhých.",
+    "Čte se to jako chvíle přijmout pozvání a poděkovat."
+   ]
+  ],
+  "Saturn": [
+   [
+    "Saturn se spojuje s časem a trpělivostí. Čte se to jako týden na jednu věc, zato pořádně.",
+    "Tradice u toho mluví o řádu, o který se dá opřít."
+   ],
+   [
+    "Čte se to jako tichá příprava, na kterou není potřeba spěchat.",
+    "Dá se to číst jako staré věci, které si zaslouží místo, nebo rozloučení."
+   ],
+   [
+    "Tradice v tom vidí spolehlivost a pravidelný malý krok.",
+    "Čte se to jako dobrá chvíle zeptat se někoho zkušenějšího."
+   ],
+   [
+    "Čte se to jako hranice, díky které je jasnější, co vlastně chceš.",
+    "Dá se to číst jako trpělivost. Věci mají své tempo a nemusí být hned."
+   ],
+   [
+    "Tradice to spojuje s klidem, který přichází s cvikem.",
+    "Čte se to jako týden, kdy je vidět dřívější práce."
+   ],
+   [
+    "Čte se to jako povinnost, kterou jde udělat jednodušeji.",
+    "Dá se to číst jako otázka, co jde bez výčitek odložit."
+   ],
+   [
+    "Tradice v tom vidí dohodu, ve které je jasné, kdo co dělá.",
+    "Čte se to jako úcta k času druhých i k vlastnímu."
+   ]
+  ]
+ },
+ "mesic": {
+  "nov": [
+   "Měsíc je kolem novu, noci jsou tmavé. Pro hledání hvězd je to nejlepší týden v měsíci.",
+   "Blíží se nebo právě skončil nov. Slabší hvězdy jsou teď vidět nejlíp.",
+   "Kolem novu Měsíc skoro nesvítí. Dopřej očím aspoň dvacet minut tmy.",
+   "Kolem novu zkus najít hvězdu, kterou ještě neznáš."
+  ],
+  "dorusta": [
+   "Měsíc dorůstá a svítí hlavně večer. Hvězdy hledej co nejdál od něj.",
+   "Měsíc je každý večer o kus větší. Podívej se na něj dvakrát v týdnu a uvidíš rozdíl.",
+   "Dorůstající Měsíc zapadá během noci. Po jeho západu nebe ztmavne.",
+   "Na hranici světla a stínu má dorůstající Měsíc nejhezčí krátery. Stačí dalekohled do ruky."
+  ],
+  "uplnek": [
+   "Měsíc je kolem úplňku a přesvítí slabší hvězdy. Drž se těch nejjasnějších.",
+   "Kolem úplňku Měsíc vychází zhruba při západu Slunce. Stojí za to si počkat.",
+   "Měsíc teď svítí tak, že venku vrháš stín. Zkus poznat souhvězdí jen podle dvou nejjasnějších hvězd.",
+   "Úplněk je dobrá noc na Měsíc a horší na hvězdy. Ty počkají do příštího týdne."
+  ],
+  "ubyva": [
+   "Měsíc ubývá a vychází čím dál později. Večery budou tmavší.",
+   "Na ubývající Měsíc si každou noc počkáš déle. Hvězdy mezitím mají víc tmy.",
+   "Ubývající Měsíc uvidíš i ráno na denním nebi.",
+   "Večerní nebe zase tmavne. Je dobrý čas vrátit se k rozkreslenému souhvězdí."
+  ]
+ },
+ "souhvezdi": {
+  "vecer": [
+   "Tvoje souhvězdí je teď večer nad obzorem. Zkus ho najít.",
+   "Tvoje souhvězdí svítí hned po setmění. Klepni a ukážu ti, kterým směrem."
+  ],
+  "noc": [
+   "Tvoje souhvězdí vychází až později v noci.",
+   "Na své souhvězdí si teď počkáš do noci. Večer je ještě pod obzorem."
+  ],
+  "rano": [
+   "Tvoje souhvězdí je teď vidět jen ráno před svítáním.",
+   "Kdo vstává brzy, najde tvoje souhvězdí před východem Slunce."
+  ],
+  "slunce": [
+   "Tvoje souhvězdí je teď na obloze blízko Slunce, takže vidět není. Vrátí se na ranní nebe.",
+   "Tvoje souhvězdí teď svítí ve dne spolu se Sluncem. Nakreslit ho můžeš i tak."
+  ],
+  "necele": [
+   "Z tvého místa tohle souhvězdí nikdy nevyjde celé. Tady ho uvidíš celé aspoň na obrazovce.",
+   "Část tvého souhvězdí zůstává u tebe vždycky pod obzorem. Na mapě oblohy ho najdeš celé."
+  ],
+  "nizko": [
+   "Tvoje souhvězdí u tebe vystoupá jen nízko nad obzor.",
+   "Tvoje souhvězdí zůstává u tebe nízko u obzoru. Hledej místo s volným výhledem."
+  ]
+ }
+}
