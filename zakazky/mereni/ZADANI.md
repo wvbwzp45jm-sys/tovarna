@@ -51,3 +51,4 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - Mirasky se v první návštěvě ptají i na upozornění: nesmí jít obě otázky po sobě.
 - Nastavitelné kvůli testům: Mirasky pomoc.cekani, ceny.sekce; Mapemo DAVKA, UMI, výběr další země. Varianta se mění, jen když dorazila dřív, než hráč testované místo uviděl (test_seen).
 - **Mapemo: měření zůstává vypnuté i pro test,** dokud Vydavatelství neprověří pravidla pro děti. Může přibýt otázka na věk, nebo se měření v Mapemu nepovolí.
+- **Text otázky (Design, minie 07051ea):** souhlas.js, česky i anglicky, tlačítko „Ano, je mi aspoň 16“, ověřeno na 320 px s písmem 200 %. Náhodné číslo instalace patří do zásad soukromí. Vypínač v Nastavení má popis „Jen od 16 let…“. Věta o reklamním identifikátoru musí platit jen pro měření, reklamy ho mohou používat podle okna Googlu.
