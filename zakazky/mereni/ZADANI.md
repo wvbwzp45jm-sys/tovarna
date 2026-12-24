@@ -26,3 +26,9 @@ Vojta: „Chci měřit vše co jde, abys to mohl zkoumat, ab testovat a řešit 
 
 ## Návrh pořadí otázek
 Otázka na měření na konci první návštěvy. Okno Googlu o reklamách až těsně před první reklamou, ta je v obou hrách nejdřív od druhé návštěvy. Hráč tak nedostane dvě otázky po sobě. Události před souhlasem se zpětně neposílají.
+
+## Otázka na souhlas (Design, 24. 12.)
+Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-vzhled/souhlas.js (minie f8e5116), doporučuje list zdola. Vybírá Vojta přes Minii.
+- Ne a Ano dvě stejná `.tlacitko`, žádné `.hlavni`; klepnutí mimo, stažení a Zpět = Ne.
+- Ptát se na konci první návštěvy, až po návratu na úvodní obrazovku. Nastavení: `.spinac` „Měření hry“ v Aplikaci, výchozí vypnuto.
+- **Před spuštěním ověřit:** věta o poloze (Google odvozuje zemi z IP?) a hráči pod věkem souhlasu (Česko 15, jinde až 16).
