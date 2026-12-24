@@ -59,3 +59,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **Fotky karet, při spojení karet s městy:** Prahu převzít z Výzkumu fc73e37. Česko a Vltava dostanou nové fotky: texty a fotky převzít jen SPOLU, nikdy nový popisek a autora ke starému snímku; když nové soubory ještě nejsou, staré smazat a oddíl se schová.
 - **f807ad8 v TestFlightu jako build 20261224.1613** (24. 12.), Vojta zkouší, jestli se tvar vyhodnotí včas. Města: hráčka Jarmila 8/10, opravuje se ťuknutí na číslo, pak hash Minii.
 - **Karty spojené s městy** (`~/kod/mapy-karty`, `9c158c7`, základ mesta 189eca8), vse.sh 8 z 8, KARTY vypnuté, konečné fotky vzorů s otiskem. Zbývá: odemčené karty v souhrnu kola, převzít poslední commit měst.
+- Výzkum: vzory karet s foto.otisk v bb2606d, převzít při dalším kole karet (spolu s posledním commitem měst). Soubory karet měst podle českého jména v mesta.json.
