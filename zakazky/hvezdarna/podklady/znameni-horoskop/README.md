@@ -23,6 +23,11 @@ Výběr závisí jen na datu a znamení, počítá se od 28. 12. 2026. Stejný t
 **Neověřeno:** rodilý mluvčí angličtiny; výběr stavu `souhvezdi` je jen popsaný, ne naprogramovaný.
 
 ## Hranice
-Žádné zdraví, peníze, osud ani sliby; `sestav.py` hlídá zakázaná slova. Datum narození je den a měsíc, zůstává v telefonu a nemá být ani v přenosovém kódu. Výklady jsou napsané pro hru, tradice dokládá jen planety, živly a vzdálenosti znamení. Proto to říká i vysvětlivka.
+Žádné zdraví, peníze, osud ani sliby; `sestav.py` hlídá zakázaná slova. Datum narození je jen den a měsíc. Výklady jsou napsané pro hru, tradice dokládá jen planety, živly a vzdálenosti znamení. Proto to říká i vysvětlivka.
 
 Změna textu: upravit `vety.py` nebo `karty.py`, pak `python3 sestav.py`.
+
+## Požadavky na Továrnu
+1. **Datum narození neukládat, uložit jen znamení.** Text `datum_proc` to hráči slibuje. Kdyby se datum uložilo do `meta`, odešlo by v přenosovém kódu (`vycisti()` v `prenos.js` vynechává jen `mojeNoc` a `vzkazy`) a na Androidu i v záloze telefonu (`allowBackup="true"`). Doplnit test, že po výběru znamení datum v uložení není.
+2. **Znamení v přenosovém kódu být může**, na novém telefonu má zůstat. Do událostí analytiky nepatří.
+3. **Věta `souhvezdi.vecer[1]`** slibuje, že klepnutí ukáže směr. Klepnutí má otevřít mapu oblohy na souhvězdí hráče. Když to v první verzi nebude, zkrátit na „Tvoje souhvězdí svítí hned po setmění.“ / „Your constellation shines right after dark.“

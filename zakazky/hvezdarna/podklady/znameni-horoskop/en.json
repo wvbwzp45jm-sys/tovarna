@@ -10,7 +10,7 @@
   "vyber": "Which sign is yours?",
   "neznam": "I don't know it",
   "datum": "When is your birthday?",
-  "datum_proc": "Day and month are enough. They stay on this phone.",
+  "datum_proc": "Day and month are enough. I use them to find your sign and do not save them.",
   "hrana": "You are on the border of two signs. Which one feels like yours?",
   "zadne": "Not now",
   "nadpis_tydne": "Your week by tradition",
@@ -143,182 +143,182 @@
  "vety": {
   "Slunce": [
    [
-    "This is read as your time of year, a good moment to begin something of your own.",
-    "Tradition speaks here of the wish to be a little more yourself."
+    "Your time of year. A good moment to begin something of your own.",
+    "Tradition speaks here of the wish to do things more in your own way."
    ],
    [
-    "In the old teaching, neighbouring signs do not see each other. It is read as a quieter week without hurry.",
-    "It can be read as a time for tidying up and small unfinished things."
+    "In the old teaching, neighbouring signs do not see each other. A quieter week with no need to hurry.",
+    "Time for tidying up and small unfinished things."
    ],
    [
-    "This distance is read as friendly. It is linked with the wish to get in touch with people around you.",
+    "Tradition takes this distance as friendly. It is linked with the wish to get in touch with people around you.",
     "Tradition sees lightness in it, and small good ideas."
    ],
    [
-    "A quarter of the circle is read as a tension that gets you moving.",
-    "It can be read as two wishes pulling in different directions. Choosing one is enough."
+    "In tradition, a quarter of the circle is a tension that gets you moving.",
+    "Two wishes pull in different directions. Choosing one is enough."
    ],
    [
-    "A third of the circle joins signs of the same element. It is read as a week when things come more easily.",
+    "A third of the circle joins signs of the same element. Tradition gives it lightness and harmony.",
     "Tradition links it with enjoying what you already do well."
    ],
    [
-    "In the old teaching, signs this far apart do not see each other. It is read as an invitation to try something unusual.",
-    "It can be read as small adjustments: move it, mend it, make it simpler."
+    "In the old teaching, signs this far apart do not see each other. An invitation to try something unusual.",
+    "A week for small adjustments: move it, mend it, make it simpler."
    ],
    [
-    "Opposite signs are taken as a mirror. It is read as a moment to see yourself through other people's eyes.",
-    "Your birthday was about half a year ago. It can be read as a moment to look back at what has changed."
+    "Opposite signs are taken as a mirror. Try to see yourself through other people's eyes.",
+    "Your birthday was about half a year ago. A moment to look back at what has changed."
    ]
   ],
   "Merkur": [
    [
-    "Mercury is linked with words. It is read as a week when writing and explaining go well.",
+    "In tradition, words belong to Mercury. Try writing something you have long put off.",
     "Tradition speaks of curiosity and quick ideas. They are worth writing down."
    ],
    [
-    "This is read as quiet thinking that does not need an audience yet.",
-    "It can be read as searching for the right word. It comes when you stop pushing."
+    "Quiet thinking that does not need an audience yet.",
+    "Searching for the right word? Try not pushing for a while."
    ],
    [
     "Tradition sees easy conversations and good questions in it.",
-    "This is read as a good moment to learn something from someone close."
+    "A good moment to learn something from someone close."
    ],
    [
-    "This is read as different opinions at one table. Listening first helps.",
-    "It can be read as thoughts that wrestle. A walk settles them better than a debate."
+    "Different opinions at one table. Listening first helps.",
+    "When thoughts wrestle, try a walk instead of a debate."
    ],
    [
     "Tradition links it with an understanding that needs only a few words.",
-    "This is read as a good time for a book, a puzzle or a long talk."
+    "A good time for a book, a puzzle or a long talk."
    ],
    [
-    "This is read as a week for reading every message twice.",
-    "It can be read as a point of view you have not thought of yet."
+    "A week for reading every message twice.",
+    "Try a point of view you have not thought of yet."
    ],
    [
     "Tradition sees a talk between two sides, each holding a piece of the truth.",
-    "This is read as an invitation to ask instead of guessing what others think."
+    "Try asking instead of guessing what others think."
    ]
   ],
   "Venuše": [
    [
-    "Venus is linked with beauty and affection. It is read as a week for small lovely things.",
+    "In tradition, beauty and affection belong to Venus. A week for small lovely things.",
     "Tradition speaks of kindness, towards yourself too."
    ],
    [
-    "This is read as quiet affection that needs no big words.",
-    "It can be read as joy in ordinary things that are easy to overlook."
+    "Quiet affection that needs no big words.",
+    "Joy in ordinary things that are easy to overlook."
    ],
    [
     "Tradition sees pleasant company in it, and an eye for beauty.",
-    "This is read as a good moment to give someone a small joy."
+    "A good moment to give someone a small joy."
    ],
    [
-    "This is read as a difference in taste, not in friendship. We need not like the same things.",
-    "It can be read as wishes that deserve to be said out loud."
+    "A difference in taste, not in friendship. Everyone may like something else.",
+    "Some wishes deserve to be said out loud."
    ],
    [
     "Tradition links it with harmony and the wish to make something beautiful.",
-    "This is read as a week for music, colours and good food with someone."
+    "A week for music, colours and good food with someone."
    ],
    [
-    "This is read as a surprising liking for something that never spoke to you before.",
-    "It can be read as a beauty that takes a while to find."
+    "Give a chance to something that never spoke to you before.",
+    "Some beauty takes a while to find."
    ],
    [
-    "Tradition reads it as an invitation to listen more to others.",
-    "It can be read as the balance between what you give and what you let others give you."
+    "Tradition takes it as an invitation to listen more to others.",
+    "The balance between what you give and what you let others give you."
    ]
   ],
   "Mars": [
    [
-    "Mars is linked with courage. It is read as a week when starting comes more easily.",
+    "In tradition, courage belongs to Mars. Choose one thing and begin.",
     "Tradition speaks of a strength that does well with a clear goal."
    ],
    [
-    "This is read as energy that is still gathering.",
-    "It can be read as work behind the scenes. It is not seen, but it counts."
+    "Energy is still gathering. You need not spend it right away.",
+    "Work behind the scenes is not seen, but it counts."
    ],
    [
     "Tradition sees the wish to move and to try things together.",
-    "This is read as a good time to finish something that has waited long."
+    "A good time to finish something that has waited long."
    ],
    [
-    "This is read as impatience. Slowing down by one breath helps.",
-    "It can be read as a strength that needs movement more than an argument."
+    "Tradition links it with impatience. Slowing down by one breath helps.",
+    "A strength that needs movement more than an argument."
    ],
    [
     "Tradition links it with a courage that overpowers no one.",
-    "This is read as a week when work with your hands finds a good rhythm."
+    "A week for working with your hands, at your own rhythm."
    ],
    [
-    "This is read as effort in a direction you are not used to. Small steps are enough.",
-    "It can be read as changing the method when the old one has stopped working."
+    "Effort in an unusual direction. Small steps are enough.",
+    "When the old method has stopped working, try another."
    ],
    [
     "Tradition sees a rival you can learn something from.",
-    "This is read as a moment for a fair agreement instead of a tug of war."
+    "A fair agreement instead of a tug of war."
    ]
   ],
   "Jupiter": [
    [
-    "Jupiter is linked with growth and generosity. It is read as the wish to think bigger.",
+    "In tradition, growth and generosity belong to Jupiter. Let yourself think big for a while.",
     "Tradition speaks of a good mood that likes to be shared."
    ],
    [
-    "This is read as growth that cannot be seen yet, much like a seed.",
-    "It can be read as gratitude for what is already at hand."
+    "Growth that cannot be seen yet, much like a seed.",
+    "A moment of gratitude for what is already at hand."
    ],
    [
     "Tradition sees open doors and curiosity in it.",
-    "This is read as a good time for plans, in pencil for now."
+    "A good time for plans, in pencil for now."
    ],
    [
-    "This is read as a habit of taking on too much at once. Less is often more.",
-    "It can be read as big promises. Small ones that are kept are nicer."
+    "Tradition advises against taking on too much at once. Less is often more.",
+    "Anyone can make big promises. Small ones that are kept are nicer."
    ],
    [
     "Tradition links it with trust and a wider view.",
-    "This is read as a week when learning and teaching both go well."
+    "Try learning something, or teaching it to someone else."
    ],
    [
-    "This is read as an opportunity that looks different from what you expected.",
-    "It can be read as a detour that is worth it for the view."
+    "An opportunity sometimes looks different from what you expected.",
+    "A detour that is worth it for the view."
    ],
    [
     "Tradition sees joy in the success of others.",
-    "This is read as a moment to accept an invitation and say thank you."
+    "A moment to accept an invitation and say thank you."
    ]
   ],
   "Saturn": [
    [
-    "Saturn is linked with time and patience. It is read as a week for one thing, done properly.",
+    "In tradition, time and patience belong to Saturn. A week for one thing, done properly.",
     "Tradition speaks of an order you can lean on."
    ],
    [
-    "This is read as quiet preparation that needs no hurry.",
-    "It can be read as old things that deserve a place, or a farewell."
+    "Quiet preparation that needs no hurry.",
+    "Old things that deserve a place, or a farewell."
    ],
    [
     "Tradition sees reliability in it, and a small regular step.",
-    "This is read as a good moment to ask someone more experienced."
+    "A good moment to ask someone more experienced."
    ],
    [
-    "This is read as a limit that helps you see more clearly what you want.",
-    "It can be read as patience. Things have their own pace and need not happen at once."
+    "A limit sometimes shows what you really want.",
+    "Patience. Things have their own pace and need not happen at once."
    ],
    [
     "Tradition links it with the calm that comes with practice.",
-    "This is read as a week when earlier work begins to show."
+    "Look back at the work you have already done."
    ],
    [
-    "This is read as a duty that can be done more simply.",
-    "It can be read as a question of what can wait."
+    "A duty that can be done more simply.",
+    "Think about what can wait, without regret."
    ],
    [
     "Tradition sees an agreement where it is clear who does what.",
-    "This is read as respect for other people's time, and for your own."
+    "Respect for other people's time, and for your own."
    ]
   ]
  },
@@ -333,7 +333,7 @@
    "The Moon is growing and shines mostly in the evening. Look for stars as far from it as you can.",
    "The Moon is a little bigger every evening. Look twice this week and you will see the difference.",
    "A growing Moon sets during the night. After that the sky turns darker.",
-   "Craters look best along the line between light and shadow. Handheld binoculars are enough."
+   "Craters look best along the line between light and shadow. Small handheld binoculars are enough."
   ],
   "uplnek": [
    "The Moon is around full and outshines the fainter stars. Stay with the brightest ones.",

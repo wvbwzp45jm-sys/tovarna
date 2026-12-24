@@ -10,7 +10,7 @@
   "vyber": "Které znamení je tvoje?",
   "neznam": "Neznám ho",
   "datum": "Kdy máš narozeniny?",
-  "datum_proc": "Stačí den a měsíc. Zůstanou jen v tomhle telefonu.",
+  "datum_proc": "Stačí den a měsíc. Podle nich najdu tvoje znamení a neuložím je.",
   "hrana": "Jsi na hranici dvou znamení. Které bereš za své?",
   "zadne": "Teď ne",
   "nadpis_tydne": "Tvůj týden podle tradice",
@@ -132,7 +132,7 @@
   "ve znamení Ryb"
  ],
  "vzdalenost": [
-  "v tvém znamení",
+  "ve tvém znamení",
   "hned vedle tvého znamení",
   "dvě znamení od tvého",
   "čtvrt kruhu od tvého znamení",
@@ -143,182 +143,182 @@
  "vety": {
   "Slunce": [
    [
-    "Čte se to jako tvůj čas v roce, kdy je dobré začít s něčím vlastním.",
+    "Tvůj čas v roce. Dobrá chvíle začít s něčím vlastním.",
     "Tradice u toho mluví o chuti dělat věci víc po svém."
    ],
    [
-    "Sousední znamení se podle staré nauky navzájem nevidí. Čte se to jako klidnější týden bez spěchu.",
-    "Dá se to číst jako čas na úklid a drobné resty."
+    "Sousední znamení se podle staré nauky navzájem nevidí. Klidnější týden, který nemusí nikam spěchat.",
+    "Čas na úklid a drobné resty."
    ],
    [
-    "Taková vzdálenost se čte jako přátelská. Spojuje se s chutí ozvat se lidem kolem.",
+    "Taková vzdálenost se v tradici bere jako přátelská. Spojuje se s chutí ozvat se lidem kolem.",
     "Tradice v tom vidí lehkost a malé dobré nápady."
    ],
    [
-    "Čtvrtina kruhu se čte jako napětí, které člověka rozhýbe.",
-    "Dá se to číst jako dvě přání, která táhnou každé jinam. Stačí si jedno vybrat."
+    "Čtvrtina kruhu je v tradici napětí, které člověka rozhýbe.",
+    "Dvě přání táhnou každé jinam. Stačí si jedno vybrat."
    ],
    [
-    "Třetina kruhu spojuje znamení stejného živlu. Čte se to jako týden, kdy jdou věci lehčeji.",
+    "Třetina kruhu spojuje znamení stejného živlu. Tradice jí přisuzuje lehkost a souhru.",
     "Tradice to spojuje s radostí z toho, co už umíš."
    ],
    [
-    "Znamení v téhle vzdálenosti se podle staré nauky navzájem nevidí. Čte se to jako pozvání zkusit něco nezvyklého.",
-    "Dá se to číst jako drobné úpravy: přesunout, opravit, zjednodušit."
+    "Znamení v téhle vzdálenosti se podle staré nauky navzájem nevidí. Pozvání zkusit něco nezvyklého.",
+    "Týden na drobné úpravy: přesunout, opravit, zjednodušit."
    ],
    [
-    "Protější znamení se berou jako zrcadlo. Čte se to jako chvíle podívat se na sebe očima druhých.",
-    "Od tvých narozenin uběhlo asi půl roku. Dá se to číst jako chvíle ohlédnout se, co se změnilo."
+    "Protější znamení se berou jako zrcadlo. Zkus se na sebe podívat očima druhých.",
+    "Od tvých narozenin uběhlo asi půl roku. Chvíle ohlédnout se, co se změnilo."
    ]
   ],
   "Merkur": [
    [
-    "Merkur se spojuje se slovy. Čte se to jako týden, kdy se dobře píše i vysvětluje.",
+    "Merkuru patří v tradici slova. Zkus napsat něco, co dlouho odkládáš.",
     "Tradice u toho mluví o zvědavosti a rychlých nápadech. Vyplatí se je zapsat."
    ],
    [
-    "Čte se to jako tiché přemýšlení, které ještě nepotřebuje posluchače.",
-    "Dá se to číst jako hledání správného slova. Přijde, když na něj netlačíš."
+    "Tiché přemýšlení, které ještě nepotřebuje posluchače.",
+    "Hledáš správné slovo? Zkus na něj chvíli netlačit."
    ],
    [
     "Tradice v tom vidí lehké rozhovory a dobré otázky.",
-    "Čte se to jako vhodná chvíle něco se naučit od někoho blízkého."
+    "Vhodná chvíle něco se naučit od někoho blízkého."
    ],
    [
-    "Čte se to jako různé názory u jednoho stolu. Pomáhá nejdřív poslouchat.",
-    "Dá se to číst jako myšlenky, které se perou. Procházka je srovná líp než debata."
+    "Různé názory u jednoho stolu. Pomáhá nejdřív poslouchat.",
+    "Když se myšlenky perou, zkus místo debaty procházku."
    ],
    [
     "Tradice to spojuje s porozuměním, na které stačí pár slov.",
-    "Čte se to jako dobrý čas na knihu, hádanku nebo dlouhý rozhovor."
+    "Dobrý čas na knihu, hádanku nebo dlouhý rozhovor."
    ],
    [
-    "Čte se to jako týden, kdy se vyplatí přečíst zprávu dvakrát.",
-    "Dá se to číst jako úhel pohledu, který tě ještě nenapadl."
+    "Týden, kdy se vyplatí přečíst zprávu dvakrát.",
+    "Zkus úhel pohledu, který tě ještě nenapadl."
    ],
    [
     "Tradice v tom vidí rozhovor dvou stran, kde má každá kus pravdy.",
-    "Čte se to jako pozvánka zeptat se, místo hádat, co si druhý myslí."
+    "Zkus se zeptat, místo hádat, co si druhý myslí."
    ]
   ],
   "Venuše": [
    [
-    "Venuše se spojuje s krásou a náklonností. Čte se to jako týden pro hezké drobnosti.",
+    "Venuši patří v tradici krása a náklonnost. Týden pro hezké drobnosti.",
     "Tradice u toho mluví o vlídnosti, i k sobě."
    ],
    [
-    "Čte se to jako tichá náklonnost, která nepotřebuje velká slova.",
-    "Dá se to číst jako radost z obyčejných věcí, které člověk běžně přehlédne."
+    "Tichá náklonnost, která nepotřebuje velká slova.",
+    "Radost z obyčejných věcí, které člověk snadno přehlédne."
    ],
    [
     "Tradice v tom vidí příjemnou společnost a smysl pro krásu.",
-    "Čte se to jako dobrá chvíle udělat někomu malou radost."
+    "Dobrá chvíle udělat někomu malou radost."
    ],
    [
-    "Čte se to jako rozdíl ve vkusu, ne v přátelství. Každému se může líbit něco jiného.",
-    "Dá se to číst jako přání, která si zaslouží zaznít nahlas."
+    "Rozdíl ve vkusu, ne v přátelství. Každému se může líbit něco jiného.",
+    "Některá přání si zaslouží zaznít nahlas."
    ],
    [
     "Tradice to spojuje se souladem a s chutí něco krásného vytvořit.",
-    "Čte se to jako týden pro hudbu, barvy a dobré jídlo s někým."
+    "Týden pro hudbu, barvy a dobré jídlo s někým."
    ],
    [
-    "Čte se to jako překvapivá sympatie k něčemu, co ti dřív nic neříkalo.",
-    "Dá se to číst jako krása, kterou je potřeba chvíli hledat."
+    "Dej šanci něčemu, co ti dřív nic neříkalo.",
+    "Některou krásu je potřeba chvíli hledat."
    ],
    [
-    "Tradice to čte jako pozvánku víc naslouchat druhým.",
-    "Dá se to číst jako rovnováha mezi tím, co dáváš, a tím, co si necháš dát."
+    "Tradice to bere jako pozvánku víc naslouchat druhým.",
+    "Rovnováha mezi tím, co dáváš, a tím, co si necháš dát."
    ]
   ],
   "Mars": [
    [
-    "Mars se spojuje s odvahou. Čte se to jako týden, kdy se lehčeji začíná.",
+    "Marsu patří v tradici odvaha. Vyber si jednu věc a začni.",
     "Tradice u toho mluví o síle, které prospěje jasný cíl."
    ],
    [
-    "Čte se to jako energie, která se teprve sbírá.",
-    "Dá se to číst jako práce v zákulisí. Není vidět, ale počítá se."
+    "Energie se teprve sbírá. Nemusíš ji hned utratit.",
+    "Práce v zákulisí není vidět, ale počítá se."
    ],
    [
     "Tradice v tom vidí chuť hýbat se a zkoušet věci společně.",
-    "Čte se to jako dobrý čas dokončit něco, co dlouho čeká."
+    "Dobrý čas dokončit něco, co dlouho čeká."
    ],
    [
-    "Čte se to jako netrpělivost. Pomáhá zpomalit o jeden nádech.",
-    "Dá se to číst jako síla, která potřebuje pohyb víc než hádku."
+    "Tradice tomu přisuzuje netrpělivost. Pomáhá zpomalit o jeden nádech.",
+    "Síla, která potřebuje pohyb víc než hádku."
    ],
    [
     "Tradice to spojuje s odvahou, která nikoho nepřemáhá.",
-    "Čte se to jako týden, kdy má práce rukama dobrý rytmus."
+    "Týden na práci rukama ve vlastním rytmu."
    ],
    [
-    "Čte se to jako úsilí nezvyklým směrem. Malé kroky stačí.",
-    "Dá se to číst jako změna postupu, když starý přestal fungovat."
+    "Úsilí nezvyklým směrem. Malé kroky stačí.",
+    "Když starý postup přestal fungovat, zkus jiný."
    ],
    [
     "Tradice v tom vidí soupeře, od kterého se dá něco naučit.",
-    "Čte se to jako chvíle pro férovou domluvu místo přetahování."
+    "Férová domluva místo přetahování."
    ]
   ],
   "Jupiter": [
    [
-    "Jupiter se spojuje s růstem a velkorysostí. Čte se to jako chuť myslet ve velkém.",
+    "Jupiteru patří v tradici růst a velkorysost. Dovol si chvíli myslet ve velkém.",
     "Tradice u toho mluví o dobré náladě, která se ráda sdílí."
    ],
    [
-    "Čte se to jako růst, který zatím není vidět, podobně jako u semínka.",
-    "Dá se to číst jako vděčnost za to, co už máš po ruce."
+    "Růst, který zatím není vidět, podobně jako u semínka.",
+    "Chvíle na vděčnost za to, co už máš po ruce."
    ],
    [
     "Tradice v tom vidí otevřené dveře a zvědavost.",
-    "Čte se to jako dobrý čas na plány, zatím jen tužkou."
+    "Dobrý čas na plány, zatím jen tužkou."
    ],
    [
-    "Čte se to jako sklon brát si toho moc najednou. Méně bývá víc.",
-    "Dá se to číst jako velké sliby. Hezčí jsou malé a splněné."
+    "Tradice radí nebrat si toho moc najednou. Méně bývá víc.",
+    "Velké sliby umí každý. Hezčí jsou malé a splněné."
    ],
    [
     "Tradice to spojuje s důvěrou a širším rozhledem.",
-    "Čte se to jako týden, kdy se dobře učí i učí druhé."
+    "Zkus se něco naučit, nebo to naučit někoho jiného."
    ],
    [
-    "Čte se to jako příležitost, která vypadá jinak, než člověk čekal.",
-    "Dá se to číst jako cesta oklikou, která stojí za to kvůli výhledu."
+    "Příležitost někdy vypadá jinak, než člověk čekal.",
+    "Cesta oklikou, která stojí za to kvůli výhledu."
    ],
    [
     "Tradice v tom vidí radost z úspěchu druhých.",
-    "Čte se to jako chvíle přijmout pozvání a poděkovat."
+    "Chvíle přijmout pozvání a poděkovat."
    ]
   ],
   "Saturn": [
    [
-    "Saturn se spojuje s časem a trpělivostí. Čte se to jako týden na jednu věc, zato pořádně.",
+    "Saturnu patří v tradici čas a trpělivost. Týden na jednu věc, zato pořádně.",
     "Tradice u toho mluví o řádu, o který se dá opřít."
    ],
    [
-    "Čte se to jako tichá příprava, na kterou není potřeba spěchat.",
-    "Dá se to číst jako staré věci, které si zaslouží místo, nebo rozloučení."
+    "Tichá příprava, na kterou není potřeba spěchat.",
+    "Staré věci, které si zaslouží místo, nebo rozloučení."
    ],
    [
     "Tradice v tom vidí spolehlivost a pravidelný malý krok.",
-    "Čte se to jako dobrá chvíle zeptat se někoho zkušenějšího."
+    "Dobrá chvíle zeptat se někoho zkušenějšího."
    ],
    [
-    "Čte se to jako hranice, díky které je jasnější, co vlastně chceš.",
-    "Dá se to číst jako trpělivost. Věci mají své tempo a nemusí být hned."
+    "Hranice někdy ukáže, co vlastně chceš.",
+    "Trpělivost. Věci mají své tempo a nemusí být hned."
    ],
    [
     "Tradice to spojuje s klidem, který přichází s cvikem.",
-    "Čte se to jako týden, kdy je vidět dřívější práce."
+    "Ohlédni se za prací, kterou už máš za sebou."
    ],
    [
-    "Čte se to jako povinnost, kterou jde udělat jednodušeji.",
-    "Dá se to číst jako otázka, co jde bez výčitek odložit."
+    "Povinnost, kterou jde udělat jednodušeji.",
+    "Rozmysli si, co jde bez výčitek odložit."
    ],
    [
     "Tradice v tom vidí dohodu, ve které je jasné, kdo co dělá.",
-    "Čte se to jako úcta k času druhých i k vlastnímu."
+    "Úcta k času druhých i k vlastnímu."
    ]
   ]
  },
@@ -333,7 +333,7 @@
    "Měsíc dorůstá a svítí hlavně večer. Hvězdy hledej co nejdál od něj.",
    "Měsíc je každý večer o kus větší. Podívej se na něj dvakrát v týdnu a uvidíš rozdíl.",
    "Dorůstající Měsíc zapadá během noci. Po jeho západu nebe ztmavne.",
-   "Na hranici světla a stínu má dorůstající Měsíc nejhezčí krátery. Stačí dalekohled do ruky."
+   "Na hranici světla a stínu má dorůstající Měsíc nejhezčí krátery. Stačí malý ruční dalekohled."
   ],
   "uplnek": [
    "Měsíc je kolem úplňku a přesvítí slabší hvězdy. Drž se těch nejjasnějších.",
