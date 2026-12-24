@@ -61,3 +61,8 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - **Poloha ověřená** (support.google.com/analytics/answer/12017362): po vypnutí podrobné polohy zmizí město, souřadnice a model telefonu; země a oblast v seznamu odstraněných nejsou, proto text přiznává obojí. Volbu vypnout ve všech regionech před spuštěním. Vypínač: „Pomáhat zlepšovat hru“ (Design, minie 30aa3f2).
 - **Pokusy Mirasky 1.1 (Vydavatelství):** pořadí v „Kam teď?“, čas otázky na upozornění, věta u Dobrou noc, pořadí na kartě. Jen vzhled, text a pořadí, nikdy obtížnost ani ekonomika.
 - **Konečný návrh znění** (minie d2cbc4f, souhlas.js; čeká na Vojtu): vypínač „Měření hry“ / "Game stats". Místo: a) na úvodu po „Dnes hotovo“, b) po prvním celém souhvězdí.
+
+## Stav 24. 12. večer
+- Mirasky: větev `mereni` `111d5c8` v ~/kod/mirasky-mereni, MERENI = false, 653 testů. Skutečný Firebase chybí (balíčky, konfigurace), Swift jen syntaxe, Kotlin nepřeložený. Rezerva hra.js se zapnutým měřením je jen 136 B.
+- Oprava velikosti startu `c89c689` je v hlavní větvi Mirasek (jde do 1.0).
+- Chybí: Vojtův výběr (podoba, chvíle, věk), projekt Firebase, balíčky (nové schválení), 18 jazyků otázky, síťový záznam, telefon.
