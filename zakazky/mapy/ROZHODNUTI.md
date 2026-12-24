@@ -79,3 +79,16 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/onboarding/ONBOARDING.md` + `nacrt.
 - Pořadí: 1) rozdělaná verze, 2) vzhled a první návštěva, 3) sousedi, 4) města. Každá část zvlášť do TestFlightu.
 - **Města, podoba podle Designu:** kolo 5 měst, patnáct ve třech kolech; města blíž než vzdálenost trefy (5 % velikosti země) nikdy ve stejném kole; `jmenaMest` z makety `mesta.js` pustit jako test přes všechny země a jazyky; skutečné místo fialové, text o červeném kroužku změnit; souřadnice z makety do hry nebrat.
 - **Společné obrazovky** stavět z dnešních tříd Smaragdu 2.4.7 podle PLATFORMA.md, nová podoba (`navrhy-ds/smaragd-2.5.md`) čeká na Vojtu.
+
+## Karty ke všemu, 24. 12. (Vojta přes Minii)
+„Schvaluju. Uděláme ke každé zemi, řece, městu, čemukoliv kartu taky? Jako v Mirasky?“ Vzhled dodá Design, texty Výzkum, nejdřív čtyři vzorové karty. Pořadí: Evropa, vzhled se sousedy, města, karty. Společné obrazovky schválené, vyjdou ve Smaragdu 2.5: Mapemo je převezme s novým vzhledem, Mirasky až po vydání.
+**Velikost (odhad ze změřených fotek Mirasek: 246 kusů, průměr 85 kB):**
+| | počet | fotka | celkem |
+|---|---|---|---|
+| tvary dnes | 63 | 85 kB | 5,4 MB |
+| města, 41 evropských zemí | nejvýš 615 | 35 kB (malá) | 21,5 MB |
+| texty cs a en | 678 karet | asi 0,8 kB | 1,1 MB |
+| texty 20 jazyků | | | asi 11 MB nezabalené |
+| **Evropa celá** | | | **asi 38 MB, před zabalením textů** |
+| města celého světa | asi 2 800 | 35 kB | 98 MB, nevejde se |
+**Návrh:** Evropa celá v balíku, strop 50 MB vyjde a hra nepotřebuje server. Města první vlny s fotkou jen hlavní (41 × 35 kB = 1,4 MB), ostatní text a mapka, fotky přibývají. Stahování řešit až s dalšími světadíly, chce hosting a svolení Vojty; text a mapka zůstanou vždy v balíku, fotka se stáhne po klepnutí.

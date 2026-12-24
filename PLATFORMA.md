@@ -151,6 +151,11 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - Vzor: M/`hra/sdileni.js`. V appce na Androidu neověřeno.
 - Hotovo, když: na iPhonu i Androidu dorazí obrázek do Zpráv.
 
+**F5 Karty** · mechanika TF1, obsah postupně do vydání
+- Ke každé věci, kterou hráč ve hře získá, patří karta: fotka, krátký text a zdroj. Zamčená ukáže jen jméno a jak ji získat, žádná fakta. Odemkne se sama po získání a zůstane. Otevření karty se nikam nepřipojuje. Věc bez hotové karty prostě kartu nemá, nikdy prázdný rámeček. (Vojta 24. 12.: „Uděláme ke každé zemi, řece, městu, čemukoliv kartu taky? Jako v Mirasky?“)
+- Vzor: M/`hra/karty_rozdel.py` (základ a texty po jazycích, načítají se až při otevření), M/`hra/stranky.js` a M/`hra/messier.js` (karta, fotka, kredit), M/`data/karty/`.
+- Hotovo, když: každá fotka má kredit a licenci s komerčním užitím, každé tvrzení zdroj, texty jsou ve všech jazycích sady a test najde chybějící i přebývající soubor.
+
 ### G. Hlas hráče
 
 **G1 Zpětná vazba** · TF1
@@ -265,6 +270,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | F2 Opakování, hvězdičky | ✓ `hra/ceny.js`, hvězdička zatím vlastní | ✓ `jadro/opakovani.js` | |
 | F3 Upozornění | ✓ `hra/upozorneni.js` | ✗ | nativní |
 | F4 Sdílení | ◐ Android neověřen | ✗ | vydání |
+| F5 Karty | ✓ souhvězdí, Messier, roje | ✗ | po vzhledu a městech, obsah průběžně |
 | G1 Zpětná vazba | ✓ `hra/vzkazy.js` | ✗ | další |
 | G2 Hodnocení | ◐ čeká na ID (`hra/obchody.js`) | ✗ | nativní, odkaz do vydání |
 | H1 Jazyky | ✓ 20, část nečetl rodilý mluvčí | ◐ 2 (`app/texty/`) | vydání |
