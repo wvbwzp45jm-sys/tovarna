@@ -39,3 +39,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - **Evropa kompletní (`d92466e`):** 25 zemí, nic nečeká, testy ve `vse.sh`. Rusko má varianty v `navrhy/rusko/` (`7d873b9`), doporučená A (celé, bez Kaliningradu), čeká na výběr.
 - **Krok H se staví v `~/kod/mapy-evropa`, větev `evropa`.** `~/kod/mapy` main zůstává na 37 tvarech pro první TestFlight; spojit až po jeho nahrání.
 - **Kandidát pro první TestFlight:** `~/kod/mapy` e17c2ec, testy a pět umělých hráčů, otisky ve sprava/ sedí. Neposláno, čeká na Vojtovu appku u Applu.
+- **Krok H hotový v `~/kod/mapy-evropa` větev evropa (`e8eb825`):** 63 tvarů, světadíly a vrstvy, Spojené království ze dvou částí, Rusko, `app/zamky.js` vše otevřené. Testy 8 z 8. Běží hráčka a kontrola zeměpisu. Do main spojit až po nahrání prvního TestFlightu.
