@@ -163,3 +163,26 @@ Horní odhad: hráč kupuje fotku hned, v Mlhovině najde vše a čas na ni se n
 **Návrh:** fotku povolit jednou za noc nezávisle na Mlhovině. I kdyby dala 120 světla každou noc (bez Mlhoviny), slabší hráč dokončí oblohu za 39 dní místo 45, ostatní nejvýš o 2 dny dřív.
 
 **Mlhovina:** zámek na 3. den zrušit a nechat podmínku postupu, která už v kódu je (3 dokončená souhvězdí v první skupině). Důvod zámku bylo rozložit novinky, dokud hráč čekal 45 minut. Zkrácení nejvýš o den. **Rozhodne Vojta,** 3. den je v ROZHODNUTI.md.
+
+## 13. Co dál prodávat za světlo (V4, 24. 12.)
+Skript a výsledky: `~/kod/vyzkum/prilezitosti/idle-s-novym-pravidlem/ekonomika/po_obloze.py`, `vysledky-po-obloze.txt`. Čísla jsou z modelu, ne z hráčů.
+
+**Dokud obloha není celá, obchod nic dalšího nepotřebuje.** S cenami A sní souhvězdí skoro všechno: na konci oblohy zbývá 120 až 280 světla ve všech šesti typech hráče. Každá věc navíc by oblohu jen prodloužila. Třeba 2★ hráč s 5 minutami denně by na věc za 1 000 světla ukrojil zhruba dva až tři dny kreslení.
+
+**Po poslední čáře světlo ztratí smysl.** Hráč, který dál jen opakuje, dostává (průměr za den):
+| | po měsíci | s Mlhovinou a Noční fotkou |
+|---|---|---|
+| 1★, 5 / 20 min | 193 / 512 | 298 / 617 |
+| 2★, 5 / 20 min | 256 / 574 | 361 / 679 |
+| 3★, 5 / 20 min | 290 / 608 | 395 / 713 |
+
+Dojde k tomu nejdřív asi po týdnu (3★, 20 minut), u slabšího hráče po 5 až 6 týdnech.
+
+| Možnost | Co hráč uvidí | Proti | Práce |
+|---|---|---|---|
+| **A. Teď nic nepřidávat (doporučeno)** | Místo obchodu s jednou věcí vysvětlení: „Máš 173 světla. Platíš jím další souhvězdí.“ Noční fotka se koupí tam, kde se používá, v Moje noc. | po dokončení světlo jen přibývá | malá |
+| B. Vzhled čar a rámečky snímků | po dokončení 88 souhvězdí 8 až 10 věcí po 1 000 až 4 000 | vzhled je věc Design systému a nic neučí | střední až velká |
+| C. Placené oblohy i za světlo | jedna obloha asi za 10 000 světla (2 až 5 týdnů opakování) | bere příjem z jediného, co se prodává za peníze | malá |
+
+**Doporučení:** A do vydání. B rozhodnout, až půjde z testu vidět, kolik lidí oblohu dokončí. C ne.
+**Vylepšení dalekohledu:** náhradní účinek nenavrhuji. Čekání zmizelo a nic jiného, co by zrychloval, ve hře není; podporuje to možnost a) v otázce Továrny (zrušit a vrátit světlo). Rozhodne Vojta.
