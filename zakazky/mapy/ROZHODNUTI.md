@@ -22,3 +22,7 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 ## 24. 12. 2026 · Ikona č. 2 Inkoust bledne
 - **Rozhodl:** Vojta („Chceme 2.“). Ruší návrh ikony 1 i její úpravu. Blednoucí konec zesílený z 20 na 38 %, aby držel ve 29 px; čitelnost doladit s Designem. Zdroj `~/kod/mapy/navrhy/skripty/ikona_final.py`.
 - Změna ikon mění otisk nativních souborů v režimu obchod: otisky v návrhu skriptu spočítat až nakonec.
+
+## 24. 12. 2026 · Společná hvězdička
+- **Rozhodl:** Vojta (přes Minii). Design ji přidá do sady ikon Smaragdu a napíše odkud. Mapemo ji použije rovnou (zatím kopie z Mirasek uvnitř hry).
+- Vzhled A a cenu Vojta viděl, zatím bez odpovědi. Staví se A.
