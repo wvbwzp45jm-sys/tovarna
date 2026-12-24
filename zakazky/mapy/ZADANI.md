@@ -1,6 +1,15 @@
-# Zadání: Mapy (pracovní název)
+# Zadání: Mapemo (dřív Slepé mapy)
 
 Velikost: L · Stav: Vojta rozhodl stavět 24. 12. 2026 (přes Minii), odpovědi na otázky níže čekají · Repo: `~/kod/mapy` · Předávka Výzkumu: `~/kod/vyzkum/prilezitosti/slepe-mapy/PREDAVKA.md`
+
+## Změna 24. 12. 2026 (Vojta přes Minii), má přednost před zbytkem
+„[Mapemo] teda postav komplet po vzoru Mirasky a až to budeš mít, tak mi napiš na iMessage a založíme apku do test flightu, tak aby jsme mohli zkoušet další.“
+- **Jméno Mapemo** schválil Vojta. Domény, účty ani registrace nezakládat.
+- **Celá appka hned.** Holá verze (1b), dva týdny doma ani podmínka „další obsah až po návratech“ stavbu nezdržují. Kreslení prstem se zkouší v TestFlightu.
+- **Volby podle doporučení Výzkumu, Vojta výslovně neodpověděl, musí jít snadno změnit:** začíná se zemí hráče podle telefonu; hlavní jsou obrysy a řeky, města jen malý režim navíc; hráč 13+; kus k zopakování v atlasu vybledne, nikdy nezmizí.
+- **První TestFlight:** první návštěva, kreslení, hodnocení, procvičení slabého kusu, atlas, plán opakování, výsledek, Nastavení; 37 tvarů se jmény a pomůckami; zvuk, haptika, krátké animace, ukládání, Developer „začít jako nový uživatel“; vzhled podle Smaragdu; čeština a angličtina; iPhone i Android; nákupy a reklama jen navržené a vypnuté přepínačem; testy a umělí hráči.
+- **Z Mirasek platí:** hotová kresba zůstává vidět, mezi kousky se neodskakuje jinam, animace jsou krátké, zvuk a vibrace se zapínají jen v Nastavení.
+- **Jen poslat Minii, neodesílat:** kroky pro Vojtu u Applu, žádost pro schvalovač, návrh zdarma/placené s obrázkem.
 
 ## Problém
 Vojta: „Klidně appku postav, limitu máme dost. Kreslení, opakování a učení se budou hlavní součásti té hry.“

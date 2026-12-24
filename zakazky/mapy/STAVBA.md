@@ -1,0 +1,31 @@
+# Mapemo: stavba (24. 12. 2026)
+Repo `~/kod/mapy`, appka v `app/`. Holá verze v `hra/` zůstává jako vzor chování (kreslení, výsledek, procvičení, opakování), neměnit. `jadro/` a `data/tvary.json` se nemění bez vedoucí. ES moduly bez knihoven a bundleru, jeden canvas pro papír. Smaragd: `~/minie/projekty/design-system/` (README, tokeny.css, komponenty.css, sestav.py); větev studio, tmavý režim, papír má vlastní barvy.
+
+## Kroky
+| | Co | Soubory (vlastník jediný) |
+|---|---|---|
+| A | Obrazovky a běh hry | `app/index.html`, `app/app.css`, `app/app.js`, `app/kresleni.js`, `app/atlas.js`, `app/prvni.js`, `app/vysledek.js`, `app/nastaveni.js`, `app/mesta.js`, `app/texty/{cs,en}.json`, `testy/app_test.mjs` |
+| B | Obsah | `data/obsah.json`, `data/mesta.json`, `skripty/over_obsah.*`, `testy/obsah_test.mjs` |
+| C | iPhone, Android, sestavení | `package.json`, `capacitor.config.json`, `ios/`, `android/`, `skripty/sestav_app.py`, `skripty/kontrola_native.py`, `sprava/`, `testy/native_test.*` |
+| D | Ikona a vzhled | `navrhy/` (jen návrhy, žádný kód appky) |
+| E | Zvuk, haptika, uložení, Developer | `app/zvuk.js`, `app/haptika.js`, `app/ulozeni.js`, `app/vyvojar.js`, `app/prepinace.js`, `testy/sluzby_test.mjs` |
+| F | Spojení, umělí hráči, opravy, TestFlight | vedoucí |
+
+## Rozhraní
+- **`data/obsah.json`** `{ "<id tvaru>": { "jmeno": {cs,en}, "druh": "stat|reka|ostrov", "oblast": "stred|evropa|svet", "poradi": číslo od lehkých, "zeme": ["CZ", …], "blizko": ["<id>", …], "veta": {cs,en}, "kusy": [ { "jmeno": {cs,en}, "pomucka": {cs,en} }, … ] } }`. Kusů přesně tolik a ve stejném pořadí jako `useky` v tvary.json. Pomůcka = jedna věta do 90 znaků, která popisuje viditelný tvar kusu. `zeme` = regiony telefonu, pro které je tenhle tvar první.
+- **`data/mesta.json`** `{ "<id tvaru>": [ { "jmeno": {cs,en}, "bod": [x, y] }, … ] }` v jednotkách papíru 340 × 480, zatím jen Česko.
+- **`app/zvuk.js`** `vytvorZvuk({ registruj }) → { hraj(druh), odemkni(), nastav({ efekty, hudba, hlEfekty, hlHudba }) }`; druhy: `tah`, `krouzek`, `hotovo`, `hvezda`, `kus`, `konec`, `tuk`.
+- **`app/haptika.js`** `vytvorHaptiku({ volej, zapnuto }) → { jemne(), uspech(), vyber() }`.
+- **`app/ulozeni.js`** `vytvorUlozeni({ capacitor, okno }) → { nacti(), uloz(stav), hned(), smaz() }`; v appce @capacitor/preferences, v prohlížeči localStorage; verze stavu a převod; poškozený stav nikdy neshodí hru a nepřepíše zálohu.
+- **Stav hry** `{ verze, uceni: <stav jadro/opakovani.js>, kresby: { "<id>": { "<i kusu>": [[x,y],…], den } }, nejlepsi: { "<id>": { "<stupeň>": procenta } }, nastaveni: { efekty, hudba, vibrace, jazyk }, prvni: { hotovo, krok }, statistika }`. Celé i s kresbami do 1 MB: kresby zjednodušit.
+- **`app/prepinace.js`** `NAKUPY=false, REKLAMA=false, MESTA=true, VYVOJAR=true` (v obchodním sestavení false), jediné místo.
+- **`app/vyvojar.js`** `otevri({ stav, uloz, restart, posunDen })`: začít jako nový uživatel (se zálohou a obnovením), posunout den, odemknout vše. Anglicky jako v Miraskách.
+- **`skripty/sestav_app.py [výstup]`** složí `dist/app/` (web i native stejné soubory) a s `--jeden` jeden HTML soubor.
+- Id prvků ve stránce mají předponu `m-`: sprite ikon Smaragdu má vlastní id (`hotovo`, `dnes`, `hra` …) a kolidoval by.
+
+## Pravidla hry
+- Papír se během tahu nepohne. Hotová kresba zůstává vidět. Po kousku pokračuje další na tomtéž papíru. Animace do 600 ms, výsledek smí být přeskočený klepnutím.
+- Stupně jádra: 1 obkreslit, 2 a 3 s body, 4 slepá, 5 zpaměti. Kdo jen obkreslil, dostane před slepou ukázku.
+- V atlasu nejsou tvary na jedné politické mapě: každý je samostatný list podle oblastí. Kus k zopakování vybledne na nejméně 35 % sytosti.
+- Hranice z HRANICE-2026-12-24.md: žádná politická mapa v pozadí, sporná moře bez názvu, Čína ne, poloha se nechce, 13+.
+- Commity jen vlastních souborů: `git add <soubory>` a `git commit -m … -- <soubory>`. Nic nepushovat, žádný xcodebuild, gradle ani simulátor.

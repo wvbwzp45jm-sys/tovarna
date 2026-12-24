@@ -9,3 +9,6 @@
 
 ## 24. 12. 2026 · Hodnocení
 Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65), postih za cikcak a za půlku řeky. Ověřeno 24 zkouškami nad 40 tvary.
+
+## 24. 12. 2026 · Celá appka hned, jméno Mapemo
+- **Rozhodl:** Vojta (přes Minii). Ruší pořadí 1b → vzhled → dva týdny doma. Tři volby (první země, města jen navíc, blednutí) podle Výzkumu, Vojta je může změnit.
