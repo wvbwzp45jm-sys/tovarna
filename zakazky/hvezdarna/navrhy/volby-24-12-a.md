@@ -12,7 +12,7 @@ Spodní ovládání (volba 5) sem **nepatří**, tlačítka ani jejich rozvržen
 - Vrátit přesně, co hráč zaplatil: součet `zaokr(60 × 1,8^k)` pro k = 0 … úroveň − 1. Čísla brát z parametrů, ne z hlavy.
 - Připsat **jen jednou**, i po dalším spuštění, záloze, přepnutí oblohy, starém přenosovém kódu a pádu uprostřed. Nejprostší: připsání a vynulování úrovně v jednom zápisu téhož stavu. Úroveň je společná všem oblohám.
 - Ověřit, jestli úroveň dnes ještě něco ovlivňuje (`jadro.js` kolem řádku 227). Pokud ano, napsat co, a hráči nic neubrat.
-- Řádek s úrovní z koupených věcí pryč. Hráči jednou krátce říct, že se světlo vrátilo a kolik (20 jazyků, bez vysvětlování).
+- Řádek s úrovní z koupených věcí pryč. Hráči jednou říct: „Vylepšení dalekohledu končí. Vrátili jsme ti {n} světla.“ (20 jazyků; podklad Výzkumu oddíl 2).
 
 ## 3. Mlhovina po třech dokreslených souhvězdích
 - Místo `mlhovina.odDne` a podmínky druhé skupiny: aspoň 3 celá dokreslená souhvězdí. Číslo do parametrů.

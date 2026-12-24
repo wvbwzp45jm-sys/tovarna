@@ -1,6 +1,9 @@
 # Mirasky 24. 12., balík C: první návštěva podle vlastního nebe
 
 Zdroj: ZIVE-ZADANI.md verze 5, volba 1; NAVRH-NEBE-A-OKOLI.md oddíl 1 (přečíst celý, i co je neověřené). Obrázky `navrhy/nebe-a-okoli/orientace-*.png`. Až po balíku B.
+**Přesná pravidla a texty: `PODKLAD-V5-STUPNE-NAVSTEVA-KUKATKO.md` oddíl 3, referenční výsledky `podklady/prvni-navsteva-okoli/prvni-navsteva.json`. Kde se liší od textu níž, platí podklad, kromě těchhle dvou bodů:**
+- Hvězdičky za orientaci **ne** (podklad navrhuje 3★ do 4°, 2★ do 8°): podle ZIVE-ZADANI jsou hvězdičky jen za celé souhvězdí. Tah do 8° se uzná, dál „zkus to znovu“.
+- **Canopus a Achernar nestavět**, dokud Výzkum nepošle ověřenou verzi. Na těch místech pět lehkých souhvězdí; cestu přidat jako jednu položku seznamu, ať se doplní bez přestavby.
 
 - **Pořadí:** dvě lehká souhvězdí, orientace, souhvězdí vedle pólu, jedno navíc. Do 15° od rovníku pět souhvězdí po sobě, bez orientace.
 - **Výběr cesty** podle pravidla v návrhu: hlavní (hvězdy ve 20–22 h aspoň 20°), náhradní (15°), jinak pět souhvězdí. Kde se do 22 h nesetmí, první tmavá hodina, a hra ji napíše.
