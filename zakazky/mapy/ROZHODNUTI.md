@@ -34,8 +34,15 @@ Výjimka pro řeku, na které čára leží skoro přesně (strop 85 místo 65),
 - **Placení, zatímní směr:** vlastní světadíl zdarma (země a k nim řeky nebo města), další světadíly a vrstvy placené. Návrhy A a B z CENA.md neplatí. Připravit jen přepínatelné zámky podle světadílu a vrstvy, ceny, nákupy ani reklamu nestavět.
 - Ikona 2 a hvězdička ze Smaragdu 2.4.7 vyřešené s Designem.
 
-## Hranice Evropy: posudek Výzkumu 24. 12., čeká na potvrzení Vojty
+## Hranice Evropy: posudek Výzkumu 24. 12. (rozhodnuto, viz níže)
 Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md` a `EVROPA.md`.
 - Sedm čekajících zemí doporučuje pustit (Estonsko, Bělorusko, Slovinsko, Bosna a Hercegovina, Černá Hora, Severní Makedonie, Albánie), Chorvatsko po opravě kapsy u Dunaje (Karapandža). Jednotné kreslení v tištěných atlasech Výzkum nedoložil.
 - Návrh: Kosovo samostatně a Srbsko bez něj, plná čára. Moldavsko i s Podněstřím. Kypr jeden ostrov bez vnitřní čáry. Turecko i s Hatay. Rusko zatím ne.
 - Do Vojtova OK má všechno `ceka: true`. Další světadíly: opravit i Golany a Východní Jeruzalém, Somaliland, Západní Saharu; bude potřeba čárkovaný úsek, který se nehodnotí.
+
+### Vojta rozhodl 24. 12. (přes Minii)
+„V apce by měly být všechny ty státy, i když mají spornou hranici, ber přesně podle postoje Evropské unie. Tím pádem jenom vydávat nebudeme v těch sporných státech.“
+- Do hry hned: všech 8 čekajících zemí (Chorvatsko opravené). K nim Srbsko a Kosovo zvlášť, Moldavsko s Podněstřím, Kypr vcelku, Turecko s Hatayem.
+- Rusko bude, bez Krymu a okupovaných oblastí; podobu kreslitelnou prstem nejdřív ukázat Minii na obrázku.
+- Další světadíly včetně Indie, Pákistánu a Číny, Tchaj-wan samostatný. Úseky bez určené hranice čárkovaně podle podkladů Výzkumu, nehodnotí se.
+- Ve sporných státech se hra nevydává: seznam zemí pro obchody doplnit před vydáním.
