@@ -1075,3 +1075,9 @@ Zadání: ZIVE-ZADANI.md verze 4, oddíl Meteory a animace.
 - 84 testů OK, hra.js 285 804 B. V prohlížeči ověřeno na 320 px. Na iPhonu ne, překlady nečetl rodilý mluvčí.
 - Vada do A2: `.toast.nahore` při dvouřádkovém HUD zakrývá jméno souhvězdí.
 - Další v pořadí: `navrhy/volby-24-12-a2-ovladani-ceny.md` (běží), pak b-stupne, c-navsteva, d-kukatko, e-znameni.
+
+## 24. 12.: balík A2 (vývojářka, eaef74f), předáno Minii pro TestFlight
+- 21d561b dalekohled pryč (uschovaný v `odlozene/dalekohled/`), v rohu jen „Celé souhvězdí“; d635c77 ceny ve zkušební verzi (`atrapaZap` v hra/oblohy.js); eaef74f měkký prach (`hra/mlhovina.js`, líný modul).
+- 87 testů OK, hra.js 285 138 B. V prohlížeči ověřeno na 390 a 320 px, na šířku, arabsky, německy při 200 %. Na iPhonu ne.
+- Zbývá: překryv šipky s nápovědou při 200 %, „kousek 5 ze 5“ u první oblohy (obojí v balíku B). Umělí hráči balíky A a A2 nehráli, pustit se stupni.
+- Vydání 1.0: `navrhy/vydani-1-0.md`.
