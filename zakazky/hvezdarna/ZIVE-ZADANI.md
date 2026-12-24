@@ -28,6 +28,7 @@ Všechno **PLATÍ**:
 - **PLATÍ:** kousek je hotový, až když jsou spojené všechny jeho čáry a žádná hvězda nezůstane sama.
 - **PLATÍ:** drobný kousek hra sama přiblíží plynulou animací.
 - **PLATÍ (24. 12.):** mezi kousky jednoho souhvězdí hra neoddaluje na mapu a zůstane u toho souhvězdí. Vojta: „Neměl bys oddalovat do mapy, ale měl bys zůstat na tom konkrétním souhvězdí.“ Na mapu se jde až po celém souhvězdí, nebo když hráč sám odejde.
+  - Důsledek, rozhodla Minie 24. 12., Vojta ví a může změnit: „Jasná noc“ zdvojnásobí na konci souhvězdí (nebo po „Stačí“) světlo za všechny kousky nakreslené v kuse, dál nejvýš 3× denně.
 - **PLATÍ (23. 12.):** kreslí se pouze hvězdy a čáry daného souhvězdí, celé. Kousky ze slabých hvězd mimo obrazec z hlavní hry zmizí, souhvězdí končí poslední čárou. Vojta: „Kreslíš pouze hvězdy daného souhvězdí. Vše okolo už je feature navíc.“ Slabá souhvězdí se kreslí stejně, celá a čarami.
 - **PLATÍ (23. 12.):** Snímek noci dá jen světlo a snímek do alba, žádný kousek za hráče.
 - **PLATÍ (24. 12., Kukátko), funkce navíc „Okolí“:** po dokreslení může hráč jinou mechanikou než kreslením odkrývat, jaké hvězdy a jaká souhvězdí jsou v sousedství. Dobrovolné.
