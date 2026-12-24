@@ -67,3 +67,7 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 ## Karty: skutečná sada (24. 12. 2026 večer)
 - Větev `karty` v ~/kod/mapy-karty, `bf2866c`: 303 karet a 99 fotek z ~/kod/vyzkum 5843991. KARTY=false, mimo main. Obchodní verze s vypnutými kartami je nenese (1,5 MB), vývojářská má 7,9 MB.
 - Před zapnutím: rozhodnout o doložení (tvrzení jen z Wikipedie, vyzkum BEZ-DRUHEHO-ZDROJE.md), Vojtovo OK k podobě karty, přečtení textů, umělý hráč, celý průchod na finální sadě, sloučení s aktuálním main.
+
+## Karty zapnuté (25. 12. 2026, Vojta: „Zapni“, předala Minie)
+- main 5c037b9: 303 karet, 99 fotek, texty vyzkum d452404 (nálezy v KARTY-KONTROLA-TEXTU.md opravené u Výzkumu, nic se nevypustilo). Bez nativních změn. Umělá hráčka 7/10 na sestavení před úpravou seznamu měst.
+- Další verze: zmínka po aktualizaci, že karty přibyly; jedno místo se všemi kartami; vysvětlení u měst bez karty na konci kola; slabší zdroje (Čojbalsan, Priština, Albánie bunkry, Ventas rumba, Dunaj, Arsenalna, Sicílie).
