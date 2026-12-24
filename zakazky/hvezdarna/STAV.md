@@ -1139,3 +1139,4 @@ Přenos do hlavního repa dělá jen Továrna (fetch z kopie a cherry-pick), po�
 - **24. 12. 11:20: schváleno a přeneseno.** ~/kod/mirasky HEAD je projekt 1.0 (nákupy, texty žádostí, souhlas podle pravidel) + oprava testu, 104/104. Nový skript nahrávání je zapnutý. Swift nákupů se poprvé přeloží až při nahrání.
 - **24. 12.: `34c48f9` je v TestFlightu, build 20261224.1121. Swift nákupů (ObchodPlugin.swift) se přeložil bez chyby.** Nákup, formulář Googlu a žádost Applu na telefonu dál neověřené.
 - **Příští verze Mirasek:** vyměnit hvězdičku za společnou ze sady Smaragdu (Vojta 24. 12., Design napíše odkud).
+- **Hvězdička je ve Smaragdu 2.4.7:** `#hvezda` (prázdná, obrys) a `#hvezda-plna`. Při výměně v Miraskách smazat místní symbol a poslat Designu snímky.
