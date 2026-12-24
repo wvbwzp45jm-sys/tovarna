@@ -42,3 +42,12 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - **Do 3. 1.** jen s konfiguračními soubory do 28. 12. a zkouškou na telefonu. Pády z první hry před souhlasem se nezaznamenají.
 - **Konzole (Vojta):** projekt Firebase, čtyři appky, GA4, vypnout podrobnou polohu, Google signals, sdílení dat a propojení s reklamami, zapnout Crashlytics a Remote Config; štítky v obchodech a zásady soukromí.
 - Síťový záznam na čisté instalaci je podmínka vydání: před souhlasem nesmí odejít nic do Firebase.
+
+## Události a testy (Vydavatelství, 24. 12.)
+**`~/kod/studio/MERENI.md`** platí pro názvy událostí, hodnoty a A/B testy obou her.
+- Místo otázky má dvě možnosti, připravit obě: hned po první povedené kresbě (návrh Vydavatelství: jinak v datech chybí, kdo odejde dřív), nebo na konci první návštěvy. Vybírá Vojta přes Minii.
+- Sběr úplně vypnout v Info.plist a manifestu, zapnout až po Ano (nejen režim souhlasu). Totéž Remote Config a Crashlytics.
+- Vlastní událost se nesmí jmenovat ad_reward, ad_impression, ad_click, in_app_purchase, screen_view ani error; proto ad_done, buy_done.
+- Mirasky se v první návštěvě ptají i na upozornění: nesmí jít obě otázky po sobě.
+- Nastavitelné kvůli testům: Mirasky pomoc.cekani, ceny.sekce; Mapemo DAVKA, UMI, výběr další země. Varianta se mění, jen když dorazila dřív, než hráč testované místo uviděl (test_seen).
+- **Mapemo: měření zůstává vypnuté i pro test,** dokud Vydavatelství neprověří pravidla pro děti. Může přibýt otázka na věk, nebo se měření v Mapemu nepovolí.
