@@ -32,3 +32,13 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - Ne a Ano dvě stejná `.tlacitko`, žádné `.hlavni`; klepnutí mimo, stažení a Zpět = Ne.
 - Ptát se na konci první návštěvy, až po návratu na úvodní obrazovku. Nastavení: `.spinac` „Měření hry“ v Aplikaci, výchozí vypnuto.
 - **Před spuštěním ověřit:** věta o poloze (Google odvozuje zemi z IP?) a hráči pod věkem souhlasu (Česko 15, jinde až 16).
+
+## Závěry z rešerše (FIREBASE.md, 24. 12.)
+- **Vlastní most ve Swiftu a Kotlinu.** Moduly @capacitor-firebase volají `FirebaseApp.configure()` hned při načtení, to porušuje souhlas. `FirebaseApp` spustit až po Ano, z hodnot v kódu, ne samo z plistu. Android: vypnout FirebaseInitProvider.
+- **Vlastní otázka**, ne okno UMP. Souhlas s reklamou není souhlas s měřením.
+- **Poloha:** věta „Polohu neposíláme“ není pravda, Google z IP odvodí zemi a oblast a zemi vypnout nejde. Text: „Pro statistiky neposíláme tvou přesnou polohu. Google z IP adresy odhadne jen zemi a oblast.“ Platí jen s vypnutou podrobnou polohou v GA4.
+- **Věk:** hranice v EU 13 až 16 (Česko 15). Právní nejistota. Návrh Továrny: žádný dotaz na rok narození, tlačítko „Ano, je mi aspoň 16“; kdo neodpoví Ano, neměří se. Rozhoduje Vojta.
+- **Velikost:** oficiální čísla nejsou, odhad iPhone +3 až 8 MB, Android +1 až 3 MB. Změřit před a po.
+- **Do 3. 1.** jen s konfiguračními soubory do 28. 12. a zkouškou na telefonu. Pády z první hry před souhlasem se nezaznamenají.
+- **Konzole (Vojta):** projekt Firebase, čtyři appky, GA4, vypnout podrobnou polohu, Google signals, sdílení dat a propojení s reklamami, zapnout Crashlytics a Remote Config; štítky v obchodech a zásady soukromí.
+- Síťový záznam na čisté instalaci je podmínka vydání: před souhlasem nesmí odejít nic do Firebase.
