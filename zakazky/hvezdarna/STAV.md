@@ -1081,3 +1081,14 @@ Zadání: ZIVE-ZADANI.md verze 4, oddíl Meteory a animace.
 - 87 testů OK, hra.js 285 138 B. V prohlížeči ověřeno na 390 a 320 px, na šířku, arabsky, německy při 200 %. Na iPhonu ne.
 - Zbývá: překryv šipky s nápovědou při 200 %, „kousek 5 ze 5“ u první oblohy (obojí v balíku B). Umělí hráči balíky A a A2 nehráli, pustit se stupni.
 - Vydání 1.0: `navrhy/vydani-1-0.md`.
+
+## 24. 12.: souběžná stavba 1.0
+Vojta: 1.0 s nákupy i reklamou, vydat dřív; „Jak se ti hraje?“ jen v Nastavení; Čína a Vietnam mimo první vlnu. Cíl: hra hotová 28. 12. (odhad), zkouška nákupu čeká na smlouvu.
+| Celek | Vývojářka | Kde |
+|---|---|---|
+| stupně | ab0e77f9c92626865 | ~/kod/mirasky |
+| první návštěva | ababe0ca24d1b99a9 | ~/kod/mirasky-prace/navsteva |
+| Kukátko | a3ec143193253c682 | ~/kod/mirasky-prace/kukatko |
+| nákupy, reklama, Xcode | a359ef7741fb83ac8 | ~/kod/mirasky-prace/obchod (větev xcode-1-0 až po schválení) |
+
+Přenos do hlavního repa dělá jen Továrna (fetch z kopie a cherry-pick), pořadí stupně → obchod → návštěva → Kukátko, po každém celá sada. Potom ověření v prohlížeči a umělí hráči (Praha, Buenos Aires, Sydney).
