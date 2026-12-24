@@ -1,7 +1,7 @@
 # Mirasky: živé zadání
 
 Píše jen hlavní Minie z toho, co řekne Vojta. Továrna a Výzkum podle něj pracují; když v něm něco nesedí nebo chybí, napíšou Minii a sami ho nemění.
-Naposledy: 24. 12. 2026 (verze 5).
+Naposledy: 24. 12. 2026 (verze 6).
 
 Značky: **PLATÍ** = Vojta rozhodl, stavět · **ČEKÁ** = rozhodne Vojta, nestavět · **VÝZKUM** = nejdřív návrh s obrázky, nestavět.
 Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA-SVETLA.md a SMER.md. Když se liší od tohohle souboru, platí tenhle a rozpor nahlas Minii.
@@ -27,6 +27,7 @@ Všechno **PLATÍ**:
 - **PLATÍ:** prvních asi pět souhvězdí je extrémně jednoduchých a je vidět všechno. Pak obtížnost postupně roste a hráč víc odhaduje. Která to budou, určuje volba 1 a stupně obtížnosti.
 - **PLATÍ:** kousek je hotový, až když jsou spojené všechny jeho čáry a žádná hvězda nezůstane sama.
 - **PLATÍ:** drobný kousek hra sama přiblíží plynulou animací.
+- **PLATÍ (24. 12.):** mezi kousky jednoho souhvězdí hra neoddaluje na mapu a zůstane u toho souhvězdí. Vojta: „Neměl bys oddalovat do mapy, ale měl bys zůstat na tom konkrétním souhvězdí.“ Na mapu se jde až po celém souhvězdí, nebo když hráč sám odejde.
 - **PLATÍ (23. 12.):** kreslí se pouze hvězdy a čáry daného souhvězdí, celé. Kousky ze slabých hvězd mimo obrazec z hlavní hry zmizí, souhvězdí končí poslední čárou. Vojta: „Kreslíš pouze hvězdy daného souhvězdí. Vše okolo už je feature navíc.“ Slabá souhvězdí se kreslí stejně, celá a čarami.
 - **PLATÍ (23. 12.):** Snímek noci dá jen světlo a snímek do alba, žádný kousek za hráče.
 - **PLATÍ (24. 12., Kukátko), funkce navíc „Okolí“:** po dokreslení může hráč jinou mechanikou než kreslením odkrývat, jaké hvězdy a jaká souhvězdí jsou v sousedství. Dobrovolné.
