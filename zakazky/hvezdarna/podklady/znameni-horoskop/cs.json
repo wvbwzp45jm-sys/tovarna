@@ -15,7 +15,14 @@
   "zadne": "Teď ne",
   "nadpis_tydne": "Tvůj týden podle tradice",
   "vysvetleni": "Horoskop vychází ze staré tradice, není to předpověď. Polohy planet jsou skutečné, věty k nim jsou napsané pro tuhle hru.",
-  "vypnout": "Znamení a horoskop"
+  "vypnout": "Znamení a horoskop",
+  "profil_nadpis": "Tvoje znamení",
+  "profil_obloha": "Teď na obloze",
+  "profil_karta": "Karta souhvězdí",
+  "profil_zmenit": "Změnit znamení",
+  "tyden_obloha": "Na skutečné obloze",
+  "datum_den": "Den",
+  "datum_mesic": "Měsíc"
  },
  "znameni": [
   {

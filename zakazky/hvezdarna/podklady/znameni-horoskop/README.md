@@ -5,13 +5,14 @@ Výzkum, 24. 12. 2026. Texty `cs.json` a `en.json` (stejná stavba). **Do dalš�
 | Klíč | Co to je |
 |---|---|
 | `otazka` | obrazovka po prvním souhvězdí, výběr znamení, vysvětlivka, vypínač |
+| `otazka.profil_*`, `tyden_obloha`, `datum_den`, `datum_mesic` | nadpisy a řádky v profilu a v týdnu. `datum_mesic` je měsíc v kalendáři (January, enero), ne těleso |
 | `znameni` | 12 karet: věta „podle tradice“, kdy je Slunce ve znamení a kdy v souhvězdí. Jen doplněk, kde hledat, historii a mýtus už karty mají |
 | `rozdil`, `hranice` | proč se znamení a souhvězdí liší; narozeniny na hraně |
 | `poloha`, `planety`, `ve_znameni`, `vzdalenost`, `vety` | horoskop: 6 těles × 7 vzdáleností × 2 znění = 84 vět |
 | `mesic`, `souhvezdi` | závěr o skutečné obloze |
 
 ## Jak se skládá týden
-1. Nadpis `otazka.nadpis_tydne`, dole vždy `otazka.vysvetleni`.
+1. Nadpis `otazka.nadpis_tydne`, pod datem vždy `otazka.vysvetleni` (dole by ji při velkém písmu skoro nikdo neviděl).
 2. Jedna nebo dvě planety: věta o poloze a k ní výklad. Vybírá se ta, jejíž věta odpočívala nejdéle, nejméně 8 týdnů. Když podmínku splní jedna, horoskop je kratší; když žádná, ukáže se ta nejstarší (v testu 7 týdnů).
 3. Planeta, která během týdne mění znamení, se vynechá, jinak by věta část týdne neplatila.
 4. Věta o Měsíci podle fáze uprostřed týdne.

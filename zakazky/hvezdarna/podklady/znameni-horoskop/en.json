@@ -15,7 +15,14 @@
   "zadne": "Not now",
   "nadpis_tydne": "Your week by tradition",
   "vysvetleni": "The horoscope draws on an old tradition; it is not a forecast. The planet positions are real, and the lines about them were written for this game.",
-  "vypnout": "Signs and horoscope"
+  "vypnout": "Signs and horoscope",
+  "profil_nadpis": "Your sign",
+  "profil_obloha": "In the sky now",
+  "profil_karta": "Constellation card",
+  "profil_zmenit": "Change sign",
+  "tyden_obloha": "In the real sky",
+  "datum_den": "Day",
+  "datum_mesic": "Month"
  },
  "znameni": [
   {
