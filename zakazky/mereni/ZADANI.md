@@ -52,3 +52,9 @@ Tři varianty, obrázek `~/minie/data/hlaseni/otazka-mereni.jpg`, maketa mapemo-
 - Nastavitelné kvůli testům: Mirasky pomoc.cekani, ceny.sekce; Mapemo DAVKA, UMI, výběr další země. Varianta se mění, jen když dorazila dřív, než hráč testované místo uviděl (test_seen).
 - **Mapemo: měření zůstává vypnuté i pro test,** dokud Vydavatelství neprověří pravidla pro děti. Může přibýt otázka na věk, nebo se měření v Mapemu nepovolí.
 - **Text otázky (Design, minie 07051ea):** souhlas.js, česky i anglicky, tlačítko „Ano, je mi aspoň 16“, ověřeno na 320 px s písmem 200 %. Náhodné číslo instalace patří do zásad soukromí. Vypínač v Nastavení má popis „Jen od 16 let…“. Věta o reklamním identifikátoru musí platit jen pro měření, reklamy ho mohou používat podle okna Googlu.
+
+## Změna 24. 12. večer: Mapemo bez Firebase
+- Do Mapema se měření nestaví, ani vypnuté, dokud nerozhodne Vojta (Vydavatelství doporučuje první vydání úplně bez něj; hrají školáci). Nahrazuje dřívější věty o Mapemu výš.
+- Měření se staví jen pro Mirasky: klon `~/kod/mirasky-mereni`, větev `mereni`, MERENI = false. Texty, štítky a podmínky: `~/kod/studio/SOUKROMI-MERENI.md`.
+- Texty otázky jsou teď dva (Design a Vydavatelství), vybrat jeden. Shodují se na hranici 16 let.
+- Stejná otázka platí i pro **reklamu v Mapemu**: pravidla Apple a Google pro dětské hry se týkají i AdMobu. Zeptat se Vydavatelství a Vojty, než se nativní verze Mapema pustí ke schválení.
