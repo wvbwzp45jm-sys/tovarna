@@ -120,3 +120,4 @@ Vejde se s velkou rezervou, nic se nemusí stahovat.
 
 ## Města: 46 zemí, 661 měst (Výzkum eec6baf, 24. 12.)
 Přibyly Austrálie, Brazílie, JAR, Mexiko, Mongolsko, po 15. Portugalsko má zase 15. Kuba a Madagaskar vyžádané. Hlavní město JAR: Pretorie. Slabší: Mongolsko podle sčítání 2010, JAR počty za okresy, tvar Čingis neověřený.
+- Kuba a Madagaskar dodané (Výzkum 78cd717): 48 zemí, 691 měst. Do hry jde až verze s opravami po kontrole zeměpisu. Krátké karty i pro prvních pět měst sedmi neevropských zemí (35 karet, 7 fotek), po Evropě.
