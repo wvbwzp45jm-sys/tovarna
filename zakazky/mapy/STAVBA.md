@@ -17,7 +17,7 @@ Repo `~/kod/mapy`, appka v `app/`. Holá verze v `hra/` zůstává jako vzor cho
 - **`app/zvuk.js`** `vytvorZvuk({ registruj }) → { hraj(druh), odemkni(), nastav({ efekty, hudba, hlEfekty, hlHudba }) }`; druhy: `tah`, `krouzek`, `hotovo`, `hvezda`, `kus`, `konec`, `tuk`.
 - **`app/haptika.js`** `vytvorHaptiku({ volej, zapnuto }) → { jemne(), uspech(), vyber() }`.
 - **`app/ulozeni.js`** `vytvorUlozeni({ capacitor, okno }) → { nacti(), uloz(stav), hned(), smaz() }`; v appce @capacitor/preferences, v prohlížeči localStorage; verze stavu a převod; poškozený stav nikdy neshodí hru a nepřepíše zálohu.
-- **Stav hry** `{ verze, uceni: <stav jadro/opakovani.js>, kresby: { "<id>": { "<i kusu>": [[x,y],…], den } }, nejlepsi: { "<id>": { "<stupeň>": procenta } }, nastaveni: { efekty, hudba, vibrace, jazyk }, prvni: { hotovo, krok }, statistika }`. Celé i s kresbami do 1 MB: kresby zjednodušit.
+- **Stav hry** `{ verze, odemceno (Developer: všechny tvary), uceni: <stav jadro/opakovani.js>, kresby: { "<id>": { "<i kusu>": [[x,y],…], den } }, nejlepsi: { "<id>": { "<stupeň>": procenta } }, nastaveni: { efekty, hudba, vibrace, jazyk }, prvni: { hotovo, krok }, statistika }`. Celé i s kresbami do 1 MB: kresby zjednodušit.
 - **`app/prepinace.js`** `NAKUPY=false, REKLAMA=false, MESTA=true, VYVOJAR=true` (v obchodním sestavení false), jediné místo.
 - **`app/vyvojar.js`** `otevri({ stav, uloz, restart, posunDen })`: začít jako nový uživatel (se zálohou a obnovením), posunout den, odemknout vše. Anglicky jako v Miraskách.
 - **`skripty/sestav_app.py [výstup]`** složí `dist/app/` (web i native stejné soubory) a s `--jeden` jeden HTML soubor.
