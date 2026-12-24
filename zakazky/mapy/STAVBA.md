@@ -29,3 +29,8 @@ Repo `~/kod/mapy`, appka v `app/`. Holá verze v `hra/` zůstává jako vzor cho
 - V atlasu nejsou tvary na jedné politické mapě: každý je samostatný list podle oblastí. Kus k zopakování vybledne na nejméně 35 % sytosti.
 - Hranice z HRANICE-2026-12-24.md: žádná politická mapa v pozadí, sporná moře bez názvu, Čína ne, poloha se nechce, 13+.
 - Commity jen vlastních souborů: `git add <soubory>` a `git commit -m … -- <soubory>`. Nic nepushovat, žádný xcodebuild, gradle ani simulátor.
+
+## Po prvním TestFlightu: atlas světa (24. 12. 2026)
+Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, země** běží souběžně a dnešních 37 tvarů nemění: výstup jen `data/evropa/{tvary,obsah}.json`, `data/hranice.py`, `testy/hranice_test.py`, `data/kontrola/evropa.png`.
+- **Hranice:** Krym patří Ukrajině, Tchaj-wan je samostatný stát, test hlídá obojí i sousedy. Ostatní sporné oblasti ve hře nejsou, dokud nerozhodne Vojta.
+- Krok **H Světadíly a vrstvy** po TestFlightu: obsah `svetadil` + `vrstva` (země, řeky, města; později hory, jezera, ostrovy, kraje), `app/zamky.js` jediné místo pro zámek podle světadílu a vrstvy, výchozí vše odemčené. Uložený postup podle id tvaru se nesmí ztratit. Bez cen a nákupů.
