@@ -46,3 +46,4 @@ Zdroj: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md` a `EV
 - Rusko bude, bez Krymu a okupovaných oblastí; podobu kreslitelnou prstem nejdřív ukázat Minii na obrázku.
 - Další světadíly včetně Indie, Pákistánu a Číny, Tchaj-wan samostatný. Úseky bez určené hranice čárkovaně podle podkladů Výzkumu, nehodnotí se.
 - Ve sporných státech se hra nevydává: seznam zemí pro obchody doplnit před vydáním.
+- Upřesnění Výzkumu: Kaliningrad k Rusku patří, jižní Kurily nekreslit. Evropa na Rusko nečeká. Vypínání tvarů podle země nestavět; místo toho jeden seznam 17 zemí a území, kde se nevydává, a při vydání vypnout automatické přidávání nových zemí. Krok H potřebuje čárkovaný úsek, který se nehodnotí (Evropy se netýká). Asi 24 malých států jen ťukat na mapě. Tabulka: `~/kod/vyzkum/prilezitosti/slepe-mapy/hranice/ROZHODNUTI-HRANIC.md`.
