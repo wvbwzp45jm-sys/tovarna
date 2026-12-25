@@ -170,6 +170,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 
 **G1 Zpětná vazba** · TF1
 - „Napsat vývojářům“ v Nastavení: druh a text, bez hvězdiček. Zůstává v telefonu, dokud ji hráč sám nepošle. Statistiky jen místně, jdou vypnout a smazat.
+- **Adresa (Vojta 25. 12.):** „Napsat vývojářům“ otevře hráčovu poštu s hotovou zprávou, v předmětu jméno a verze hry, odešle ji hráč sám. Vedle je adresa s „Kopírovat adresu“ pro telefon bez pošty. Každá appka má vlastní adresu na jednom místě ve svém nastavení, nikdy ve společném kódu: Mirasky `hra/vydani.js` (miraskyapp@gmail.com), Mapemo `app/verze.js` (mapemoapp@gmail.com). Test hlídá, že ve hře není jiná. Nová appka: adresu dodá Vojta, účty nezakládáme.
 - Vzor: M/`hra/vzkazy.js`, S/`analytika.js`.
 - Hotovo, když: vzkaz jde napsat, poslat i smazat a bez klepnutí nic neodejde.
 
