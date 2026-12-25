@@ -8,4 +8,9 @@ Hráli Jaroslav, Kenji, Fatma, Tereza (hypotézy, váha 0; níž je jen to, co j
 5. **Chybová hláška při nenačtení** je v jazyce telefonu, ne v jazyce zvoleném ve hře (app.js kolem ř. 433). Uložený jazyk má přednost, když jde přečíst.
 6. **Karta „Vrátí se zítra“** (Jaroslav, Fatma): není jasné, co se vrátí. Doplnit podmět, třeba „Česko si zopakuješ zítra“. Ve všech 20 jazycích.
 
-Jen zapsat: první den bez hvězd je záměr; skok z obtažení na „Dva body“ druhý den zaskočí unavenou hráčku (zeptat se Výzkumu, neměnit); popisek malé nakreslené země v atlasu; „Tvůj atlas“ na sdíleném obrázku; dlouhý pokyn u jednoho kusu; „Jiný světadíl“ skočí doprostřed atlasu.
+Od Výzkumu (14 herních dnů, d152f0a; zápis `~/kod/vyzkum/prilezitosti/kola-appek/2026-12-25/MAPEMO.md`). Každý napřed ověř na současné verzi, a když už neplatí, jen to napiš:
+7. **Atlas a závěr dne počítají jen Evropu.** Hráč s Českem, Mongolskem a Austrálií čte „Evropa · 1 ze 41 zemí“ a závěrečná mapa ukáže jen Česko. Když má hráč něco mimo Evropu, je vidět i počet za celý svět a závěr dne ukáže zemi, kterou dnes kreslil. Kdo má jen Evropu, nevidí změnu.
+8. **Města na konci dne** nabídla Česko, i když si hráčka jako první vybrala Turecko. Přednost má země kreslená dnes a pak ta, kterou si hráč vybral sám (jen když města má).
+9. **5. den dvakrát totéž pod sebou:** „Zítra se vrátí Řecko a Turecko“ a „zítra: Česko, Turecko, Řecko“. Nech jednu větu, která platí.
+
+Jen zapsat: připomenutí příběhu z karty po opakování (nová funkce, k rozhodnutí spolu s pěti od Výzkumu, nestavět); první den bez hvězd je záměr; skok z obtažení na „Dva body“ druhý den zaskočí unavenou hráčku (zeptat se Výzkumu, neměnit); popisek malé nakreslené země v atlasu; „Tvůj atlas“ na sdíleném obrázku; dlouhý pokyn u jednoho kusu; „Jiný světadíl“ skočí doprostřed atlasu.
