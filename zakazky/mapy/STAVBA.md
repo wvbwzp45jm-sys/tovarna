@@ -80,3 +80,4 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 - Překlady do 18 jazyků běží v `~/kod/mapy-preklady` (větev preklady), zadání PREKLAD-ZADANI.md. Uložené: ru, ar, hi, ja, ko, zh-Hans, zh-Hant, th; de, fr, nl, es, it, pt-BR (po korektuře, haikový překlad měl chyby i ve směrech). Všech 18 hotových. Teď se doplňuje 20 nových a změněných textů onboardingu.
 - **Spojená verze `e2bcc72` (větev spojeni, 25. 12.):** onboarding, sdílení, příprava jazyků, výsledek bez pruhu, přenos za vypnutým přepínačem. Start 1145 z 1150 kB. Chybí tablet, celé testy, umělí hráči. Překladům chybí 17 nových textů onboardingu.
 - Karty z Výzkumu d5a474a převzaté ve větvi spojeni. Další várky brát přes `skripty/karty_prevzit.py`, převádí angličtinu na americkou.
+- **Pozor:** `testy/zlate.mjs` je generátor, přepíše `hodnoceni_zlate.json`. Nikdy `node --test testy/*.mjs`, jen `bash testy/vse.sh` nebo `testy/*_test.mjs`.
