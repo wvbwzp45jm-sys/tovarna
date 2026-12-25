@@ -124,7 +124,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - Vzor: P/`app/ulozeni.js`. Obrazovka „načetla se záloha“: M/`hra/hra.js` (`ukazChybu`).
 - Hotovo, když: projdou testy poškození, plného úložiště a starší verze (P/`testy/sluzby_test.mjs`) a uložení z verze v TestFlightu se načte v nové.
 
-**E2 Přenos na jiný telefon** · vydání
+**E2 Přenos na jiný telefon** · **za přepínačem, vypnuto, rozhodl Vojta 25. 12.** („Přesun postupu v obou appkalch dek za feature flag. To tam teď být nemusí.“) Není to dluh před vydáním. Vypnutý = nikde řádek, tlačítko ani zmínka v textech, v žádném jazyce; kód a testy zůstávají, zapnout jde v Developeru.
 - Bez účtu: kód ke zkopírování, náhled před přepsáním. V kódu nejsou nákupy, vzkazy, poloha ani soukromé údaje, pokud je hráč sám nepřidá.
 - Vzor: M/`hra/prenos.js`, S/`profil.js`.
 - Hotovo, když: kód z jednoho telefonu obnoví na druhém stejný postup a cizí nebo poškozený kód nic nepřepíše.
@@ -274,7 +274,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ◐ `app/zamky.js` jen v E/ | další |
 | D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | Mirasky 1.1 |
 | E1 Ukládání | ✓ sit-sdk + `hra/hra.js` | ✓ `app/ulozeni.js` | |
-| E2 Přenos | ✓ `hra/prenos.js` | ✗ | vydání |
+| E2 Přenos | za přepínačem, vypnuto (Vojta 25. 12.) | za přepínačem, vypnuto (Vojta 25. 12.) | není dluh |
 | E3 Offline | ✓ | ✓ vše v balíku; režim letadlo na telefonu neověřen | |
 | E4 Chyby | ✓ | ◐ `app/app.js`: jen chyba při startu | další |
 | F1 Denní důvod | ✓ `hra/denni.js` | ✓ karta Dnes `app/atlas.js` | |
@@ -322,7 +322,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 17. Kód schvalovače pro bod 3, ID reklam, adresa zásad soukromí
 
 **5. Před vydáním**
-18. Přenos na jiný telefon
+18. ~~Přenos na jiný telefon~~ za přepínačem, vypnuto, rozhodl Vojta 25. 12.
 19. Sdílení obrázku
 20. Dalších 18 jazyků
 21. Ostrý balík bez Developeru (soubor nesmí být uvnitř)

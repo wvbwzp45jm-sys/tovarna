@@ -126,3 +126,6 @@ Přibyly Austrálie, Brazílie, JAR, Mexiko, Mongolsko, po 15. Portugalsko má z
 ## Bez reklamy v prvním vydání (návrh 24. 12. 2026, konečné slovo má Vojta)
 Vydavatelství doporučuje první Mapemo bez AdMobu: hrají školáci, souhlas v EU nejde splnit s jistotou, výdělek 5 až 100 Kč měsíčně. Knihovna v appce nesmí být ani vypnutá, „List navíc“ odpadá. Stav s reklamou: větev nativni, tag `nativni-s-reklamou` v ~/kod/mapy-platforma. Důvody: `~/kod/studio/produkty/mapy/REKLAMA.md`. Měření v Mapemu také ne, viz `zakazky/mereni/ZADANI.md`.
 Podle PLATFORMA.md je to **návrh výjimky** z D1 Reklamy a D5 Měření. Dokud ji Vojta neschválí, platí seznam a nativní verze Mapema nejde ke schválení.
+
+## Přenos postupu vypnutý, 25. 12. 2026 (Vojta přes Minii)
+„Přesun postupu v obou appkalch dek za feature flag. To tam teď být nemusí.“ Za přepínačem, výchozí vypnuto, v Developeru jde zapnout. Místní ukládání beze změny. Sdílení obrázku zůstává. Totéž platí pro Mirasky.
