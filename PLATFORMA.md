@@ -92,7 +92,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 
 **D2 Souhlasy a soukromí** · TF1
 - Google (UMP) → sledování Applu (jen iPhone) → start reklamy. Ptá se jednou, od 2. návštěvy, na výsledku. Odmítnout je stejně snadné. V Nastavení věta o stavu a změna volby. Poloha se reklamě nedává.
-- `PrivacyInfo.xcprivacy` a texty žádostí ve všech jazycích odpovídají skutečným pluginům. Odkaz na zásady soukromí je v appce (vydání).
+- `PrivacyInfo.xcprivacy` a texty žádostí ve všech jazycích odpovídají skutečným pluginům. **Zásady soukromí jsou řádek v Nastavení každé appky** (Apple ho vyžaduje, Minie 25. 12.). Adresa na webu je jedno nastavení appky; dokud není, řádek otevře zásady uložené ve hře, vyrobené skriptem z textu Vydavatelství, ne psané podruhé. Vzor: P/`app/zasady.js`, P/`skripty/zasady.py`, `ZASADY` v P/`app/verze.js`. Před vydáním doplnit jméno a adresu správce a datum a skript pustit znovu.
 - Vzor: M/`hra/soukromi.js`, M/`ios/App/App/PrivacyInfo.xcprivacy`, M/`testy/test_soukromi.py`, `test_xcode_1_0.py`.
 - Hotovo, když: každý stav souhlasu má pravdivou větu a tlačítko jen tam, kde má co udělat.
 
@@ -270,7 +270,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | C2 Developer | ◐ chybí kopie stavu | ◐ `app/vyvojar.js`: chybí stavy obchodu a reklamy; ostrá verze ho vypne, ale soubor v balíku zůstane | další, ostrý balík do vydání |
 | C3 Verze a hash | ◐ jen „1.0 · debug“ | ✗ | další |
 | D1 Reklamy | ◐ hotové s testovacími ID, vlastní ID prázdná (`hra/vydani.json`) | ✗ připravená reklama vyňatá (tag `nativni-s-reklamou`), návrh výjimky čeká na Vojtu | nativní |
-| D2 Souhlasy | ◐ chybí adresa zásad | ◐ `PrivacyInfo.xcprivacy` a věta v Nastavení, souhlas není | nativní |
+| D2 Souhlasy | ◐ chybí adresa zásad, do té doby řádek není | ◐ `PrivacyInfo.xcprivacy`, zásady v Nastavení (uložené ve hře), chybí adresa a správce; souhlas není | nativní |
 | D3 Nákupy | ◐ iPhone v kódu, nákup na telefonu neověřený; Android ne | ✗ jen přepínač | nativní, ceny po Vojtovi |
 | D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ◐ `app/zamky.js` jen v E/ | další |
 | D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | kód hotový, čeká na účet a výběr otázky |
