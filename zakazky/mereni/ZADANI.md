@@ -13,7 +13,7 @@ Vojta: „Chci měřit vše co jde, abys to mohl zkoumat, ab testovat a řešit 
 ## Hranice
 - Účty zakládá Vojta, konfigurační soubory nejsou: zástupné hodnoty, testy bez sítě.
 - Nativní soubory a balíčky = nová žádost schvalovači. Mapemo spojit s větví `nativni` (jeden kód).
-- Mirasky 1.0 jen když bude vše ověřené do **3. 1. 2027**, jinak 1.1. Vydání se neposouvá. Přednost mají chyby z Vojtova hraní.
+- Termín 3. 1. neplatí (Vojta 25. 12.: termín vydání nebrzdí nové funkce). Do Mirasek jde, jakmile je účet, výběr otázky a kód, a vše je ověřené. Vydání se na to nečeká. Přednost mají chyby z Vojtova hraní.
 - Seznam událostí a prvních testů dodá Vydavatelství.
 - Nic nestahovat bez svolení (balíčky Firebase), žádný xcodebuild ani gradle mimo noc.
 

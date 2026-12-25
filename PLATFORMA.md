@@ -254,7 +254,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 ## 4. Kde jsme: Mirasky a Mapemo
 
 ✓ = v kódu, ◐ = částečně, ✗ = chybí. Soubory jsou v oddílu 2, tady jen jiné. ✓ neznamená ověřeno na telefonu.
-**Termíny jsou jen odhad:** „další“ = příští TestFlight Mapema s Evropou, „nativní“ = jedna společná nativní verze (odhad první lednový týden), „vydání“ = datum nemá. Mirasky 1.0 podle Minie z 24. 12.: hra hotová 31. 12., odeslání 7. 1., vydání nejdřív 12. 1., spíš 20. 1. (Vojta: dřív než 27. 1.).
+**Termín vydání nebrzdí nové funkce (Vojta 25. 12.).** Co je schválené, staví se hned, za přepínačem. Odhady v minutách a hodinách podle naměřených časů (přehled karet 22 min, přenos a sdílení 24 min, příprava jazyků 19 min, bez kontroly vedoucí). Zvlášť se uvádí jen čekání na cizí: Apple, Google, smlouvy. „Nativní“ = jedna společná nativní verze, čeká na Vojtův kód.
 
 | Funkce | Mirasky | Mapemo | Mapemo do kdy |
 |---|---|---|---|
@@ -272,7 +272,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | D2 Souhlasy | ◐ chybí adresa zásad | ◐ `PrivacyInfo.xcprivacy` a věta v Nastavení, souhlas není | nativní |
 | D3 Nákupy | ◐ iPhone v kódu, nákup na telefonu neověřený; Android ne | ✗ jen přepínač | nativní, ceny po Vojtovi |
 | D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ◐ `app/zamky.js` jen v E/ | další |
-| D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | Mirasky 1.1 |
+| D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | kód hotový, čeká na účet a výběr otázky |
 | E1 Ukládání | ✓ sit-sdk + `hra/hra.js` | ✓ `app/ulozeni.js` | |
 | E2 Přenos | za přepínačem, vypnuto (Vojta 25. 12.) | za přepínačem, vypnuto (Vojta 25. 12.) | není dluh |
 | E3 Offline | ✓ | ✓ vše v balíku; režim letadlo na telefonu neověřen | |
