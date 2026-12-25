@@ -25,5 +25,11 @@ Překladatelé jména od Výzkumu neměnili, jen je označili jako podezřelá. 
 | pt-BR | Shkodër, Kyrenia, Štětín, Ioannina | Escodra, Cirénia, Estetino, Janina | jako v datech, spíš evropská portugalština |
 | pt-BR | Mogilev, Hrodna, Gdaňsk | Mahilou, Hrodna, Gdansk | jako v datech |
 | es | Mogilev, Mazyr | Mahilióu, Mázyr | jako v datech |
+| id | Herning | Pemukiman Herning | určitě opravit na Herning |
+| id | Skadar, Şanlıurfa, Brest | Shkoder, Sanli Urfa, Brest-Litovsk | jako v datech |
+| vi | Visla, Orša | Wisla, Orša | jako v datech |
+| vi | Bihać, Rožaje, Jēkabpils, Rēzekne, Bacău | bez diakritiky | jako v datech |
+| vi | země | míchá vietnamská jména (Đức, Pháp) s anglickými (Italy, Ireland, Crete) | jako v datech, sjednotit |
+| id, vi | Port Elizabeth | id Port Elizabeth, vi Gqeberha | sjednotit |
 
 Přepisy menších oblastí, hor a zálivů mimo data (ar, hi, th, ko, ja) neověřil nikdo, kdo jazyk zná.
