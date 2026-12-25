@@ -11,3 +11,7 @@ Překladatelé jména od Výzkumu neměnili, jen je označili jako podezřelá. 
 | ar | Heraklion | كاندية | jako v datech |
 | ar | Split | أسبالطو | běžný tvar |
 | ar | Setúbal | شطوبر | jako v datech |
+| zh-Hant | Sydney | 悉尼 | jako v datech, na Tchaj-wanu spíš 雪梨 |
+| th | Bergen | บาร์เกิน | jako v datech, spíš แบร์เกน |
+
+Přepisy menších oblastí, hor a zálivů mimo data (ar, hi, th, ko, ja) neověřil nikdo, kdo jazyk zná.
