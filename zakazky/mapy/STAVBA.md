@@ -71,3 +71,8 @@ Surová Natural Earth leží v `~/kod/ne-data` (mimo repo). Krok **G Evropa, zem
 ## Karty zapnuté (25. 12. 2026, Vojta: „Zapni“, předala Minie)
 - main 5c037b9: 303 karet, 99 fotek, texty vyzkum d452404 (nálezy v KARTY-KONTROLA-TEXTU.md opravené u Výzkumu, nic se nevypustilo). Bez nativních změn. Umělá hráčka 7/10 na sestavení před úpravou seznamu měst.
 - Další verze: zmínka po aktualizaci, že karty přibyly; jedno místo se všemi kartami; vysvětlení u měst bez karty na konci kola; slabší zdroje (Čojbalsan, Priština, Albánie bunkry, Ventas rumba, Dunaj, Arsenalna, Sicílie).
+
+## Další verze (25. 12. 2026, zadání DALSI-2512.md)
+- **Karty podruhé v main `ea81527`:** přehled všech karet, jednorázová zmínka po aktualizaci, věta u měst bez karty. Celá sada testů prošla na a8bf0b2, po něm jen řazení podle abecedy a testy karet. Bez nativních změn.
+- Přenos a sdílení (`53fec38`) a příprava jazyků (`4e0f134`) spojené v `~/kod/mapy-spojeni`, větev spojeni (`4003b13`). Mimo main, čeká na testy a prohlídku.
+- Onboarding (část 3) se staví v `~/kod/mapy-dalsi`, pak tablet, překlady a 12 hráčů. Při slučování vzít i `ea81527`.
