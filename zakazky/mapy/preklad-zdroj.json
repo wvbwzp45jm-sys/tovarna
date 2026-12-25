@@ -1,0 +1,4642 @@
+{
+ "vety": {
+  "dunaj": {
+   "cs": "Schodiště na východ: u Budapešti hluboký schod dolů, před mořem krátký skok nahoru.",
+   "en": "A staircase to the east: a deep step down at Budapest and a short jump up before the sea."
+  },
+  "kuba": {
+   "cs": "Krokodýl prohnutý do oblouku: ocas vlevo, hlava vpravo dole.",
+   "en": "A crocodile bent into an arc: tail on the left, head at the bottom right."
+  },
+  "spanelsko": {
+   "cs": "Velký pětiúhelník, kterému vlevo chybí pruh Portugalska. Bez ostrovů.",
+   "en": "A big pentagon with the strip of Portugal missing on the left. Without islands."
+  },
+  "cesko": {
+   "cs": "Ležatý lístek: vlevo špička u Aše, nahoře Šluknov, vpravo zaoblená Morava.",
+   "en": "A leaf lying on its side: a point at Aš on the left, Šluknov on top, rounded Moravia on the right."
+  },
+  "vltava": {
+   "cs": "Dole hluboký háček u Vyššího Brodu, od něj už pořád nahoru přes Prahu k Mělníku.",
+   "en": "A deep hook at Vyšší Brod at the bottom, then up all the way through Prague to Mělník."
+  },
+  "labe": {
+   "cs": "Na začátku velký háček kolem Pardubic, pak dlouhá šikmá cesta doleva nahoru k Hamburku.",
+   "en": "A big hook around Pardubice first, then a long slanted run up and left to Hamburg."
+  },
+  "sicilie": {
+   "cs": "Trojúhelník se špičkou vpravo nahoře u Messiny.",
+   "en": "A triangle with its tip at the top right, near Messina."
+  },
+  "morava": {
+   "cs": "Skoro svislá čára: shora jde mírně doprava, u Otrokovic se zlomí a vrací se doleva.",
+   "en": "A nearly vertical line: it drifts right from the top, turns at Otrokovice and comes back left."
+  },
+  "visla": {
+   "cs": "Připomíná písmeno S: dole Krakov, uprostřed Varšava, nahoře Gdaňský záliv.",
+   "en": "It looks like the letter S: Kraków at the bottom, Warsaw in the middle, Gdańsk Bay on top."
+  },
+  "loira": {
+   "cs": "Velký oblouk: zdola nahoru, u Orléansu vrchol a odtud doleva k Atlantiku.",
+   "en": "A great arc: up from the bottom, a peak at Orléans, then left towards the Atlantic."
+  },
+  "mississippi": {
+   "cs": "Klikatá cesta shora dolů: nahoře otazník, dole zahnutí doprava do delty.",
+   "en": "A zigzag from top to bottom: a question mark on top, a bend to the right into the delta below."
+  },
+  "ryn": {
+   "cs": "Dole velký háček kolem Bodamského jezera, u Basileje pravý úhel, nahoře ohyb doleva k moři.",
+   "en": "A big hook at Lake Constance, a right angle at Basel, and a bend left to the sea on top."
+  },
+  "nil": {
+   "cs": "Dlouhá cesta na sever, uprostřed ji přeruší velké S u Abú Hamadu.",
+   "en": "A long way north, broken in the middle by a big S at Abu Hamad."
+  },
+  "australie": {
+   "cs": "Dva velké zálivy: nahoře hluboký Carpentarský, dole široký Velký australský. Bez Tasmánie.",
+   "en": "Two great bays: the deep Gulf of Carpentaria on top, the wide Great Australian Bight below. No Tasmania."
+  },
+  "madagaskar": {
+   "cs": "Dlouhé chodidlo nakloněné doprava: vpravo hladký bok, vlevo zvlněný.",
+   "en": "A long foot leaning to the right: smooth on the right side, wavy on the left."
+  },
+  "slovensko": {
+   "cs": "Protáhlý tvar: vlevo zaoblený, nahoře hrb Oravy, vpravo šikmo seříznutý.",
+   "en": "A stretched shape: rounded on the left, the Orava bump on top, cut at a slant on the right."
+  },
+  "italie": {
+   "cs": "Bota s vysokým podpatkem: nahoře široký lem Alp, dole podpatek a špička. Bez Sicílie a Sardinie.",
+   "en": "A high-heeled boot: the wide rim of the Alps on top, heel and toe below. No Sicily or Sardinia."
+  },
+  "kreta": {
+   "cs": "Dlouhý úzký ostrov na ležato: vlevo nahoře roh Rodopou, vpravo zúžený krk.",
+   "en": "A long narrow island on its side: the Rodopou horn on the top left, a narrow neck on the right."
+  },
+  "rakousko": {
+   "cs": "Pánev s dlouhou rukojetí: rukojeť vlevo je Tyrolsko, pánev vpravo leží kolem Vídně.",
+   "en": "A pan with a long handle: Tyrol is the handle on the left, the pan on the right is around Vienna."
+  },
+  "madarsko": {
+   "cs": "Ležící list nakloněný doprava nahoru, dole vypouklý jako miska.",
+   "en": "A lying leaf tilted up to the right, curved like a bowl at the bottom."
+  },
+  "odra": {
+   "cs": "Dlouhé schodiště doleva nahoru, na začátku i na konci s ohybem doprava.",
+   "en": "A long staircase up to the left, with a bend to the right at both the start and the end."
+  },
+  "polsko": {
+   "cs": "Skoro čtverec s oblými rohy: nahoře moře a rovná čára, dole vlny hor.",
+   "en": "Almost a square with rounded corners: sea and a straight line on top, wavy mountains below."
+  },
+  "svedsko": {
+   "cs": "Dlouhý úzký tvar nakloněný doprava, dole malá pata Skåne. Bez ostrovů.",
+   "en": "A long narrow shape leaning to the right, with the small heel of Skåne at the bottom. Without islands."
+  },
+  "sardinie": {
+   "cs": "Připomíná otisk chodidla: vpravo dlouhý hladký bok, vlevo nahoře růžek Stintino.",
+   "en": "It looks like a footprint: a long smooth side on the right, the Stintino horn on the top left."
+  },
+  "jihoafricka": {
+   "cs": "Dole široký oblouk pobřeží, vlevo nahoře svislý zub Kgalagadi.",
+   "en": "A wide sweep of coast at the bottom and the upright tooth of Kgalagadi on the top left."
+  },
+  "mongolsko": {
+   "cs": "Placatý tvar na ležato: špička vlevo i vpravo a nahoře malý roh.",
+   "en": "A flat shape lying down: a point on the left and on the right, and a small horn on top."
+  },
+  "portugalsko": {
+   "cs": "Vysoký obdélník: vlevo dlouhý břeh, dole rovné pobřeží Algarve. Bez ostrovů.",
+   "en": "A tall rectangle: a long shore on the left, the straight Algarve coast at the bottom. Without islands."
+  },
+  "rumunsko": {
+   "cs": "Baculatá ryba, která plave doleva: ocas je delta Dunaje a pobřeží vpravo.",
+   "en": "A plump fish swimming left: its tail is the Danube Delta and the coast on the right."
+  },
+  "korsika": {
+   "cs": "Zaťatá pěst se vztyčeným prstem Cap Corse, který míří rovně nahoru.",
+   "en": "A clenched fist with one raised finger, Cap Corse, pointing straight up."
+  },
+  "brazilie": {
+   "cs": "Velký trojúhelník špičkou dolů, vpravo nahoře vystrčený nos do Atlantiku.",
+   "en": "A big triangle pointing down, with a nose poking into the Atlantic on the upper right."
+  },
+  "mexiko": {
+   "cs": "Roh hojnosti: vlevo úzký Kalifornský poloostrov, vpravo zvednutý Yucatán.",
+   "en": "A horn of plenty: the narrow Baja California on the left, raised Yucatán on the right."
+  },
+  "island": {
+   "cs": "Vlevo nahoře velká ruka Západních fjordů, dole hladký jih, na severu samé vlny.",
+   "en": "The big hand of the Westfjords at the top left, a smooth south, and waves all along the north."
+  },
+  "finsko": {
+   "cs": "Postava se zvednutou rukou: ruka vlevo nahoře, úzký pas a dole široká sukně. Bez ostrovů.",
+   "en": "A figure raising an arm at the top left, with a narrow waist and a wide skirt below. Without islands."
+  },
+  "bulharsko": {
+   "cs": "Ležatý obdélník: vlevo nahoře růžek u Vidinu, vpravo pobřeží Černého moře.",
+   "en": "A rectangle on its side: a little horn at Vidin on the top left, the Black Sea coast on the right."
+  },
+  "svycarsko": {
+   "cs": "Vlevo špička u Ženevy, dole hluboký cíp Ticina, vpravo rozeklaný Graubünden.",
+   "en": "A point at Geneva on the left, the deep tip of Ticino below, jagged Graubünden on the right."
+  },
+  "nemecko": {
+   "cs": "Vysoký tvar s úzkým krkem nahoře, vpravo do něj zubem zajíždějí Čechy.",
+   "en": "A tall shape with a narrow neck on top, and Bohemia biting into it on the right."
+  },
+  "britanie": {
+   "cs": "Nahoře úzké roztřepené Skotsko, vlevo vystrčený Wales, dole dlouhá špička Cornwallu.",
+   "en": "Narrow, ragged Scotland on top, Wales sticking out on the left, long Cornwall at the bottom."
+  },
+  "francie": {
+   "cs": "Šestiúhelník s nosem Bretaně vlevo a palcem Cotentinu nahoře. Bez Korsiky.",
+   "en": "A hexagon with the nose of Brittany on the left and the thumb of Cotentin on top. No Corsica."
+  },
+  "lotyssko": {
+   "cs": "Motýlek: nahoře ho rozděluje hluboký záliv u Rigy.",
+   "en": "A bow tie, split at the top by the deep bay at Riga."
+  },
+  "litva": {
+   "cs": "Trojúhelník se širokým vrškem, dole zúžený k jihu.",
+   "en": "A triangle with a wide top that narrows towards the south."
+  },
+  "belorusko": {
+   "cs": "List se špičkou nahoře, vpravo má výběžek a dole skoro rovný okraj.",
+   "en": "A leaf with its tip on top, a bump on the right and an almost straight lower edge."
+  },
+  "severnimakedonie": {
+   "cs": "Oblý brambor s rovnějším spodkem, vpravo nahoře useknutý.",
+   "en": "A rounded potato with a flatter bottom, cut off at the top right."
+  },
+  "estonsko": {
+   "cs": "Pevnina bez ostrovů: rovný vršek, vpravo jezero, dole zářez zálivu.",
+   "en": "The mainland without islands: flat top, a lake on the right, a bay cut in below."
+  },
+  "ukrajina": {
+   "cs": "Široký tvar, pod kterým visí na tenkém krku Krym.",
+   "en": "A wide shape with Crimea hanging below on a thin neck."
+  },
+  "bosna": {
+   "cs": "Trojúhelník špičkou dolů, nahoře rovná strana podél Sávy.",
+   "en": "A triangle pointing down, with its flat side along the Sava on top."
+  },
+  "lucembursko": {
+   "cs": "Vysoký list: nahoře úzký, dole široký.",
+   "en": "A tall leaf, narrow at the top and wide at the bottom."
+  },
+  "belgie": {
+   "cs": "Klín nakloněný doprava dolů: vlevo krátké pobřeží, vpravo dole Ardeny.",
+   "en": "A wedge leaning down to the right: a short coast on the left, the Ardennes at the bottom right."
+  },
+  "slovinsko": {
+   "cs": "Běžící slepice: hlava s hřebínkem vpravo nahoře, vlevo dole malý kousek moře.",
+   "en": "A running hen: its head at the top right, a tiny bit of sea at the bottom left."
+  },
+  "cernahora": {
+   "cs": "Kosočtverec se špičkami nahoře, vpravo a dole.",
+   "en": "A diamond with points at the top, on the right and at the bottom."
+  },
+  "albanie": {
+   "cs": "Vysoký úzký tvar: vlevo pobřeží, dole zúžený do špičky.",
+   "en": "A tall narrow shape: the coast on the left, tapering to a point at the bottom."
+  },
+  "nizozemsko": {
+   "cs": "Křídlo nakloněné doprava nahoru, vpravo dole visí ocásek Limburku.",
+   "en": "A wing leaning up to the right, with Limburg hanging as a small tail below."
+  },
+  "chorvatsko": {
+   "cs": "Rozevřený zobák: nahoře Slavonie, dole dlouhé pobřeží. Bez ostrovů a Dubrovníku.",
+   "en": "An open beak: Slavonia above, the long coast below. Without islands and Dubrovnik."
+  },
+  "norsko": {
+   "cs": "Dlouhá lžíce: dole široká, uprostřed úzká, fjordy a ostrovy jsou vynechané.",
+   "en": "A long spoon: wide at the bottom, narrow in the middle, without fjords and islands."
+  },
+  "irsko": {
+   "cs": "Medvídek zády k východu: rovná záda vpravo, vlevo zubaté tlapky.",
+   "en": "A teddy bear facing west: a straight back on the right, ragged paws on the left."
+  },
+  "dansko": {
+   "cs": "Jen pevnina bez ostrovů a Kodaně: čepice nahoře nakloněná doprava.",
+   "en": "Only the mainland, without islands and Copenhagen: a cap leaning to the right on top."
+  },
+  "recko": {
+   "cs": "Pevnina bez ostrovů: nahoře dlouhý pruh, dole Peloponés jako ruka s prsty.",
+   "en": "The mainland without islands: a long strip on top, the Peloponnese like a hand below."
+  },
+  "spojenekralovstvi": {
+   "cs": "Dva kusy: velký ostrov s úzkým Skotskem nahoře a vlevo malé Severní Irsko.",
+   "en": "Two pieces: the big island with narrow Scotland on top, and small Northern Ireland on the left."
+  },
+  "srbsko": {
+   "cs": "Vysoký tvar: nahoře rovná Vojvodina, dole velký zářez u Kosova.",
+   "en": "A tall shape: flat Vojvodina on top, a big notch at Kosovo below."
+  },
+  "kosovo": {
+   "cs": "Kosočtverec se špičkami nahoře, vlevo, vpravo a dole.",
+   "en": "A diamond with points at the top, left, right and bottom."
+  },
+  "moldavsko": {
+   "cs": "Hrozen nakloněný doprava dolů, který se dole zužuje do cípu.",
+   "en": "A bunch of grapes leaning down to the right and narrowing to a tip at the bottom."
+  },
+  "kypr": {
+   "cs": "Pánev s dlouhou tenkou rukojetí, která míří doprava nahoru.",
+   "en": "A frying pan with a long thin handle pointing up to the right."
+  },
+  "turecko": {
+   "cs": "Ležatý obdélník, vlevo nahoře malý evropský kus za Marmarským mořem.",
+   "en": "A rectangle on its side, with a small European corner behind the Sea of Marmara."
+  },
+  "rusko": {
+   "cs": "Dlouhý ležatý pás. K Rusku patří i Kaliningrad a Sachalin, jen tu nejsou nakreslené.",
+   "en": "A long strip on its side. Kaliningrad and Sakhalin are part of Russia too, just not drawn here."
+  }
+ },
+ "kusy": {
+  "dunaj": [
+   {
+    "jmeno": {
+     "cs": "Od pramenů k Řeznu",
+     "en": "From the source to Regensburg"
+    },
+    "pomucka": {
+     "cs": "Od Schwarzwaldu šikmo doprava nahoru k Řeznu, k nejsevernějšímu bodu.",
+     "en": "From the Black Forest go up to the right to Regensburg, the northernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pasov a Linec",
+     "en": "Passau and Linz"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů přes Pasov a Linec, na konci se srovná.",
+     "en": "Head down to the right past Passau and Linz, levelling out at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vídeň a Bratislava",
+     "en": "Vienna and Bratislava"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů přes Vídeň a Bratislavu, na konci rovně na východ.",
+     "en": "Head down to the right past Vienna and Bratislava, then level to the east."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Budapešť",
+     "en": "Budapest"
+    },
+    "pomucka": {
+     "cs": "Nad Budapeští se zlomí skoro v pravém úhlu a padá rovně na jih.",
+     "en": "Above Budapest turn almost at a right angle and drop due south."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bělehrad a Železná vrata",
+     "en": "Belgrade and the Iron Gates"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k Bělehradu, u Železných vrat malý hrb a pak schod dolů.",
+     "en": "Go down to the right to Belgrade, make a small bump at the Iron Gates, then step down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Svištov a Ruse",
+     "en": "Svishtov and Ruse"
+    },
+    "pomucka": {
+     "cs": "Mělký oblouk doprava: dlouho vodorovně, od Ruse mírně nahoru.",
+     "en": "Draw a shallow arc to the right: level for a long way, then gently up from Ruse."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Galați a delta",
+     "en": "Galați and the delta"
+    },
+    "pomucka": {
+     "cs": "Zlom rovně na sever ke Galați a pak ostře doprava do delty.",
+     "en": "Turn due north to Galați, then go sharply right into the delta."
+    }
+   }
+  ],
+  "kuba": [
+   {
+    "jmeno": {
+     "cs": "Havana a Varadero",
+     "en": "Havana and Varadero"
+    },
+    "pomucka": {
+     "cs": "Od Havany doprava, nejdřív skoro rovně a pak dolů.",
+     "en": "From Havana go right, almost level at first and then down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Caibariénu k Banes",
+     "en": "Caibarién to Banes"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů, dlouhá skoro rovná čára.",
+     "en": "Slant down to the right in a long, almost straight line."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Maisí a Santiago de Cuba",
+     "en": "Maisí and Santiago de Cuba"
+    },
+    "pomucka": {
+     "cs": "Doprava na nejvýchodnější špičku Maisí, pak rovně zpátky doleva.",
+     "en": "Go right to Maisí, the easternmost tip, then straight back to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Záliv Guacanayabo",
+     "en": "Gulf of Guacanayabo"
+    },
+    "pomucka": {
+     "cs": "Kousek doprava kolem zálivu, pak doleva nahoru.",
+     "en": "Go a little to the right around the bay, then up to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Trinidad a Cienfuegos",
+     "en": "Trinidad and Cienfuegos"
+    },
+    "pomucka": {
+     "cs": "Dlouho doleva a jen zvolna nahoru, skoro rovná čára.",
+     "en": "Go a long way left and only slowly up, in an almost straight line."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Záliv Batabanó",
+     "en": "Gulf of Batabanó"
+    },
+    "pomucka": {
+     "cs": "Oblouk doleva: krátce nahoru a pak dolů k ocasu.",
+     "en": "Draw an arc to the left: briefly up, then down to the tail."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pinar del Río",
+     "en": "Pinar del Río"
+    },
+    "pomucka": {
+     "cs": "Od nejzápadnější špičky šikmo doprava nahoru k Havaně.",
+     "en": "From the westernmost tip slant up to the right to Havana."
+    }
+   }
+  ],
+  "spanelsko": [
+   {
+    "jmeno": {
+     "cs": "Biskajský záliv a Pyreneje",
+     "en": "Bay of Biscay and the Pyrenees"
+    },
+    "pomucka": {
+     "cs": "Dlouhá skoro rovná čára doprava, v Pyrenejích mírně dolů.",
+     "en": "Draw a long, almost straight line to the right, dipping slightly down in the Pyrenees."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Barcelona a Valencie",
+     "en": "Barcelona and Valencia"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů, u Valencie záliv a pod ním nos u mysu Nao.",
+     "en": "Head down to the left, with a bay at Valencia and the nose of Cape Nao below it."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Almería a Málaga",
+     "en": "Almería and Málaga"
+    },
+    "pomucka": {
+     "cs": "Schod doleva dolů, pak skoro vodorovně a na konci zase dolů.",
+     "en": "Step down to the left, go almost level, and step down again at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cádiz a Extremadura",
+     "en": "Cádiz and Extremadura"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, pak v drobných vlnách rovně na sever.",
+     "en": "Slant up to the left, then go straight north in small waves."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Galicie",
+     "en": "Galicia"
+    },
+    "pomucka": {
+     "cs": "Nahoru, pak velký krok doleva a kolem Galicie zase nahoru.",
+     "en": "Go up, take a big step to the left, and go up again around Galicia."
+    }
+   }
+  ],
+  "cesko": [
+   {
+    "jmeno": {
+     "cs": "Krkonoše a Kladsko",
+     "en": "Giant Mountains and Kłodzko"
+    },
+    "pomucka": {
+     "cs": "Jde doprava dolů, za Krkonošemi spadne kolem Kladska a na konci skočí nahoru.",
+     "en": "Run down to the right, drop around Kłodzko, then jump back up at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jeseníky a Ostrava",
+     "en": "Jeseníky and Ostrava"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava dolů přes Jeseníky až na nejvýchodnější špičku.",
+     "en": "Step down to the right across the Jeseníky mountains, all the way to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Beskydy a Slovácko",
+     "en": "Beskydy and Slovácko (south-east Moravia)"
+    },
+    "pomucka": {
+     "cs": "Od Beskyd šikmo doleva dolů až k soutoku Moravy s Dyjí.",
+     "en": "From the Beskydy slant down to the left, to where the Morava meets the Dyje."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Mikulova k Vyššímu Brodu",
+     "en": "Mikulov to Vyšší Brod"
+    },
+    "pomucka": {
+     "cs": "Doleva, za Znojmem mírně nahoru, pak schod dolů k nejjižnějšímu bodu.",
+     "en": "Go left, up a little past Znojmo, then step down to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Šumava a Český les",
+     "en": "Šumava and Český les"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva nahoru přes Šumavu až k Aši.",
+     "en": "Draw a long slanted line up to the left, along the Šumava all the way to Aš."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Krušné hory",
+     "en": "Ore Mountains"
+    },
+    "pomucka": {
+     "cs": "Od Aše doprava nahoru podél hor, na konci prudce nahoru ke Šluknovu.",
+     "en": "From Aš go up to the right along the mountains, then sharply up to Šluknov."
+    }
+   }
+  ],
+  "vltava": [
+   {
+    "jmeno": {
+     "cs": "Od pramene k Lipnu",
+     "en": "From the source to Lipno"
+    },
+    "pomucka": {
+     "cs": "Z hor šikmo doprava dolů, tedy na jihovýchod, až k Lipnu.",
+     "en": "From the hills head down to the right, south-east to Lipno."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Lipno a Vyšší Brod",
+     "en": "Lipno and Vyšší Brod"
+    },
+    "pomucka": {
+     "cs": "Kousek doprava a u Vyššího Brodu ostrá otočka nahoru.",
+     "en": "Go a short way right, then turn sharply up at Vyšší Brod."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "České Budějovice",
+     "en": "České Budějovice"
+    },
+    "pomucka": {
+     "cs": "Od Krumlova doprava nahoru k Budějovicím, pak skoro rovně na sever.",
+     "en": "From Krumlov go up to the right to Budějovice, then almost straight north."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Týna ke Zvíkovu",
+     "en": "Týn to Zvíkov"
+    },
+    "pomucka": {
+     "cs": "Uhne doleva a šikmo nahoru míří na severozápad ke Zvíkovu.",
+     "en": "Veer left and slant up, heading north-west to Zvíkov."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Orlík a Slapy",
+     "en": "Orlík and Slapy"
+    },
+    "pomucka": {
+     "cs": "Kolem Orlíku rovně na sever, pak se stočí doprava nahoru ke Slapům.",
+     "en": "Go straight north past Orlík, then bend up to the right towards Slapy."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Praha",
+     "en": "Prague"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru, jen se lehce zavlní, a skončí v Praze.",
+     "en": "Go almost straight up with just a slight wiggle, ending in Prague."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kralupy a Mělník",
+     "en": "Kralupy and Mělník"
+    },
+    "pomucka": {
+     "cs": "Nahoru a doleva ke Kralupům, na konci ostře doprava k Mělníku.",
+     "en": "Go up and left to Kralupy, then sharply right to Mělník at the end."
+    }
+   }
+  ],
+  "labe": [
+   {
+    "jmeno": {
+     "cs": "Od Krkonoš k Poděbradům",
+     "en": "Giant Mountains to Poděbrady"
+    },
+    "pomucka": {
+     "cs": "Dolů kolem Hradce, u Pardubic prudce doleva a za Kolínem lehce nahoru.",
+     "en": "Go down past Hradec, sharply left at Pardubice, then slightly up after Kolín."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mělník a Litoměřice",
+     "en": "Mělník and Litoměřice"
+    },
+    "pomucka": {
+     "cs": "Kousek rovně doleva, pak přes Mělník šikmo doleva nahoru.",
+     "en": "Go a short way straight left, then slant up to the left past Mělník."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Děčín a Drážďany",
+     "en": "Děčín and Dresden"
+    },
+    "pomucka": {
+     "cs": "U Děčína se vyklene doprava, pak zamíří doleva nahoru přes Drážďany.",
+     "en": "Bulge right at Děčín, then head up to the left through Dresden."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Míšně k Wittenbergu",
+     "en": "Meissen to Wittenberg"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná šikmá čára doleva nahoru, tedy na severozápad.",
+     "en": "Draw an almost straight slanted line up to the left, heading north-west."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dessau a Magdeburg",
+     "en": "Dessau and Magdeburg"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva kolem Dessau, před Magdeburgem zahne nahoru.",
+     "en": "Go almost level to the left past Dessau, then turn up before Magdeburg."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Magdeburgu k Havelbergu",
+     "en": "Magdeburg to Havelberg"
+    },
+    "pomucka": {
+     "cs": "Zlom na sever: nahoru a trochu doprava, na konci rovně vzhůru.",
+     "en": "Turn north: go up and a little to the right, then straight up at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hamburk",
+     "en": "Hamburg"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva nahoru, na severozápad k Hamburku.",
+     "en": "Draw a long slanted line up to the left, north-west to Hamburg."
+    }
+   }
+  ],
+  "sicilie": [
+   {
+    "jmeno": {
+     "cs": "Messina a Etna",
+     "en": "Messina and Etna"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva dolů podél Etny ke Catanii.",
+     "en": "Slant down to the left past Etna to Catania."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Catania a Syrakusy",
+     "en": "Catania and Syracuse"
+    },
+    "pomucka": {
+     "cs": "Boule doprava a pak doleva dolů k nejjižnějšímu bodu.",
+     "en": "Bulge to the right, then go down to the left to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ragusa a Gela",
+     "en": "Ragusa and Gela"
+    },
+    "pomucka": {
+     "cs": "Doleva a nahoru, nejdřív ploše a potom strměji.",
+     "en": "Go left and up, gently at first and then more steeply."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Agrigento",
+     "en": "Agrigento"
+    },
+    "pomucka": {
+     "cs": "Dlouhá skoro rovná čára doleva a zvolna nahoru.",
+     "en": "Draw a long, almost straight line to the left and slowly up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Trapani a Palermo",
+     "en": "Trapani and Palermo"
+    },
+    "pomucka": {
+     "cs": "Nahoru kolem kulatého rohu, pak doprava přes dva hrby u Palerma.",
+     "en": "Go up around the rounded corner, then right over two humps near Palermo."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cefalù a Milazzo",
+     "en": "Cefalù and Milazzo"
+    },
+    "pomucka": {
+     "cs": "Dlouhé pobřeží doprava, které zvolna stoupá k Messině.",
+     "en": "Follow a long coast to the right that slowly climbs towards Messina."
+    }
+   }
+  ],
+  "morava": [
+   {
+    "jmeno": {
+     "cs": "Pod Králickým Sněžníkem",
+     "en": "Below Králický Sněžník"
+    },
+    "pomucka": {
+     "cs": "Na začátku drobný háček, pak skoro rovně na jih.",
+     "en": "Make a tiny hook at the start, then go almost straight south."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Litovel a Olomouc",
+     "en": "Litovel and Olomouc"
+    },
+    "pomucka": {
+     "cs": "Nejdřív rovně dolů, pak se stočí doprava k Olomouci.",
+     "en": "Go straight down at first, then swing right to Olomouc."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Olomouce ke Kojetínu",
+     "en": "Olomouc to Kojetín"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně na jih, téměř bez ohybů.",
+     "en": "Go almost straight south with hardly a bend."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kroměříž a Otrokovice",
+     "en": "Kroměříž and Otrokovice"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů až k nejvýchodnějšímu místu řeky.",
+     "en": "Slant down to the right to the easternmost spot on the river."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Uherské Hradiště",
+     "en": "Uherské Hradiště"
+    },
+    "pomucka": {
+     "cs": "Tady se zlomí: doleva dolů kolem Hradiště.",
+     "en": "Turn here: go down to the left past Hradiště."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hodonín a soutok s Dyjí",
+     "en": "Hodonín and the Dyje confluence"
+    },
+    "pomucka": {
+     "cs": "Pořád doleva dolů, tedy na jihozápad, až k soutoku s Dyjí.",
+     "en": "Head down to the left, south-west, to where the Dyje joins in."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Záhorie a Devín",
+     "en": "Záhorie and Devín"
+    },
+    "pomucka": {
+     "cs": "Dolů s mírným prohnutím doleva, na konci zpátky doprava k Dunaji.",
+     "en": "Go down with a gentle bow to the left, then back right to the Danube at the end."
+    }
+   }
+  ],
+  "visla": [
+   {
+    "jmeno": {
+     "cs": "Od pramene ke Krakovu",
+     "en": "From the source to Kraków"
+    },
+    "pomucka": {
+     "cs": "Kousek nahoru, pak prudce doprava a v mělké vlně ke Krakovu.",
+     "en": "Go a short way up, then sharply right and in a shallow wave to Kraków."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Krakova k Tarnobrzegu",
+     "en": "Kraków to Tarnobrzeg"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru, skoro rovná čára.",
+     "en": "Slant up to the right in an almost straight line."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sandoměř a Puławy",
+     "en": "Sandomierz and Puławy"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně na sever, jen s jednou lehkou vlnou.",
+     "en": "Go almost straight north with just one gentle wave."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Varšava",
+     "en": "Warsaw"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru přes Varšavu, na konci už rovně doleva.",
+     "en": "Slant up to the left through Warsaw, then go flat to the left at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Płock a Toruň",
+     "en": "Płock and Toruń"
+    },
+    "pomucka": {
+     "cs": "Dál doleva nahoru přes Toruň, pak přijde ostrý ohyb.",
+     "en": "Carry on up to the left through Toruń, where a sharp bend comes next."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Grudziądz a Gdaňsk",
+     "en": "Grudziądz and Gdańsk"
+    },
+    "pomucka": {
+     "cs": "Zlom doprava nahoru a pak skoro rovně na sever k moři.",
+     "en": "Turn up to the right, then go almost straight north to the sea."
+    }
+   }
+  ],
+  "loira": [
+   {
+    "jmeno": {
+     "cs": "Od pramene k Saint-Étienne",
+     "en": "Source to Saint-Étienne"
+    },
+    "pomucka": {
+     "cs": "Krátce doleva, pak obloukem nahoru a zpátky doprava.",
+     "en": "Go briefly left, then curve up and back to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Roanne",
+     "en": "Roanne"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru, jen trochu uhýbá doleva.",
+     "en": "Go almost straight up, drifting a little to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Digoin a Nevers",
+     "en": "Digoin and Nevers"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, tedy na severozápad, až k Nevers.",
+     "en": "Slant up to the left, north-west, as far as Nevers."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Nevers k Orléansu",
+     "en": "Nevers to Orléans"
+    },
+    "pomucka": {
+     "cs": "Nahoru a čím dál víc doleva k Orléansu, nejsevernějšímu bodu.",
+     "en": "Go up and more and more to the left to Orléans, the northernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Blois",
+     "en": "Blois"
+    },
+    "pomucka": {
+     "cs": "Za Orléansem zlom: šikmo doleva dolů, skoro rovná čára.",
+     "en": "After Orléans turn and slant down to the left, almost straight."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tours a Angers",
+     "en": "Tours and Angers"
+    },
+    "pomucka": {
+     "cs": "Mělká miska: doleva dolů k Saumuru, pak zase trochu nahoru.",
+     "en": "Draw a shallow bowl: down to the left to Saumur, then up a little again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nantes",
+     "en": "Nantes"
+    },
+    "pomucka": {
+     "cs": "Nejdřív vodorovně doleva, na konci šikmo dolů k Nantes.",
+     "en": "Go level to the left at first, then slant down to Nantes."
+    }
+   }
+  ],
+  "mississippi": [
+   {
+    "jmeno": {
+     "cs": "Od jezera Itasca k St. Cloud",
+     "en": "Lake Itasca to St. Cloud"
+    },
+    "pomucka": {
+     "cs": "Oblouk doprava a zpátky doleva dolů, jako otazník.",
+     "en": "Draw an arc to the right, then back down to the left, like a question mark."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Minneapolis a Saint Paul",
+     "en": "Minneapolis and Saint Paul"
+    },
+    "pomucka": {
+     "cs": "Rovně šikmo doprava dolů, tedy na jihovýchod.",
+     "en": "Go straight and slant down to the right, heading south-east."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dubuque",
+     "en": "Dubuque"
+    },
+    "pomucka": {
+     "cs": "Nejdřív skoro rovně dolů, pak šikmo doprava.",
+     "en": "Go almost straight down at first, then slant to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Davenport a Quincy",
+     "en": "Davenport and Quincy"
+    },
+    "pomucka": {
+     "cs": "Zlom: odsud šikmo doleva dolů, tedy na jihozápad.",
+     "en": "Turn here and slant down to the left, heading south-west."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "St. Louis",
+     "en": "St. Louis"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doprava dolů přes St. Louis k ústí řeky Ohio.",
+     "en": "Draw a long slanted line down to the right through St. Louis to the mouth of the Ohio."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Memphis",
+     "en": "Memphis"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná šikmá čára doleva dolů přes Memphis.",
+     "en": "Draw an almost straight slanted line down to the left through Memphis."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Baton Rouge a New Orleans",
+     "en": "Baton Rouge and New Orleans"
+    },
+    "pomucka": {
+     "cs": "Nejdřív dolů, pak zahne doprava přes New Orleans do delty.",
+     "en": "Go down at first, then bend right through New Orleans into the delta."
+    }
+   }
+  ],
+  "ryn": [
+   {
+    "jmeno": {
+     "cs": "Od pramene k Bodamskému jezeru",
+     "en": "Source to Lake Constance"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru, pak na sever a u Bodamského jezera zpět doleva.",
+     "en": "Go up to the right, then north, and back to the left at Lake Constance."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Schaffhausen a Basilej",
+     "en": "Schaffhausen and Basel"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva přes Schaffhausen až k Basileji.",
+     "en": "Go almost level to the left through Schaffhausen to Basel."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Štrasburk",
+     "en": "Strasbourg"
+    },
+    "pomucka": {
+     "cs": "U Basileje zlom v pravém úhlu a pak skoro rovně nahoru ke Štrasburku.",
+     "en": "Turn a right angle at Basel, then go almost straight up to Strasbourg."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mannheim a Mohuč",
+     "en": "Mannheim and Mainz"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru k Mannheimu, u Mohuče zahne doleva.",
+     "en": "Slant up to the right to Mannheim, then turn left at Mainz."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Koblenz a Bonn",
+     "en": "Koblenz and Bonn"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru přes Koblenz, skoro bez ohybů.",
+     "en": "Slant up to the left through Koblenz with hardly a bend."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kolín nad Rýnem a Düsseldorf",
+     "en": "Cologne and Düsseldorf"
+    },
+    "pomucka": {
+     "cs": "Nahoru, pak se čím dál víc stáčí doleva až k Arnhemu.",
+     "en": "Go up, then curve more and more to the left as far as Arnhem."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rotterdam a moře",
+     "en": "Rotterdam and the sea"
+    },
+    "pomucka": {
+     "cs": "Zlom doleva a skoro vodorovně k moři za Rotterdamem.",
+     "en": "Turn to the left, then go almost level to the sea beyond Rotterdam."
+    }
+   }
+  ],
+  "nil": [
+   {
+    "jmeno": {
+     "cs": "Od Viktoriina jezera k Džubě",
+     "en": "Lake Victoria to Juba"
+    },
+    "pomucka": {
+     "cs": "Od jezera klikatě doleva nahoru, pak rovně na sever.",
+     "en": "From the lake zigzag up to the left, then run straight north."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mokřady Sudd a Malakal",
+     "en": "The Sudd wetlands and Malakal"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, v mokřadech ostrý ohyb doprava.",
+     "en": "Slant up to the left, with a sharp bend to the right in the wetlands."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Chartúm a Atbara",
+     "en": "Khartoum and Atbara"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru přes Chartúm, na konci uhne doprava.",
+     "en": "Go almost straight up through Khartoum, veering right at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Velký ohyb u Abú Hamadu",
+     "en": "The great bend at Abu Hamad"
+    },
+    "pomucka": {
+     "cs": "Kopeček: chvíli nahoru a pak šikmo doleva dolů, zpátky na jih.",
+     "en": "Draw a small hill: up for a while, then slant down to the left, back south."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dongola a Násirovo jezero",
+     "en": "Dongola and Lake Nasser"
+    },
+    "pomucka": {
+     "cs": "Nejdřív rovně nahoru, pak šikmo doprava k Násirovu jezeru.",
+     "en": "Go straight up at first, then slant right to Lake Nasser."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Luxor, Káhira a delta",
+     "en": "Luxor, Cairo and the delta"
+    },
+    "pomucka": {
+     "cs": "Nahoru, za Luxorem uhne doleva a v deltě míří mírně doprava.",
+     "en": "Go up, veer left after Luxor, then lean slightly right in the delta."
+    }
+   }
+  ],
+  "australie": [
+   {
+    "jmeno": {
+     "cs": "Queenslandské pobřeží",
+     "en": "Queensland coast"
+    },
+    "pomucka": {
+     "cs": "Od nejsevernější špičky dlouze doprava dolů.",
+     "en": "From the northernmost tip go a long way down to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Brisbane a Sydney",
+     "en": "Brisbane and Sydney"
+    },
+    "pomucka": {
+     "cs": "Kolem nejvýchodnějšího bodu a pak doleva dolů přes Sydney.",
+     "en": "Go around the easternmost point, then down to the left through Sydney."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Melbourne a Adelaide",
+     "en": "Melbourne and Adelaide"
+    },
+    "pomucka": {
+     "cs": "Doleva kolem nejjižnějšího bodu, pak nahoru do velkého zálivu.",
+     "en": "Go left around the southernmost point, then up into the great bay."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nullarbor a Albany",
+     "en": "Nullarbor and Albany"
+    },
+    "pomucka": {
+     "cs": "Z vrcholu velkého zálivu šikmo doleva dolů až do rohu.",
+     "en": "From the top of the great bay slant down to the left into the corner."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Perth a Shark Bay",
+     "en": "Perth and Shark Bay"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru, lehce vypouklé doleva.",
+     "en": "Go almost straight up, bulging gently to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Broome a Darwin",
+     "en": "Broome and Darwin"
+    },
+    "pomucka": {
+     "cs": "Ve velkých schodech doprava nahoru až za Darwin.",
+     "en": "Take big steps up to the right, on past Darwin."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Carpentarský záliv",
+     "en": "Gulf of Carpentaria"
+    },
+    "pomucka": {
+     "cs": "Hluboký záliv: dolů, doprava kolem dna a strmě nahoru.",
+     "en": "Draw a deep bay: down, right around the bottom, then steeply up."
+    }
+   }
+  ],
+  "madagaskar": [
+   {
+    "jmeno": {
+     "cs": "Antsiranana a Masoala",
+     "en": "Antsiranana and Masoala"
+    },
+    "pomucka": {
+     "cs": "Od nejsevernější špičky doprava dolů k Masoale, pak hák doleva.",
+     "en": "From the northernmost tip go down to the right to Masoala, then hook to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Toamasina a Manakara",
+     "en": "Toamasina and Manakara"
+    },
+    "pomucka": {
+     "cs": "Dlouhá hladká čára dolů a mírně doleva, skoro bez zálivů.",
+     "en": "Draw a long smooth line down and slightly left, with hardly any bays."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jižní cíp",
+     "en": "Southern tip"
+    },
+    "pomucka": {
+     "cs": "Kulatý spodek: doleva dolů a pak zase mírně nahoru.",
+     "en": "Round off the base: down to the left, then slightly up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Toliara a Morondava",
+     "en": "Toliara and Morondava"
+    },
+    "pomucka": {
+     "cs": "Nahoru, nejdřív trochu doleva a pak doprava k Morondavě.",
+     "en": "Go up, a little to the left at first, then right to Morondava."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Maintirano",
+     "en": "Maintirano"
+    },
+    "pomucka": {
+     "cs": "Nahoru s táhlou boulí doleva.",
+     "en": "Go up with a long bulge to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mahajanga",
+     "en": "Mahajanga"
+    },
+    "pomucka": {
+     "cs": "Za rohem ostře doprava a šikmo nahoru podél zálivů.",
+     "en": "Turn sharply right after the corner, then slant up past the bays."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ambanja",
+     "en": "Ambanja"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava nahoru až na nejsevernější špičku.",
+     "en": "Step up to the right, all the way to the northernmost tip."
+    }
+   }
+  ],
+  "slovensko": [
+   {
+    "jmeno": {
+     "cs": "Od Tater k Bardejovu",
+     "en": "The Tatras to Bardejov"
+    },
+    "pomucka": {
+     "cs": "Od Tater doprava v mírných vlnách a pořád trochu nahoru.",
+     "en": "From the Tatras go right in gentle waves, creeping up all the way."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Východní cíp",
+     "en": "Eastern corner"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k nejvýchodnějšímu bodu, pak ostře doleva dolů.",
+     "en": "Go down to the right to the easternmost point, then sharply down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jih u Košic",
+     "en": "South of Košice"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně doleva, pak schůdek nahoru a zase rovně doleva.",
+     "en": "Go almost straight left, take a little step up, then straight left again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Slovenského krasu k Šahám",
+     "en": "Slovak Karst to Šahy"
+    },
+    "pomucka": {
+     "cs": "V širokých schodech doleva dolů, na konci skoro vodorovně.",
+     "en": "Take wide steps down to the left, almost level at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dunaj u Komárna",
+     "en": "The Danube at Komárno"
+    },
+    "pomucka": {
+     "cs": "Skočí dolů, běží doleva podél Dunaje a pak stoupá k Bratislavě.",
+     "en": "Jump down, run left along the Danube, then climb towards Bratislava."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bratislava a Záhorie",
+     "en": "Bratislava and Záhorie"
+    },
+    "pomucka": {
+     "cs": "Západní okraj: oblouk nahoru, vypouklý doleva, na konci zahne doprava.",
+     "en": "Draw the western edge: an arc going up, bulging left, then turning right at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kysuce a Orava",
+     "en": "Kysuce and Orava"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru ke Kysucím, pak hrb Oravy a sešup dolů k Tatrám.",
+     "en": "Go up to the right to Kysuce, over the Orava bump, then down to the Tatras."
+    }
+   }
+  ],
+  "italie": [
+   {
+    "jmeno": {
+     "cs": "Terst, Benátky a Pád",
+     "en": "Trieste, Venice and the Po"
+    },
+    "pomucka": {
+     "cs": "Dolů k Terstu, u Benátek zářez doleva a pod ním malý nos delty Pádu.",
+     "en": "Go down to Trieste, notch left at Venice, then add the small nose of the Po delta."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ancona a Gargano",
+     "en": "Ancona and Gargano"
+    },
+    "pomucka": {
+     "cs": "Zadní strana boty: doprava dolů, za půlkou trčí ostruha Gargano.",
+     "en": "Draw the back of the boot: down to the right, with the Gargano spur past halfway."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Podpatek a špička",
+     "en": "Heel and toe"
+    },
+    "pomucka": {
+     "cs": "Za podpatkem hluboký záliv jako klenba chodidla, pak zaoblená špička.",
+     "en": "Past the heel draw a deep bay for the arch of the foot, then the rounded toe."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Neapol a Řím",
+     "en": "Naples and Rome"
+    },
+    "pomucka": {
+     "cs": "Holeň boty: šikmo doleva nahoru přes Neapol a Řím až do Toskánska.",
+     "en": "Draw the shin: up to the left past Naples and Rome into Tuscany."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Janov a západní Alpy",
+     "en": "Genoa and the western Alps"
+    },
+    "pomucka": {
+     "cs": "Oblouk doleva kolem Janova, pak vlnitě nahoru po hřebeni Alp.",
+     "en": "Arc to the left around Genoa, then climb in waves up along the Alps."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Horní okraj Alp",
+     "en": "Top rim of the Alps"
+    },
+    "pomucka": {
+     "cs": "Vlnitě doprava a čím dál výš, v první půlce ostrý zub.",
+     "en": "Go in waves to the right, higher and higher, with a sharp tooth in the first half."
+    }
+   }
+  ],
+  "kreta": [
+   {
+    "jmeno": {
+     "cs": "Chania a Akrotiri",
+     "en": "Chania and Akrotiri"
+    },
+    "pomucka": {
+     "cs": "Doprava přes hrb Akrotiri a pak dolů do zálivu.",
+     "en": "Go right over the Akrotiri hump, then down into the bay."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rethymno a Heraklion",
+     "en": "Rethymno and Heraklion"
+    },
+    "pomucka": {
+     "cs": "Dlouho doprava v jednom plochém oblouku.",
+     "en": "Go a long way to the right in one shallow arc."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mirabello a Sitia",
+     "en": "Mirabello and Sitia"
+    },
+    "pomucka": {
+     "cs": "Zářez dolů do zálivu, pak doprava na východní cíp a znovu dolů.",
+     "en": "Notch down into the bay, then go right to the eastern end and down again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ierapetra",
+     "en": "Ierapetra"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně doleva až k nejjižnějšímu bodu.",
+     "en": "Go almost straight left as far as the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Matala a Sfakia",
+     "en": "Matala and Sfakia"
+    },
+    "pomucka": {
+     "cs": "Skok nahoru v zálivu Mesara, pak dlouho doleva.",
+     "en": "Jump up in Mesara Bay, then go a long way to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Gramvousa a Rodopou",
+     "en": "Gramvousa and Rodopou"
+    },
+    "pomucka": {
+     "cs": "Nahoru kolem západního konce, pak trčí úzký roh Rodopou.",
+     "en": "Go up around the western end, then stick out the narrow Rodopou horn."
+    }
+   }
+  ],
+  "rakousko": [
+   {
+    "jmeno": {
+     "cs": "Weinviertel a Neziderské jezero",
+     "en": "Weinviertel and Lake Neusiedl"
+    },
+    "pomucka": {
+     "cs": "Doprava a mírně dolů, pak prudký ohyb a skoro rovně na jih.",
+     "en": "Go right and slightly down, then bend sharply and head almost straight south."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Burgenland a Štýrsko",
+     "en": "Burgenland and Styria"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doleva dolů až k nejjižnějšímu bodu.",
+     "en": "Step down to the left as far as the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Korutany",
+     "en": "Carinthia"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná čára doleva, jen o kousek výš.",
+     "en": "Draw an almost straight line to the left, ending just a little higher."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Brenner a Ötztal",
+     "en": "Brenner and Ötztal"
+    },
+    "pomucka": {
+     "cs": "Skok nahoru, pak rovně doleva kolem Brenneru a zase dolů.",
+     "en": "Jump up, go straight left past the Brenner, and then down again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vorarlbersko",
+     "en": "Vorarlberg"
+    },
+    "pomucka": {
+     "cs": "Konec rukojeti: doleva na nejzápadnější špičku, nahoru a zpět doprava.",
+     "en": "Draw the end of the handle: left to the westernmost tip, up and back to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Severní Tyrolsko",
+     "en": "Northern Tyrol"
+    },
+    "pomucka": {
+     "cs": "Drobné vlny doprava, bez velkých skoků.",
+     "en": "Draw small waves to the right without any big jumps."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Salcburk a Mühlviertel",
+     "en": "Salzburg and Mühlviertel"
+    },
+    "pomucka": {
+     "cs": "Nejdřív nahoru kolem Salcburku, pak ve vlnách doprava nahoru.",
+     "en": "Go up past Salzburg first, then in waves up to the right."
+    }
+   }
+  ],
+  "madarsko": [
+   {
+    "jmeno": {
+     "cs": "Zemplén a Nyírség",
+     "en": "Zemplén and Nyírség"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů na nejvýchodnější špičku, pak ostře zpátky doleva.",
+     "en": "Go down to the right to the easternmost tip, then sharply back to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Debrecín a Segedín",
+     "en": "Debrecen and Szeged"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva dolů, na konci skoro vodorovně.",
+     "en": "Draw a long slanted line down to the left, almost level at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mohács a Dráva",
+     "en": "Mohács and the Drava"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů k nejjižnějšímu bodu, pak trochu nahoru podél Drávy.",
+     "en": "Go down to the left to the southernmost point, then up a little along the Drava."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dráva a Őrség",
+     "en": "The Drava and Őrség"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná šikmá čára doleva nahoru k nejzápadnějšímu bodu.",
+     "en": "Draw an almost straight slanted line up to the left to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Šoproň a Győr",
+     "en": "Sopron and Győr"
+    },
+    "pomucka": {
+     "cs": "Nahoru, u Šoproně malý zub, pak hrb a rovně doprava po Dunaji.",
+     "en": "Go up, add a small tooth at Sopron, then a hump and right along the Danube."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Ostřihomi k Aggteleku",
+     "en": "Esztergom to Aggtelek"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava nahoru až k Aggteleku.",
+     "en": "Step up to the right as far as Aggtelek."
+    }
+   }
+  ],
+  "odra": [
+   {
+    "jmeno": {
+     "cs": "Ostrava",
+     "en": "Ostrava"
+    },
+    "pomucka": {
+     "cs": "Krátce doprava, pak u Ostravy zahne šikmo nahoru.",
+     "en": "Go a short way right, then slant up at Ostrava."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ratiboř a Opolí",
+     "en": "Racibórz and Opole"
+    },
+    "pomucka": {
+     "cs": "Nahoru a trochu doleva, v mírných vlnách až k Opolí.",
+     "en": "Go up and a little to the left, in gentle waves as far as Opole."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vratislav",
+     "en": "Wrocław"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná šikmá čára doleva nahoru přes Vratislav.",
+     "en": "Draw an almost straight slanted line up to the left through Wrocław."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Głogów a Nowa Sól",
+     "en": "Głogów and Nowa Sól"
+    },
+    "pomucka": {
+     "cs": "Dva schody: doleva a nahoru, pak znovu doleva a nahoru.",
+     "en": "Take two steps: left and up, then left and up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Krosno Odrzańskie",
+     "en": "Krosno Odrzańskie"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva, jen o kousek výš.",
+     "en": "Go almost level to the left, ending just a little higher."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Frankfurt a Kostrzyn",
+     "en": "Frankfurt (Oder) and Kostrzyn"
+    },
+    "pomucka": {
+     "cs": "Nahoru s mírnou vlnou, od půlky šikmo doleva.",
+     "en": "Go up with a gentle wave, slanting left from halfway."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Štětín",
+     "en": "Szczecin"
+    },
+    "pomucka": {
+     "cs": "Zlom doprava: šikmo nahoru až ke Štětínu.",
+     "en": "Turn to the right and slant up all the way to Szczecin."
+    }
+   }
+  ],
+  "polsko": [
+   {
+    "jmeno": {
+     "cs": "Mazury a Suwałki",
+     "en": "Masuria and Suwałki"
+    },
+    "pomucka": {
+     "cs": "Doprava skoro jako podle pravítka, jen na konci mírně dolů.",
+     "en": "Go right, dead straight, as if drawn with a ruler, dipping down a little only at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Białystok",
+     "en": "Białystok"
+    },
+    "pomucka": {
+     "cs": "Dolů a trochu doprava, pak u Bugu uhne zpátky doleva.",
+     "en": "Go down and a little to the right, then back to the left at the Bug river."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bug a Bešťady",
+     "en": "The Bug and Bieszczady"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k nejvýchodnějšímu bodu, pak doleva dolů do hor.",
+     "en": "Go down to the right to the easternmost point, then down to the left into the hills."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tatry a Beskydy",
+     "en": "The Tatras and Beskids"
+    },
+    "pomucka": {
+     "cs": "Po horách doleva: táhlá vlna nahoru, důlek dolů u Tater a zub.",
+     "en": "Go left along the mountains: a long wave up, a dip down at the Tatras, then a tooth."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kladsko a Krkonoše",
+     "en": "Kłodzko and the Giant Mountains"
+    },
+    "pomucka": {
+     "cs": "Ve schodech šikmo doleva nahoru přes Kladsko ke Krkonoším.",
+     "en": "Step up to the left on a slant past Kłodzko to the Giant Mountains."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Lužická Nisa a Odra",
+     "en": "The Lusatian Neisse and Oder"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru podél řek, v horní půlce se vyboulí doleva.",
+     "en": "Go almost straight up along the rivers, bulging left in the upper half."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Baltské pobřeží",
+     "en": "Baltic coast"
+    },
+    "pomucka": {
+     "cs": "Zvolna doprava nahoru a před Gdaňskem ostře dolů do zálivu.",
+     "en": "Go slowly up to the right, then sharply down into the bay before Gdańsk."
+    }
+   }
+  ],
+  "svedsko": [
+   {
+    "jmeno": {
+     "cs": "Od Haparandy k Sundsvallu",
+     "en": "Haparanda to Sundsvall"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva dolů podél Botnického zálivu.",
+     "en": "Slant down to the left along the Gulf of Bothnia."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Stockholm a Kalmar",
+     "en": "Stockholm and Kalmar"
+    },
+    "pomucka": {
+     "cs": "Dolů, u Stockholmu boule doprava a pak doleva dolů ke Kalmaru.",
+     "en": "Go down, bulge to the right at Stockholm, then go down to the left to Kalmar."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Skåne a Göteborg",
+     "en": "Skåne and Gothenburg"
+    },
+    "pomucka": {
+     "cs": "Kolem nejjižnější špičky doleva a pak nahoru přes Göteborg.",
+     "en": "Go left around the southernmost tip, then up through Gothenburg."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dalarna a Jämtland",
+     "en": "Dalarna and Jämtland"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru, jen na začátku a na konci krok doprava.",
+     "en": "Go almost straight up, with a step to the right at the start and at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Laponské hory",
+     "en": "Lapland mountains"
+    },
+    "pomucka": {
+     "cs": "Šikmo nahoru a doprava, skoro bez zastávky.",
+     "en": "Slant up and to the right with hardly a pause."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nejvyšší sever",
+     "en": "Far north"
+    },
+    "pomucka": {
+     "cs": "Doprava na nejsevernější špičku, pak dlouze dolů k moři.",
+     "en": "Go right to the northernmost tip, then a long way down to the sea."
+    }
+   }
+  ],
+  "sardinie": [
+   {
+    "jmeno": {
+     "cs": "Olbia a Orosei",
+     "en": "Olbia and Orosei"
+    },
+    "pomucka": {
+     "cs": "Zubaté pobřeží doprava dolů, na konci zářez zpátky doleva.",
+     "en": "Follow a jagged coast down to the right, with a notch back to the left at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ogliastra a Cagliari",
+     "en": "Ogliastra and Cagliari"
+    },
+    "pomucka": {
+     "cs": "Dlouho skoro rovně dolů, v rohu zahne doleva ke Cagliari.",
+     "en": "Go almost straight down for a long way, then left at the corner to Cagliari."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Capo Teulada a Sulcis",
+     "en": "Capo Teulada and Sulcis"
+    },
+    "pomucka": {
+     "cs": "Dolů, doleva kolem nejjižnější špičky a šikmo zpátky nahoru.",
+     "en": "Go down, left around the southernmost tip, then slant back up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Oristano a Bosa",
+     "en": "Oristano and Bosa"
+    },
+    "pomucka": {
+     "cs": "Nahoru, u Oristana zářez doprava a pak zase dál nahoru.",
+     "en": "Go up, notch to the right at Oristano, then carry on up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Alghero a Stintino",
+     "en": "Alghero and Stintino"
+    },
+    "pomucka": {
+     "cs": "Doleva nahoru k růžku Stintino, pak ostře doprava.",
+     "en": "Go up to the left to the Stintino horn, then sharply right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Gallura",
+     "en": "Gallura"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru na nejsevernější špičku, pak kousek dolů.",
+     "en": "Slant up to the right to the northernmost tip, then go a little way down."
+    }
+   }
+  ],
+  "jihoafricka": [
+   {
+    "jmeno": {
+     "cs": "Krugerův park",
+     "en": "Kruger Park"
+    },
+    "pomucka": {
+     "cs": "Kousek doprava, pak obloukem dolů podél Krugerova parku.",
+     "en": "Go a short way right, then curve down along Kruger Park."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kosi Bay a St Lucia",
+     "en": "Kosi Bay and St Lucia"
+    },
+    "pomucka": {
+     "cs": "Hluboký výkus doleva, pak doprava k moři a dolů po pobřeží.",
+     "en": "Bite deeply to the left, then go right to the sea and down the coast."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Durban a East London",
+     "en": "Durban and East London"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná šikmá čára doleva dolů podél oceánu.",
+     "en": "Draw an almost straight slanted line down to the left along the ocean."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Garden Route a Agulhas",
+     "en": "Garden Route and Agulhas"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva kolem nejjižnějšího bodu, mysu Agulhas.",
+     "en": "Go almost level to the left around the southernmost point, Cape Agulhas."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kapské Město a Namaqualand",
+     "en": "Cape Town and Namaqualand"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru po pobřeží a v rohu ostře doprava.",
+     "en": "Slant up to the left along the coast, then turn sharply right at the corner."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kgalagadi",
+     "en": "Kgalagadi"
+    },
+    "pomucka": {
+     "cs": "Nahoru jako podle pravítka, pak klikatě doprava dolů.",
+     "en": "Go up, dead straight, as if drawn with a ruler, then zigzag down to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mahikeng a Limpopo",
+     "en": "Mahikeng and the Limpopo"
+    },
+    "pomucka": {
+     "cs": "Ve velkých vlnách doprava nahoru až k nejsevernějšímu bodu.",
+     "en": "Go in big waves up to the right to the northernmost point."
+    }
+   }
+  ],
+  "mongolsko": [
+   {
+    "jmeno": {
+     "cs": "Chövsgöl a Selenga",
+     "en": "Khövsgöl and Selenge"
+    },
+    "pomucka": {
+     "cs": "Od nejsevernějšího bodu ve dvou schodech doprava dolů.",
+     "en": "From the northernmost point take two steps down to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dornod",
+     "en": "Dornod"
+    },
+    "pomucka": {
+     "cs": "Doprava přes hrb, pak schod dolů a dál na nejvýchodnější špičku.",
+     "en": "Go right over a hump, then step down and carry on to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Východní stepi",
+     "en": "Eastern steppe"
+    },
+    "pomucka": {
+     "cs": "Od špičky šikmo doleva dolů, na konci skoro rovně.",
+     "en": "From the tip slant down to the left, almost level at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Východní Gobi",
+     "en": "Eastern Gobi"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doleva dolů až k nejjižnějšímu bodu.",
+     "en": "Step down to the left as far as the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jižní Gobi",
+     "en": "Southern Gobi"
+    },
+    "pomucka": {
+     "cs": "Dlouho doleva a zvolna nahoru, za půlkou strměji.",
+     "en": "Go a long way left and slowly up, more steeply past halfway."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Altaj a jezero Uvs",
+     "en": "The Altai and Lake Uvs"
+    },
+    "pomucka": {
+     "cs": "Nahoru k nejzápadnější špičce, pak doprava a pořád nahoru.",
+     "en": "Go up to the westernmost tip, then right and still further up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Uvsu k Chövsgölu",
+     "en": "Uvs to Khövsgöl"
+    },
+    "pomucka": {
+     "cs": "Důlek doprava dolů a pak strmě nahoru na malý roh.",
+     "en": "Dip down to the right, then climb steeply up to the small horn."
+    }
+   }
+  ],
+  "portugalsko": [
+   {
+    "jmeno": {
+     "cs": "Trás-os-Montes",
+     "en": "Trás-os-Montes"
+    },
+    "pomucka": {
+     "cs": "Doprava na nejvýchodnější špičku a pak zpátky doleva dolů.",
+     "en": "Go right to the easternmost tip, then back down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Beira",
+     "en": "Beira"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně dolů a na konci vodorovný krok doleva.",
+     "en": "Go almost straight down, with a level step to the left at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Alentejo",
+     "en": "Alentejo"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů, uprostřed boule a pod ní zářez zpátky doleva.",
+     "en": "Go down to the right, bulge in the middle and notch back to the left below it."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Guadiana a Algarve",
+     "en": "The Guadiana and Algarve"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů podél Guadiany, pak skoro vodorovně po pobřeží Algarve.",
+     "en": "Go down to the left along the Guadiana, then almost level along the Algarve coast."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Setúbal a Lisabon",
+     "en": "Setúbal and Lisbon"
+    },
+    "pomucka": {
+     "cs": "Nahoru, u Setúbalu schod doleva a pak na nejzápadnější špičku.",
+     "en": "Go up, step to the left at Setúbal, then carry on to the westernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nazaré a Aveiro",
+     "en": "Nazaré and Aveiro"
+    },
+    "pomucka": {
+     "cs": "Dlouhá skoro rovná čára nahoru a trochu doprava.",
+     "en": "Draw a long, almost straight line up and a little to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Porto a Minho",
+     "en": "Porto and the Minho"
+    },
+    "pomucka": {
+     "cs": "Rovně nahoru přes Porto, pak oblouk doprava a zářez dolů.",
+     "en": "Go straight up through Porto, then arc to the right and notch down."
+    }
+   }
+  ],
+  "rumunsko": [
+   {
+    "jmeno": {
+     "cs": "Podél Prutu",
+     "en": "Along the Prut"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů a pak skoro rovně na jih ke Galați.",
+     "en": "Slant down to the right, then go almost straight south to Galați."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Delta Dunaje a Constanța",
+     "en": "Danube Delta and Constanța"
+    },
+    "pomucka": {
+     "cs": "Delta vyboulená doprava, pod ní pobřeží zpátky doleva dolů.",
+     "en": "Bulge the delta to the right, then run the coast back down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dobrudža a Giurgiu",
+     "en": "Dobruja and Giurgiu"
+    },
+    "pomucka": {
+     "cs": "Doleva přes mírný kopec: nejdřív nahoru, pak dolů.",
+     "en": "Go left over a gentle hill: up at first, then down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dunaj u Corabie",
+     "en": "The Danube at Corabia"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně doleva podél Dunaje, bez větších ohybů.",
+     "en": "Go almost straight left along the Danube without any big bends."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Železná vrata a Banát",
+     "en": "The Iron Gates and Banat"
+    },
+    "pomucka": {
+     "cs": "Ve schodech šikmo doleva nahoru k nejzápadnějšímu bodu.",
+     "en": "Step up to the left on a slant to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Oradea a Satu Mare",
+     "en": "Oradea and Satu Mare"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doprava nahoru.",
+     "en": "Draw a long slanted line up to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Maramureš a Bukovina",
+     "en": "Maramureș and Bukovina"
+    },
+    "pomucka": {
+     "cs": "Mělké sedlo doprava, na konci nahoru k nejsevernějšímu bodu.",
+     "en": "Draw a shallow saddle to the right, going up to the northernmost point at the end."
+    }
+   }
+  ],
+  "korsika": [
+   {
+    "jmeno": {
+     "cs": "Bastia a východní pláň",
+     "en": "Bastia and the eastern plain"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně dolů podél prstu Cap Corse a dál na jih.",
+     "en": "Go almost straight down along the Cap Corse finger and on to the south."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Porto-Vecchio a Bonifacio",
+     "en": "Porto-Vecchio and Bonifacio"
+    },
+    "pomucka": {
+     "cs": "Dolů a doleva k nejjižnější špičce u Bonifacia.",
+     "en": "Go down and to the left to the southernmost tip at Bonifacio."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Propriano a Ajaccio",
+     "en": "Propriano and Ajaccio"
+    },
+    "pomucka": {
+     "cs": "Doleva nahoru přes několik hlubokých zálivů.",
+     "en": "Go up to the left across several deep bays."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Porto a Calvi",
+     "en": "Porto and Calvi"
+    },
+    "pomucka": {
+     "cs": "Nahoru po zubatém břehu, zálivy a mysy se střídají.",
+     "en": "Go up along a jagged shore where bays and capes take turns."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Balagne a Cap Corse",
+     "en": "Balagne and Cap Corse"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru, pak prst Cap Corse rovně na sever.",
+     "en": "Slant up to the right, then draw the Cap Corse finger straight north."
+    }
+   }
+  ],
+  "brazilie": [
+   {
+    "jmeno": {
+     "cs": "Belém a Natal",
+     "en": "Belém and Natal"
+    },
+    "pomucka": {
+     "cs": "Doprava a čím dál strměji dolů až k nosu u Natalu.",
+     "en": "Go right and ever more steeply down to the nose at Natal."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Recife a Salvador",
+     "en": "Recife and Salvador"
+    },
+    "pomucka": {
+     "cs": "Od nejvýchodnějšího bodu dlouze doleva dolů přes Salvador.",
+     "en": "From the easternmost point go a long way down to the left through Salvador."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rio a Porto Alegre",
+     "en": "Rio and Porto Alegre"
+    },
+    "pomucka": {
+     "cs": "U Ria kousek rovně doleva, pak šikmo dolů na nejjižnější špičku.",
+     "en": "Go flat to the left at Rio, then slant down to the southernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Iguaçu a Pantanal",
+     "en": "Iguaçu and the Pantanal"
+    },
+    "pomucka": {
+     "cs": "Klikatě nahoru a doleva: dole velký zub, pak schody.",
+     "en": "Zigzag up and to the left: a big tooth at the bottom, then steps."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rondônia a Acre",
+     "en": "Rondônia and Acre"
+    },
+    "pomucka": {
+     "cs": "Doleva a mírně nahoru až na špičku úplně vlevo.",
+     "en": "Go left and slightly up to the tip on the far left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tabatinga a Rio Negro",
+     "en": "Tabatinga and the Rio Negro"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru, pak skok na sever a krok doprava.",
+     "en": "Slant up to the right, then jump north and take a step to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Roraima a Amapá",
+     "en": "Roraima and Amapá"
+    },
+    "pomucka": {
+     "cs": "Dva rohy nahoru a mezi nimi sedlo, na konci dolů k Amazonce.",
+     "en": "Draw two horns pointing up with a saddle between, then go down to the Amazon."
+    }
+   }
+  ],
+  "mexiko": [
+   {
+    "jmeno": {
+     "cs": "Tijuana a Ciudad Juárez",
+     "en": "Tijuana and Ciudad Juárez"
+    },
+    "pomucka": {
+     "cs": "Doprava a mírně dolů, na konci hluboký průhyb řeky.",
+     "en": "Go right and slightly down, with a deep dip where the river bends at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Matamoros a Veracruz",
+     "en": "Matamoros and Veracruz"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů k moři, pak podél pobřeží rovně na jih.",
+     "en": "Slant down to the right to the sea, then go straight south along the coast."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Yucatán",
+     "en": "Yucatán"
+    },
+    "pomucka": {
+     "cs": "Doprava a nahoru kolem Yucatánu, pak zpátky doleva dolů.",
+     "en": "Go right and up around Yucatán, then back down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tehuantepec a Acapulco",
+     "en": "Tehuantepec and Acapulco"
+    },
+    "pomucka": {
+     "cs": "Po pobřeží Pacifiku doleva a pořád trochu nahoru.",
+     "en": "Go left along the Pacific coast, always a little further up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mazatlán a Guaymas",
+     "en": "Mazatlán and Guaymas"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva nahoru podél Kalifornského zálivu.",
+     "en": "Draw a long slanted line up to the left along the Gulf of California."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Poloostrov z vnitřní strany",
+     "en": "Inner side of Baja California"
+    },
+    "pomucka": {
+     "cs": "Po vnitřní straně úzkého poloostrova doprava dolů až na konec.",
+     "en": "Follow the inner side of the narrow peninsula down to the right to its end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Poloostrov z vnější strany",
+     "en": "Outer side of Baja California"
+    },
+    "pomucka": {
+     "cs": "Po vnější straně doleva nahoru, za půlkou už skoro rovně.",
+     "en": "Go up to the left along the outer side, almost straight past halfway."
+    }
+   }
+  ],
+  "island": [
+   {
+    "jmeno": {
+     "cs": "Východní fjordy",
+     "en": "Eastfjords"
+    },
+    "pomucka": {
+     "cs": "Zaoblený východ: vyboulí se doprava a pak se vrací doleva dolů.",
+     "en": "Round off the east: bulge to the right, then come back down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Höfnu k Víku",
+     "en": "Höfn to Vík"
+    },
+    "pomucka": {
+     "cs": "Hladce doleva dolů, skoro bez zálivů, až k nejjižnějšímu bodu u Víku.",
+     "en": "Go smoothly down to the left, hardly any bays, to the southernmost point near Vík."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Víku k Reykjanesu",
+     "en": "Vík to Reykjanes"
+    },
+    "pomucka": {
+     "cs": "Od Víku doleva a zvolna nahoru, na konci skoro vodorovně.",
+     "en": "From Vík go left and slowly up, almost level at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Reykjavík a Snæfellsnes",
+     "en": "Reykjavík and Snæfellsnes"
+    },
+    "pomucka": {
+     "cs": "Nahoru kolem Reykjavíku, pak doleva trčí dlouhý prst Snæfellsnes.",
+     "en": "Go up past Reykjavík, then point the long finger of Snæfellsnes left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Západní fjordy",
+     "en": "Westfjords"
+    },
+    "pomucka": {
+     "cs": "Velká ruka: spodem doleva až na její konec, pak nahoru na sever.",
+     "en": "Draw a big hand: go left along its underside to the end, then up to the north."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Záliv Húnaflói",
+     "en": "Húnaflói bay"
+    },
+    "pomucka": {
+     "cs": "Hluboký záliv: šikmo doprava dolů a pak strmě nahoru.",
+     "en": "Draw a deep bay: slant down to the right, then climb steeply up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Skagi k Langanesu",
+     "en": "Skagi to Langanes"
+    },
+    "pomucka": {
+     "cs": "Mělké vlny doprava, pak vysoký hrb a na konci špička Langanes.",
+     "en": "Draw shallow waves to the right, then a tall bump and the Langanes point at the end."
+    }
+   }
+  ],
+  "finsko": [
+   {
+    "jmeno": {
+     "cs": "Inari a Salla",
+     "en": "Inari and Salla"
+    },
+    "pomucka": {
+     "cs": "Dolů ve velkých vlnách, které dvakrát vybočí doprava.",
+     "en": "Go down in big waves that swing out to the right twice."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kuusamo a Kuhmo",
+     "en": "Kuusamo and Kuhmo"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně dolů, jen mírně uhýbá doprava.",
+     "en": "Go almost straight down, drifting slightly to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ilomantsi a Imatra",
+     "en": "Ilomantsi and Imatra"
+    },
+    "pomucka": {
+     "cs": "Doprava na nejvýchodnější špičku, pak dlouze šikmo doleva dolů.",
+     "en": "Go right to the easternmost tip, then take a long slant down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Helsinky a Turku",
+     "en": "Helsinki and Turku"
+    },
+    "pomucka": {
+     "cs": "Doleva a mírně dolů přes Helsinky, u Turku roh a rovně nahoru.",
+     "en": "Go left and slightly down past Helsinki, turn at Turku, then go straight up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vaasa a Oulu",
+     "en": "Vaasa and Oulu"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru podél Botnického zálivu.",
+     "en": "Slant up to the right along the Gulf of Bothnia."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tornio a Muonio",
+     "en": "Tornio and Muonio"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, za Torniem skoro rovně na sever.",
+     "en": "Slant up to the left, then go almost straight north after Tornio."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kilpisjärvi a Utsjoki",
+     "en": "Kilpisjärvi and Utsjoki"
+    },
+    "pomucka": {
+     "cs": "Ruka ukazuje doleva nahoru, pak důlek a doprava na vrchol.",
+     "en": "Point the arm up to the left, then dip and go right to the summit."
+    }
+   }
+  ],
+  "bulharsko": [
+   {
+    "jmeno": {
+     "cs": "Ruse a Silistra",
+     "en": "Ruse and Silistra"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru k Silistře, pak mírně dolů k moři.",
+     "en": "Go up to the right to Silistra, then slightly down to the sea."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Varna a Burgas",
+     "en": "Varna and Burgas"
+    },
+    "pomucka": {
+     "cs": "Od rohu u moře ve dvou schodech doleva dolů.",
+     "en": "From the corner by the sea take two steps down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Strandža",
+     "en": "Strandzha"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů do rohu, pak ostře zpátky doleva.",
+     "en": "Go down to the right into the corner, then sharply back to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rodopy",
+     "en": "Rhodopes"
+    },
+    "pomucka": {
+     "cs": "Schod dolů a pak doleva po horách až za nejjižnější bod.",
+     "en": "Step down, then go left along the mountains, past the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pirin a Kjustendil",
+     "en": "Pirin and Kyustendil"
+    },
+    "pomucka": {
+     "cs": "Doleva do rohu a odtud nahoru a zase trochu doleva.",
+     "en": "Go left into the corner, then up and a little to the left again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Stará planina",
+     "en": "Balkan Mountains"
+    },
+    "pomucka": {
+     "cs": "Nahoru s velkou boulí doprava, na konci zpátky doleva.",
+     "en": "Go up with a big bulge to the right, then back to the left at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vidin a Dunaj",
+     "en": "Vidin and the Danube"
+    },
+    "pomucka": {
+     "cs": "Růžek nahoru u Vidinu, pak dlouhá skoro rovná čára doprava.",
+     "en": "Put a little horn up at Vidin, then draw a long, almost straight line to the right."
+    }
+   }
+  ],
+  "svycarsko": [
+   {
+    "jmeno": {
+     "cs": "Bodamské jezero a Rýn",
+     "en": "Lake Constance and the Rhine"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů kolem jezera a pak rovně na jih podél Rýna.",
+     "en": "Go down to the right past the lake, then straight south along the Rhine."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Graubünden",
+     "en": "Graubünden"
+    },
+    "pomucka": {
+     "cs": "Hlava vystrčená doprava, pod ní zářez zpátky doleva a dolů.",
+     "en": "Stick a head out to the right, with a notch back to the left and down below it."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Splügen a Chiasso",
+     "en": "Splügen and Chiasso"
+    },
+    "pomucka": {
+     "cs": "Doleva přes dva zuby, pak dlouze dolů k nejjižnějšímu bodu.",
+     "en": "Go left over two teeth, then a long way down to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Simplon a Monte Rosa",
+     "en": "Simplon and Monte Rosa"
+    },
+    "pomucka": {
+     "cs": "Jako střecha: doleva nahoru na vrchol a pak doleva dolů.",
+     "en": "Draw a roof: up to the left to the peak, then down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Matterhorn a Ženeva",
+     "en": "Matterhorn and Geneva"
+    },
+    "pomucka": {
+     "cs": "Mělká miska doleva, skok nahoru k jezeru a dolů k Ženevě.",
+     "en": "Draw a shallow bowl to the left, jump up to the lake, then go down to Geneva."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jura",
+     "en": "Jura"
+    },
+    "pomucka": {
+     "cs": "Dlouze šikmo doprava nahoru po hřebeni Jury.",
+     "en": "Take a long slant up to the right along the Jura ridge."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Basilej a Schaffhausen",
+     "en": "Basel and Schaffhausen"
+    },
+    "pomucka": {
+     "cs": "Ve vlnách doprava a na konci nahoru k nejsevernějšímu bodu.",
+     "en": "Go in waves to the right, then up to the northernmost point at the end."
+    }
+   }
+  ],
+  "nemecko": [
+   {
+    "jmeno": {
+     "cs": "Lübeck a Stralsund",
+     "en": "Lübeck and Stralsund"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k Lübecku, pak hrb před Stralsundem a zase dolů.",
+     "en": "Go down to the right to Lübeck, then draw a hump before Stralsund and go down again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Odry ke Krušným horám",
+     "en": "The Oder to the Ore Mountains"
+    },
+    "pomucka": {
+     "cs": "Dolů a mírně doprava, v Sasku roh a pak šikmo doleva dolů.",
+     "en": "Go down and slightly right, turn a corner in Saxony, then slant down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pasov a Berchtesgaden",
+     "en": "Passau and Berchtesgaden"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů k Pasovu, pak zpátky doleva a dolů k Alpám.",
+     "en": "Slant down to the right to Passau, then go back left and down to the Alps."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Alpy a Bodamské jezero",
+     "en": "The Alps and Lake Constance"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva, uprostřed visí nejjižnější špička.",
+     "en": "Go almost level to the left, with the southernmost tip hanging in the middle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Horní Rýn a Sársko",
+     "en": "Upper Rhine and Saarland"
+    },
+    "pomucka": {
+     "cs": "Nahoru podél Rýna, pak ostrý roh a doleva přes Sársko.",
+     "en": "Go up along the Rhine, turn a sharp corner and head left across Saarland."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Trevír a Cáchy",
+     "en": "Trier and Aachen"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru v drobných vlnách.",
+     "en": "Go almost straight up in small waves."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Emsland a Severní moře",
+     "en": "Emsland and the North Sea"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava nahoru, za ústím Labe rovně na sever.",
+     "en": "Step up to the right, then go straight north past the mouth of the Elbe."
+    }
+   }
+  ],
+  "britanie": [
+   {
+    "jmeno": {
+     "cs": "Od Inverness k zálivu Wash",
+     "en": "Inverness to the Wash"
+    },
+    "pomucka": {
+     "cs": "Vodorovně doprava k rohu nad Aberdeenem, pak dlouhý svah dolů k Washi.",
+     "en": "Go level to the right to the corner above Aberdeen, then slope down to the Wash."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Norfolk a Temže",
+     "en": "Norfolk and the Thames"
+    },
+    "pomucka": {
+     "cs": "Kulatý Norfolk vystrčený doprava, pod ním zářez Temže.",
+     "en": "Bulge rounded Norfolk to the right, with the notch of the Thames below."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jižní pobřeží",
+     "en": "South coast"
+    },
+    "pomucka": {
+     "cs": "Pořád doleva a mírně dolů, u Devonu výrazný schod dolů.",
+     "en": "Follow the coast left and slightly down, with a clear step down at Devon."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cornwall a Bristol",
+     "en": "Cornwall and Bristol"
+    },
+    "pomucka": {
+     "cs": "Doleva na špičku Cornwallu, pak doprava nahoru k Bristolu a zpátky doleva.",
+     "en": "Go left to the tip of Cornwall, then up to the right to Bristol and back to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Wales a Liverpool",
+     "en": "Wales and Liverpool"
+    },
+    "pomucka": {
+     "cs": "Záliv Cardigan otevřený doleva, pak doprava k Liverpoolu a nahoru.",
+     "en": "Open Cardigan Bay to the left, then go right to Liverpool and up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cumbria a Kintyre",
+     "en": "Cumbria and Kintyre"
+    },
+    "pomucka": {
+     "cs": "Nahoru kolem Cumbrie, doleva a nahoru ke Clydu, kolem prstu Kintyre a nahoru.",
+     "en": "Go up around Cumbria, left and up to the Clyde, around the Kintyre finger and up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sever Skotska",
+     "en": "Northern Scotland"
+    },
+    "pomucka": {
+     "cs": "Nahoru po západním břehu, doprava přes vršek a dolů k Inverness.",
+     "en": "Go up the western shore, right across the top and down to Inverness."
+    }
+   }
+  ],
+  "francie": [
+   {
+    "jmeno": {
+     "cs": "Ardeny, Alsasko a Jura",
+     "en": "Ardennes, Alsace and Jura"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k rohu u Rýna, pak dolů a šikmo zpátky doleva.",
+     "en": "Go down to the right to the corner at the Rhine, then down and slant back left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Alpy a Marseille",
+     "en": "The Alps and Marseille"
+    },
+    "pomucka": {
+     "cs": "Dolů po Alpách, u Nice roh a pak ve dvou obloucích doleva.",
+     "en": "Head down along the Alps, turn at Nice, then go left in two arcs."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pyreneje",
+     "en": "The Pyrenees"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná čára doleva, která zvolna stoupá.",
+     "en": "Draw an almost straight line to the left that climbs slowly."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Biarritz a Bordeaux",
+     "en": "Biarritz and Bordeaux"
+    },
+    "pomucka": {
+     "cs": "Rovně nahoru jako podle pravítka, jen kousek doprava.",
+     "en": "Go straight up as if ruled, only a touch to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nantes a jih Bretaně",
+     "en": "Nantes and southern Brittany"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru až na nejzápadnější špičku Bretaně.",
+     "en": "Slant up to the left to the westernmost tip of Brittany."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Severní Bretaň a Normandie",
+     "en": "Northern Brittany and Normandy"
+    },
+    "pomucka": {
+     "cs": "Doprava po Bretani, pak trčí nahoru hranatý palec Cotentinu.",
+     "en": "Go right along Brittany, then stick up the square thumb of Cotentin."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Calais a Dunkerque",
+     "en": "Calais and Dunkirk"
+    },
+    "pomucka": {
+     "cs": "Nahoru k nejsevernějšímu bodu a za ním šikmo doprava dolů.",
+     "en": "Go up to the northernmost point, then slant down to the right."
+    }
+   }
+  ],
+  "lotyssko": [
+   {
+    "jmeno": {
+     "cs": "Valka a Alūksne",
+     "en": "Valka and Alūksne"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů, uprostřed krátká rovinka.",
+     "en": "Slant down to the right, with a short level stretch in the middle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Latgalsko a Daugavpils",
+     "en": "Latgale and Daugavpils"
+    },
+    "pomucka": {
+     "cs": "Oblouk vyboulený doprava, dole stočený doleva k nejjižnějšímu bodu.",
+     "en": "Bulge out to the right, then curl left to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Daugavpils a Nereta",
+     "en": "Daugavpils and Nereta"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, skoro bez zastávky.",
+     "en": "Slant up to the left with hardly a pause."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bauska a Jelgava",
+     "en": "Bauska and Jelgava"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovná čára doleva s drobnými vlnkami.",
+     "en": "Draw an almost level line to the left with tiny ripples."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Liepāja",
+     "en": "Liepāja"
+    },
+    "pomucka": {
+     "cs": "Doleva a kousek dolů do rohu, pak rovně nahoru po pobřeží.",
+     "en": "Go left and slightly down into the corner, then straight up the coast."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ventspils a mys Kolka",
+     "en": "Ventspils and Cape Kolka"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru na špičatý mys Kolka a za ním dolů do zálivu.",
+     "en": "Go up to the right to pointed Cape Kolka, then down into the bay."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Riga a Vidzeme",
+     "en": "Riga and Vidzeme"
+    },
+    "pomucka": {
+     "cs": "Dno zálivu jako miska, pak nahoru k nejsevernějšímu bodu.",
+     "en": "Round the bottom of the bay like a bowl, then go up to the northernmost point."
+    }
+   }
+  ],
+  "litva": [
+   {
+    "jmeno": {
+     "cs": "Biržai a Rokiškis",
+     "en": "Biržai and Rokiškis"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů: prudký začátek, krátká rovinka a zase svah.",
+     "en": "Slant down to the right: a steep start, a short level stretch, then a slope again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Visaginas a Švenčionys",
+     "en": "Visaginas and Švenčionys"
+    },
+    "pomucka": {
+     "cs": "Kolem malého nosu nejvíc vpravo a pak doleva dolů.",
+     "en": "Go around the small nose at the far right, then down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Vilnius a Dieveniškės",
+     "en": "Vilnius and Dieveniškės"
+    },
+    "pomucka": {
+     "cs": "Dolů, visí tu malá kapka u Dieveniškės a pak doleva dolů.",
+     "en": "Go down to the small hanging drop at Dieveniškės, then down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Druskininkai a Lazdijai",
+     "en": "Druskininkai and Lazdijai"
+    },
+    "pomucka": {
+     "cs": "Kousek rovně doleva, pak obloukem nahoru.",
+     "en": "Go a short way straight left, then arc up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kybartai a Němen",
+     "en": "Kybartai and the Nemunas"
+    },
+    "pomucka": {
+     "cs": "Nahoru do oblého rohu a pak doleva podél Němenu.",
+     "en": "Go up to a rounded corner, then left along the Nemunas."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Klaipėda a Palanga",
+     "en": "Klaipėda and Palanga"
+    },
+    "pomucka": {
+     "cs": "Rovně nahoru po pobřeží, nahoře se stočí doprava.",
+     "en": "Go straight up the coast and curl to the right at the top."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mažeikiai a Šiauliai",
+     "en": "Mažeikiai and Šiauliai"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doprava, na konci hrbolek nahoru.",
+     "en": "Go almost level to the right, with a bump up at the end."
+    }
+   }
+  ],
+  "belorusko": [
+   {
+    "jmeno": {
+     "cs": "Polack a Vitebsk",
+     "en": "Polatsk and Vitebsk"
+    },
+    "pomucka": {
+     "cs": "Doprava a mírně dolů, na konci ohyb rovně dolů.",
+     "en": "Go right and slightly down, then bend straight down at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Orša a Mogilev",
+     "en": "Orsha and Mogilev"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava dolů až na nejvýchodnější špičku.",
+     "en": "Step down to the right as far as the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Homel",
+     "en": "Gomel"
+    },
+    "pomucka": {
+     "cs": "Zpátky doleva, pak dolů přes malý zub vpravo.",
+     "en": "Turn back to the left, then go down past a small tooth on the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pinsk a Mozyr",
+     "en": "Pinsk and Mazyr"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva, jen o kousek výš.",
+     "en": "Go almost level to the left, ending just a little higher."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Brest a Bělověžský prales",
+     "en": "Brest and the Białowieża Forest"
+    },
+    "pomucka": {
+     "cs": "Doleva do rohu pod Brestem a pak nahoru s malou boulí.",
+     "en": "Go left into the corner below Brest, then up with a small bulge."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hrodna a Lida",
+     "en": "Grodno and Lida"
+    },
+    "pomucka": {
+     "cs": "Rovně nahoru, u Hrodna roh a pak doprava.",
+     "en": "Go straight up, turn at Grodno and then head to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ašmjany a Braslav",
+     "en": "Ashmyany and Braslaw"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava nahoru k nejsevernějšímu bodu.",
+     "en": "Step up to the right to the northernmost point."
+    }
+   }
+  ],
+  "severnimakedonie": [
+   {
+    "jmeno": {
+     "cs": "Kriva Palanka",
+     "en": "Kriva Palanka"
+    },
+    "pomucka": {
+     "cs": "Krátká šikmá čára doprava dolů.",
+     "en": "Draw a short slanted line down to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Delčevo a Berovo",
+     "en": "Delčevo and Berovo"
+    },
+    "pomucka": {
+     "cs": "Dolů, v půlce s mírnou boulí doprava.",
+     "en": "Go down, with a gentle bulge to the right halfway."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Strumica a Gevgelija",
+     "en": "Strumica and Gevgelija"
+    },
+    "pomucka": {
+     "cs": "Doleva, krátký schod dolů a zase doleva.",
+     "en": "Go left, take a short step down and go left again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kavadarci a Bitola",
+     "en": "Kavadarci and Bitola"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva dolů, pak skoro vodorovně k jezerům.",
+     "en": "Slant down to the left, then go almost level towards the lakes."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ohrid a Struga",
+     "en": "Ohrid and Struga"
+    },
+    "pomucka": {
+     "cs": "Od jezer nahoru a trochu doleva.",
+     "en": "Go up from the lakes and a little to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Debar a Mavrovo",
+     "en": "Debar and Mavrovo"
+    },
+    "pomucka": {
+     "cs": "Nahoru, krok doprava a zase nahoru.",
+     "en": "Go up, step to the right and go up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tetovo a Skopje",
+     "en": "Tetovo and Skopje"
+    },
+    "pomucka": {
+     "cs": "Zvolna doprava nahoru, v první půlce malý zoubek.",
+     "en": "Go gently up to the right, with a small tooth in the first half."
+    }
+   }
+  ],
+  "estonsko": [
+   {
+    "jmeno": {
+     "cs": "Rakvere a Narva",
+     "en": "Rakvere and Narva"
+    },
+    "pomucka": {
+     "cs": "Doprava a mírně dolů, na konci malý háček.",
+     "en": "Go right and slightly down, with a small hook at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Čudské jezero",
+     "en": "Lake Peipus"
+    },
+    "pomucka": {
+     "cs": "Dolů středem jezera: prohne se doleva a dole zase doprava.",
+     "en": "Head down the middle of the lake: bow left, then swing right again below."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Võru",
+     "en": "Võru"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů do rohu a pak vlnkou doleva podél jižního okraje.",
+     "en": "Go down to the left into a corner, then ripple left along the southern edge."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Valga",
+     "en": "Valga"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru.",
+     "en": "Slant up to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pärnu",
+     "en": "Pärnu"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů do ostrého rohu, pak nahoru do zálivu u Pärnu.",
+     "en": "Go down to the left into a sharp corner, then up into the bay at Pärnu."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Virtsu a Haapsalu",
+     "en": "Virtsu and Haapsalu"
+    },
+    "pomucka": {
+     "cs": "Doleva a pak skoro rovně nahoru po západním břehu.",
+     "en": "Go left and then almost straight up the western shore."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Paldiski a Tallinn",
+     "en": "Paldiski and Tallinn"
+    },
+    "pomucka": {
+     "cs": "Ve vlnkách doprava nahoru k nejsevernějšímu bodu.",
+     "en": "Ripple up to the right to the northernmost point."
+    }
+   }
+  ],
+  "ukrajina": [
+   {
+    "jmeno": {
+     "cs": "Charkov a Luhansk",
+     "en": "Kharkiv and Luhansk"
+    },
+    "pomucka": {
+     "cs": "Doprava a mírně dolů k nejvýchodnějšímu okraji, pak rovně dolů.",
+     "en": "Go right and slightly down to the easternmost edge, then straight down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Doněck a Mariupol",
+     "en": "Donetsk and Mariupol"
+    },
+    "pomucka": {
+     "cs": "Ve schodech šikmo doleva dolů, u Mariupolu dojde k moři.",
+     "en": "Step down to the left on a slant and reach the sea at Mariupol."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Krym: Kerč a Jalta",
+     "en": "Crimea: Kerch and Yalta"
+    },
+    "pomucka": {
+     "cs": "Dolů, doprava na špičku u Kerče a zpátky doleva dolů.",
+     "en": "Go down, right to the tip at Kerch, then back down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sevastopol, Cherson a Oděsa",
+     "en": "Sevastopol, Kherson and Odesa"
+    },
+    "pomucka": {
+     "cs": "Nahoru po západě Krymu k Chersonu, pak doleva dolů za Oděsu.",
+     "en": "Go up the western side of Crimea to Kherson, then down to the left past Odesa."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dněstr a Bukovina",
+     "en": "The Dniester and Bukovina"
+    },
+    "pomucka": {
+     "cs": "Nahoru, velkým obloukem doleva a pak skoro vodorovně k západu.",
+     "en": "Go up, make a big arc to the left, then go almost level to the west."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Zakarpatí, Lvov a Volyň",
+     "en": "Transcarpathia, Lviv and Volyn"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru, v rohu ostrý ohyb a pak doprava.",
+     "en": "Slant up to the right, bend sharply at the corner, then go right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Černihiv a Sumy",
+     "en": "Chernihiv and Sumy"
+    },
+    "pomucka": {
+     "cs": "Kopec: doprava nahoru k nejsevernějšímu bodu a dolů.",
+     "en": "Draw a hill: up to the right to the northernmost point and down again."
+    }
+   }
+  ],
+  "bosna": [
+   {
+    "jmeno": {
+     "cs": "Podél Sávy",
+     "en": "Along the Sava"
+    },
+    "pomucka": {
+     "cs": "Doprava v drobných vlnkách, na konci krok dolů.",
+     "en": "Go right in tiny ripples, with a step down at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bijeljina a Zvornik",
+     "en": "Bijeljina and Zvornik"
+    },
+    "pomucka": {
+     "cs": "Dolů a kousek doleva, pak doprava na nejvýchodnější špičku.",
+     "en": "Go down and slightly left, then right to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Višegrad a Foča",
+     "en": "Višegrad and Foča"
+    },
+    "pomucka": {
+     "cs": "Zubatě doleva dolů přes Višegrad.",
+     "en": "Zigzag down to the left past Višegrad."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Trebinje",
+     "en": "Trebinje"
+    },
+    "pomucka": {
+     "cs": "Dolů kolem nejjižnějšího bodu a zpátky doleva nahoru.",
+     "en": "Go down around the southernmost point and back up to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Livno a Bihać",
+     "en": "Livno and Bihać"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva nahoru, nejdelší strana trojúhelníku.",
+     "en": "Slant a long way up to the left, along the longest side of the triangle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Velika Kladuša a Kozara",
+     "en": "Velika Kladuša and Kozara"
+    },
+    "pomucka": {
+     "cs": "Nahoru k rohu, pak doprava přes hluboký důlek.",
+     "en": "Go up to the corner, then right across a deep dip."
+    }
+   }
+  ],
+  "lucembursko": [
+   {
+    "jmeno": {
+     "cs": "Clervaux a Vianden",
+     "en": "Clervaux and Vianden"
+    },
+    "pomucka": {
+     "cs": "Dolů, nejdřív rovně a pak šikmo doprava.",
+     "en": "Go down, straight at first and then slanting to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Echternach",
+     "en": "Echternach"
+    },
+    "pomucka": {
+     "cs": "Doprava s mírným schodem dolů až na nejvýchodnější špičku.",
+     "en": "Go right with a gentle step down, all the way to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Grevenmacher a Mosela",
+     "en": "Grevenmacher and the Moselle"
+    },
+    "pomucka": {
+     "cs": "Rovně dolů a pak ve vlně doleva dolů podél Mosely.",
+     "en": "Go straight down, then wave down to the left along the Moselle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Schengen a Dudelange",
+     "en": "Schengen and Dudelange"
+    },
+    "pomucka": {
+     "cs": "Dolů do ostrého rohu, pak doleva přes oblý kopeček.",
+     "en": "Go down into a sharp corner, then left over a rounded hump."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Esch a Pétange",
+     "en": "Esch and Pétange"
+    },
+    "pomucka": {
+     "cs": "Doleva nahoru do rohu a z něj doprava nahoru.",
+     "en": "Go up to the left into a corner, then up to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Steinfort a Redange",
+     "en": "Steinfort and Redange"
+    },
+    "pomucka": {
+     "cs": "Ve vlnách doleva nahoru na nejzápadnější místo.",
+     "en": "Wave up to the left to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Wiltz a Troisvierges",
+     "en": "Wiltz and Troisvierges"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru až na vrchol listu.",
+     "en": "Slant up to the right, all the way to the top of the leaf."
+    }
+   }
+  ],
+  "belgie": [
+   {
+    "jmeno": {
+     "cs": "Limburk a Eupen",
+     "en": "Limburg and Eupen"
+    },
+    "pomucka": {
+     "cs": "Dolů a pak ve schodech doprava.",
+     "en": "Go down and then in steps to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ardeny",
+     "en": "The Ardennes"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů k nejjižnějšímu bodu a pak zvolna doleva nahoru.",
+     "en": "Go down to the left to the southernmost point, then slowly up to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Couvin a zářez u Givet",
+     "en": "Couvin and the notch at Givet"
+    },
+    "pomucka": {
+     "cs": "Úzký zářez nahoru u Givet, pak doleva a zase nahoru.",
+     "en": "Draw a narrow notch up at Givet, then go left and up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mons a Tournai",
+     "en": "Mons and Tournai"
+    },
+    "pomucka": {
+     "cs": "Ve velkých schodech doleva nahoru.",
+     "en": "Go up to the left in big steps."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ostende a Bruggy",
+     "en": "Ostend and Bruges"
+    },
+    "pomucka": {
+     "cs": "Kousek nahoru k moři, šikmo doprava po pobřeží a schod dolů.",
+     "en": "Go up a little to the sea, slant right along the coast, then step down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Antverpy a Kempy",
+     "en": "Antwerp and the Campine"
+    },
+    "pomucka": {
+     "cs": "Zubatě doprava nahoru, za Antverpami zase zvolna dolů.",
+     "en": "Zigzag up to the right, then go slowly down again past Antwerp."
+    }
+   }
+  ],
+  "slovinsko": [
+   {
+    "jmeno": {
+     "cs": "Lendava a Ljutomer",
+     "en": "Lendava and Ljutomer"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů na nejvýchodnější špičku, pak doleva dolů.",
+     "en": "Go down to the right to the easternmost tip, then down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rogaška Slatina a Brežice",
+     "en": "Rogaška Slatina and Brežice"
+    },
+    "pomucka": {
+     "cs": "Dolů ve dvou velkých schodech doleva.",
+     "en": "Go down in two big steps to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bela krajina a Kočevje",
+     "en": "White Carniola and Kočevje"
+    },
+    "pomucka": {
+     "cs": "Doleva po malých vlnách, na konci špičatý kopeček.",
+     "en": "Go left over small waves, with a pointed hump at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ilirska Bistrica a Koper",
+     "en": "Ilirska Bistrica and Koper"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně doleva k moři u Kopru a háčkem zpátky doprava.",
+     "en": "Go almost straight left to the sea at Koper, then hook back to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nova Gorica a Soča",
+     "en": "Nova Gorica and the Soča"
+    },
+    "pomucka": {
+     "cs": "Ve vlnách doleva nahoru až na nejzápadnější místo.",
+     "en": "Wave up to the left to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Triglav a Karavanky",
+     "en": "Triglav and the Karawanks"
+    },
+    "pomucka": {
+     "cs": "Nahoru doprava kolem Triglavu, pak hřeben zvolna klesá.",
+     "en": "Go up to the right around Triglav, then let the ridge run slowly down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Maribor a Goričko",
+     "en": "Maribor and Goričko"
+    },
+    "pomucka": {
+     "cs": "Zvolna doprava nahoru až k nejsevernějšímu bodu.",
+     "en": "Go gently up to the right to the northernmost point."
+    }
+   }
+  ],
+  "cernahora": [
+   {
+    "jmeno": {
+     "cs": "Pljevlja a Rožaje",
+     "en": "Pljevlja and Rožaje"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doprava dolů až na nejvýchodnější špičku.",
+     "en": "Slant a long way down to the right to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Plav a Prokletije",
+     "en": "Plav and the Accursed Mountains"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů kolem velkého vaku a na konci nahoru.",
+     "en": "Go down to the left around a big pouch, then up at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Podgorica a Skadarské jezero",
+     "en": "Podgorica and Lake Skadar"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva dolů, od jezera skoro rovně na jih.",
+     "en": "Slant down to the left, then go almost straight south from the lake."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ulcinj, Bar a Budva",
+     "en": "Ulcinj, Bar and Budva"
+    },
+    "pomucka": {
+     "cs": "Pobřeží šikmo doleva nahoru od nejjižnější špičky.",
+     "en": "Slant up to the left along the coast from the southernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Herceg Novi a Nikšić",
+     "en": "Herceg Novi and Nikšić"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně nahoru, uprostřed mírná boule doprava.",
+     "en": "Go almost straight up, with a gentle bulge to the right in the middle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Piva a Durmitor",
+     "en": "Piva and Durmitor"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru, pak ostrý zářez a nahoru na vrchol.",
+     "en": "Go up to the right, then cut a sharp notch and climb to the summit."
+    }
+   }
+  ],
+  "albanie": [
+   {
+    "jmeno": {
+     "cs": "Albánské Alpy a Kukës",
+     "en": "The Albanian Alps and Kukës"
+    },
+    "pomucka": {
+     "cs": "Krátce dolů, přes hrbolek doprava a pak šikmo dolů.",
+     "en": "Go briefly down, right over a bump, then slant down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Peshkopi a Librazhd",
+     "en": "Peshkopi and Librazhd"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně dolů, nahoře mírná boule.",
+     "en": "Go almost straight down, with a gentle bulge at the top."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pogradec a Korçë",
+     "en": "Pogradec and Korçë"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava dolů až na nejvýchodnější místo.",
+     "en": "Step down to the right to the easternmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Përmet a Gjirokastër",
+     "en": "Përmet and Gjirokastër"
+    },
+    "pomucka": {
+     "cs": "Ve velkých schodech doleva dolů na nejjižnější špičku.",
+     "en": "Take big steps down to the left to the southernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sarandë a Vlorë",
+     "en": "Sarandë and Vlorë"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, u Vlorë háček kolem zálivu.",
+     "en": "Slant up to the left, with a hook around the bay at Vlorë."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Durrës a Lezhë",
+     "en": "Durrës and Lezhë"
+    },
+    "pomucka": {
+     "cs": "Nahoru po vlnitém pobřeží, celkem jen o kousek doprava.",
+     "en": "Follow the wavy coast up, only a little to the right overall."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Shkodër",
+     "en": "Shkodër"
+    },
+    "pomucka": {
+     "cs": "Doleva a nahoru podél jezera, pak šikmo doprava na vrchol.",
+     "en": "Go left and up along the lake, then slant right to the summit."
+    }
+   }
+  ],
+  "nizozemsko": [
+   {
+    "jmeno": {
+     "cs": "Groningen a Drenthe",
+     "en": "Groningen and Drenthe"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů k rohu a pak skoro rovně dolů.",
+     "en": "Go down to the right to the corner, then almost straight down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hardenberg a Twente",
+     "en": "Hardenberg and Twente"
+    },
+    "pomucka": {
+     "cs": "Hranatý zářez doleva, pod ním boule doprava a pak dolů.",
+     "en": "Cut a square notch to the left, bulge to the right below it, then go down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nijmegen a Maastricht",
+     "en": "Nijmegen and Maastricht"
+    },
+    "pomucka": {
+     "cs": "Doleva k Nijmegenu, pak ve vlnách dolů až do cípu u Maastrichtu.",
+     "en": "Go left to Nijmegen, then in waves down to the tip at Maastricht."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jižní Limburk a Eindhoven",
+     "en": "South Limburg and Eindhoven"
+    },
+    "pomucka": {
+     "cs": "Kolem spodku ocásku, zpátky nahoru a pak doleva.",
+     "en": "Go around the bottom of the tail, back up and then to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Breda a Zeeland",
+     "en": "Breda and Zeeland"
+    },
+    "pomucka": {
+     "cs": "Zubatě doleva, na konci mělký důlek a špička.",
+     "en": "Zigzag to the left, with a shallow dip and a point at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rotterdam, Haag a Haarlem",
+     "en": "Rotterdam, The Hague and Haarlem"
+    },
+    "pomucka": {
+     "cs": "Dlouhé hladké pobřeží šikmo doprava nahoru.",
+     "en": "Follow the long smooth coast, slanting up to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hráz Afsluitdijk a Frísko",
+     "en": "The Afsluitdijk and Friesland"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru, dlouhý oblouk k nejsevernějšímu bodu.",
+     "en": "Go up to the right in a long arc to the northernmost point."
+    }
+   }
+  ],
+  "chorvatsko": [
+   {
+    "jmeno": {
+     "cs": "Drava a Vukovar",
+     "en": "The Drava and Vukovar"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů, krátká rovinka a pak dolů k Vukovaru.",
+     "en": "Slant down to the right, go level for a bit, then down to Vukovar."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Podél Sávy",
+     "en": "Along the Sava"
+    },
+    "pomucka": {
+     "cs": "Doleva v drobných vlnkách, na konci větší důlek.",
+     "en": "Go left in tiny ripples, with a bigger dip at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Una a Dinara",
+     "en": "The Una and the Dinara"
+    },
+    "pomucka": {
+     "cs": "Dolů a pak dlouze šikmo doprava dolů.",
+     "en": "Go down, then slant a long way down to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Split, Zadar a Rijeka",
+     "en": "Split, Zadar and Rijeka"
+    },
+    "pomucka": {
+     "cs": "Dlouhé pobřeží šikmo doleva nahoru, místy s malým zubem.",
+     "en": "Follow the long coast up to the left, with a small tooth here and there."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Istrie",
+     "en": "Istria"
+    },
+    "pomucka": {
+     "cs": "Poloostrov jako klín: dolů na špičku, nahoru a pak doprava.",
+     "en": "Draw a wedge: down to the tip of the peninsula, up and then right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Záhřeb a Varaždin",
+     "en": "Zagreb and Varaždin"
+    },
+    "pomucka": {
+     "cs": "Ve schodech nahoru doprava k nejsevernějšímu bodu.",
+     "en": "Step up to the right to the northernmost point."
+    }
+   }
+  ],
+  "norsko": [
+   {
+    "jmeno": {
+     "cs": "Finnmarka a Narvik",
+     "en": "Finnmark and Narvik"
+    },
+    "pomucka": {
+     "cs": "Dolů a pak ve vlnách doleva.",
+     "en": "Go down and then left in waves."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hory na hranici se Švédskem",
+     "en": "Mountains on the Swedish border"
+    },
+    "pomucka": {
+     "cs": "Dlouze šikmo doleva dolů, tvar je tu nejužší.",
+     "en": "Slant a long way down to the left, where the shape is at its narrowest."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Oslo a Kristiansand",
+     "en": "Oslo and Kristiansand"
+    },
+    "pomucka": {
+     "cs": "Skoro rovně dolů k Oslu, za ním doleva dolů.",
+     "en": "Go almost straight down to Oslo, then down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Stavanger a Bergen",
+     "en": "Stavanger and Bergen"
+    },
+    "pomucka": {
+     "cs": "Doleva a pak nahoru, vlnka vybočí na nejzápadnější místo.",
+     "en": "Go left and then up, with a ripple out to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ålesund a Trondheim",
+     "en": "Ålesund and Trondheim"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru, bez velkých ohybů.",
+     "en": "Slant up to the right without any big bends."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bodø a Tromsø",
+     "en": "Bodø and Tromsø"
+    },
+    "pomucka": {
+     "cs": "Prudčeji doprava nahoru, skoro jedna čára.",
+     "en": "Go up to the right, steeper now, in almost a single line."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Nordkinn a Kirkenes",
+     "en": "Nordkinn and Kirkenes"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru k nejsevernějšímu bodu, pak dolů a zpátky doleva.",
+     "en": "Go up to the right to the northernmost point, then down and back to the left."
+    }
+   }
+  ],
+  "irsko": [
+   {
+    "jmeno": {
+     "cs": "Cavan a Dundalk",
+     "en": "Cavan and Dundalk"
+    },
+    "pomucka": {
+     "cs": "Doprava přes důlek, kopeček a druhý důlek.",
+     "en": "Go right across a dip, a hump and another dip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Dublin a Wexford",
+     "en": "Dublin and Wexford"
+    },
+    "pomucka": {
+     "cs": "Rovná záda: skoro přímo dolů s mírnou boulí doprava.",
+     "en": "Draw the straight back: almost directly down, bulging gently to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Waterford a Cork",
+     "en": "Waterford and Cork"
+    },
+    "pomucka": {
+     "cs": "Dlouze šikmo doleva dolů, zvolna a bez zálivů.",
+     "en": "Take a long gentle slant down to the left without any bays."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kerry a Clare",
+     "en": "Kerry and Clare"
+    },
+    "pomucka": {
+     "cs": "Zubatě nahoru, nejdřív kousek doleva a pak šikmo doprava.",
+     "en": "Zigzag up, a little left at first and then slanting right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Connemara a Mayo",
+     "en": "Connemara and Mayo"
+    },
+    "pomucka": {
+     "cs": "Doleva a pak nahoru, uprostřed zářez doprava.",
+     "en": "Go left and then up, with a notch to the right in the middle."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sligo a Donegal",
+     "en": "Sligo and Donegal"
+    },
+    "pomucka": {
+     "cs": "Doprava ke Sligu a pak nahoru kolem hranatého nosu.",
+     "en": "Go right to Sligo, then up around a square nose."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Malin Head",
+     "en": "Malin Head"
+    },
+    "pomucka": {
+     "cs": "Doprava nahoru k nejsevernějšímu bodu, pak dolů zpátky doleva.",
+     "en": "Go up to the right to the northernmost point, then down and back to the left."
+    }
+   }
+  ],
+  "dansko": [
+   {
+    "jmeno": {
+     "cs": "Skagen a Frederikshavn",
+     "en": "Skagen and Frederikshavn"
+    },
+    "pomucka": {
+     "cs": "Dolů, jen v mírných vlnkách doleva.",
+     "en": "Go down, drifting left in gentle ripples."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Randers a Djursland",
+     "en": "Randers and Djursland"
+    },
+    "pomucka": {
+     "cs": "Kousek dolů, pak velký oblý nos doprava a zpátky.",
+     "en": "Go a little down, then draw a big rounded nose to the right and back."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Aarhus a Vejle",
+     "en": "Aarhus and Vejle"
+    },
+    "pomucka": {
+     "cs": "Rovně dolů, pak ve schodech doleva dolů.",
+     "en": "Go straight down, then in steps down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kolding a Aabenraa",
+     "en": "Kolding and Aabenraa"
+    },
+    "pomucka": {
+     "cs": "Dolů přes malý zářez, v rohu ostře doleva podél hranice.",
+     "en": "Go down past a small notch, then turn sharply left along the border."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Tønder a Esbjerg",
+     "en": "Tønder and Esbjerg"
+    },
+    "pomucka": {
+     "cs": "Rovně nahoru, u Esbjergu ohyb doleva na mys.",
+     "en": "Go straight up, then bend left at Esbjerg, out to the cape."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ringkøbing a Thyborøn",
+     "en": "Ringkøbing and Thyborøn"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná čára nahoru.",
+     "en": "Draw an almost straight line going up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hanstholm a Hirtshals",
+     "en": "Hanstholm and Hirtshals"
+    },
+    "pomucka": {
+     "cs": "Ve dvou obloucích doprava nahoru až na nejsevernější špičku.",
+     "en": "Make two arcs up to the right, all the way to the northernmost tip."
+    }
+   }
+  ],
+  "recko": [
+   {
+    "jmeno": {
+     "cs": "Alexandrupoli a Kavala",
+     "en": "Alexandroupoli and Kavala"
+    },
+    "pomucka": {
+     "cs": "Dolů podél řeky, u Alexandrupoli roh a pak rovně doleva.",
+     "en": "Go down along the river, turn at Alexandroupoli, then go straight left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Chalkidiki, Soluň a Volos",
+     "en": "Halkidiki, Thessaloniki and Volos"
+    },
+    "pomucka": {
+     "cs": "Hranatý výstupek, zářez nahoru k Soluni a dlouze dolů.",
+     "en": "Draw a square bump, a notch up to Thessaloniki, then go a long way down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Atény a Argolida",
+     "en": "Athens and the Argolid"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů na mys u Atén, doleva přes Argolidu, pak dolů a kolem prstu doleva.",
+     "en": "Go down right to the cape at Athens, left past the Argolid, down and left around a finger."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kalamata a Pyrgos",
+     "en": "Kalamata and Pyrgos"
+    },
+    "pomucka": {
+     "cs": "Doleva přes malý zářez a pak nahoru po západním břehu.",
+     "en": "Go left past a small notch, then up the western shore."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Patra a Korint",
+     "en": "Patras and Corinth"
+    },
+    "pomucka": {
+     "cs": "Tam a zpátky kolem úzkého zálivu: doprava dolů a zase doleva.",
+     "en": "Go there and back around the narrow gulf: down to the right, then left again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Preveza a Ioannina",
+     "en": "Preveza and Ioannina"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, za půlkou se stočí doprava nahoru.",
+     "en": "Slant up to the left, then turn up to the right past halfway."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Florina, Serres a Komotini",
+     "en": "Florina, Serres and Komotini"
+    },
+    "pomucka": {
+     "cs": "Dlouhý horní okraj doprava, jen zvolna nahoru.",
+     "en": "Follow the long upper edge to the right, climbing only slowly."
+    }
+   }
+  ],
+  "spojenekralovstvi": [
+   {
+    "jmeno": {
+     "cs": "Od Inverness k zálivu Wash",
+     "en": "Inverness to the Wash"
+    },
+    "pomucka": {
+     "cs": "Vodorovně doprava k rohu nad Aberdeenem, pak dlouhý svah dolů k Washi.",
+     "en": "Go level to the right to the corner above Aberdeen, then slope down to the Wash."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Norfolk a Temže",
+     "en": "Norfolk and the Thames"
+    },
+    "pomucka": {
+     "cs": "Kulatý Norfolk vystrčený doprava, pod ním zářez Temže.",
+     "en": "Bulge rounded Norfolk to the right, with the notch of the Thames below."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jižní pobřeží",
+     "en": "South coast"
+    },
+    "pomucka": {
+     "cs": "Pořád doleva a mírně dolů, u Devonu výrazný schod dolů.",
+     "en": "Follow the coast left and slightly down, with a clear step down at Devon."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cornwall a Bristol",
+     "en": "Cornwall and Bristol"
+    },
+    "pomucka": {
+     "cs": "Ze špičky Cornwallu doprava nahoru k Bristolu a pak zpátky doleva.",
+     "en": "From the tip of Cornwall go up to the right to Bristol, then back to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Wales a Liverpool",
+     "en": "Wales and Liverpool"
+    },
+    "pomucka": {
+     "cs": "Záliv Cardigan otevřený doleva, pak doprava k Liverpoolu a nahoru.",
+     "en": "Open Cardigan Bay to the left, then go right to Liverpool and up."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cumbria a Kintyre",
+     "en": "Cumbria and Kintyre"
+    },
+    "pomucka": {
+     "cs": "Nahoru kolem Cumbrie, doleva a nahoru ke Clydu, kolem prstu Kintyre a nahoru.",
+     "en": "Go up around Cumbria, left and up to the Clyde, around the Kintyre finger and up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sever Skotska",
+     "en": "Northern Scotland"
+    },
+    "pomucka": {
+     "cs": "Nahoru po západním břehu, doprava přes vršek a dolů k Inverness.",
+     "en": "Go up the western shore, right across the top and down to Inverness."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Pobřeží Antrimu a Downu",
+     "en": "The Antrim and Down coast"
+    },
+    "pomucka": {
+     "cs": "Doprava přes kulatý vršek, pak dolů a na konci zpátky doleva.",
+     "en": "Go right over the rounded top, then down and back to the left at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hranice s Irskem",
+     "en": "The border with Ireland"
+    },
+    "pomucka": {
+     "cs": "Doleva přes malý kopeček, pak kolem levého rohu doprava nahoru.",
+     "en": "Go left over a small hump, then around the left corner and up to the right."
+    }
+   }
+  ],
+  "srbsko": [
+   {
+    "jmeno": {
+     "cs": "Vršac a Železná vrata",
+     "en": "Vršac and the Iron Gates"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů, pak kolem Dunaje přes důlek dál doprava.",
+     "en": "Slant down to the right, then follow the Danube right across a dip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Negotin a Zaječar",
+     "en": "Negotin and Zaječar"
+    },
+    "pomucka": {
+     "cs": "Dolů, uprostřed uhne doleva a pak na nejvýchodnější špičku.",
+     "en": "Go down, swing left in the middle, then out to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Bosilegrad a Vranje",
+     "en": "Bosilegrad and Vranje"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů, spodek skoro rovně doleva a na konci nahoru.",
+     "en": "Go down to the left, almost straight left along the bottom, then up at the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kuršumlija a Raška",
+     "en": "Kuršumlija and Raška"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doleva nahoru a za vrcholem prudce dolů.",
+     "en": "Step up to the left, then drop sharply down past the top."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Sjenica a Zlatibor",
+     "en": "Sjenica and Zlatibor"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, pak nahoru přes zub mířící doprava.",
+     "en": "Slant up to the left, then go up past a tooth on the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Drina a Sombor",
+     "en": "The Drina and Sombor"
+    },
+    "pomucka": {
+     "cs": "Ve vlnách nahoru až na nejzápadnější místo.",
+     "en": "Go up in waves to the westernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Subotica a Kikinda",
+     "en": "Subotica and Kikinda"
+    },
+    "pomucka": {
+     "cs": "Oblý kopec: doprava nahoru a zase dolů.",
+     "en": "Draw a rounded hill: up to the right and down again."
+    }
+   }
+  ],
+  "kosovo": [
+   {
+    "jmeno": {
+     "cs": "Kopaonik",
+     "en": "Kopaonik"
+    },
+    "pomucka": {
+     "cs": "Ve schodech doprava dolů od nejsevernější špičky.",
+     "en": "Step down to the right from the northernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Východně od Prištiny",
+     "en": "East of Pristina"
+    },
+    "pomucka": {
+     "cs": "Kousek dolů, pak doprava na nejvýchodnější špičku.",
+     "en": "Go down a little, then right to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Jihovýchodní okraj",
+     "en": "The south-eastern edge"
+    },
+    "pomucka": {
+     "cs": "Ve velkých schodech doleva dolů.",
+     "en": "Take big steps down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Šar planina",
+     "en": "The Šar Mountains"
+    },
+    "pomucka": {
+     "cs": "Doleva přes oblý kopeček, pak rovně dolů na nejjižnější cíp.",
+     "en": "Go left over a rounded hump, then straight down to the southernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Prizren a Prokletije",
+     "en": "Prizren and the Accursed Mountains"
+    },
+    "pomucka": {
+     "cs": "Dlouze šikmo doleva nahoru na nejzápadnější špičku.",
+     "en": "Slant a long way up to the left to the westernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Severozápad a Mitrovica",
+     "en": "The north-west and Mitrovica"
+    },
+    "pomucka": {
+     "cs": "Doprava, pak zubatě nahoru k nejsevernějšímu bodu.",
+     "en": "Go right, then zigzag up to the northernmost point."
+    }
+   }
+  ],
+  "moldavsko": [
+   {
+    "jmeno": {
+     "cs": "Otaci a Soroca",
+     "en": "Otaci and Soroca"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava dolů v mírných vlnách podél Dněstru.",
+     "en": "Slant down to the right in gentle waves along the Dniester."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Rybnica a Tiraspol",
+     "en": "Rîbnița and Tiraspol"
+    },
+    "pomucka": {
+     "cs": "Dolů a pak ve schodech doprava na nejvýchodnější špičku.",
+     "en": "Go down, then in steps to the right to the easternmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ștefan Vodă a Căușeni",
+     "en": "Ștefan Vodă and Căușeni"
+    },
+    "pomucka": {
+     "cs": "Skoro vodorovně doleva s několika zoubky.",
+     "en": "Go almost level to the left with a few small teeth."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Basarabeasca a Taraclia",
+     "en": "Basarabeasca and Taraclia"
+    },
+    "pomucka": {
+     "cs": "Dolů a pak ve schodech doleva k nejjižnějšímu bodu.",
+     "en": "Go down, then step left to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Cahul a Leova",
+     "en": "Cahul and Leova"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná čára nahoru podél Prutu.",
+     "en": "Draw an almost straight line up along the Prut."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ungheni a Costești",
+     "en": "Ungheni and Costești"
+    },
+    "pomucka": {
+     "cs": "Dlouhá šikmá čára doleva nahoru.",
+     "en": "Draw a long slanted line up to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Lipcani a Briceni",
+     "en": "Lipcani and Briceni"
+    },
+    "pomucka": {
+     "cs": "Doleva na nejzápadnější špičku, pak vlnkami doprava nahoru.",
+     "en": "Go left to the westernmost tip, then ripple up to the right."
+    }
+   }
+  ],
+  "kypr": [
+   {
+    "jmeno": {
+     "cs": "Jižní břeh Karpasu",
+     "en": "The southern Karpas shore"
+    },
+    "pomucka": {
+     "cs": "Od špičky rukojeti dlouze šikmo doleva dolů.",
+     "en": "From the tip of the handle slant a long way down to the left."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Famagusta a Larnaka",
+     "en": "Famagusta and Larnaca"
+    },
+    "pomucka": {
+     "cs": "Dolů zálivem k mysu vpravo, pak doleva a dolů.",
+     "en": "Go down around the bay to the cape on the right, then left and down."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Od Larnaky k Akrotiri",
+     "en": "Larnaca to Akrotiri"
+    },
+    "pomucka": {
+     "cs": "Zvolna doleva dolů, na konci kousek prudčeji k nejjižnějšímu bodu.",
+     "en": "Go gently down to the left, then drop to the southernmost point."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Limassol a Pafos",
+     "en": "Limassol and Paphos"
+    },
+    "pomucka": {
+     "cs": "Doleva a pak šikmo nahoru na nejzápadnější špičku.",
+     "en": "Go left, then slant up to the westernmost tip."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Polis a mys Kormakitis",
+     "en": "Polis and Cape Kormakitis"
+    },
+    "pomucka": {
+     "cs": "Doprava přes záliv a oblý kopec, pak rovně nahoru na mys.",
+     "en": "Go right across a bay and a rounded hump, then straight up to the cape."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kyrenia",
+     "en": "Kyrenia"
+    },
+    "pomucka": {
+     "cs": "Skoro rovná čára doprava, jen se mírně prohne.",
+     "en": "Draw an almost straight line to the right, sagging just a little."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Severní břeh Karpasu",
+     "en": "The northern Karpas shore"
+    },
+    "pomucka": {
+     "cs": "Dlouze doprava nahoru až na konec rukojeti.",
+     "en": "Go a long way up to the right to the end of the handle."
+    }
+   }
+  ],
+  "turecko": [
+   {
+    "jmeno": {
+     "cs": "Istanbul a Zonguldak",
+     "en": "Istanbul and Zonguldak"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů kolem Istanbulu a pak zase zvolna nahoru.",
+     "en": "Go down to the right past Istanbul, then slowly up again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Samsun a Trabzon",
+     "en": "Samsun and Trabzon"
+    },
+    "pomucka": {
+     "cs": "Dlouhé pobřeží doprava ve dvou mělkých vlnách.",
+     "en": "Follow the long coast to the right in two shallow waves."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kars a Ararat",
+     "en": "Kars and Ararat"
+    },
+    "pomucka": {
+     "cs": "Doprava dolů, pak skoro rovně dolů do rohu u Íránu a Iráku.",
+     "en": "Go down to the right, then almost straight down to the corner by Iran and Iraq."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Mardin a Hatay",
+     "en": "Mardin and Hatay"
+    },
+    "pomucka": {
+     "cs": "Dlouze doleva, zvolna dolů a na konci cíp Hataye.",
+     "en": "Go a long way left, slowly down, ending in the corner of Hatay."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Adana a Antalya",
+     "en": "Adana and Antalya"
+    },
+    "pomucka": {
+     "cs": "Nahoru do zálivu, pak doleva přes oblý výběžek a další záliv.",
+     "en": "Go up into the bay, then left past a rounded bulge and another bay."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Izmir a Bursa",
+     "en": "Izmir and Bursa"
+    },
+    "pomucka": {
+     "cs": "Zubatě nahoru, na konci doprava podél Marmarského moře.",
+     "en": "Zigzag up, then turn right along the Sea of Marmara."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Gallipoli a Edirne",
+     "en": "Gallipoli and Edirne"
+    },
+    "pomucka": {
+     "cs": "Zpátky doleva po evropském břehu, pak ostře nahoru.",
+     "en": "Go back left along the European shore, then sharply up."
+    }
+   }
+  ],
+  "rusko": [
+   {
+    "jmeno": {
+     "cs": "Tajmyr a delta Leny",
+     "en": "Taymyr and the Lena Delta"
+    },
+    "pomucka": {
+     "cs": "Doprava po pobřeží, za půlkou přes kopeček Tajmyru a zase dolů.",
+     "en": "Go right along the coast, over the small hump of Taymyr and down again."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Čukotka a východ Kamčatky",
+     "en": "Chukotka and eastern Kamchatka"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru k Čukotce, pak dolů až na špičku Kamčatky.",
+     "en": "Climb to the right up to Chukotka, then drop down to the tip of Kamchatka."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Ochotské moře a Vladivostok",
+     "en": "Sea of Okhotsk and Vladivostok"
+    },
+    "pomucka": {
+     "cs": "Nahoru po Kamčatce, přes úzký záliv a pak doleva dolů k Vladivostoku.",
+     "en": "Go up Kamchatka, round the narrow bay, then down to the left to Vladivostok."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Amur a Mongolsko",
+     "en": "The Amur and Mongolia"
+    },
+    "pomucka": {
+     "cs": "Nahoru doleva přes oblouk Amuru, pak dlouho doleva v mělkých vlnách.",
+     "en": "Go up to the left over the Amur bend, then keep left in long shallow waves."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Hranice s Kazachstánem",
+     "en": "Border with Kazakhstan"
+    },
+    "pomucka": {
+     "cs": "Šikmo doleva nahoru, před koncem jeden mělký důlek.",
+     "en": "Climb up to the left, with one shallow dip before the end."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Kavkaz a hranice s Ukrajinou",
+     "en": "The Caucasus and the border with Ukraine"
+    },
+    "pomucka": {
+     "cs": "Doleva dolů ke špičce u Kavkazu, pak nahoru a jedním schodem doprava.",
+     "en": "Go down to the left to the Caucasus tip, then up and one step to the right."
+    }
+   },
+   {
+    "jmeno": {
+     "cs": "Finsko, Kola a Bílé moře",
+     "en": "Finland, Kola and the White Sea"
+    },
+    "pomucka": {
+     "cs": "Šikmo doprava nahoru až za Kolu, pak prudce dolů doprava.",
+     "en": "Climb to the right past Kola, then drop steeply down to the right."
+    }
+   }
+  ]
+ },
+ "casti": {
+  "spojenekralovstvi": [
+   {
+    "cs": "Severní Irsko",
+    "en": "Northern Ireland"
+   }
+  ]
+ }
+}
