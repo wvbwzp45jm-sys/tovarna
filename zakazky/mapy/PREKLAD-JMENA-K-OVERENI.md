@@ -31,5 +31,8 @@ Překladatelé jména od Výzkumu neměnili, jen je označili jako podezřelá. 
 | vi | Bihać, Rožaje, Jēkabpils, Rēzekne, Bacău | bez diakritiky | jako v datech |
 | vi | země | míchá vietnamská jména (Đức, Pháp) s anglickými (Italy, Ireland, Crete) | jako v datech, sjednotit |
 | id, vi | Port Elizabeth | id Port Elizabeth, vi Gqeberha | sjednotit |
+| tr | Bălți | Balçık | určitě opravit, Balçık je město v Bulharsku |
+| tr | Peshkopi | Debre | plete se s Debarem v Severní Makedonii |
+| tr | Cahul, Kavajë | Kartal, Kavalye | jako v datech, historické názvy |
 
 Přepisy menších oblastí, hor a zálivů mimo data (ar, hi, th, ko, ja) neověřil nikdo, kdo jazyk zná.
