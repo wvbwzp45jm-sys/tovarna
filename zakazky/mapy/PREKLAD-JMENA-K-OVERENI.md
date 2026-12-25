@@ -17,5 +17,13 @@ Překladatelé jména od Výzkumu neměnili, jen je označili jako podezřelá. 
 | de, fr, nl | Hrodna | Hrodna | jako v datech, běžně Grodno |
 | nl | İzmir | İzmir | jako v datech, běžně Izmir |
 | fr | Alexandroúpoli, Ioánnina | s přízvuky | jako v datech, běžně bez nich |
+| it | Heraklion, Dubrovnik | Candia, Ragusa | jako v datech; Ragusa se plete se sicilskou |
+| it | Bar, Budva, Herceg Novi, Trebinje, Korçë, Szeged, Antalya, Kalamata | Antivari, Budua, Castelnuovo, Trebigne, Coriza, Seghedino, Adalia, Calamata | jako v datech, zastaralé italské názvy |
+| it | Brest | Brėst | běžný tvar |
+| it | Mogilev, Hrodna, Homel, Vitebsk | Mahilëŭ, Hrodna, Homel', Vicebsk | jako v datech |
+| pt-BR | Samsun | Samessum | běžný tvar |
+| pt-BR | Shkodër, Kyrenia, Štětín, Ioannina | Escodra, Cirénia, Estetino, Janina | jako v datech, spíš evropská portugalština |
+| pt-BR | Mogilev, Hrodna, Gdaňsk | Mahilou, Hrodna, Gdansk | jako v datech |
+| es | Mogilev, Mazyr | Mahilióu, Mázyr | jako v datech |
 
 Přepisy menších oblastí, hor a zálivů mimo data (ar, hi, th, ko, ja) neověřil nikdo, kdo jazyk zná.
