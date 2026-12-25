@@ -13,6 +13,7 @@ Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA
 - **VÝZKUM, pak stavět:** ovládání je mix víc koleček a různého ostření podle skutečných dalekohledů. Nemá být snadné. Ruší jednoduché varianty A, B a C z prototypu i samočinné doostření po 12 s, to hru dělalo snadnou. Hratelný prototyp uvidí Vojta před stavbou.
 - **Meze (Minie):** obtížnost roste od lehčího prvního objektu; dokreslené souhvězdí ani světlo na dalekohledu nezávisí a jde ho nechat na jindy, takže nikoho nezablokuje. Ovládat musí jít i jedním prstem a s čtečkou.
 - **PLATÍ:** funkce se vyvíjejí průběžně, dokud Vojta neřekne stop. Uzávěrka 31. 12. tím neplatí. Hlavní větev zůstává pořád vydatelná, každá funkce má vypínač. Nové nápady jdou k Vojtovi napřed s obrázkem.
+- **PLATÍ:** přenos postupu na jiný telefon je za přepínačem a vypnutý (Vojta 25. 12.: „To tam teď být nemusí.“). Platí i pro Mapemo.
 - „Stop“ řekne jen Vojta. Pak následuje zkouška 12 hráčů, konečné snímky a odeslání.
 
 ## Deset voleb, Vojta 24. 12. „Ano“ (přednost před vším níže kromě oddílu z 25. 12.)
