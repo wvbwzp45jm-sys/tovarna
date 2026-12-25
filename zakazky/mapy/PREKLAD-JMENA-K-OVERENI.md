@@ -1,0 +1,13 @@
+# Jména míst k ověření Výzkumem (z překladů, 25. 12. 2026)
+Překladatelé jména od Výzkumu neměnili, jen je označili jako podezřelá. Po opravě sjednotit i věty a pomůcky.
+
+| Jazyk | Místo | V datech | Ve větách použit |
+|---|---|---|---|
+| hi | Kalamata | कला माता | běžný tvar |
+| hi | Oradea | राडिया | běžný tvar |
+| hi | Lviv | लुव्यूव | jako v datech |
+| ar | Bitola | بوتلي | běžný tvar |
+| ar | Cahul, Ambanja | obsahují „ريف“ | běžný tvar |
+| ar | Heraklion | كاندية | jako v datech |
+| ar | Split | أسبالطو | běžný tvar |
+| ar | Setúbal | شطوبر | jako v datech |
