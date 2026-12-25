@@ -33,3 +33,20 @@ Pořadí: karty podruhé, onboarding, přenos a sdílení, tablet, příprava 18
 - Napřed náhled v listu s „Sdílet“ a „Zavřít“. `navigator.canShare({files})`, jinak stáhnout. Když v appce nejde ani jedno (Android WebView), tlačítko se nesmí ukázat: zjisti to předem.
 - V první návštěvě se sdílení nenabízí.
 - Vzor: `~/kod/mirasky/hra/sdileni.js`.
+
+## Část 3: onboarding, co po prohlídce 25. 12. chybí (větev `dalsi`, po části 1)
+Kroky 1 až 8 z Výzkumu v main jsou a fungují (prošla vedoucí: Česko, bez čáry, mapa, Slovensko, odchod, druhý den). Neměnit. Chybí vedení po první návštěvě:
+1. **První čtyři nové tvary jsou země,** řeka přijde nejdřív jako pátá (dnes už třetí tlačítko nabízí Vltavu, zatímco mapa vybízí k sousedům). Když hráč nahoře v Atlasu sám vybral řeky, platí jeho výběr. Tlačítko „Nový tvar“ a zvýraznění na mapě říkají totéž.
+2. **První „Jeden kus“:** jednou věta, že se kreslí jen oranžový kus z malé mapky.
+3. **Když hráč v „Jednom kuse“ obkreslí celou zemi nebo výrazně víc než kus:** dnes dostane 0 % a „Vedle asi o 356 km“. Má se vyhodnotit ta část čáry, která ke kusu patří, když ji jde jednoznačně najít, jinak věta „Stačí jen oranžový kus.“ a nový pokus bez zápisu výsledku. `jadro/` neměnit, udělej to před voláním hodnocení.
+4. **Města poprvé:** po dokončené dávce druhého nebo pozdějšího dne, když hráč umí aspoň dvě země a města ještě neotevřel, jednou nabídka na konci dne: najít v zemi, kterou zná, pět největších měst. Jedno vedlejší tlačítko, jen jednou.
+5. Všechny jednorázové věty si pamatuje jedno místo ve stavu (`stav.videl`), Developer „Start as a new user“ je vrátí. Víc než jedna najednou se neukáže.
+6. Test projde prvních pět dní nového hráče: pořadí tvarů, kdy která věta přijde, každá nejvýš jednou.
+
+## Část 4: tablet a na šířku (větev `dalsi`, po části 3)
+Rozložení pro 768 i 1280 px už existuje. Dodělat:
+1. Karta země na střední a široké: dva samostatné sloupce, ať pod „Jak tvar poznáš“ nezůstává díra.
+2. Nastavení, licence, přenos, vzkazy a přehled karet: šířka pro čtení nejvýš 720 px, na střed. Přehled karet smí mít na široké dva sloupce.
+3. Listy zespodu na 704 až 839 px v počátečním sloupci podle Smaragdu.
+4. Kreslení na široké: text a tlačítka v panelu u sebe, ne na opačných koncích.
+5. Snímky 768 × 1024, 1024 × 768, 1280 × 800 a 844 × 390 všech obrazovek, písmo 100 i 200 %, bez přetečení.
