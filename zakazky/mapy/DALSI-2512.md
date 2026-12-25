@@ -50,3 +50,16 @@ Rozložení pro 768 i 1280 px už existuje. Dodělat:
 3. Listy zespodu na 704 až 839 px v počátečním sloupci podle Smaragdu.
 4. Kreslení na široké: text a tlačítka v panelu u sebe, ne na opačných koncích.
 5. Snímky 768 × 1024, 1024 × 768, 1280 × 800 a 844 × 390 všech obrazovek, písmo 100 i 200 %, bez přetečení.
+
+## Část 5: příprava na 20 jazyků (větev `jazyky`, `~/kod/mapy-jazyky`)
+Kódy jako u Mirasek: ar, cs, de, en, es, fr, hi, id, it, ja, ko, nl, pl, pt-BR, ru, th, tr, vi, zh-Hans, zh-Hant. **Hráči zůstává jen čeština a angličtina**, ostatní jsou za seznamem v `prepinace.js` a jdou vyzkoušet přes `?lang=` ve zkušebním sestavení. Obchodní sestavení nezapnuté jazyky vůbec nenese.
+1. **Obsah po jazycích.** Dnes má `data/obsah.json` a `data/mesta/*.json` jména v {cs,en} uvnitř. Přidej vrstvu `data/jazyky/<jazyk>.json` = {"tvary": {id: jméno}, "mesta": {"země/slug": jméno}, "vety": {id: věta}, "kusy": {id: [{jmeno, pomucka}]}}, načtenou jen pro zvolený jazyk mimo cs a en. Zdroj pravdy zůstává obsah.json. Jména tvarů a měst dodá Výzkum do `~/kod/vyzkum/prilezitosti/slepe-mapy/jmena/<jazyk>.json` (stejné klíče „tvary“ a „mesta“), skript `skripty/jazyky.py` je převezme a zkontroluje.
+2. **Zpětný pád:** chybějící text → angličtina, nikdy prázdno ani klíč. Karty bez překladu ukážou angličtinu.
+3. **Volba jazyka:** hráč → telefon (pt → pt-BR, zh-TW/HK → zh-Hant, jiné zh → zh-Hans) → angličtina. V Nastavení jména jazyků v nich samých.
+4. **Arabština zprava:** `dir="rtl"`, logické vlastnosti v CSS, šipky Zpět a Dál otočené. Mapa, kreslení a zeměpisné strany se nezrcadlí. Čísla a jednotky v `<bdi>`.
+5. **České zvláštnosti jen v češtině** (`akuzativ` v prvni.js). Projdi kód a najdi, kde se věta skládá z kousků nebo se počítá s češtinou či angličtinou (čárky, „a“, procenta, km, velká písmena), a oprav to na celou větu v jednom klíči.
+6. **Písmo:** Bricolage Grotesque nemá arabštinu, hindštinu, thajštinu, japonštinu, korejštinu, čínštinu, azbuku a vietnamštinu ověř. Kde chybí, systémové písmo telefonu. Nic nestahovat. Totéž pro popisky na mapě v canvasu.
+7. **Kontrola** `testy/jazyky_test.mjs`: stejné klíče, stejné proměnné {x}, množná čísla se všemi tvary, které jazyk podle `Intl.PluralRules` má, nic prázdného, délka tlačítek (nejdelší slovo se vejde na 320 px při 200 %, vzor `testy/sirky_pisma.json`). Pro ještě nepřeložené jazyky test jen vypíše, co chybí; pro zapnuté spadne.
+8. Umělý jazyk `xx` pro zkoušku délky (texty o 40 % delší, s háčky), jen ve zkušebním sestavení.
+9. `PREKLAD.md` v `~/kod/tovarna/zakazky/mapy/`: slovníček pojmů appky (obrys, kus, kroužek, karta, atlas…), tón (tykání nebo běžná zdvořilost podle jazyka, krátce, bez rodu), délky a co se nepřekládá. Podle něj budou překládat jiní.
+Překlady samotné v téhle části nedělej.
