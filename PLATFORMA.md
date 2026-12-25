@@ -92,7 +92,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 
 **D2 Souhlasy a soukromí** · TF1
 - Google (UMP) → sledování Applu (jen iPhone) → start reklamy. Ptá se jednou, od 2. návštěvy, na výsledku. Odmítnout je stejně snadné. V Nastavení věta o stavu a změna volby. Poloha se reklamě nedává.
-- `PrivacyInfo.xcprivacy` a texty žádostí ve všech jazycích odpovídají skutečným pluginům. **Zásady soukromí jsou řádek v Nastavení každé appky** (Apple ho vyžaduje, Minie 25. 12.). Adresa na webu je jedno nastavení appky; dokud není, řádek otevře zásady uložené ve hře, vyrobené skriptem z textu Vydavatelství, ne psané podruhé. Vzor: P/`app/zasady.js`, P/`skripty/zasady.py`, `ZASADY` v P/`app/verze.js`. Před vydáním doplnit jméno a adresu správce a datum a skript pustit znovu.
+- `PrivacyInfo.xcprivacy` a texty žádostí ve všech jazycích odpovídají skutečným pluginům. **Zásady soukromí jsou řádek v Nastavení každé appky** (Apple ho vyžaduje, Minie 25. 12.). Adresa na webu je jedno nastavení appky; dokud není, řádek otevře zásady uložené ve hře, vyrobené skriptem z textu Vydavatelství, ne psané podruhé. Vzor: P/`app/zasady.js`, P/`skripty/zasady.py`, `ZASADY` v P/`app/verze.js`. Před vydáním vyplnit jen `ZASADY` adresou webu, řádek pak otevře úplné zásady tam. **Jméno a adresa správce nesmí do repa ani do hry**, jsou jen na zveřejněném webu; na jeho vyplněnou kopii se skript nepouští.
 - Vzor: M/`hra/soukromi.js`, M/`ios/App/App/PrivacyInfo.xcprivacy`, M/`testy/test_soukromi.py`, `test_xcode_1_0.py`.
 - Hotovo, když: každý stav souhlasu má pravdivou větu a tlačítko jen tam, kde má co udělat.
 
