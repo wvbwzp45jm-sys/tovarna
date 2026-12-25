@@ -1,12 +1,21 @@
 # Mirasky: živé zadání
 
 Píše jen hlavní Minie z toho, co řekne Vojta. Továrna a Výzkum podle něj pracují; když v něm něco nesedí nebo chybí, napíšou Minii a sami ho nemění.
-Naposledy: 24. 12. 2026 (verze 6).
+Naposledy: 25. 12. 2026 (verze 7).
 
 Značky: **PLATÍ** = Vojta rozhodl, stavět · **ČEKÁ** = rozhodne Vojta, nestavět · **VÝZKUM** = nejdřív návrh s obrázky, nestavět.
 Podrobná čísla a starší rozhodnutí zůstávají v ROZHODNUTI.md, EKONOMIKA-SVETLA.md a SMER.md. Když se liší od tohohle souboru, platí tenhle a rozpor nahlas Minii.
 
-## Deset voleb, Vojta 24. 12. „Ano“ (přednost před vším níže)
+## Dalekohled do 1.0 a vývoj bez uzávěrky, Vojta 25. 12. (přednost před vším níže)
+> „Dáme to do vydání ten dalekohled. Než to vydáme tak neustále vyvíjime nové funkce, dokud neřeknu stop. Lbil by se mi mix ovládání, kdy musíš točit více koleček a různě ostřit (ať se vyzkoumá jak to dalekohledy dělají). Ať to není easy“
+
+- **PLATÍ:** funkce „Zaostři“ (po dokreslení souhvězdí zaostřit skutečnou fotku objektu, má ji 35 z 88) jde do verze 1.0.
+- **VÝZKUM, pak stavět:** ovládání je mix víc koleček a různého ostření podle skutečných dalekohledů. Nemá být snadné. Ruší jednoduché varianty A, B a C z prototypu i samočinné doostření po 12 s, to hru dělalo snadnou. Hratelný prototyp uvidí Vojta před stavbou.
+- **Meze (Minie):** obtížnost roste od lehčího prvního objektu; dokreslené souhvězdí ani světlo na dalekohledu nezávisí a jde ho nechat na jindy, takže nikoho nezablokuje. Ovládat musí jít i jedním prstem a s čtečkou.
+- **PLATÍ:** funkce se vyvíjejí průběžně, dokud Vojta neřekne stop. Uzávěrka 31. 12. tím neplatí. Hlavní větev zůstává pořád vydatelná, každá funkce má vypínač. Nové nápady jdou k Vojtovi napřed s obrázkem.
+- „Stop“ řekne jen Vojta. Pak následuje zkouška 12 hráčů, konečné snímky a odeslání.
+
+## Deset voleb, Vojta 24. 12. „Ano“ (přednost před vším níže kromě oddílu z 25. 12.)
 Všechno **PLATÍ**:
 1. **První návštěva:** každý hledá svůj pól podle svého nebe, na severu Polárku, na jihu jižní pól. U rovníku pět souhvězdí po sobě.
 2. **Okolí po dokreslení:** Kukátko. Dobrovolné, jiná mechanika než kreslení.
@@ -68,7 +77,7 @@ Všechno **PLATÍ**:
 
 ## Ovládání a nabídka
 - **PLATÍ (23. 12.):** v Nastavení → Developer (jen mimo ostrou verzi) možnost začít jako nový uživatel: smaže postup, nastavení i všechno ostatní a appka začne od první obrazovky. Návrh Minie: předtím uložit zálohu a nabídnout „Vrátit můj postup“.
-- **VÝZKUM (24. 12.):** nová funkce pro dalekohled. Do té doby ve hře není (volba 5). Ruší „dalekohled se zapíná ikonou“ z 23. 12.
+- **VYŘEŠENO 25. 12.:** dalekohled = Zaostři, viz oddíl nahoře. Než bude hotový, ve hře není (volba 5). Ruší „dalekohled se zapíná ikonou“ z 23. 12.
 - **PLATÍ (24. 12., volba 5), návrh hotový:** spodní tlačítka „Dalekohled“ a „Kde jsou?“ jsou podle Vojty „hrozně slabé“, navrhnout lepší. Nejvýš 3 varianty na opravdové obrazovce.
 - **PLATÍ:** zvuk a vibrace jen v Nastavení. Na telefonu na šířku zůstává hlavní tlačítko přilepené dole (výjimka jen pro Mirasky).
 - **PLATÍ:** čínská obloha je zdarma. Celé nebe = jen dnešních 5 placených obloh. Nákupy jsou zatím atrapa. Příběhy placených obloh se překládají do 18 jazyků (24. 12. ve 2:00).
@@ -89,3 +98,4 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 - 23. 12. 2026 večer: verze 4, zkouška na telefonu: meteory jednou za večer a až mimo displej, karty rojů, Noční fotka hvězd bez zámku na den, chyba zvuku na iPhonu.
 - 24. 12. 2026: verze 5, Vojtovo „Ano“ ke všem deseti doporučením (volby 1–9 a Mlhovina).
 - 24. 12. 2026: dalekohled z verze pryč a uschovaný, novou funkci hledá Výzkum (Vojta).
+- 25. 12. 2026: verze 7, dalekohled Zaostři do 1.0 s mixem koleček, vývoj funkcí bez uzávěrky do Vojtova stop.
