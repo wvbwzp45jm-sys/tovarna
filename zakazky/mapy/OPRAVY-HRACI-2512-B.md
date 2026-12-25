@@ -13,4 +13,9 @@ Od Výzkumu (14 herních dnů, d152f0a; zápis `~/kod/vyzkum/prilezitosti/kola-a
 8. **Města na konci dne** nabídla Česko, i když si hráčka jako první vybrala Turecko. Přednost má země kreslená dnes a pak ta, kterou si hráč vybral sám (jen když města má).
 9. **5. den dvakrát totéž pod sebou:** „Zítra se vrátí Řecko a Turecko“ a „zítra: Česko, Turecko, Řecko“. Nech jednu větu, která platí.
 
-Jen zapsat: připomenutí příběhu z karty po opakování (nová funkce, k rozhodnutí spolu s pěti od Výzkumu, nestavět); první den bez hvězd je záměr; skok z obtažení na „Dva body“ druhý den zaskočí unavenou hráčku (zeptat se Výzkumu, neměnit); popisek malé nakreslené země v atlasu; „Tvůj atlas“ na sdíleném obrázku; dlouhý pokyn u jednoho kusu; „Jiný světadíl“ skočí doprostřed atlasu.
+Od Dewi (d1b2816):
+10. **Angličtina:** „You have 1 country so far“ a pod tím „They are yours to keep“. Věta musí sedět v jednotném i množném čísle ve všech 20 jazycích.
+11. **Štítek stupně na výsledku** („Fewer dots“) vypadá jako tlačítko, ale nic nedělá. Na výsledku ať tak nevypadá.
+12. **Přehled stupňů:** doporučuje „S tvarem/With dots“, i když hra sama právě zvolila těžší. Doporučení a volba hry musí vycházet ze stejného pravidla (zjisti, které platí, rozvrh neměň). K tomu interpunkce „every piece. · recommended“.
+
+Jen zapsat: připomenutí příběhu z karty po opakování (nová funkce, k rozhodnutí spolu s pěti od Výzkumu, nestavět); první den bez hvězd je záměr; skok z obtažení na „Dva body“ druhý den zaskočí unavenou hráčku (zeptat se Výzkumu, neměnit); popisek malé nakreslené země v atlasu; „Tvůj atlas“ na sdíleném obrázku; dlouhý pokyn u jednoho kusu; „Jiný světadíl“ skočí doprostřed atlasu.; po kole „4 z 5“ ukazují města dál „0 z 15“ (počítají se dvě různá kola); tmavý vzhled a zvuk hned při prvním kreslení (rozhodnutí Vojty).
