@@ -14,3 +14,6 @@ Data (jen čtení): ~/kod/vyzkum/prilezitosti/slepe-mapy/svetadily/README.md, ji
 
 ## Přepínání map v atlasu (Minie, 26. 12.)
 Musí být hotové před zapnutím pro hráče, sloučení pro testery nezdržuje. Klepnutí na název světadílu pod mapou otevře seznam světadílů (list ze Smaragdu, s viditelnou šipkou u názvu). Otevřený přepne mapu, počet, „Celá …“ i Sdílet; zamčený je v seznamu se zámkem a počtem tvarů, mapa se neotevře. Volba se pamatuje, výchozí je domov. Po nakreslení země z jiného světadílu atlas ukáže její mapu. Data mapy se načtou až při přepnutí, chyba načtení nechá dnešní mapu. Kdo má otevřený jen jeden světadíl, seznam vidí taky.
+
+## Izrael, Palestina, Sýrie (Výzkum 2008d71, 26. 12.)
+Hranice jsou z vrstvy sporných území Natural Earth podle postoje EU. Převzít znovu svetadily/asie (tvary, obsah, obrysy, carkovane, sporne), vyprázdnit VYPNUTE a hlídání testem otočit, mapy Asie a Afriky vygenerovat znovu i s nimi, stejně i ostrovní varianty map. „Palestina“ bez slova stát. Ejn Gev a Latrun v textech nezmiňovat (asie/SPORY.md). Udělat až po sloučení ostrovních států, obě práce mění mapu Asie.
