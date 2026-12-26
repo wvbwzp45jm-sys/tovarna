@@ -45,6 +45,7 @@ Všechno **PLATÍ**:
 - **PLATÍ (24. 12.):** pět stupňů obtížnosti (EKONOMIKA-SVETLA.md, oddíl 7).
 
 ## Výsledek a odměna
+- **Nasbírané světlo (Vojta 26. 12.):** po dotažení souhvězdí animace ukáže, kolik světla hráč získal. Napřed výzkum s variantami, Vojta vybere, pak stavba. Plán: mirasky-svetlo-animace-vyzkum, mirasky-svetlo-animace.
 - **PLATÍ:** hvězdičky a procenta jen za celé souhvězdí, až po dokreslení. Karta se odemyká podle celku. Hvězdičky jsou podle přesnosti, prohrát nejde a za vynechaný den není trest.
 - **PLATÍ:** další souhvězdí se vždy vybírá ze tří. (Výjimky navržené Továrnou: první návštěva, denní souhvězdí, ukázka placené oblohy, Messier. Vojta o nich ví, neodmítl je, výslovně je nepotvrdil.)
 - **PLATÍ, směr:** světlo má být výzva. Hráč má chtít tři hvězdičky a opakovat souhvězdí, protože opakováním se učí. Nahrazuje dřívější „Zmapovat znovu bez světla“, ale až se zavedou nové ceny.
@@ -91,6 +92,7 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 4. Potom otázka po prvním souhvězdí, znamení v profilu a týdenní horoskop. Texty připraví Výzkum, vždy „podle tradice“, bez zdravotních, finančních a osudových předpovědí.
 
 ## Změny
+- 26. 12.: přidáno nasbírané světlo po souhvězdí.
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
 - 22. 12. 2026: verze 2, doplněná dřívější platná pravidla a opravené pořadí podle kontroly Továrny.
 - 22. 12. 2026: třetí možnost cen a jižní polokoule (Výzkum).
