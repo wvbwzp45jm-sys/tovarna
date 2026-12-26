@@ -22,11 +22,13 @@ Zkratky cest: **M/** = `~/kod/mirasky/`, **P/** = `~/kod/mapy/`, **E/** = `~/kod
 
 „Na obrazovkách má být jen info nezbytné pro uživatele. Nic navíc, chceme to víc simple - je to platfomní informace.“ Platí pro všechny appky i hry, hotové i rozdělané.
 
-- **Kontrola každé nové nebo změněné obrazovky:** u každého prvku umím říct, co s ním hráč teď udělá, nebo co by bez něj nepochopil. Jinak pryč, nebo o klepnutí dál.
-- Vysvětlivka (legenda, nápověda k ovládání) se ukáže poprvé, potom jen na vyžádání.
-- Vnitřní názvy režimů a stupňů, počítadla a stavy, se kterými se teď nic nedělá, na obrazovku nepatří.
+- **Zkouška pro každý text, číslo a ikonu:** co s ním hráč teď udělá, nebo co by bez něj nepochopil? Když nic, vynechat. Nezmenšovat a nedávat šedě. Patří do kontroly každé nové nebo změněné obrazovky.
+- **Na obrazovku nepatří:** vnitřní názvy stupňů a režimů, stejná informace podruhé, vysvětlení toho, co je vidět, a číslo, podle kterého se nic nerozhodne.
+- **Podrobnosti a zajímavosti** jsou o klepnutí dál. Vysvětlivka (legenda, nápověda) se ukáže poprvé, potom jen na vyžádání.
+- **Zůstává vždy:** cena, co se stane před nákupem a smazáním, chyba a co s ní, autor a licence fotky, popisky pro čtečku.
 - Text se vejde celý, nebo tam není. Nikdy uříznutý řádek pod tlačítky, ani na malém telefonu a při písmu 130 %.
 - Co Vojta schválil nebo co učí, se samo neodstraňuje: napřed obrázek před a po přes Minii.
+- Znění je sladěné s návrhem pro Smaragd (~/minie/data/hlaseni/smaragd-jen-nezbytne.md), který 26. 12. čeká na Vojtovo OK. Když ho upraví, upravit i tady.
 - Hotovo, když: kritik prošel obrazovku prvek po prvku a u každého má odpověď.
 
 ## 2. Funkce
