@@ -18,6 +18,17 @@ Zkratky cest: **M/** = `~/kod/mirasky/`, **P/** = `~/kod/mapy/`, **E/** = `~/kod
 |---|---|---|---|---|
 | 24. 12. 2026 | Mapemo | F5 Karty: fotku mají z měst jen hlavní města, ostatní města kartu bez fotky | velikost balíku (asi 20 MB) a shánění fotek s volnou licencí | „Ano“ na otázku „Platí karty podle návrhu, s fotkou jen u hlavních měst?“ |
 
+### Na obrazovce jen to, co hráč zrovna potřebuje (Vojta, 26. 12. 2026)
+
+„Na obrazovkách má být jen info nezbytné pro uživatele. Nic navíc, chceme to víc simple - je to platfomní informace.“ Platí pro všechny appky i hry, hotové i rozdělané.
+
+- **Kontrola každé nové nebo změněné obrazovky:** u každého prvku umím říct, co s ním hráč teď udělá, nebo co by bez něj nepochopil. Jinak pryč, nebo o klepnutí dál.
+- Vysvětlivka (legenda, nápověda k ovládání) se ukáže poprvé, potom jen na vyžádání.
+- Vnitřní názvy režimů a stupňů, počítadla a stavy, se kterými se teď nic nedělá, na obrazovku nepatří.
+- Text se vejde celý, nebo tam není. Nikdy uříznutý řádek pod tlačítky, ani na malém telefonu a při písmu 130 %.
+- Co Vojta schválil nebo co učí, se samo neodstraňuje: napřed obrázek před a po přes Minii.
+- Hotovo, když: kritik prošel obrazovku prvek po prvku a u každého má odpověď.
+
 ## 2. Funkce
 
 U každé: **co dělá** · **vzor** · **hotovo, když** · **kdy**. „TF1“ = 1. TestFlight, „vydání“ = před vydáním v obchodě.
