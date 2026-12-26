@@ -11,3 +11,6 @@ Data (jen čtení): ~/kod/vyzkum/prilezitosti/slepe-mapy/svetadily/README.md, ji
 7. Grónsko se nikde nenazve státem ani nezapočítá mezi státy.
 8. Úzká místa (Chile, záliv Nicoya, zátoka Samaná): projet simulovaným prstem se šumem (3, 6 a 10 jednotek) a šířkou papíru na 320 px; co nejde rozumně obkreslit, zůstane `ceka` a napsat proč.
 9. Nové země zatím nemají karty ani města: nikde prázdné tlačítko, nula ani „0 z 0“. Mapa Evropy v atlasu zůstává, ostatní světadíly jako listy.
+
+## Přepínání map v atlasu (Minie, 26. 12.)
+Musí být hotové před zapnutím pro hráče, sloučení pro testery nezdržuje. Klepnutí na název světadílu pod mapou otevře seznam světadílů (list ze Smaragdu, s viditelnou šipkou u názvu). Otevřený přepne mapu, počet, „Celá …“ i Sdílet; zamčený je v seznamu se zámkem a počtem tvarů, mapa se neotevře. Volba se pamatuje, výchozí je domov. Po nakreslení země z jiného světadílu atlas ukáže její mapu. Data mapy se načtou až při přepnutí, chyba načtení nechá dnešní mapu. Kdo má otevřený jen jeden světadíl, seznam vidí taky.
