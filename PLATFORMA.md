@@ -170,9 +170,11 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - Hotovo, když: test na 48 hodin dá nejvýš jedno denně mimo noc a na telefonu jedno skutečně přijde.
 
 **F4 Sdílení** · vydání
-- Obrázek výsledku 1080 × 1350 se jménem hry, napřed náhled. Bez přezdívky, polohy a data.
+- Obrázek výsledku 1080 × 1350, napřed náhled. Bez přezdívky, polohy a data.
+- **Všechno sdílené nese jméno appky a její ikonu** (Vojta 26. 12.: „vždy při sharu musí být jméno appky a její ikona“). Společná patička: ikona a jméno, čitelné i v malém náhledu ve zprávách, nic nezakrývají. Výslovná výjimka z „jen to, co hráč potřebuje“: na sdíleném obrázku značka zůstává vždy. Sdílený text má v sobě jméno appky.
+- Obrázek smí ven jen přes `doPNG()` v `paticka.js` (stejný soubor v M/`hra/` i P/`app/`). Test `sdileni_test.mjs` neprojde, když patička chybí nebo se obrázek vyrábí jinudy.
 - Vzor: M/`hra/sdileni.js`. V appce na Androidu neověřeno.
-- Hotovo, když: na iPhonu i Androidu dorazí obrázek do Zpráv.
+- Hotovo, když: na iPhonu i Androidu dorazí obrázek s ikonou a jménem do Zpráv.
 
 **F5 Karty** · mechanika TF1, obsah postupně do vydání
 - Ke každé věci, kterou hráč ve hře získá, patří karta: fotka, krátký text a zdroj. Zamčená ukáže jen jméno a jak ji získat, žádná fakta. Odemkne se sama po získání a zůstane. Otevření karty se nikam nepřipojuje. Věc bez hotové karty prostě kartu nemá, nikdy prázdný rámeček. (Vojta 24. 12.: „Uděláme ke každé zemi, řece, městu, čemukoliv kartu taky? Jako v Mirasky?“)
