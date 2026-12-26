@@ -112,6 +112,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 **D3 Nákupy** · atrapa a nativní most TF1, zkouška v Sandboxu vydání
 - Zkušební obchod umí koupeno, zrušeno, čeká na rodiče, chybu, vrácení a pomalou síť. V ostrém sestavení není. **Vypínač** pro platformu.
 - Cena jen z obchodu. Koupené se zapíše až po ověření podpisu. **Obnovit nákupy** je vždy po ruce. Vrácené peníze položku zase zamknou.
+- **Nákupní list (vzor Mapemo `app/nabidka.js`, Vojta schválil 26. 12. 2026):** vyjede, když hráč klepne na zamčené. Ukáže obrázek toho, co chtěl, co přesně přibude (do pěti položek jménem) a co už má zdarma. Zaplatí se jednou. Cena balíčku i celku, a že se dřívější nákupy neodečítají, je vidět předem. Má Obnovit nákupy. Žádné odpočty, falešné slevy ani „poslední šance“.
 - Vzor: M/`hra/nakupy.js` (ostrý, stejné rozhraní jako atrapa), M/`hra/nakupy-zkusebni.js`, M/`hra/obchod.js`, M/`ios/App/App/ObchodPlugin.swift`. Android most zatím není.
 - Hotovo, když: projde M/`testy/test_nakupy.py` a v Sandboxu na iPhonu nákup, zrušení, obnovení a vrácení.
 
@@ -266,84 +267,84 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - [ ] **Zkouška nesmí přepsat uloženou hru**: v Miraskách `?test=1` zapisuje jen do paměti.
 - [ ] **Úklid nepoužitých modulů** v ostrém sestavení může vyhodit i potřebný. Zkoušet ostrý balík.
 - [ ] **Zvuk** ověřit na skutečném iPhonu i v tichém režimu.
-- **Obchodní sestavení se v testech opravdu spouští** (Mapemo 26. 12.): vypnuté přepínače nechávají pole ve stavu prázdná a zkušební verze takovou chybu nechytí. Každá appka má test, který v obchodní verzi odehraje první kolo a projde hlavní obrazovky (vzor mapy/testy/obchodni_test.mjs).
+- **Obchodní sestavení se v testech opravdu spouští** (Mapemo 26. 12.): vypnuté přepínače nechávají pole ve stavu prázdná a zkušební verze takovou chybu nechytí. Každá appka má test, který v obchodní verzi odehraje první kolo a projde hlavní obrazovky (vzor mapy/testy/obchodni_test.mjs). Mají ho obě hry (Mirasky `testy/obchodni_test.mjs`).
+- [ ] **Schválená práce hráče** se nesmí přepsat rozdělanou úpravou, která neprojde kontrolou (Mirasky, pojistka kreseb).
+- [ ] **Appka zůstává otevřená přes noc:** co se mění s novým dnem, se musí přepočítat i bez nového spuštění (Mapemo, města).
+- [ ] **Mapa nebo plocha k posouvání** nikdy nesmí skončit prázdná.
+- [ ] **Otočení displeje uprostřed tahu** nesmí ztratit hotové úseky.
 
 ## 4. Kde jsme: Mirasky a Mapemo
+
+**Stav kódu k 27. 12. 2026:** Mirasky `ab58d3e` (v TestFlightu `48ed124`), Mapemo `d2c913f` z `~/kod/mapy-tablet` (bude main; v TestFlightu `4bfed82`). Cesty `app/…` u Mapema jsou z tohoto stromu, `zakazky/…` z `~/kod/tovarna/`.
 
 ✓ = v kódu, ◐ = částečně, ✗ = chybí. Soubory jsou v oddílu 2, tady jen jiné. ✓ neznamená ověřeno na telefonu.
 **Termín vydání nebrzdí nové funkce (Vojta 25. 12.).** Co je schválené, staví se hned, za přepínačem. Odhady v minutách a hodinách podle naměřených časů (přehled karet 22 min, přenos a sdílení 24 min, příprava jazyků 19 min, bez kontroly vedoucí). Zvlášť se uvádí jen čekání na cizí: Apple, Google, smlouvy. „Nativní“ = jedna společná nativní verze, čeká na Vojtův kód.
 
 | Funkce | Mirasky | Mapemo | Mapemo do kdy |
 |---|---|---|---|
-| A1 Onboarding | ✓ `hra/navsteva.js` | ◐ `app/prvni.js`: hraje se hned, vedení po krocích chybí | další, po Výzkumu a Designu |
-| A2 Start | ✓ `testy/test_start.py` | ◐ stejná barva `capacitor.config.json`, bez preloadu a stropu | další |
-| A3 Písmo | ✓ `hra/hra.js` | ◐ rem ano, velikost z iPhonu se nečte, volba chybí | další |
-| A4 Omezený pohyb | ✓ | ◐ jen podle telefonu (`app/app.js` `klid`) | další |
-| A5 Tablet, na šířku | ✓ `hra/hra.css` | ◐ na šířku ano (`app/app.css`), tablet bez vlastního rozložení | vydání |
+| A1 Onboarding | ✓ `hra/navsteva.js` | ✓ `app/prvni.js`, `app/navsteva.js`; začni doma (`app/okoli.js`) za vypínačem `OKOLI` | |
+| A2 Start | ✓ `testy/test_start.py` | ✓ preload `skripty/sestav_app.py`, strop `testy/platforma_balik_test.mjs` | |
+| A3 Písmo | ✓ `hra/hra.js` | ✓ `app/pristupnost.js`, volba v `app/platforma.js` | |
+| A4 Omezený pohyb | ✓ `hra/hra.js` | ✓ `app/pristupnost.js`, přepínač v `app/platforma.js` | |
+| A5 Tablet, na šířku | ◐ web ano `hra/hra.css`; iPad a tablet jen ve větvi `tablet` (`~/kod/mirasky-tablet`), čeká na Vojtu | ◐ iPad ano (`app/vzhled.css`, `app/pero.js`, `ios/App/App/Info.plist`); Android tablet se neotáčí, otáčení čeká ve větvi `tablet-android` | nativní |
 | B1 Zvuk | ✓ `hra/zvuk.js` | ✓ `app/zvuk.js` | |
 | B2 Vibrace | ✓ `hra/hra.js` `hapt` | ✓ `app/haptika.js` | |
-| C1 Nastavení | ✓ | ◐ `app/nastaveni.js`: chybí pohyb, písmo, upozornění, reklama, vzkaz, licence, verze | postupně s funkcemi |
-| C2 Developer | ◐ chybí kopie stavu | ◐ `app/vyvojar.js`: chybí stavy obchodu a reklamy; ostrá verze ho vypne, ale soubor v balíku zůstane | další, ostrý balík do vydání |
-| C3 Verze a hash | ◐ jen „1.0 · debug“ | ✗ | další |
-| D1 Reklamy | ◐ hotové s testovacími ID, vlastní ID prázdná (`hra/vydani.json`) | ✗ připravená reklama vyňatá (tag `nativni-s-reklamou`), návrh výjimky čeká na Vojtu | nativní |
-| D2 Souhlasy | ◐ chybí adresa zásad, do té doby řádek není | ◐ `PrivacyInfo.xcprivacy`, zásady v Nastavení (uložené ve hře), chybí adresa a správce; souhlas není | nativní |
-| D3 Nákupy | ◐ iPhone v kódu, nákup na telefonu neověřený; Android ne | ✗ jen přepínač | nativní, ceny po Vojtovi |
-| D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ◐ `app/zamky.js` jen v E/ | další |
-| D5 Měření | ◐ postavené mimo hlavní větev, vypnuté, bez balíčků a účtu | ✗ návrh výjimky: první vydání bez měření i bez reklamy (D1), rozhodne Vojta | kód hotový, čeká na účet a výběr otázky |
+| C1 Nastavení | ✓ `hra/index.html` | ◐ `app/nastaveni.js`: chybí upozornění a souhlas s reklamou; Nákupy za vypínačem `NABIDKA` | nativní |
+| C2 Developer | ◐ `hra/vyvojar.js`: chybí kopie stavu | ✓ `app/vyvojar.js`, `app/vyvojar-obchod.js`; v obchodní verzi soubory nejsou (`skripty/sestav_app.py`) | |
+| C3 Verze a hash | ◐ jen „1.0 · debug“ (`hra/hra.js`) | ◐ verze a build v Nastavení, hash jen v Developeru a ve vzkazu (`app/verze.js`, `app/platforma.js`) | |
+| D1 Reklamy | ◐ testovací ID, vlastní prázdná (`hra/vydani.json`) | ✗ `REKLAMA = false`, jen zkušební reklama v Developeru (`app/reklama-zkusebni.js`), AdMob v `package.json` není | nativní, po Vojtovi |
+| D2 Souhlasy | ◐ chybí adresa zásad, do té doby řádek není (`hra/vydani.json`) | ◐ zásady ve hře (`app/zasady.js`), `PrivacyInfo.xcprivacy`; adresa prázdná (`app/verze.js`), souhlas není | nativní |
+| D3 Nákupy | ◐ iPhone v kódu (`ios/App/App/ObchodPlugin.swift`), na telefonu neověřený; Android ne | ◐ za vypínačem: list `app/nabidka.js` a zkušební obchod `app/obchod-zkusebni.js` (`NABIDKA`, `NAKUPY = false`); most StoreKit ✗ | nativní |
+| D4 Zámky | ✓ `hra/oblohy.js` `vlastni` | ✓ `app/zamky.js` | |
+| D5 Měření | ◐ v hlavní větvi není; postavené ve větvi `mereni`, vypnuté, bez balíčků a účtu | ✗ jen místní statistiky (`app/statistiky.js`); návrh: první vydání bez měření | po Vojtovi |
 | E1 Ukládání | ✓ sit-sdk + `hra/hra.js` | ✓ `app/ulozeni.js` | |
-| E2 Přenos | za přepínačem, vypnuto (Vojta 25. 12.) | za přepínačem, vypnuto (Vojta 25. 12.) | není dluh |
-| E3 Offline | ✓ | ✓ vše v balíku; režim letadlo na telefonu neověřen | |
-| E4 Chyby | ✓ | ◐ `app/app.js`: jen chyba při startu | další |
+| E2 Přenos | za přepínačem, vypnuto (`hra/vydani.js`) | za přepínačem, vypnuto (`app/prepinace.js` `PRENOS`) | není dluh |
+| E3 Offline | ✓ `hra/hra.js` `onLine` | ✓ vše v balíku (`skripty/sestav_app.py`); režim letadlo na telefonu neověřen | |
+| E4 Chyby | ✓ `hra/index.html` `#diag` | ✓ `app/pojistka.js`, `app/app.js` | |
 | F1 Denní důvod | ✓ `hra/denni.js` | ✓ karta Dnes `app/atlas.js` | |
 | F2 Opakování, hvězdičky | ✓ `hra/ceny.js`, hvězdička zatím vlastní | ✓ `jadro/opakovani.js` | |
-| F3 Upozornění | ✓ `hra/upozorneni.js` | ✗ | nativní |
-| F4 Sdílení | ◐ Android neověřen | ✗ | vydání |
-| F5 Karty | ✓ souhvězdí, Messier, roje | ✗ | po vzhledu a městech, obsah průběžně |
-| G1 Zpětná vazba | ✓ `hra/vzkazy.js` | ✗ | další |
-| G2 Hodnocení | ◐ čeká na ID (`hra/obchody.js`) | ✗ | nativní, odkaz do vydání |
-| H1 Jazyky | ✓ 20, část nečetl rodilý mluvčí | ◐ 2 (`app/texty/`) | vydání |
-| H2 Kontrola obsahu | ✓ `data/karty/` | ◐ opravy jen v E/, záznam o kontrole v repu není | další |
-| H3 Licence | ✓ `hra/zdroje.js` | ◐ Natural Earth v Nastavení, licence písem jen v balíku | další |
-| I1 iOS a Android | ✓ | ◐ projekty jsou, pluginy jen základní (`package.json`) | nativní |
-| I2 Ikona, snímky | ◐ ikona ano, úplnost snímků do obchodu neověřena | ◐ ikona ano, snímky ne | vydání |
+| F3 Upozornění | ✓ `hra/upozorneni.js` | ✗ jen přepínač `UPOZORNENI = false` | nativní |
+| F4 Sdílení | ◐ `hra/sdileni.js`, Android neověřen | ◐ `app/sdileni.js`, `app/paticka.js`; Android neověřen | ověřit před vydáním |
+| F5 Karty | ✓ souhvězdí, Messier, roje (`data/karty/`) | ◐ `app/karta.js`, `data/karty/`: Evropa 63 z 63 tvarů, města 365 z 691; tvary dalších světadílů 0 ze 115 | obsah průběžně |
+| G1 Zpětná vazba | ✓ `hra/vzkazy.js` | ✓ `app/vzkazy.js` | |
+| G2 Hodnocení | ◐ čeká na ID (`hra/obchody.js`) | ✗ plugin v `package.json` není | nativní, odkaz do vydání |
+| H1 Jazyky | ✓ 20 (`hra/texty/`), část nečetl rodilý mluvčí | ◐ zapnuté 2 (`app/prepinace.js`); texty appky ve 20 (`app/texty/`), karty česky a anglicky | vydání |
+| H2 Kontrola obsahu | ✓ `data/karty/` | ◐ texty karet `zakazky/mapy/KARTY-KONTROLA-TEXTU.md` (24. 12.), v repu appky záznam není | vydání |
+| H3 Licence | ✓ `hra/zdroje.js` | ✓ `app/licence.js`, `app/licence/` | |
+| I1 iOS a Android | ✓ `package.json`, `ios/`, `android/` | ◐ projekty jsou, pluginy jen základní (`package.json`) | nativní |
+| I2 Ikona, snímky | ◐ ikona ano, úplnost snímků do obchodu neověřena | ◐ ikona ano; snímky Vojta schválil 26. 12., proti dnešní hře neověřeny | vydání |
 | I3 Testy | ✓ `testy/` | ✓ `testy/vse.sh` | |
-| I4 Umělí hráči | ✓ | ◐ pět hráčů před 1. TestFlightem, ne všech 12 | před dalším |
-| I5 TestFlight | ✓ build 20261224.1121 | ✓ build 20261224.1322 | |
-| I6 Kde se nevydává | ◐ Čína a Vietnam jen v zápisu, seznam není | ◐ seznam má Výzkum, v zakázce není | vydání |
+| I4 Umělí hráči | ✓ všech 12 (`zakazky/hvezdarna/STAV.md`, 22. 12.) | ◐ všech 12 dohráno 25. 12., po novějších funkcích znovu | vydání |
+| I5 TestFlight | ✓ build 20261226.2311 | ✓ build 20261226.2225 | |
+| I6 Kde se nevydává | ◐ Čína a Vietnam mimo první vlnu v zápisu (`zakazky/hvezdarna/STAV.md`), seznam zemí není | ◐ pravidlo v `zakazky/mapy/ROZHODNUTI.md`, seznam zemí není | vydání |
 
 ### Co Mapemu chybí, v pořadí práce
 
-**1. Hned, jen kód appky**
-1. Velikost písma podle iPhonu a volba v Nastavení, přepínač pohybu
-2. Verze, číslo buildu a hash v Nastavení
-3. Napsat vývojářům a místní statistiky
-4. Titulky a licence jako vlastní stránka
-5. Chyba za běhu ukáže větu, ne prázdno; preload a strop startu
-6. Zámky a opravený obsah z E/ (přijdou s příští verzí)
-7. Zkušební obchod a reklama v Developeru, vypnuté přepínačem
+Jen pro testery, v obchodní verzi zatím nejsou (`app/prepinace.js`): další světadíly, ostrovní státy, začni doma, vnitřní státy a nabídka na zamčeném.
 
-**2. Čeká na Výzkum a Design**
-8. Onboarding po krocích
-9. Hezčí vzhled, k němu rozložení pro tablet a místo pro reklamu
+**1. Hned, jen kód a obsah**
+1. Karty pro 115 tvarů dalších světadílů a 326 měst (texty měst má Výzkum)
 
-**3. Nativní změny, všechno do jedné verze (jeden kód od Vojty)**
-10. Reklama: AdMob, ID appky, `SKAdNetwork`, vlastní banner (Swift a Kotlin)
-11. Souhlas Googlu a Applu, texty žádostí po jazycích, nový `PrivacyInfo`
-12. Nákupy: most StoreKit 2 (`ObchodPlugin.swift`)
-13. Místní upozornění
-14. Systémová výzva k hodnocení
-15. Sdílení, jen pokud ho Android bez pluginu neumí (napřed ověřit)
+**2. Nativní změny, všechno do jedné verze (jeden kód od Vojty)**
+2. Nákupy: most StoreKit 2 (`ObchodPlugin.swift`)
+3. Místní upozornění
+4. Systémová výzva k hodnocení
+5. Otáčení na Android tabletu (větev `tablet-android`)
+6. Reklama a souhlasy, podle Vojtova rozhodnutí: AdMob, ID appky, `SKAdNetwork`, texty žádostí, nový `PrivacyInfo`
+7. Sdílení, jen pokud ho Android bez pluginu neumí (napřed ověřit)
 
-**4. Čeká na Vojtu**
-16. Ceník a co je zdarma. Bez něj jde postavit atrapa, ne produkty v obchodě.
-17. Kód schvalovače pro bod 3, ID reklam, adresa zásad soukromí
+**3. Čeká na Vojtu**
+8. První vydání bez reklamy a bez měření (návrh výjimky z D1 a D5) a podoba pozdější reklamy. Bez toho nejde nativní verze ke schválení.
+9. Kód schvalovače pro část 2
+10. Adresa zásad soukromí a správce na webu
+11. Účty a smlouvy u Applu a Googlu (společné s Mirasky)
+12. Věk a země, kde se nevydá
 
-**5. Před vydáním**
-18. ~~Přenos na jiný telefon~~ za přepínačem, vypnuto, rozhodl Vojta 25. 12.
-19. Sdílení obrázku
-20. Dalších 18 jazyků
-21. Ostrý balík bez Developeru (soubor nesmí být uvnitř)
-22. Snímky do obchodu, seznam zemí v zakázce, všech 12 hráčů
+**4. Před vydáním**
+13. Zapnout, co z věcí pro testery půjde do vydání
+14. Dalších 18 jazyků: karty, kontrola překladů, zapnout v `JAZYKY`
+15. Sdílení obrázku ověřit na iPhonu i Androidu
+16. Seznam zemí v zakázce, snímky podle hotové hry, znovu všech 12 hráčů
 
 ## 5. Společný kód, nebo vzor ke kopírování?
 
