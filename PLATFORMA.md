@@ -1,6 +1,6 @@
 # Platforma: co má každá naše appka a hra
 
-Stav kódu k 24. 12. 2026: Mirasky `34c48f9`, Mapemo `e17c2ec` (verze v TestFlightu), příští Mapemo s Evropou `99e8fec` (stále se na něm pracuje).
+Aktuální stav obou appek je v oddílu 4. Příklady souborů v oddílu 2 jsou z 24. 12. 2026; složka `E/` (`~/kod/mapy-evropa/`) je mezitím součástí main Mapema.
 Zkratky cest: **M/** = `~/kod/mirasky/`, **P/** = `~/kod/mapy/`, **E/** = `~/kod/mapy-evropa/`, **S/** = `~/kod/sit/sdk/src/`.
 
 > Vojta 24. 12.: „všechny nové apky, které budeme dělat, tak musí vycházet z tohohle seznamu a postupně se ty věci do každý musí na začátku dodat. … pokud by se nějaká apka měla vlastně odlišovat, tak proto musí být nějaký důvod a musíme to říct my, ale jinak všechny ty featurey budou mít stejný.“
