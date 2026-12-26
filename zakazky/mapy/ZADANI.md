@@ -1,5 +1,7 @@
 # Zadání: Mapemo (dřív Slepé mapy)
 
+> **Od 26. 12. 2026 (Vojta):** první země je země hráče a mapa roste kolem ní. Pravidla: OKOLI.md. Co je níž o prvním tvaru a pořadí jinak, neplatí.
+
 Velikost: L · Stav: Vojta rozhodl stavět 24. 12. 2026 (přes Minii), odpovědi na otázky níže čekají · Repo: `~/kod/mapy` · Předávka Výzkumu: `~/kod/vyzkum/prilezitosti/slepe-mapy/PREDAVKA.md`
 
 ## Změna 24. 12. 2026 (Vojta přes Minii), má přednost před zbytkem

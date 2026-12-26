@@ -11,7 +11,7 @@ Které ostrovy a kolik určí Výzkum (tabulka a tvary). Hra se připraví před
 4. Závěr: ostrovy sjedou na svá místa na velkém papíře, malé se doplní samy tišší barvou, bez hodnocení. Teprve pak se vybarví region na mapě a stát se počítá.
 5. Rozdělaný stát jde dokončit kdykoli později, i druhý den. Nedokončený nikde nevyčítá.
 6. Opakování plánuje celý stát, ne jednotlivé ostrovy.
-7. První země nového hráče smí být ostrovní stát jen s nejvýš dvěma díly, jinak dostane náhradní.
+7. První země hráče z ostrovního státu je jeho stát: začne největším ostrovem, první návštěva na něm smí skončit (OKOLI.md).
 
 ## Dva kroky
 - **První:** Japonsko, Indonésie, Filipíny, Malajsie, Nový Zéland, Papua-Nová Guinea, Fidži, Kanada, Rovníková Guinea a samostatný Mauricius.
