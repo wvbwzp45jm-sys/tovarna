@@ -266,6 +266,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - [ ] **Zkouška nesmí přepsat uloženou hru**: v Miraskách `?test=1` zapisuje jen do paměti.
 - [ ] **Úklid nepoužitých modulů** v ostrém sestavení může vyhodit i potřebný. Zkoušet ostrý balík.
 - [ ] **Zvuk** ověřit na skutečném iPhonu i v tichém režimu.
+- **Obchodní sestavení se v testech opravdu spouští** (Mapemo 26. 12.): vypnuté přepínače nechávají pole ve stavu prázdná a zkušební verze takovou chybu nechytí. Každá appka má test, který v obchodní verzi odehraje první kolo a projde hlavní obrazovky (vzor mapy/testy/obchodni_test.mjs).
 
 ## 4. Kde jsme: Mirasky a Mapemo
 
