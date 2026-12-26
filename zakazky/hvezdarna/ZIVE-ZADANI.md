@@ -33,6 +33,7 @@ Všechno **PLATÍ**:
 Člověk se naučí poznat souhvězdí na skutečném nebi, uvidí, jak se liší po světě a jak se měnila v historii. Astrologie je nenásilná vrstva navíc pro toho, koho zajímá. (Vojta 22. 12.; celou vizi připraví Výzkum ke schválení.)
 
 ## Kreslení
+- **Pojistka proti nevhodným kresbám (Vojta 26. 12.):** Moje souhvězdí ani Domaluj postavu neuloží a nesdílí penisy, hákové kříže a podobně, platí i pro názvy. Napřed výzkum, povinné do 1.0. Plán: mirasky-pojistka-vyzkum, mirasky-pojistka-kresby.
 - **PLATÍ:** hráč nakreslí každé souhvězdí celé, klidně po kouscích. Každý kousek má vyznačený start, ze kterého jde nakreslit rozumně, nejlépe jedním tahem. Dráha se může objevovat až při kreslení.
 - **PLATÍ:** prvních asi pět souhvězdí je extrémně jednoduchých a je vidět všechno. Pak obtížnost postupně roste a hráč víc odhaduje. Která to budou, určuje volba 1 a stupně obtížnosti.
 - **PLATÍ:** kousek je hotový, až když jsou spojené všechny jeho čáry a žádná hvězda nezůstane sama.
@@ -92,6 +93,7 @@ Hotovo 22. 12.: výběr ze tří, karta podle celku, meteory, vyznačený start 
 4. Potom otázka po prvním souhvězdí, znamení v profilu a týdenní horoskop. Texty připraví Výzkum, vždy „podle tradice“, bez zdravotních, finančních a osudových předpovědí.
 
 ## Změny
+- 26. 12.: přidána pojistka proti nevhodným kresbám.
 - 26. 12.: přidáno nasbírané světlo po souhvězdí.
 - 22. 12. 2026: verze 1, z večerních nápadů a rozhodnutí.
 - 22. 12. 2026: verze 2, doplněná dřívější platná pravidla a opravené pořadí podle kontroly Továrny.
