@@ -62,6 +62,13 @@ U každé: **co dělá** · **vzor** · **hotovo, když** · **kdy**. „TF1“ 
 - Vzor: M/`hra/hra.css` (600 a 840 px), pravidla R7, R10 a R12.
 - Hotovo, když: snímky na 390, 768 a 1280 px a na 844 × 390 nemají přetečení a hlavní akce je vidět.
 
+**A6 Klávesnice nezakryje pole ani tlačítka (Vojta, 27. 12. 2026)** · TF1
+- Při psaní je nad klávesnicí vidět otázka, pole i jeho tlačítka. Kresba se zmenší nebo odjede, po zavření klávesnice se vše vrátí. U hledání jede pole nahoru, ať jsou vidět výsledky. Na šířku jsou pole a tlačítka vedle sebe.
+- Platí pro každé textové pole. Enter potvrdí nebo zavře hledání, v dlouhém textu dělá řádek. Klepnutí mimo pole klávesnici zavře.
+- Jen v JS a CSS přes `visualViewport`, bez nativního doplňku. iOS stránku nezmenší, jen ji zakryje, a prohlížeč na počítači to neukáže.
+- Vzor: M/`hra/klavesnice.js`, stejný soubor P/`app/klavesnice.js` (změna vždy v obou). Pole patří do `.obrazovka.cela`, `.list-pozadi`, nebo na stránku s posouváním. Lepená spodní lišta má `data-dole`.
+- Hotovo, když: s napodobeným `visualViewport` (390×844 bez 336 px, 375×667 bez 260 px, 844×390 bez 210 px) jsou pole i tlačítka celé vidět, projde `testy/klavesnice_test.mjs` a na skutečném telefonu to někdo zkusil.
+
 ### B. Zvuk a dotek
 
 **B1 Zvuk a hudba** · TF1
@@ -291,6 +298,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | A3 Písmo | ✓ `hra/hra.js` | ✓ `app/pristupnost.js`, volba v `app/platforma.js` | |
 | A4 Omezený pohyb | ✓ `hra/hra.js` | ✓ `app/pristupnost.js`, přepínač v `app/platforma.js` | |
 | A5 Tablet, na šířku | ◐ web ano `hra/hra.css`; iPad a tablet jen ve větvi `tablet` (`~/kod/mirasky-tablet`), čeká na Vojtu | ◐ iPad ano (`app/vzhled.css`, `app/pero.js`, `ios/App/App/Info.plist`); Android tablet se neotáčí, otáčení čeká ve větvi `tablet-android` | nativní |
+| A6 Klávesnice | ◐ `hra/klavesnice.js`, chybí skutečný telefon | ◐ `app/klavesnice.js`, chybí skutečný telefon | |
 | B1 Zvuk | ✓ `hra/zvuk.js` | ✓ `app/zvuk.js` | |
 | B2 Vibrace | ✓ `hra/hra.js` `hapt` | ✓ `app/haptika.js` | |
 | C1 Nastavení | ✓ `hra/index.html` | ◐ `app/nastaveni.js`: chybí upozornění a souhlas s reklamou; Nákupy za vypínačem `NABIDKA` | nativní |
