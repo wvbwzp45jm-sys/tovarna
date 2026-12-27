@@ -69,6 +69,13 @@ U každé: **co dělá** · **vzor** · **hotovo, když** · **kdy**. „TF1“ 
 - Vzor: M/`hra/klavesnice.js`, stejný soubor P/`app/klavesnice.js` (změna vždy v obou). Pole patří do `.obrazovka.cela`, `.list-pozadi`, nebo na stránku s posouváním. Lepená spodní lišta má `data-dole`.
 - Hotovo, když: s napodobeným `visualViewport` (390×844 bez 336 px, 375×667 bez 260 px, 844×390 bez 210 px) jsou pole i tlačítka celé vidět, projde `testy/klavesnice_test.mjs` a na skutečném telefonu to někdo zkusil.
 
+**A7 Plynulé přiblížení mapy (Vojta, 27. 12. 2026)** · TF1
+- Rám, stupně a ovládání stojí, hýbe se jen mapa uvnitř a je oříznutá. Jména a značky drží svou velikost, nikdy se nezvětšují jako obrázek.
+- Bod mezi prsty zůstává pod nimi. Tlačítka + a − jedou krátce a plynule, při omezeném pohybu hned.
+- Při gestu se nic velkého nepřemalovává: hotové vrstvy posouvá grafický čip (`transform`), na plátno jde jen rám a jména. Velikost plátna se za gesta nenastavuje. Pod ostrou vrstvou je celá mapa zhruba, ať při oddálení není prázdno. Do ostrého obrazu se přejde prolnutím.
+- Vzor: P/`app/svet.js`. Obloha v Miraskách (M/`hra/hra.js`, M/`hra/nebetah.js`) kreslí v každém snímku znovu přímo z hvězd, takže tuhle chybu nemá.
+- Hotovo, když: projde test na dva prsty (P/`testy/plynula_mapa_test.mjs`) a na skutečném telefonu gesto neškube.
+
 ### B. Zvuk a dotek
 
 **B1 Zvuk a hudba** · TF1
@@ -299,6 +306,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 | A4 Omezený pohyb | ✓ `hra/hra.js` | ✓ `app/pristupnost.js`, přepínač v `app/platforma.js` | |
 | A5 Tablet, na šířku | ◐ web ano `hra/hra.css`; iPad a tablet jen ve větvi `tablet` (`~/kod/mirasky-tablet`), čeká na Vojtu | ◐ iPad ano (`app/vzhled.css`, `app/pero.js`, `ios/App/App/Info.plist`); Android tablet se neotáčí, otáčení čeká ve větvi `tablet-android` | nativní |
 | A6 Klávesnice | ◐ `hra/klavesnice.js`, chybí skutečný telefon | ◐ `app/klavesnice.js`, chybí skutečný telefon | |
+| A7 Plynulá mapa | ✓ kreslí se znovu v každém snímku | ◐ `app/svet.js`, chybí skutečný telefon | |
 | B1 Zvuk | ✓ `hra/zvuk.js` | ✓ `app/zvuk.js` | |
 | B2 Vibrace | ✓ `hra/hra.js` `hapt` | ✓ `app/haptika.js` | |
 | C1 Nastavení | ✓ `hra/index.html` | ◐ `app/nastaveni.js`: chybí upozornění a souhlas s reklamou; Nákupy za vypínačem `NABIDKA` | nativní |
