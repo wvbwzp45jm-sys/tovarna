@@ -285,6 +285,8 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - [ ] **Schválená práce hráče** se nesmí přepsat rozdělanou úpravou, která neprojde kontrolou (Mirasky, pojistka kreseb).
 - [ ] **Appka zůstává otevřená přes noc:** co se mění s novým dnem, se musí přepočítat i bez nového spuštění (Mapemo, města).
 - [ ] **Mapa nebo plocha k posouvání** nikdy nesmí skončit prázdná.
+- [ ] **Pozdní hra se hraje taky (Mapemo, 27. 12.):** po dokončené Evropě hra nabízela USA nad mapou Evropy a Amerika se v atlasu nedala najít. Uteklo to, protože všichni hráči začínali od nuly nebo po pár zemích a testy hlídaly výběr země a mapu každé zvlášť, ne jestli k sobě sedí. Proto: stavy pozdní hry v Developeru, jeden hráč z každé trojice v nich, a test „co hra nabízí, je na mapě vidět“ (P/`testy/mapa_k_nabidce_test.mjs`).
+- [ ] **Skrytá cesta neexistuje.** Přepnutí schované pod nenápadným textem hráč nenajde. Kam se dá jít dál, je vidět na ploše samé.
 - [ ] **Otočení displeje uprostřed tahu** nesmí ztratit hotové úseky.
 - [ ] **Nový obsah projít i přerušený:** začít, odložit („Dokončit později“), zavřít, znovu spustit, dokončit. Mapemo tak 27. 12. u nové Austrálie spadlo a nespustilo se ani po restartu, přestože celá sada testů prošla.
 - [ ] **Každý nový domov nebo začátek hry** (země, obloha) projít zvlášť. Chyba může záviset na tom, co je v seznamu první.

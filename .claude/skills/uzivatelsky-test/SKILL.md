@@ -12,6 +12,8 @@ Rešerše a zdroje: `pravidla/UZIVATELE-ZDROJE.md`.
 - **Před TestFlightem a před vydáním** projde skutečné sestavení všech 12 hráčů (6 agentů, jeden na druh, A a pak B s vyčištěným úložištěm). Mezi verzemi TestFlightu stačí kontrola funkčnosti toho, co přibylo.
 - U her i po 1. „dni“ a po „týdnu“ (v ukázce bez čekání), protože nadšení a únava jsou různé.
 
+- **Pozdní hra (Vojta 27. 12.):** v každém kole hraje aspoň jeden ze tří hráčů s uloženým pokročilým stavem a stavy se střídají: těsně před dokončením celku (světadíl, celé nebe), po dokončení, 30. den, všechno koupené. Stav dá vedoucí z Developeru (Mapemo: karta Late game). Hráč dostane cíl „pokračuj“, a odpoví: vím, co mám hotové? vidím na obrazovce to, co mi hra nabízí? kam půjdu dál?
+
 ## Kolik a kdo
 - **3 persony** naráz (paralelně, každá svůj agent, čistý kontext, nevidí ostatní). Persony vybírá vedoucí ze ZADANI (Uživatelé a kontext) a každé dá jiný rys:
   1. **typický** uživatel z hlavní řádky zadání;
