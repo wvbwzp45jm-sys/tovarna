@@ -272,10 +272,14 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 - [ ] **Appka zůstává otevřená přes noc:** co se mění s novým dnem, se musí přepočítat i bez nového spuštění (Mapemo, města).
 - [ ] **Mapa nebo plocha k posouvání** nikdy nesmí skončit prázdná.
 - [ ] **Otočení displeje uprostřed tahu** nesmí ztratit hotové úseky.
+- [ ] **Nový obsah projít i přerušený:** začít, odložit („Dokončit později“), zavřít, znovu spustit, dokončit. Mapemo tak 27. 12. u nové Austrálie spadlo a nespustilo se ani po restartu, přestože celá sada testů prošla.
+- [ ] **Každý nový domov nebo začátek hry** (země, obloha) projít zvlášť. Chyba může záviset na tom, co je v seznamu první.
+- [ ] **„Failed to fetch“ na zkušebním serveru** pod zátěží není chyba hry. Zopakovat na čisté adrese a přečíst konzoli, než se hlásí nález.
+- [ ] **Než se zvedne strop velikosti,** změřit, co ho plní. Mapemo ušetřilo 1,46 MB beze ztráty jen úspornějším zápisem čar (M/`app/cary.js`).
 
 ## 4. Kde jsme: Mirasky a Mapemo
 
-**Stav kódu k 27. 12. 2026:** Mirasky `ab58d3e` (v TestFlightu `48ed124`), Mapemo `d2c913f` z `~/kod/mapy-tablet` (bude main; v TestFlightu `4bfed82`). Cesty `app/…` u Mapema jsou z tohoto stromu, `zakazky/…` z `~/kod/tovarna/`.
+**Stav kódu k 27. 12. 2026 ráno:** Mirasky `ab58d3e` (i v TestFlightu), Mapemo `641084b` v `~/kod/mapy` (v TestFlightu `87eaad0`). Cesty `app/…` u Mapema jsou z tohoto stromu, `zakazky/…` z `~/kod/tovarna/`.
 
 ✓ = v kódu, ◐ = částečně, ✗ = chybí. Soubory jsou v oddílu 2, tady jen jiné. ✓ neznamená ověřeno na telefonu.
 **Termín vydání nebrzdí nové funkce (Vojta 25. 12.).** Co je schválené, staví se hned, za přepínačem. Odhady v minutách a hodinách podle naměřených časů (přehled karet 22 min, přenos a sdílení 24 min, příprava jazyků 19 min, bez kontroly vedoucí). Zvlášť se uvádí jen čekání na cizí: Apple, Google, smlouvy. „Nativní“ = jedna společná nativní verze, čeká na Vojtův kód.
