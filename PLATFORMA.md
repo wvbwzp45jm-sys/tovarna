@@ -295,7 +295,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 
 ## 4. Kde jsme: Mirasky a Mapemo
 
-**Stav kódu k 27. 12. 2026 večer:** Mirasky `eb67e17`, Mapemo `8e3bf7f` v `~/kod/mapy` (obojí v main, do TestFlightu jde noční rutinou). Cesty `app/…` u Mapema jsou z tohoto stromu, `zakazky/…` z `~/kod/tovarna/`.
+**Stav kódu k 27. 12. 2026 večer:** Mirasky `eb67e17`, Mapemo `e83764f` v `~/kod/mapy` (obojí v main, do TestFlightu jde noční rutinou). Cesty `app/…` u Mapema jsou z tohoto stromu, `zakazky/…` z `~/kod/tovarna/`.
 
 ✓ = v kódu, ◐ = částečně, ✗ = chybí. Soubory jsou v oddílu 2, tady jen jiné. ✓ neznamená ověřeno na telefonu.
 **Termín vydání nebrzdí nové funkce (Vojta 25. 12.).** Co je schválené, staví se hned, za přepínačem. Odhady v minutách a hodinách podle naměřených časů (přehled karet 22 min, přenos a sdílení 24 min, příprava jazyků 19 min, bez kontroly vedoucí). Zvlášť se uvádí jen čekání na cizí: Apple, Google, smlouvy. „Nativní“ = jedna společná nativní verze, čeká na Vojtův kód.
