@@ -1,5 +1,5 @@
 """python3 -I sber2.py <FOTKY-125.json> <repo> <pracovni> [--zkus]  → kandidati.json + nahledy. Navazuje na rozdělanou práci.
-Poslední povolený pokus (Minie 28. 12. 2026): nejdřív ve 14:00, jeden dotaz za 30 s, bez osobních údajů v hlavičce. 429 nebo 403 = konec napořád
+Poslední povolený pokus (Minie 28. 12. 2026): nejdřív v 10:00, přerušit nejpozději ve 14:15, jeden dotaz za 30 s, bez osobních údajů v hlavičce. 429 nebo 403 = konec napořád
 (vznikne soubor KONEC a skript se už nespustí). 503 a maxlag: počká se, jak dlouho server řekne (Retry-After), nejvýš třikrát.
 Málo dotazů: hlavní fotka z Wikidat po 50 městech, hledání v Commons jen tam, kde nevyhoví, jeden náhled na město."""
 import datetime,importlib.util,json,pathlib,sys,time,urllib.request,urllib.parse,urllib.error
@@ -12,6 +12,7 @@ def konec(e):
 def get(url,pokus=0):
     global posl,dotazu
     assert urllib.parse.urlsplit(url).scheme=="https" and urllib.parse.urlsplit(url).hostname in S.HOSTY,url
+    if datetime.datetime.now()>=datetime.datetime(2026,12,28,14,10) and datetime.date.today()==datetime.date(2026,12,28): print("PŘERUŠENO 14:10, příště naváže",flush=True); sys.exit(3)   # Mac se v 15:00 vypíná
     time.sleep(max(0,ROZESTUP-(time.time()-posl))); dotazu+=1; cekat=None
     try:
         with otevri(url) as r: d=r.read(30_000_000)
@@ -30,7 +31,7 @@ def get(url,pokus=0):
 S.get=get; S.P=P
 def main():
     if (P/"KONEC").exists(): sys.exit("Už bylo odmítnuto, podle zadání konec.")
-    if not zkus and datetime.datetime.now()<datetime.datetime(2026,12,28,14,0): sys.exit("Nejdřív 28. 12. ve 14:00.")
+    if not zkus and datetime.datetime.now()<datetime.datetime(2026,12,28,10,0): sys.exit("Nejdřív 28. 12. v 10:00.")
     (P/"nahledy").mkdir(parents=True,exist_ok=True); import re
     Q=S.nacti("q.json"); K=S.nacti("kandidati.json"); qid={}
     for x in seznam:
