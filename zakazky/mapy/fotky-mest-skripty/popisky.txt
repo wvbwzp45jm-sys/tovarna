@@ -67,7 +67,6 @@ nizozemsko/apeldoorn|Palác Het Loo se zahradou.|Het Loo Palace with its garden.
 nizozemsko/enschede|Muzeum Rijksmuseum Twenthe.|The Rijksmuseum Twenthe.
 nizozemsko/breda|Zámek v Bredě za vodou.|Breda Castle across the water.
 nizozemsko/amersfoort|Kostel svatého Jiří nad střechami města.|Saint George's Church above the roofs of the town.
-nizozemsko/groningen|Město na rytině z roku 1575.|The city in an engraving from 1575.
 nizozemsko/haarlem|Náměstí Grote Markt s velkým kostelem.|The Grote Markt with the great church.
 nizozemsko/nijmegen|Město na břehu řeky Waal.|The city on the bank of the Waal.
 irsko/naas|Město ze vzduchu.|The town from the air.
