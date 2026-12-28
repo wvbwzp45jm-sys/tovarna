@@ -1,9 +1,9 @@
 rakousko/klagenfurt|Město při pohledu z výšky, s věží kostela uprostřed.|The town seen from above, with a church tower in the middle.
-slovensko/martin|Náměstí v centru města.|A square in the town centre.
-slovensko/michalovce|Fontána na náměstí v centru.|A fountain on the square in the centre.
+slovensko/martin|Náměstí v centru města.|A square in the town center.
+slovensko/michalovce|Fontána na náměstí v centru.|A fountain on the square in the center.
 rakousko/feldkirch|Tržní náměstí Marktplatz s kašnou.|The Marktplatz, a market square with a fountain.
-polsko/censtochova|Střed města z věže kláštera Jasná Hora.|The city centre from the tower of Jasna Góra Monastery.
-cesko/ceskebudejovice|Historické centrum z letadla.|The historic centre from the air.
+polsko/censtochova|Střed města z věže kláštera Jasná Hora.|The city center from the tower of Jasna Góra Monastery.
+cesko/ceskebudejovice|Historické centrum z letadla.|The historic center from the air.
 madarsko/nyiregyhaza|Radnice na Kossuthově náměstí.|The town hall on Kossuth Square.
 polsko/gdansk|Nábřeží Długie Pobrzeże.|The Długie Pobrzeże waterfront.
 polsko/lublin|Panorama starého města.|A panorama of the old town.
@@ -24,7 +24,7 @@ nemecko/dusseldorf|Nábřeží Rýna s televizní věží.|The Rhine embankment 
 rakousko/baden|Budova radnice.|The town hall building.
 cesko/ustinadlabem|Pohled na město z Větruše.|The city seen from the Větruše hill.
 polsko/belostok|Ulice s bazilikou v pozadí.|A street with the basilica in the background.
-slovensko/zvolen|Centrum města ze vzduchu.|The town centre from the air.
+slovensko/zvolen|Centrum města ze vzduchu.|The town center from the air.
 rakousko/videnskenovemesto|Trh na náměstí Hauptplatz.|A market on the Hauptplatz.
 polsko/torun|Staré město přes řeku Vislu.|The old town across the Vistula.
 madarsko/szombathely|Hlavní náměstí se sousoším Nejsvětější Trojice.|The main square with the Holy Trinity statue.
@@ -32,7 +32,7 @@ nemecko/dortmund|Stará radnice Altes Stadthaus.|The Altes Stadthaus, a former c
 rakousko/wels|Město z kopce u Marienwarte.|The town from the hill near Marienwarte.
 polsko/bydhost|Náměstí Stary Rynek shora.|The Stary Rynek square from above.
 cesko/zlin|Pohled z Baťova mrakodrapu.|The view from the Baťa Skyscraper.
-polsko/radom|Ulice Moniuszki.|Moniuszki Street in the centre.
+polsko/radom|Ulice Moniuszki.|Moniuszki Street in the center.
 polsko/resov|Radnice na náměstí.|The town hall on the square.
 cesko/hradeckralove|Velké náměstí s katedrálou a Bílou věží.|The Large Square with the cathedral and the White Tower.
 belgie/namur|Domy u řeky Sambre.|Houses along the Sambre river.
@@ -44,8 +44,8 @@ belgie/bruggy|Kanál u nábřeží Rozenhoedkaai.|The canal at Rozenhoedkaai.
 francie/nantes|Plachetnice Marité u nábřeží.|The sailing ship Marité at the quay.
 belgie/lovan|Domy na náměstí Fochplein.|Buildings on the Fochplein square.
 belgie/lalouviere|Hornická osada Bois-du-Luc.|The mining village of Bois-du-Luc.
-spanelsko/vigo|Centrum a přístav.|The centre and the port.
-italie/messina|Přístav z letadla.|The harbour from the air.
+spanelsko/vigo|Centrum a přístav.|The center and the port.
+italie/messina|Přístav z letadla.|The harbor from the air.
 nemecko/drazdany|Staré město přes řeku Labe.|The old town across the Elbe.
 italie/katanie|Město pod sopkou Etna.|The city below Mount Etna.
 francie/rennes|Náměstí s budovou bretaňského parlamentu.|The square with the Parliament of Brittany building.
@@ -60,7 +60,7 @@ italie/padova|Náměstí Prato della Valle s kanálem a sochami.|Prato della Val
 francie/strasburk|Kryté mosty Ponts Couverts s věžemi.|The Ponts Couverts with their towers.
 spanelsko/malaga|Město s býčí arénou a přístavem.|The city with its bullring and port.
 spanelsko/cordoba|Římský most a mešita s katedrálou.|The Roman Bridge and the Mosque-Cathedral.
-spojenekralovstvi/edinburgh|Centrum města s hradem ze vzduchu.|The city centre with the castle from the air.
+spojenekralovstvi/edinburgh|Centrum města s hradem ze vzduchu.|The city center with the castle from the air.
 italie/bari|Staré město u moře.|The old town by the sea.
 spojenekralovstvi/newcastleupontyne|Most Tyne Bridge přes řeku Tyne.|The Tyne Bridge across the River Tyne.
 nizozemsko/apeldoorn|Palác Het Loo se zahradou.|Het Loo Palace with its garden.
@@ -90,20 +90,20 @@ belgie/mons|Zvonice nad parkem.|The belfry above a park.
 belgie/aalst|Střechy města ze zvonice.|The roofs of the town from the belfry.
 belgie/mechelen|Náměstí z věže katedrály.|The square from the cathedral tower.
 belgie/sintniklaas|Park u zámku Walburg.|The park at Walburg Castle.
-spojenekralovstvi/sheffield|Náměstí Castle Square.|Castle Square in the city centre.
-spojenekralovstvi/bristol|Katedrála od přístavu.|The cathedral from the harbour.
+spojenekralovstvi/sheffield|Náměstí Castle Square.|Castle Square in the city center.
+spojenekralovstvi/bristol|Katedrála od přístavu.|The cathedral from the harbor.
 spojenekralovstvi/leicester|Dům St Martin's House u katedrály.|St Martin's House near the cathedral.
 spojenekralovstvi/coventry|Město s věžemi kostelů.|The city with its church spires.
-spojenekralovstvi/belfast|Budova přístavního úřadu.|The Harbour Office building.
+spojenekralovstvi/belfast|Budova přístavního úřadu.|The port office building.
 spojenekralovstvi/nottingham|Náměstí Old Market Square s radnicí.|The Old Market Square with the Council House.
 irsko/drogheda|Řeka Boyne protéká městem.|The River Boyne in the town.
 irsko/dundalk|Náměstí Market Square s budovou soudu.|Market Square with the courthouse.
 irsko/navan|Zřícenina hradu Athlumney.|The ruins of Athlumney Castle.
 irsko/carlow|Zřícenina hradu v Carlow.|The ruins of Carlow Castle.
 irsko/kilkenny|Hrad v Kilkenny z kruhové věže.|Kilkenny Castle from the round tower.
-nizozemsko/almere|Střed města přes jezero Weerwater.|The city centre across the Weerwater lake.
+nizozemsko/almere|Střed města přes jezero Weerwater.|The city center across the Weerwater lake.
 nizozemsko/tilburg|Výškové domy kolem nádraží.|High-rise buildings around the station.
 nizozemsko/arnhem|Náměstí Willemsplein.|The Willemsplein square.
-slovensko/novezamky|Kostel v centru města.|A church in the town centre.
+slovensko/novezamky|Kostel v centru města.|A church in the town center.
 italie/verona|Římská Aréna ve Veroně.|The Roman Arena in Verona.
 irsko/swords|Hrad ve Swords.|Swords Castle and its walls.
