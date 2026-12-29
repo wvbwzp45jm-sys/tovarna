@@ -176,6 +176,7 @@ Ceny a ceník schvaluje jen Vojta. Účty, smlouvy a ID zakládá on.
 
 **F2 Opakování a hvězdičky** · TF1
 - 1 až 3 hvězdičky za přesnost, rekord se jen zlepšuje. Hotové se vrací s rozestupy. Hvězdička je společná ze Smaragdu (`#hvezda`, `#hvezda-plna`).
+- Karta za kreslení se odemkne až od **dvou hvězdiček** (Vojta 29. 12.: „Až od dvou, musíse snažit. Stejně bych to udělal v Mirasky“). Výsledek pod dvě hvězdičky krátce řekne, že karta čeká, a jde hned kreslit znovu. Jednou odemčená karta zůstane, i když se pravidlo změní. Kde hráč hvězdičky nevidí (první země v Mapemu, trefa města, mlhoviny), odemyká dokončení.
 - Vzor: P/`jadro/opakovani.js`; hvězdičky a rekordy M/`hra/rekordy.js`, M/`hra/ceny.js`.
 - Hotovo, když: horší pokus nic nesníží a text říká totéž, co hvězdičky.
 
