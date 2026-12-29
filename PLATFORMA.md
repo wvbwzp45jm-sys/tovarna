@@ -31,6 +31,19 @@ Zkratky cest: **M/** = `~/kod/mirasky/`, **P/** = `~/kod/mapy/`, **E/** = `~/kod
 - Znění je sladěné s návrhem pro Smaragd (~/minie/data/hlaseni/smaragd-jen-nezbytne.md), který 26. 12. čeká na Vojtovo OK. Když ho upraví, upravit i tady.
 - Hotovo, když: kritik prošel obrazovku prvek po prvku a u každého má odpověď.
 
+### Rozložení tlačítek (Vojta, 29. 12. 2026)
+
+„Nemůžeme dodržovat nějaké rozumné ověřené a odzkoušené rozložení tlačítek?“ Platí pro každou obrazovku a list ve všech appkách. Vychází ze Smaragdu (README, Hlavní akce), nic v něm nemění.
+
+- **Jedna hlavní akce**, první v bloku a přes celou šířku. Vedlejší jsou pod ní.
+- **Vedlejší jsou vždy stejně široké:** dvě vedle sebe jako dvě stejné půlky. Když se popisek v některém jazyce nevejde, jdou obě pod sebe přes celou šířku. Nikdy různě široké vedle sebe.
+- **Blok stojí dole v dosahu palce**, 12 bodů nad bezpečnou zónou, na všech obrazovkách hry stejně vysoko. Zbylou výšku bere mapa nebo obsah. Na šířku a na tabletu stojí ve sloupci s textem.
+- **Mezery jen ze škály** (`--m-3`), žádná díra. Rezervu pro bezpečnou zónu má jen poslední blok na obrazovce, uprostřed z ní vznikne díra. Mezi tlačítka nepatří text.
+- **Výjimky:** ve výsledku kresby smí být dvě tlačítka jako dvě stejné půlky s hlavním na konci řádku, aby zbylo místo mapě. Cena v řádku obchodu a „Přeskočit“ v hlavičce zůstávají malé. Obrazovka výběru z několika možností hlavní akci nemá.
+- Obrazovka jen pro testery se ve společném pravidle nejmenuje, ostrý balík o ní nesmí vědět.
+- Vzor: P/`app/app.css` (`.m-dole`, `.tlacitka > .tlacitko`), M/`hra/hra.css` („Rozložení tlačítek“). Zkoušky: P/`testy/tlacitka_test.mjs`, M/`testy/test_tlacitka.py`.
+- Hotovo, když: zkouška projde a obrazovka je zkontrolovaná na 375×667, 390×844, tabletu a na šířku v češtině, němčině a arabštině.
+
 ## 2. Funkce
 
 U každé: **co dělá** · **vzor** · **hotovo, když** · **kdy**. „TF1“ = 1. TestFlight, „vydání“ = před vydáním v obchodě.
