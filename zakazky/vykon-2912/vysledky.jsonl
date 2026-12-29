@@ -1,0 +1,36 @@
+{"i": 0, "h": {"t": 123, "prace": 76, "max": 46, "bajty": 414450, "souboru": 17}, "dl": [], "heap": 4877190, "u": "r0x68139.localhost:18831", "popis": [0, "mirasky", "cs", "rychla", 1]}
+{"i": 1, "h": {"t": 565, "prace": 491, "max": 305, "bajty": 414450, "souboru": 17}, "dl": [[260, 305]], "heap": 4096584, "u": "r1x68139.localhost:18831", "popis": [0, "mirasky", "cs", "rychla", 6]}
+{"i": 2, "h": {"t": 2465, "prace": 577, "max": 307, "bajty": 318617, "souboru": 14}, "dl": [[2158, 307]], "heap": 4353347, "u": "r2x68139.localhost:18833", "popis": [0, "mirasky", "cs", "pomala", 6]}
+{"i": 3, "h": {"t": 165, "prace": 82, "max": 49, "bajty": 415203, "souboru": 17}, "dl": [], "heap": 4952794, "u": "r3x68139.localhost:18831", "popis": [0, "mirasky", "ja", "rychla", 1]}
+{"i": 4, "h": {"t": 578, "prace": 499, "max": 315, "bajty": 415203, "souboru": 17}, "dl": [[263, 315]], "heap": 4001780, "u": "r4x68139.localhost:18831", "popis": [0, "mirasky", "ja", "rychla", 6]}
+{"i": 5, "h": {"t": 2490, "prace": 602, "max": 323, "bajty": 319370, "souboru": 14}, "dl": [[2166, 323]], "heap": 4396523, "u": "r5x68139.localhost:18833", "popis": [0, "mirasky", "ja", "pomala", 6]}
+{"i": 6, "h": {"t": 196, "prace": 65, "max": 11, "bajty": 498402, "souboru": 56}, "dl": [], "heap": 18070785, "u": "r6x68139.localhost:18832", "popis": [0, "mapemo", "cs", "rychla", 1]}
+{"i": 7, "h": {"t": 611, "prace": 492, "max": 141, "bajty": 498402, "souboru": 56}, "dl": [[727, 223], [1003, 336]], "heap": 17782948, "u": "r7x68139.localhost:18832", "popis": [0, "mapemo", "cs", "rychla", 6]}
+{"i": 8, "h": {"t": 5313, "prace": 697, "max": 140, "bajty": 498402, "souboru": 56}, "dl": [], "heap": 12851087, "u": "r8x68139.localhost:18834", "popis": [0, "mapemo", "cs", "pomala", 6]}
+{"i": 9, "h": {"t": 159, "prace": 59, "max": 18, "bajty": 554252, "souboru": 59}, "dl": [], "heap": 18256159, "u": "r9x68139.localhost:18832", "popis": [0, "mapemo", "ja", "rychla", 1]}
+{"i": 10, "h": {"t": 637, "prace": 511, "max": 152, "bajty": 554252, "souboru": 59}, "dl": [[837, 220], [1057, 447]], "heap": 20612375, "u": "r10x68139.localhost:18832", "popis": [0, "mapemo", "ja", "rychla", 6]}
+{"i": 11, "h": {"t": 6288, "prace": 1799, "max": 216, "bajty": 554252, "souboru": 59}, "dl": [[6072, 216]], "heap": 14021753, "u": "r11x68139.localhost:18834", "popis": [0, "mapemo", "ja", "pomala", 6]}
+{"i": 12, "h": {"t": 130, "prace": 79, "max": 46, "bajty": 414450, "souboru": 17}, "dl": [], "heap": 3717723, "u": "r12x68139.localhost:18831", "popis": [1, "mirasky", "cs", "rychla", 1]}
+{"i": 13, "h": {"t": 526, "prace": 449, "max": 276, "bajty": 414450, "souboru": 17}, "dl": [[250, 276]], "heap": 4052419, "u": "r13x68139.localhost:18831", "popis": [1, "mirasky", "cs", "rychla", 6]}
+{"i": 14, "h": {"t": 2504, "prace": 625, "max": 331, "bajty": 320650, "souboru": 15}, "dl": [[2174, 331]], "heap": 4092256, "u": "r14x68139.localhost:18833", "popis": [1, "mirasky", "cs", "pomala", 6]}
+{"i": 15, "h": {"t": 168, "prace": 83, "max": 50, "bajty": 415203, "souboru": 17}, "dl": [], "heap": 4994469, "u": "r15x68139.localhost:18831", "popis": [1, "mirasky", "ja", "rychla", 1]}
+{"i": 16, "h": {"t": 585, "prace": 509, "max": 317, "bajty": 415203, "souboru": 17}, "dl": [[268, 317]], "heap": 4099689, "u": "r16x68139.localhost:18831", "popis": [1, "mirasky", "ja", "rychla", 6]}
+{"i": 17, "h": {"t": 2446, "prace": 523, "max": 272, "bajty": 321026, "souboru": 15}, "dl": [[2174, 272]], "heap": 3957776, "u": "r17x68139.localhost:18833", "popis": [1, "mirasky", "ja", "pomala", 6]}
+{"i": 18, "h": {"t": 184, "prace": 55, "max": 10, "bajty": 498402, "souboru": 56}, "dl": [], "heap": 17656616, "u": "r18x68139.localhost:18832", "popis": [1, "mapemo", "cs", "rychla", 1]}
+{"i": 19, "h": {"t": 565, "prace": 463, "max": 140, "bajty": 498402, "souboru": 56}, "dl": [[758, 203], [962, 380]], "heap": 17812379, "u": "r19x68139.localhost:18832", "popis": [1, "mapemo", "cs", "rychla", 6]}
+{"i": 20, "h": {"t": 5808, "prace": 1526, "max": 193, "bajty": 498402, "souboru": 56}, "dl": [[8243, 322]], "heap": 15968058, "u": "r20x68139.localhost:18834", "popis": [1, "mapemo", "cs", "pomala", 6]}
+{"i": 21, "h": {"t": 167, "prace": 67, "max": 17, "bajty": 554252, "souboru": 59}, "dl": [], "heap": 18174555, "u": "r21x68139.localhost:18832", "popis": [1, "mapemo", "ja", "rychla", 1]}
+{"i": 22, "h": {"t": 654, "prace": 523, "max": 164, "bajty": 554252, "souboru": 59}, "dl": [[841, 224], [1066, 360]], "heap": 20757269, "u": "r22x68139.localhost:18832", "popis": [1, "mapemo", "ja", "rychla", 6]}
+{"i": 23, "h": {"t": 6355, "prace": 1707, "max": 290, "bajty": 554252, "souboru": 59}, "dl": [[6065, 290], [8745, 455]], "heap": 17882990, "u": "r23x68139.localhost:18834", "popis": [1, "mapemo", "ja", "pomala", 6]}
+{"i": 24, "h": {"t": 124, "prace": 77, "max": 45, "bajty": 414450, "souboru": 17}, "dl": [], "heap": 3782841, "u": "r24x68139.localhost:18831", "popis": [2, "mirasky", "cs", "rychla", 1]}
+{"i": 25, "h": {"t": 559, "prace": 480, "max": 297, "bajty": 414450, "souboru": 17}, "dl": [[262, 297]], "heap": 4035827, "u": "r25x68139.localhost:18831", "popis": [2, "mirasky", "cs", "rychla", 6]}
+{"i": 26, "h": {"t": 2490, "prace": 584, "max": 324, "bajty": 320273, "souboru": 15}, "dl": [[2166, 324]], "heap": 4067058, "u": "r26x68139.localhost:18833", "popis": [2, "mirasky", "cs", "pomala", 6]}
+{"i": 27, "h": {"t": 163, "prace": 81, "max": 49, "bajty": 415203, "souboru": 17}, "dl": [], "heap": 4804537, "u": "r27x68139.localhost:18831", "popis": [2, "mirasky", "ja", "rychla", 1]}
+{"i": 28, "h": {"t": 592, "prace": 512, "max": 329, "bajty": 415203, "souboru": 17}, "dl": [[263, 329]], "heap": 4112607, "u": "r28x68139.localhost:18831", "popis": [2, "mirasky", "ja", "rychla", 6]}
+{"i": 29, "h": {"t": 2385, "prace": 469, "max": 211, "bajty": 321026, "souboru": 15}, "dl": [[2174, 211]], "heap": 4651597, "u": "r29x68139.localhost:18833", "popis": [2, "mirasky", "ja", "pomala", 6]}
+{"i": 30, "h": {"t": 203, "prace": 69, "max": 17, "bajty": 498402, "souboru": 56}, "dl": [], "heap": 18067692, "u": "r30x68139.localhost:18832", "popis": [2, "mapemo", "cs", "rychla", 1]}
+{"i": 31, "h": {"t": 576, "prace": 450, "max": 140, "bajty": 498402, "souboru": 56}, "dl": [[771, 202]], "heap": 21164771, "u": "r31x68139.localhost:18832", "popis": [2, "mapemo", "cs", "rychla", 6]}
+{"i": 32, "h": {"t": 5857, "prace": 1554, "max": 194, "bajty": 498402, "souboru": 56}, "dl": [[8287, 463]], "heap": 19287503, "u": "r32x68139.localhost:18834", "popis": [2, "mapemo", "cs", "pomala", 6]}
+{"i": 33, "h": {"t": 167, "prace": 66, "max": 17, "bajty": 554252, "souboru": 59}, "dl": [], "heap": 17313501, "u": "r33x68139.localhost:18832", "popis": [2, "mapemo", "ja", "rychla", 1]}
+{"i": 34, "h": {"t": 622, "prace": 504, "max": 107, "bajty": 554252, "souboru": 59}, "dl": [[771, 286], [1065, 221], [1286, 319]], "heap": 16051661, "u": "r34x68139.localhost:18832", "popis": [2, "mapemo", "ja", "rychla", 6]}
+{"i": 35, "h": {"t": 7527, "prace": 1727, "max": 167, "bajty": 554252, "souboru": 59}, "dl": [[10253, 548]], "heap": 19070643, "u": "r35x68139.localhost:18834", "popis": [2, "mapemo", "ja", "pomala", 6]}
