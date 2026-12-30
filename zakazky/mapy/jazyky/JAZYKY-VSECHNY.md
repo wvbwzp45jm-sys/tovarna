@@ -6,7 +6,7 @@
 - Vyjde ve **162 zemích** (App Store 160, jen Google Play Bangladéš a Etiopie). Úředních jazyků mají **107**. Zapnutých máme 14 a pokrývají aspoň jeden úřední jazyk ve 115 zemích, chybí ve **47**.
 - Navrhuju přidat **51 jazyků v 5 dávkách**. Pak zůstanou bez úředního jazyka 4 země: Bhútán, Maledivy, Tádžikistán a Turkmenistán. 42 jazyků nenavrhuju, důvody jsou níže.
 - **Rodilý mluvčí nečte nic.** Od 3. dávky je to skutečné riziko: v malých jazycích chyby sami nepoznáme.
-- Brzdí to tři věci: velikost appky (od 2. dávky), kód schvalovače pro iPhone (každá dávka) a písmo pro rumunštinu, řečtinu a azbuku.
+- Brzdí to tři věci: velikost appky (už u 1. dávky), kód schvalovače pro iPhone (každá dávka) a písmo pro rumunštinu, řečtinu a azbuku.
 
 ## Dávky
 Lidé = miliony uživatelů internetu v našich zemích, strop trhu, ne odhad hráčů. Bez hvězdičky z podkladu Výzkumu, s hvězdičkou můj odhad.
@@ -86,7 +86,7 @@ Po 5 dávkách zůstanou bez úředního jazyka Bhútán a Maledivy (čeká je a
 ## Co je potřeba předem
 1. **Kód schvalovače, pro každou dávku.** iPhone nabídne appku v jazyce telefonu, jen když je jazyk zapsaný v nativním projektu. Zapsaných je dnešních 14. Bez toho si Švéd musí jazyk přepnout v nastavení hry sám. Nahrávání do TestFlightu změnu projektu bez schválení zastaví.
 2. **Stažení jmen měst z Wikidat** (CC0) pro jazyky bez NE a 335 měst, která NE nepokrývá. Bez toho bych jména psala z hlavy. Potřebuju svolení ke stahování.
-3. **Velikost.** Ostrá verze pro iPhone má asi 26 MB. Jazyk latinkou přidá asi 0,9 MB, jiná písma 1,0 až 1,4 MB, protože karty se dodávají zvlášť pro každý jazyk. Po 1. dávce to bude asi 42 MB, 2. dávka už by strop 50 MB překročila. Před ní proto texty zabalit (gzip, hra je rozbalí při čtení; změřeno na němčině, arabštině a thajštině: zbude asi čtvrtina). iPhone to umí od iOS 16.4, my podporujeme od 16.0, takže je potřeba náhradní cesta nebo zvednout nejnižší verzi.
+3. **Velikost, a to už u 1. dávky.** Appka v iPhonu má 33,8 MB (nahrání 30. 12. v 17:41), do stropu 50 MB zbývá asi 16 MB. Jazyk latinkou přidá asi 0,9 MB, jiná písma 1,0 až 1,4 MB, protože karty se dodávají zvlášť pro každý jazyk. 1. dávka zabere asi 16 MB a strop vyčerpá nebo těsně překročí. Texty proto zabalit ještě před sloučením 1. dávky (gzip, hra je rozbalí při čtení; změřeno na němčině, arabštině a thajštině: zbude asi čtvrtina). iPhone to umí od iOS 16.4, my podporujeme od 16.0, takže je potřeba náhradní cesta nebo zvednout nejnižší verzi. Překládat se dá začít hned.
 4. **Strop 400 kB na jazyk** (bez karet): thajština má dnes nejvíc, v ostré verzi 265 kB. Barmština, khmerština, gruzínština, sinhálština, tamilština a bengálština ho mohou překročit, změřit na první.
 5. **Písmo.** Naše písmo neumí ș, ț, ə, řečtinu ani azbuku. Celá řečtina a azbuka půjdou systémovým písmem jako dnes arabština. V rumunštině a ázerbájdžánštině by se písma míchala uvnitř slova, tam celý jazyk systémovým.
 
