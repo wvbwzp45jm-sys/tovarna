@@ -1,0 +1,822 @@
+{
+ "ms": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Republik Demokratik Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republik Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ],
+  "tvary/britanie": [
+   "Britain Besar",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "tvary/mindanao": [
+   "Mindanao",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/dansko/kodan": [
+   "Copenhagen",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/italie/benatky": [
+   "Venice",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/indonesie/surabaja": [
+   "Surabaya",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/indonesie/jambi": [
+   "Jambi",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/indonesie/pontianak": [
+   "Pontianak",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/indonesie/samarinda": [
+   "Samarinda",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "tvary/ryn": [
+   "Rhine",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "ro": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Priștina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Republica Democrată Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republica Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/kryvyjrih": [
+   "Krîvîi Rih",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/ukrajina/lvov": [
+   "Lviv",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "tvary/hokkaido": [
+   "Hokkaido",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/madarsko/szolnok": [
+   "Szolnok",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/mexiko/puebla": [
+   "Puebla",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/norsko/alesund": [
+   "Ålesund",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/norsko/bodo": [
+   "Bodø",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/norsko/lillehammer": [
+   "Lillehammer",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "hu": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Kongói Demokratikus Köztársaság",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Kongói Köztársaság",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Mianmar",
+   "CLDR bez závorky"
+  ],
+  "tvary/svazijsko": [
+   "Eswatini",
+   "dnešní jméno, CLDR má Szváziföld"
+  ],
+  "mesta/jihoafricka/eastlondon": [
+   "East London",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "sv": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Demokratiska republiken Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republiken Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/kyjev": [
+   "Kyjiv",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/saudskaarabie/mekka": [
+   "Mecka",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "pt-PT": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "República Democrática do Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "República do Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Mianmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/cernihiv": [
+   "Chernihiv",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/ukrajina/luhansk": [
+   "Luhansk",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "tvary/mississippi": [
+   "Mississípi",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "tvary/pobrezislonoviny": [
+   "Costa do Marfim",
+   "CLDR bez závorky"
+  ]
+ },
+ "da": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Den Demokratiske Republik Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republikken Congo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ]
+ },
+ "fi": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Kongon demokraattinen tasavalta",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Kongon tasavalta",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/saudskaarabie/chamismusajt": [
+   "Khamis Mushait",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "nb": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Pristina",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Den demokratiske republikken Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republikken Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Myanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/nigerie/benincity": [
+   "Benin City",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "sk": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Priština",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Konžská demokratická republika",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Konžská republika",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Mjanmarsko",
+   "CLDR bez závorky"
+  ],
+  "tvary/palestina": [
+   "Palestína",
+   "pravidlo: jen jméno"
+  ],
+  "mesta/thajsko/pattaja": [
+   "Pattaya",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "hr": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Priština",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Demokratska Republika Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republika Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Mjanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/luhansk": [
+   "Luhansk",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/ukrajina/cernihiv": [
+   "Černihiv",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/rakousko/sanktpolten": [
+   "Sankt Pölten",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/madagaskar/antsirabe": [
+   "Antsirabe",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/belorusko/barysav": [
+   "Barysaŭ",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "sl": {
+  "mesta/kosovo/dakovica": [
+   "Gjakova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/gnjilane": [
+   "Gjilan",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovopolje": [
+   "Fushë Kosova",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/kosovskamitrovica": [
+   "Mitrovica",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pec": [
+   "Peja",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/podujevo": [
+   "Podujeva",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/prizren": [
+   "Prizren",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/urosevac": [
+   "Ferizaj",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/vucitrn": [
+   "Vushtrri",
+   "pravidlo: v latince albánské jméno jako v de, pl a it"
+  ],
+  "mesta/kosovo/pristina": [
+   "Priština",
+   "zavedené jméno"
+  ],
+  "tvary/demokratickekongo": [
+   "Demokratična republika Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Republika Kongo",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Mjanmar",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/cernihiv": [
+   "Černihiv",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/ukrajina/luhansk": [
+   "Luhansk",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "mesta/ukrajina/kryvyjrih": [
+   "Krivi Rih",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "tvary/fyn": [
+   "Fyn",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/recko/ioannina": [
+   "Ioannina",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "uk": {
+  "tvary/demokratickekongo": [
+   "Демократична Республіка Конго",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Республіка Конго",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Мʼянма",
+   "CLDR bez závorky"
+  ],
+  "mesta/portugalsko/portimao": [
+   "Портіман",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ },
+ "el": {
+  "tvary/demokratickekongo": [
+   "Λαϊκή Δημοκρατία του Κονγκό",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "Δημοκρατία του Κονγκό",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "Μιανμάρ",
+   "CLDR bez závorky"
+  ],
+  "mesta/ukrajina/luhansk": [
+   "Λουχάνσκ",
+   "pravidlo: přepis z ukrajinštiny, z vlastní znalosti"
+  ],
+  "tvary/luzon": [
+   "Λουζόν",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/turecko/denizli": [
+   "Ντενιζλί",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/kolumbie/pasto": [
+   "Πάστο",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "tvary/bosna": [
+   "Βοσνία και Ερζεγοβίνη",
+   "CLDR má pomlčku"
+  ]
+ },
+ "he": {
+  "tvary/demokratickekongo": [
+   "הרפובליקה הדמוקרטית של קונגו",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/kongo": [
+   "הרפובליקה של קונגו",
+   "dvě Konga se liší slovem, z vlastní znalosti"
+  ],
+  "tvary/myanmar": [
+   "מיאנמר",
+   "CLDR bez závorky"
+  ],
+  "mesta/kolumbie/cali": [
+   "קאלי",
+   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ]
+ }
+}
