@@ -1,0 +1,114 @@
+# Mapemo: jazyky všech zemí, kde vyjde (30. 12. 2026)
+
+**Zadání (Vojta 30. 12.):** „Chci všechny jazyky co jdou a všechny jazyky států ve kterých budeme appku mít dostupnout. Švédské popisky pro švédskou verzi Mapema“
+
+## Závěr
+- Vyjde ve **162 zemích** (App Store 160, jen Google Play Bangladéš a Etiopie). Úředních jazyků mají **107**. Zapnutých máme 14 a pokrývají aspoň jeden úřední jazyk ve 115 zemích, chybí ve **47**.
+- Navrhuju přidat **51 jazyků v 5 dávkách**. Pak zůstanou bez úředního jazyka 4 země: Bhútán, Maledivy, Tádžikistán a Turkmenistán. 42 jazyků nenavrhuju, důvody jsou níže.
+- **Rodilý mluvčí nečte nic.** Od 3. dávky je to skutečné riziko: v malých jazycích chyby sami nepoznáme.
+- Brzdí to tři věci: velikost appky (od 2. dávky), kód schvalovače pro iPhone (každá dávka) a písmo pro rumunštinu, řečtinu a azbuku.
+
+## Dávky
+Lidé = miliony uživatelů internetu v našich zemích, strop trhu, ne odhad hráčů. Bez hvězdičky z podkladu Výzkumu, s hvězdičkou můj odhad.
+Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí: všude Unicode CLDR 49, máme v počítači. Jména měst: NE = Natural Earth už máme (506 z 691 starších měst), W = musí se stáhnout z Wikidat.
+
+### 1. dávka: 16 jazyků z karty (asi 180 mil.)
+| Jazyk | Lidé | Obchod | Písmo a směr | Města |
+|---|---|---|---|---|
+| ukrajinština | 27 | A G | azbuka, systémové | NE |
+| nizozemština | 24 | A G | latinka | hotová |
+| tradiční čínština | 22 | A G | systémové | hotová |
+| malajština | 20 | A G | latinka | W |
+| rumunština | 18 | A G | ș a ț v našem písmu chybí | W |
+| řečtina | 10 | A G | systémové | NE |
+| maďarština | 9 | A G | latinka | NE |
+| švédština | 9 | A G | latinka | NE |
+| portugalština (Portugalsko, Afrika) | 9* | A G | latinka | upravit z brazilské |
+| hebrejština | 6* | A G | systémové, zprava doleva | NE |
+| dánština | 6* | A G | latinka | W |
+| finština | 5* | A G | latinka | W |
+| norština | 5* | A G | latinka | W |
+| slovenština | 4* | A G | latinka | W |
+| chorvatština | 4* | A G | latinka | W |
+| slovinština | 2* | A G | latinka | W |
+
+Nizozemština a tradiční čínština už ve hře jsou, chybí jim karty 73 tvarů a 841 měst.
+
+### 2. dávka: zbytek Evropy a Kavkaz, 15 jazyků (asi 75 mil.)
+| Jazyk | Lidé | Obchod | Písmo | Poznámka |
+|---|---|---|---|---|
+| ruština | 26 | A G | azbuka | Kazachstán, Kyrgyzstán; hra přeložená, chybí karty. Není to vydání v Rusku |
+| katalánština | 8* | A G | latinka | |
+| srbština | 7* | G | azbuka | |
+| ázerbájdžánština | 8* | G | ə v našem písmu chybí | |
+| bulharština | 5* | G | azbuka | |
+| albánština | 4* | G | latinka | Albánie, Kosovo, Severní Makedonie, Černá Hora |
+| gruzínština | 3* | G | systémové | |
+| bosenština | 3* | jen ve hře | latinka | úprava chorvatštiny |
+| litevština | 2* | G | latinka | |
+| arménština | 2* | G | systémové | |
+| makedonština | 1* | G | azbuka | |
+| lotyština | 1* | G | latinka | |
+| estonština | 1* | G | latinka | |
+| islandština | 0,4* | G | latinka | |
+| galicijština | 2* | G | latinka | |
+
+### 3. dávka: velké jazyky Asie a Afriky, 7 jazyků (asi 200 mil.)
+| Jazyk | Lidé | Obchod | Písmo | Poznámka |
+|---|---|---|---|---|
+| bengálština | 89 | A G | systémové | Bangladéš je jen na Google Play |
+| filipínština | 35 | G | latinka | hodně lidí tam hraje anglicky |
+| svahilština | 27 | G | latinka | totéž |
+| amharština | 12* | G | systémové | jen Google Play |
+| barmština | 20* | G | systémové | |
+| zjednodušená čínština | 12 | A G | systémové | Singapur; hra přeložená, chybí karty |
+| tamilština | 4* | A G | systémové | Srí Lanka, Singapur |
+
+### 4. dávka: Střední a jihovýchodní Asie, 8 jazyků (asi 75 mil.)
+uzbečtina 24 (jen ve hře), perština pro Afghánistán 5* (G, zprava doleva), kazaština 15* (G), khmerština 10* (G), sinhálština 9* (G), kyrgyzština 5* (G), laoština 5* (G), mongolština 3* (G). Města všude W.
+
+### 5. dávka: jazyky dvojjazyčných zemí a poslední malé, 5 jazyků
+afrikánština a zulština (Jižní Afrika, G), baskičtina (G), rétorománština (G), irština (jen ve hře). Skoro všichni umějí i jazyk, který už máme, přínos je malý.
+Hindština a vietnamština: hra je má přeložené, úřední jazyk žádné naší země to ale není a dohromady přidají asi 3 mil. lidí. Zapnout je můžeme kdykoli po doplnění karet.
+
+## Co nejde nebo nedoporučuju
+| Jazyky | Proč |
+|---|---|
+| ajmarština, guaraní, čičevština, fidžijština, fidžijská hindština, tok pisin, hiri motu, bislama, nauruština, palauština, seychelská kreolština, svazijština, tsonga, venda, jižní ndebele, afarština, maledivština | CLDR nemá ani jména zemí a neumí je žádný z obchodů. Překlad bychom neměli podle čeho zkontrolovat |
+| setswana, sotho, severní sotho, rwandština | CLDR jména zemí nemá, obchody je neumí |
+| dzongkha, kečuánština, maorština, tongánština, malgaština, šonština, severní ndebele, xhoština, oromština, tigriňa, somálština | jména zemí v CLDR jsou, obchody je neumí a kvalitu překladu neumím zaručit. V těch zemích máme angličtinu, francouzštinu, španělštinu nebo amharštinu, kromě Bhútánu |
+| turkmenština, tádžičtina, paštština | totéž, náhradní jazyk ale nemáme: Turkmenistán a Tádžikistán by zůstaly s ruštinou, Afghánistán s perštinou |
+| kurdština (Irák) | CLDR 49 v počítači má kurmándží latinkou, v Iráku se úředně píše sorání arabským písmem |
+| berberština, černohorština, nynorsk, lucemburština, maltština, velština | obchody je neumějí a lidé tam čtou jazyk, který máme nebo budeme mít |
+
+Po 5 dávkách zůstanou bez úředního jazyka Bhútán a Maledivy (čeká je angličtina) a Turkmenistán a Tádžikistán (ruština, pokud ji mají v telefonu).
+
+## Co je potřeba předem
+1. **Kód schvalovače, pro každou dávku.** iPhone nabídne appku v jazyce telefonu, jen když je jazyk zapsaný v nativním projektu. Zapsaných je dnešních 14. Bez toho si Švéd musí jazyk přepnout v nastavení hry sám. Nahrávání do TestFlightu změnu projektu bez schválení zastaví.
+2. **Stažení jmen měst z Wikidat** (CC0) pro jazyky bez NE a 335 měst, která NE nepokrývá. Bez toho bych jména psala z hlavy. Potřebuju svolení ke stahování.
+3. **Velikost.** Ostrá verze pro iPhone má asi 26 MB. Jazyk latinkou přidá asi 0,9 MB, jiná písma 1,0 až 1,4 MB, protože karty se dodávají zvlášť pro každý jazyk. Po 1. dávce to bude asi 42 MB, 2. dávka už by strop 50 MB překročila. Před ní proto texty zabalit (gzip, hra je rozbalí při čtení; změřeno na němčině, arabštině a thajštině: zbude asi čtvrtina). iPhone to umí od iOS 16.4, my podporujeme od 16.0, takže je potřeba náhradní cesta nebo zvednout nejnižší verzi.
+4. **Strop 400 kB na jazyk** (bez karet): thajština má dnes nejvíc, v ostré verzi 265 kB. Barmština, khmerština, gruzínština, sinhálština, tamilština a bengálština ho mohou překročit, změřit na první.
+5. **Písmo.** Naše písmo neumí ș, ț, ə, řečtinu ani azbuku. Celá řečtina a azbuka půjdou systémovým písmem jako dnes arabština. V rumunštině a ázerbájdžánštině by se písma míchala uvnitř slova, tam celý jazyk systémovým.
+
+## Rozsah a odhad
+Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílkům 115 tisíc, karty 210 tisíc (z toho města 172 tisíc), ovládání a ostatní 23 tisíc, zásady 5 tisíc.
+
+| Dávka | Jazyků | Čas AI, odhad |
+|---|---|---|
+| 1 | 16 | 7 až 9 h |
+| 2 | 15 | 8 až 10 h |
+| 3 | 7 | 5 až 6 h |
+| 4 | 8 | 6 až 7 h |
+| 5 | 5 | 2 až 3 h |
+
+Počítáno z rychlosti psaní, k tomu druhé čtení a zkoušky; dva jazyky souběžně to zkrátí skoro na polovinu. Kolik procent týdenního limitu to vezme, **nevím**. Změřím to na švédštině a podle ní odhad opravím. Limit 8 % v zastřešující položce na všech 51 jazyků nejspíš nestačí.
+
+## Jak se jazyk dělá
+1. Jména zemí z CLDR, měst z NE a Wikidat, ručně jen výjimky. 2. Ovládání, věty a dílky, karty. 3. Druhý průchod jiným čtenářem proti angličtině. 4. Kontrola úplnosti, množných čísel, délek a směru, celá sada. 5. Obrazovky na nejmenším telefonu. Do main jde až celá dávka.
+
+## Nejisté
+- Úřední jazyky jsem psala z vlastní znalosti (`seznam.py`), sporné drobnosti neověřené.
+- Seznam App Storu je z automatického výpisu stránky Applu, seznam Google Play přímo ze stránky, obojí 30. 12.
+- Jestli iPhone nabízí jako jazyk appky i malé jazyky (irština, bosenština, uzbečtina), jsem neověřila.
+
+Zdroje: [App Store](https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations/), [Google Play](https://support.google.com/googleplay/android-developer/answer/9844778), Výzkum `JAZYKY.md` z 29. 12.
