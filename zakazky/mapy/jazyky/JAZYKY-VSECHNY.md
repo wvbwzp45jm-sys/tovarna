@@ -94,7 +94,7 @@ Po 5 dávkách zůstanou bez úředního jazyka Bhútán a Maledivy (čeká je a
 Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílkům 115 tisíc, karty 210 tisíc (z toho města 172 tisíc), ovládání a ostatní 23 tisíc, zásady 5 tisíc.
 
 **Změřeno na švédštině 30. 12.** (celý jazyk, 7 312 řádků, pět překladatelů a pět čtenářů, po částech souběžně):
-- **Čas:** překlad a druhé čtení 10 minut, s vložením, zkouškami a obrazovkami asi 25 minut.
+- **Čas:** překlad a druhé čtení 10 minut, s nástrojem, vložením, zkouškami a obrazovkami 29 minut.
 - **Limit:** asi 8 % pětihodinového okna a asi 1 % týdne. Ukazatel je v celých procentech a běží v něm i ostatní relace, takže týden je spíš 0,5 až 1,5 %. Podagenti spotřebovali 2,2 mil. tokenů.
 - **Velikost:** 865 kB (karty 692 kB, zbytek 172 kB, strop 400 kB drží). Zabaleno gzipem 240 kB.
 - **Oprav po druhém čtení je 110** (1,5 % řádků; 104 od čtenářů, 6 mých): 85 jazyk, 19 význam, 6 jméno. Žádný obrácený směr. Rodilý mluvčí nečetl.
