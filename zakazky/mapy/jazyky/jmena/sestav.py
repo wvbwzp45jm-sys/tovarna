@@ -41,6 +41,12 @@ if __name__ == "__main__":
                     if v: jiny.setdefault(l, {})[k] = [v, z]
                     elif k not in [a for a, _ in ch]: ch.append((k, "nemá Wikidata, článek ani Natural Earth"))
                     if v: ch = [c for c in ch if c[0] != k]
+            if v and odd == "mesta":   # přívěsek „obec“ k městu nepatří
+                w = re.sub(r"^(?:Municipio de|Kota|Orașul|Comuna) (?!Bharu|Kinabalu)| (?:kommune?|Kommune|vald|Municipality)$", "", v, flags=re.I)
+                if w != v and re.search(r"kommun$", v) and w.endswith("s"): w = w[:-1]   # sv: Stavangers kommun
+                if w != v and l == "et" and w.endswith("i"): w = w[:-1]   # et: Hamari vald
+                v = w
+                if l not in ("az", "tr") and (k.split("/")[1] in ("moldavsko", "rumunsko") or v == "Pogradeţ"): v = v.translate(str.maketrans("ţşŢŞ", "țșȚȘ"))
             if k in RUCNE.get(l, {}): v = RUCNE[l][k][0]; ch = [c for c in ch if c[0] != k]
             if v: o[odd][kl] = v
             elif odd == "tvary" and kl in iso: ch.append((k, "CLDR nemá"))

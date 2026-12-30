@@ -297,6 +297,50 @@
   "mesta/saudskaarabie/mekka": [
    "Mecka",
    "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/thajsko/nakhonsawan": [
+   "Nakhon Sawan",
+   "štítek Wikidat má překlep Nakhon Swan"
+  ],
+  "mesta/slovinsko/domzale": [
+   "Domžale",
+   "háček chyběl"
+  ],
+  "mesta/recko/solun": [
+   "Thessaloniki",
+   "přepis bez přízvuku"
+  ],
+  "mesta/recko/ioannina": [
+   "Ioannina",
+   "přepis bez přízvuku"
+  ],
+  "mesta/recko/serres": [
+   "Serres",
+   "běžnější přepis"
+  ],
+  "mesta/mexiko/leon": [
+   "León",
+   "bez úředního přívlastku"
+  ],
+  "mesta/mexiko/ciudadjuarez": [
+   "Ciudad Juárez",
+   "běžné jméno"
+  ],
+  "mesta/ukrajina/odesa": [
+   "Odesa",
+   "pravidlo: přepis z ukrajinštiny jako Kyjiv"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "dnešní jméno, karta vysvětluje právě tohle"
+  ],
+  "mesta/jihoafricka/mbombela": [
+   "Mbombela",
+   "dnešní jméno, karta vysvětluje právě tohle"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "žádný zdroj; ponechané anglické jméno, stejné mají i de a fr"
   ]
  },
  "pt-PT": {

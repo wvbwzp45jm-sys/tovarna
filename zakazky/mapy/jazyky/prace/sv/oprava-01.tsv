@@ -1,0 +1,23 @@
+77	Störst avvikelse: {kus}, ungefär {km}.	jazyk	„Längst ifrån: …, med ungefär“ je doslovné
+78	Nästan. Störst avvikelse: {kus}, ungefär {km}.	jazyk	totéž
+79	Den sitter. Störst avvikelse: {kus}, ungefär {km}.	jazyk	totéž
+170	Formen har två delar. Börja med vilken du vill och gå tillbaka till dess start. Rita varje del genom dess egna ringar.	jazyk	„Dra varje del“ zní, jako by se část posouvala
+182	Minska rörelse	jazyk	tak se volba jmenuje v systému iOS
+216	Linjen går ihop, nu bedöms den.	jazyk	„Ihopsatt“ je o složených dílech, ne o čáře
+220	Bind ihop åt mig	jazyk	„Sätt ihop“ je složit díly (429), čára se spojuje
+221	Din linje är inte tillbaka vid starten än. Fortsätt, eller tryck på Bind ihop åt mig.	jazyk	stejně jako tlačítko 220
+384	En bit {kde} avviker mest, med ungefär {km}.	jazyk	„Längst ifrån är en bit“ je doslovné
+385	Nästan. En bit {kde} avviker mest, med ungefär {km}.	jazyk	totéž
+386	Den sitter. En bit {kde} avviker mest, med ungefär {km}.	jazyk	totéž
+449	Störst avvikelse: {kus}.	jazyk	jednotně s 77
+450	Nästan. Störst avvikelse: {kus}.	jazyk	jednotně s 78
+451	Den sitter. Störst avvikelse: {kus}.	jazyk	jednotně s 79
+452	En bit {kde} avviker mest.	jazyk	jednotně s 384
+453	Nästan. En bit {kde} avviker mest.	jazyk	jednotně s 385
+454	Den sitter. En bit {kde} avviker mest.	jazyk	jednotně s 386
+485	Rita {co} och få minst två stjärnor för att låsa upp berättelsen, fotot och fakta.	jazyk	„Rita med minst två stjärnor“ je doslovné
+486	Rita {co} och få minst två stjärnor för att låsa upp berättelsen och fakta.	jazyk	totéž
+550	Det här har du redan gratis: {co}	jazyk	„Har du redan gratis:“ má slovosled otázky
+661	statistik: hur många gånger du har öppnat spelet, antalet teckningar och antalet dagar du har ritat; du kan stänga av räkningen i Inställningar,	vyznam	„vilka dagar“ tvrdí, že se ukládají data dnů; čeština i Nastavení mluví o počtu
+687	Vi använder mejl för att vi har ett berättigat intresse av att svara dig. Om du skriver om ett köp gör vi det också för att hantera dina rättigheter kring köpet. Du måste inte ge oss några uppgifter, men utan en mejladress kan vi inte svara. Vi fattar inga automatiserade beslut om dig och skapar ingen profil av dig.	jazyk	„kan vi bara inte svara“ zní jako „prostě nemůžeme“
+765	Ett liggande löv: en spets vid Aš till vänster, Šluknov överst, det rundade Mähren till höger.	jazyk	chybí člen, „runda“ znamená kulatá

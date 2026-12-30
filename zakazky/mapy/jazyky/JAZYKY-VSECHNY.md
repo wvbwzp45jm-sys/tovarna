@@ -93,17 +93,24 @@ Po 5 dávkách zůstanou bez úředního jazyka Bhútán a Maledivy (čeká je a
 ## Rozsah a odhad
 Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílkům 115 tisíc, karty 210 tisíc (z toho města 172 tisíc), ovládání a ostatní 23 tisíc, zásady 5 tisíc.
 
-| Dávka | Jazyků | Čas AI, odhad |
-|---|---|---|
-| 1 | 16 | 7 až 9 h |
-| 2 | 15 | 8 až 10 h |
-| 3 | 7 | 5 až 6 h |
-| 4 | 8 | 6 až 7 h |
-| 5 | 5 | 2 až 3 h |
+**Změřeno na švédštině 30. 12.** (celý jazyk, 7 312 řádků, pět překladatelů a pět čtenářů, po částech souběžně):
+- **Čas:** překlad a druhé čtení 10 minut, s vložením, zkouškami a obrazovkami asi 25 minut.
+- **Limit:** asi 8 % pětihodinového okna a asi 1 % týdne. Ukazatel je v celých procentech a běží v něm i ostatní relace, takže týden je spíš 0,5 až 1,5 %. Podagenti spotřebovali 2,2 mil. tokenů.
+- **Velikost:** 865 kB (karty 692 kB, zbytek 172 kB, strop 400 kB drží). Zabaleno gzipem 240 kB.
+- **Oprav po druhém čtení je 110** (1,5 % řádků; 104 od čtenářů, 6 mých): 85 jazyk, 19 význam, 6 jméno. Žádný obrácený směr. Rodilý mluvčí nečetl.
 
-Počítáno z rychlosti psaní, k tomu druhé čtení a zkoušky; dva jazyky souběžně to zkrátí skoro na polovinu. Kolik procent týdenního limitu to vezme, **nevím**. Změřím to na švédštině a podle ní odhad opravím. Limit 8 % v zastřešující položce na všech 51 jazyků nejspíš nestačí.
+| Dávka | Zbývá jazyků | Čas AI, odhad | Týdenní limit, odhad |
+|---|---|---|---|
+| 1 | 15 (z toho 2 jen karty) | 5 až 7 h | 14 až 20 % |
+| 2 | 15 (1 jen karty) | 6 až 8 h | 16 až 22 % |
+| 3 | 7 (1 jen karty) | 3 až 4 h | 9 až 13 % |
+| 4 | 8 | 4 až 5 h | 11 až 16 % |
+| 5 | 5 | 2 h | 5 až 7 % |
+
+Odhad je ze změřené švédštiny, jazykům mimo latinku jsem přidala polovinu. Dohromady 55 až 78 % jednoho týdne, takže nejméně dva týdny vedle ostatní práce. Do jednoho pětihodinového okna se vejde 8 až 11 jazyků. Limit 8 % v zastřešující položce nestačí.
 
 ## Jak se jazyk dělá
+Nástroj `preklad.py` (podklad, kontrola, vloz), zadání `ZADANI-JAZYK.md` a `ZADANI-DRUHE-CTENI.md`, slovníček `SLOVNICEK-<jazyk>.md`, texty `prace/<jazyk>/`. Kde se jazyk zapisuje do hry: `nastaveni.js`, `karty.py`, `nastaveni-obrazovka.js`, `staty.js` (KRATCE), `pojistka.js`, `zasady.js`, jména vnitřních států, `jazyky_test.mjs`; `prepinace.js` (JAZYKY) až s celou dávkou a kódem schvalovače; k tomu seznamy v `native_test.py` a počty jazyků ve `federace_test.mjs` a `jen_nezbytne_test.mjs`.
 1. Jména zemí z CLDR, měst z NE a Wikidat, ručně jen výjimky. 2. Ovládání, věty a dílky, karty. 3. Druhý průchod jiným čtenářem proti angličtině. 4. Kontrola úplnosti, množných čísel, délek a směru, celá sada. 5. Obrazovky na nejmenším telefonu. Do main jde až celá dávka.
 
 ## Nejisté

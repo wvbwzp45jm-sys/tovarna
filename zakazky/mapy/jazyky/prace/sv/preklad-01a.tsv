@@ -1,0 +1,723 @@
+1	Tillbaka
+2	{n} %
+3	{n} km
+4	{n} mile
+5	{n} miles
+6	i dag
+7	i morgon
+8	om {n} dag
+9	om {n} dagar
+10	I dag
+11	Repetera
+12	Rita vidare
+13	Du har en påbörjad teckning: {co}. Linjen finns kvar.
+14	Börja med din första form. Följ linjen, prova sedan med bara prickar.
+15	Ny form: {co}
+16	Det räcker för i dag. Inget går förlorat.
+17	Inget mer väntar i dag.
+18	den hamnade fel sist
+19	i dag utan linjen
+20	dags att fräscha upp den
+21	Du har gjort mycket i dag. Du kan lägga till en ny form ändå, det blir bara mer att repetera i morgon.
+22	Rita först dina tre nya former ur minnet. Du kan lägga till fler nu, men då blir det fler former som väntar på dig.
+23	Du har ritat alla former.
+24	Du har ritat alla upplåsta former.
+25	Du har gjort mycket i dag. Rita gärna vidare, det blir bara mer att repetera i morgon.
+26	Tre former väntar på att ritas ur minnet för första gången. Du kan rita en till, men då blir det fler former som väntar på dig.
+27	Centraleuropa
+28	Europa
+29	Världen
+30	inte ritad än
+31	Dina framsteg sparas inte just nu. De försvinner när du stänger spelet.
+32	Den senaste sparningen var skadad. Du fortsätter från en säkerhetskopia.
+33	Följ
+34	Med prickar
+35	Färre prickar
+36	Två prickar
+37	Utan prickar
+38	Hela linjen syns.
+39	Prickar längs varje bit.
+40	Prickar bara där bitarna möts.
+41	En tom karta med bara två prickar.
+42	Bara starten, inga andra prickar.
+43	Rita för första gången
+44	Rita
+45	Nivåer
+46	bäst {p}
+47	Titta noga. Formen försvinner och sedan ritar du den.
+48	Fortsätt från slutet av din linje till den andra ringen.
+49	Fortsätt vid ringen i slutet av din linje, eller rensa den.
+50	Fyll i biten: {kus}. {pomucka}
+51	Följ linjen mellan ringarna: {kus}. {pomucka}
+52	Följ linjen hela vägen runt till starten. Börja vid den fyllda ringen.
+53	Följ linjen från den fyllda ringen till andra änden och lyft fingret där.
+54	Rita konturen genom alla ringar och gå tillbaka till starten.
+55	Rita floden genom alla ringar, från den fyllda till andra änden.
+56	Rita {co} genom båda ringarna och tillbaka till starten.
+57	Rita hela floden från den ena ringen till den andra.
+58	Rita hela konturen ur minnet. Den börjar vid ringen.
+59	Rita hela floden ur minnet. Den börjar vid ringen.
+60	Ritpapper: {co}
+61	Ångra
+62	Rensa
+63	Tjuvkika: visa formen en kort stund
+64	Din linje är borta.
+65	Ta tillbaka den
+66	{n} av 3 stjärnor
+67	din linje
+68	den riktiga
+69	Den streckade delen räknas inte.
+70	Linjen är för kort, försök igen.
+71	Konturen slutar inte där den började. Dra den hela vägen tillbaka till starten nästa gång.
+72	Krökarna saknas. Se efter var linjen svänger.
+73	Formen sitter, men allt ligger ungefär {km} för långt åt {smer}.
+74	Formen sitter, den är bara för stor.
+75	Formen sitter, den är bara för liten.
+76	Allt stämmer.
+77	Längst ifrån: {kus}, med ungefär {km}.
+78	Nästan. Längst ifrån: {kus}, med ungefär {km}.
+79	Den sitter. Längst ifrån: {kus}, med ungefär {km}.
+80	Den biten stämmer.
+81	Fel med ungefär {km}.
+82	Förut var det {km}.
+83	Förut: {a}.
+84	Ditt bästa hittills, förut {a}.
+85	Ditt bästa på den här nivån: {a}.
+86	norr
+87	nordost
+88	öster
+89	sydost
+90	söder
+91	sydväst
+92	väster
+93	nordväst
+94	Rita allt igen
+95	Öva på den biten
+96	Den biten igen
+97	En gång till
+98	Igen, med hjälplinje
+99	Nu utan hjälplinje
+100	Nästa
+101	Nu med bara prickar
+102	Svårare nivå
+103	Tillbaka till atlasen
+104	Tillbaka till atlasen
+105	Klart för i dag
+106	Till atlasen
+107	Städer
+108	Placera städer
+109	{n} av {z}: var ligger {mesto}?
+110	{mesto}: träff, fel med bara {km}.
+111	{mesto}: fel med {km}.
+112	Inställningar
+113	Ljud och vibration
+114	Ljudeffekter
+115	Musik
+116	Vibration
+117	Ljudvolym
+118	Musikvolym
+119	Låg
+120	Medel
+121	Hög
+122	Språk
+123	Om kartdata
+124	Kartformerna kommer från Natural Earth (fria att använda, public domain) och är förenklade så att du kan rita dem med fingret. De duger inte till att mäta eller navigera med.
+125	Raderar teckningar, resultat, repetitionsplanen, inställningar, meddelanden och statistik.
+126	Radera framsteg
+127	Radera alla framsteg?
+128	Raderar teckningar, resultat, repetitionsplanen, inställningar, meddelanden och statistik. Det går inte att ångra.
+129	Behåll
+130	Radera allt
+131	Färgen har bleknat lite. Rita en gång så kommer den tillbaka.
+132	Färgerna har bleknat lite. Rita varje form en gång så kommer färgen tillbaka.
+133	i dag utan linjen
+134	sist stämde den bara med lite hjälp
+135	{n} till får vänta till i morgon.
+136	{n} till får vänta till i morgon.
+137	Repetera resten också
+138	Ny form ändå
+139	Rita ur minnet: {co}
+140	värd ett försök till
+141	flod
+142	ö
+143	land
+144	territorium
+145	Tjuvkika
+146	Du tjuvkikade. Prova utan i morgon.
+147	Det är för många linjer ovanpå varandra. Rita formen med en enda linje.
+148	Världsdel
+149	Vad som visas
+150	{n} av {z} ritade
+151	Här finns inget än.
+152	låst
+153	En annan världsdel. Låst än så länge.
+154	Hela världen
+155	Europa
+156	Afrika
+157	Asien
+158	Nordamerika
+159	Sydamerika
+160	Australien och Oceanien
+161	Alla
+162	Länder
+163	Floder
+164	Öar
+165	Den här formen är låst än så länge.
+166	Formen har två delar, börja med vilken du vill.
+167	Nu den andra delen. Börja vid dess fyllda ring.
+168	Storbritannien
+169	En hel del saknas: {cast}.
+170	Formen har två delar. Börja med vilken du vill och gå tillbaka till dess start. Dra varje del genom dess egna ringar.
+171	{cast} ligger fel, för långt åt {smer}.
+172	Du har ritat {cast} för stort.
+173	Du har ritat {cast} för litet.
+174	{cast} har fel form. Se efter var linjen svänger.
+175	Resten är ifyllt åt dig. Prova nu med ringarna.
+176	Resten är ifyllt åt dig.
+177	Sök på namn
+178	Den formen finns inte här.
+179	Det landet har vi inte än.
+180	Textstorlek
+181	Som i telefonen
+182	Minska rörelser
+183	Bara antal på den här enheten. Inget skickas av sig självt.
+184	Spelet öppnat: {spusteni}. Teckningar: {kresby}. Dagar med ritande: {dny}.
+185	Räkna statistik
+186	Radera statistik
+187	Skriv till utvecklarna
+188	Din mejlapp öppnas med meddelandet klart. Du skickar det själv.
+189	Typ av meddelande
+190	Problem
+191	Idé
+192	Jag gillar det
+193	Meddelande
+194	Öppna mejlen
+195	Meddelandet är sparat.
+196	Kopiera adressen
+197	Adressen är kopierad.
+198	Sparade meddelanden
+199	Radera meddelandet
+200	Kopiera
+201	Kopierat. Du kan klistra in det i ett meddelande eller mejl.
+202	Det går inte att kopiera här. Texten är markerad, kopiera den för hand.
+203	Integritetspolicy
+204	Tack och licenser
+205	Kartor
+206	Typsnitt
+207	Programbibliotek
+208	Kartformer, public domain. Förenklade och anpassade för att ritas med fingret.
+209	Källa: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Hela licenstexten
+214	Licenstexten kunde inte läsas in.
+215	Bedöm som den är
+216	Ihopsatt, nu bedöms den.
+217	Bedöms om {n} s. Rör vid papperet om du vill rita mer.
+218	Din linje är inte framme än. Fortsätt, eller bedöm den som den är.
+219	Din linje går inte genom alla ringar än. Fortsätt, eller bedöm den som den är.
+220	Sätt ihop åt mig
+221	Din linje är inte tillbaka vid starten än. Fortsätt, eller tryck på Sätt ihop åt mig.
+222	bit att öva på
+223	Din atlas
+224	Zooma in
+225	Zooma ut
+226	Hela Europa
+227	Hela {kde}
+228	{kde}, {n} av {z} länder ritade. Alla länder finns i listan under kartan.
+229	Karta över Europa, {n} av {z} länder ritade. Alla länder finns i listan under kartan.
+230	{kde} · {n} av {z} länder
+231	Europa · {n} av {z} länder
+232	Världen · {n} av {z} länder
+233	{n} av {z}
+234	Alla former och sök
+235	Efter region
+236	Jorden runt
+237	{n} av {z} länder
+238	Nästa: {co}
+239	Stjärnor som saknas
+240	{n} land har redan tre stjärnor
+241	{n} länder har redan tre stjärnor
+242	i din atlas
+243	bleknar
+244	Centraleuropa
+245	Västeuropa
+246	Nordeuropa
+247	Sydeuropa
+248	Sydösteuropa
+249	Östeuropa
+250	Nordafrika
+251	Västafrika
+252	Centralafrika
+253	Östafrika
+254	Södra Afrika
+255	Västasien
+256	Centralasien
+257	Sydasien
+258	Östasien
+259	Sydostasien
+260	Du repeterar {co} {kdy}
+261	En annan nivå
+262	Öva på en bit
+263	riktig kontur
+264	Fortsätt från slutet av din linje tillbaka till starten.
+265	Fortsätt från slutet av din linje till flodens andra ände.
+266	Öppna stadskartan
+267	Länder
+268	Vad som visas på kartan
+269	{co}: städer
+270	Stadskarta: {co}. Alla städer finns i listan under kartan.
+271	Du kan {n} av {z}
+272	du kan
+273	{n} av {z}
+274	Hur många städer du vill öva på
+275	Alla {n}
+276	Alla städer
+277	Du har inte ritat det här landet än. Stadskartan visar dess kontur.
+278	Karta: {co}. Piltangenterna flyttar punkten, Enter placerar den.
+279	{n} av {z} är rätt.
+280	Allt är på plats.
+281	Det gör inget, försök igen.
+282	din punkt
+283	rätt plats
+284	Försök igen: {mesto}
+285	Nästa omgång
+286	Till stadskartan
+287	Repetera städer: {co}
+288	Karta över Europa med huvudstäder. Alla länder finns i listan under kartan.
+289	Europa · du kan {n} av {z} städer
+290	Städerna kunde inte läsas in. Försök igen.
+291	staden {mesto}
+292	Städer: Wikidata (CC0) och nationella statistikmyndigheter. Gränser: Natural Earth.
+293	De första {n}
+294	Att öva på igen: {co}.
+295	Där ett namn inte fick plats har pricken sitt nummer från listan.
+296	Du kan en stad när du har träffat den i två olika omgångar. Missar du den senare får du öva på den igen.
+297	Missade: {co}.
+298	{mesto} ({km})
+299	Följ {co} med fingret.
+300	Lyft fingret när du vill och fortsätt där linjen slutar.
+301	Rita genom ringarna. Det räcker på ett ungefär.
+302	Rita {co} ur minnet.
+303	Bara den här biten {kde}, på nära håll och med linjen. En enda bit, sedan är du klar.
+304	Nu är den på kartan! Ringarna är kvar.
+305	Du klarade det: {co}! Nästan allt stämmer.
+306	Nu är den på kartan!
+307	Prova en gång till längs linjen.
+308	Prova att följa linjen först.
+309	Den biten är klar.
+310	Det stämmer!
+311	Den blir kvar på din karta.
+312	Prova utan linjen
+313	Vidare till kartan
+314	Jag kan den utantill
+315	Följ linjen
+316	Tillbaka till kartan
+317	uppe till vänster
+318	upptill
+319	uppe till höger
+320	till vänster
+321	i mitten
+322	till höger
+323	nere till vänster
+324	nedtill
+325	nere till höger
+326	Börja här
+327	Välj nästa land.
+328	En annan världsdel
+329	Ett annat land
+330	Karta, ritat: {co}.
+331	Klart för i dag
+332	Ett land i dag. Det är ditt nu.
+333	{n} länder i dag. De är dina nu.
+334	Inte nu
+335	Påminn mig i morgon
+336	Läsning och rörelse
+337	Spel
+338	App
+339	Rita så stort du kan.
+340	Rita så stort du kan.
+341	försök igen
+342	Senaste försöket: {a}. Prova en gång till.
+343	Flytta till en annan telefon
+344	Dina framsteg flyttas som en textkod. Du behöver varken konto eller nätverk.
+345	Från den här telefonen
+346	Skapa en kod och skicka den till din andra telefon. Den innehåller inga köp, meddelanden eller statistik.
+347	Skapa kod
+348	Din kod
+349	Kopiera
+350	Skicka
+351	Koden är kopierad.
+352	Det går inte att kopiera här. Koden är markerad, kopiera den för hand.
+353	Till den här telefonen
+354	Klistra in koden från din andra telefon
+355	Läs in kod
+356	Länder
+357	Städer
+358	Kort
+359	I koden: {a}. På den här telefonen nu: {b}.
+360	Framstegen på den här telefonen ersätts med framstegen från koden.
+361	Ersätt framsteg
+362	Dina framsteg har ersatts. Du kan ångra det tills du börjar rita.
+363	Ångra
+364	Dina framsteg kunde inte sparas. Inget har ändrats.
+365	Klistra in en kod först.
+366	Det här är ingen kod från Mapemo. Inget har ändrats.
+367	Koden är ofullständig eller innehåller ett fel. Kopiera hela koden igen.
+368	Det här är för långt för att vara en kod. Inget har ändrats.
+369	Koden kommer från en nyare version av spelet. Uppdatera först Mapemo på den här telefonen.
+370	Den här telefonen kan inte packa upp koden. Uppdatera dess system.
+371	Dela bild
+372	Bild
+373	Dela
+374	Stäng
+375	Bilden har laddats ner.
+376	Bilden kunde inte delas.
+377	,
+378	: {co}
+379	Du kan tillräckligt många länder för din första flod.
+380	Rita bara den orange biten som syns på den lilla kartan.
+381	Kom ihåg formen.
+382	Jag har den, låt mig rita
+383	Bara den orange biten.
+384	Längst ifrån är en bit {kde}, med ungefär {km}.
+385	Nästan. Längst ifrån är en bit {kde}, med ungefär {km}.
+386	Den sitter. Längst ifrån är en bit {kde}, med ungefär {km}.
+387	Du har {n} land hittills
+388	Du har {n} länder hittills
+389	Nästa land: {co}
+390	Bra jobbat
+391	Lägg till {co} i dag
+392	Lägg till {co}
+393	Hitta städerna: {co}
+394	Din värld
+395	Ritade gränser
+396	Utan prickar
+397	{n} land
+398	{n} länder
+399	ungefär {co}
+400	Vart härnäst?
+401	Välj nästa land
+402	granne: {co}
+403	Rita {co}
+404	Vad blir det?
+405	Inte {co}. Prova ett annat.
+406	Ja, det är {co}.
+407	Din tid: {cas}.
+408	Bästa tid: {cas}.
+409	Ny bästa tid: {cas}.
+410	Lägg till i atlasen
+411	Läge: {kde}. Grannar: {co}.
+412	Läge: {kde}. Närmaste länder i spelet: {co}.
+413	Vi börjar hemma: {co}.
+414	Ditt hemland finns inte i spelet. Närmast ligger {co}.
+415	De andra formerna är låsta än så länge.
+416	Starta
+417	Mitt land
+418	Välj ditt land. Kartan växer därifrån.
+419	Är det här ditt land: {co}?
+420	Kartan växer härifrån. Du behåller allt du har ritat.
+421	Ja
+422	Nej, behåll
+423	Kartan växer från det här landet till dess grannar.
+424	{k} av {n}
+425	{k} av {n}
+426	Den här ön stämmer inte än. Prova igen, eller gör klart den senare.
+427	Nästa: {co}
+428	Gör klart senare
+429	Sätt ihop
+430	Liten karta: {co}
+431	Ritas ö för ö: {co}.
+432	Öarna är på sina platser.
+433	De små fylldes i av sig själva.
+434	Lägg till öarna
+435	Gör klart {co}, {kolik}
+436	Svagast: {co}, {p}.
+437	fastlandet
+438	Rätta till {co}
+439	Andra påbörjade länder
+440	{kde} · {n} av {z} länder och territorier
+441	Världen · {n} av {z} länder och territorier
+442	{kde}, {n} av {z} länder och territorier ritade. Alla finns i listan under kartan.
+443	{n} territorium
+444	{n} länder och territorier
+445	Du har {co} hittills
+446	I dag: {co}. De är dina nu.
+447	Dra på kartan, pricken ligger ovanför fingret.
+448	Den lila pricken är rätt plats.
+449	Längst ifrån: {kus}.
+450	Nästan. Längst ifrån: {kus}.
+451	Den sitter. Längst ifrån: {kus}.
+452	Längst ifrån är en bit {kde}.
+453	Nästan. Längst ifrån är en bit {kde}.
+454	Den sitter. Längst ifrån är en bit {kde}.
+455	USA:s delstater
+456	delstat i USA
+457	Välj nästa delstat
+458	Välj nästa delstat.
+459	En annan delstat
+460	Tyska förbundsländer
+461	tyskt förbundsland
+462	Välj nästa förbundsland
+463	Välj nästa förbundsland.
+464	Ett annat förbundsland
+465	Bortom gränsen
+466	långt från de andra
+467	Kartan kunde inte läsas in. Försök igen.
+468	Tillbaka: {co}
+469	följer med {co}
+470	Bitarna är på sina platser.
+471	Den här biten stämmer inte än. Prova igen, eller gör klart den senare.
+472	Ritas bit för bit: {co}.
+473	{co}:
+474	Kort upplåst: {co}
+475	Ditt bästa
+476	Rita {co}
+477	Visa i atlasen
+478	Din teckning: {co}
+479	Stödpunkter: {co}
+480	{co} på kartan
+481	Så känner du igen formen
+482	Så ser det ut
+483	Berättelse
+484	Två stjärnor låser upp kortet.
+485	Rita {co} med minst två stjärnor för att låsa upp berättelsen, fotot och fakta.
+486	Rita {co} med minst två stjärnor för att låsa upp berättelsen och fakta.
+487	Din första träff på staden på kartan låser upp kortet.
+488	Stäng
+489	Källor
+490	Fakta
+491	Berättelse
+492	Gränser
+493	Foto
+494	public domain
+495	förminskad
+496	beskuren
+497	justerade färger
+498	retuscherad
+499	Den redigerade versionen har samma licens, {licence}.
+500	Huvudstad
+501	Största stad
+502	Yta
+503	Grannar
+504	Längd
+505	Rinner genom
+506	Mynnar i
+507	Hav
+508	Invånare
+509	Läge
+510	kort upplåst
+511	inget kort än
+512	två stjärnor så är det ditt
+513	Upplåsta kort
+514	Kort
+515	{n} av {z}
+516	Typ av kort
+517	Alla
+518	Länder
+519	Floder och öar
+520	Städer
+521	Sök
+522	Upplåsta
+523	Två stjärnor så är de dina
+524	Stadskort: hitta staden på kartan
+525	Inget hittades.
+526	Nytt: kort för länder och städer. Du har redan {n} kort.
+527	Nytt: kort för länder och städer. Du har redan {n} kort.
+528	Ta en titt
+529	Hela hörnet
+530	Rita ur minnet: {co}. Var som helst, det hamnar på rätt plats av sig självt.
+531	Nu bredvid: {co}. Få dem att passa ihop.
+532	Rita större.
+533	Alla tre passar ihop.
+534	{co}: ska ligga {km} längre åt {smer}.
+535	{co}: mindre i verkligheten.
+536	{co}: större i verkligheten.
+537	{co}: formen är det som avviker mest.
+538	{co}: åt {smer} från det första landet.
+539	{co}: åt vilket håll från det första landet ({k})?
+540	Fortsätt från slutet av linjen.
+541	Försök igen
+542	Lär dig rita {zeme} och {cela} ur minnet
+543	Lär dig rita {cela} ur minnet
+544	{n} flod
+545	{n} floder
+546	{n} ö
+547	{n} öar
+548	{n} stad
+549	{n} städer
+550	Har du redan gratis: {co}
+551	Gratis redan nu: {co}
+552	Betala en gång. Ingen prenumeration.
+553	Världsdelar du har köpt tidigare dras inte av från priset på atlasen.
+554	Köp {co}
+555	Köp {co} för {cena}
+556	Återställ köp
+557	Du behåller dina köp. Få tillbaka dem med Återställ köp.
+558	Återställt: {co}
+559	Inget tidigare köp hittades.
+560	Köpet väntar på godkännande.
+561	Det gick inte. Försök igen.
+562	Priset kan inte läsas in just nu.
+563	Köpt, men kartan kunde inte läsas in. Starta om spelet.
+564	Försök igen
+565	Testköp, inget debiteras.
+566	Lås upp
+567	Stäng
+568	Extra ark mot en annons
+569	Ingen annons just nu. Försök igen senare.
+570	Europa
+571	Afrika
+572	Asien
+573	Nordamerika
+574	Sydamerika
+575	mer av Europa
+576	mer av Afrika
+577	mer av Asien
+578	mer av Nordamerika
+579	mer av Sydamerika
+580	hela atlasen
+581	fler länder
+582	Du får: {co}
+583	Hela atlasen ger dessutom: {co}
+584	Din egen världsdel är gratis: {kde}
+585	Vissa små länder finns inte i spelet (till exempel {co}).
+586	{kde} är ditt
+587	Hela atlasen är din
+588	Hela atlasen
+589	Upplåst: {co}
+590	Rita {zeme}
+591	Visa på kartan
+592	Köp
+593	köpt
+594	hemma, gratis
+595	{kde} är komplett
+596	{kde} är kompletta
+597	{kde}: hela kartan med en stämpel, {n} av {n}
+598	land
+599	länder
+600	territorium
+601	länder och territorier
+602	genomsnittlig träffsäkerhet
+603	ditt bästa, {p}
+604	dag sedan din första teckning
+605	dagar sedan din första teckning
+606	Spela upp firandet igen
+607	Resa
+608	Mina rutter
+609	{od} → {kam}
+610	Rutt: {od}, mål {kam}
+611	Länder att passera
+612	båt högst {n}×
+613	Rita en rutt från den orange pricken till målet, genom länderna under kartan.
+614	Inga gränser den här gången. Var går de?
+615	Målet finns inte på kartan. Dra rutten dit du tror att det ligger.
+616	Här är det
+617	Börja vid den orange pricken, {co}.
+618	Fortsätt från slutet av linjen.
+619	Försök igen
+620	Precis enligt planen.
+621	Mitt i prick. {co}: {km} från slutet av linjen.
+622	{co}: {km} från din linje, åt {smer}.
+623	{co}: {km} från slutet av linjen, åt {smer}.
+624	Målet ligger någon annanstans. {co}: {km} från slutet av linjen, åt {smer}.
+625	Inte med i planen: {co}.
+626	Länder som inte var med i planen: {n}.
+627	En del av rutten gick över havet.
+628	Båtturer: {n}. Du behöver bara {z}.
+629	passerat
+630	missat
+631	Du är här: {co}. Vart nu?
+632	{co}, med båt
+633	ett annat land
+634	h2
+635	I korthet
+636	li
+637	Spelet har inget konto och ingen egen server. Dina teckningar, framsteg och inställningar stannar på din enhet.
+638	li
+639	Det har inga annonser och ingen analys som skickar något.
+640	li
+641	Apple sköter betalningarna, eller Google Play på Android. Vi ser aldrig ditt kort.
+642	li
+643	Vi får veta något om dig bara om du skriver till oss.
+644	h2
+645	Vem som ansvarar
+646	p
+647	Vi har inget dataskyddsombud. Du kan skriva till {adresa}.
+648	h2
+649	Det här stannar på din enhet
+650	p
+651	Spelet skickar inget av det här till oss:
+652	li
+653	dina teckningar, resultat, din atlas och repetitionsplanen,
+654	li
+655	dina inställningar,
+656	li
+657	ditt land, utifrån telefonens inställningar, SIM-kortet eller appbutiken, så att spelet kan välja ett bra första land och den världsdel du får gratis; det kontrollerar inte var du befinner dig,
+658	li
+659	vad du har köpt och om något köp väntar på godkännande,
+660	li
+661	statistik: hur många gånger du har öppnat spelet, antalet teckningar och vilka dagar du har ritat; du kan stänga av räkningen i Inställningar,
+662	li
+663	meddelanden till utvecklarna som du har skrivit i spelet.
+664	p
+665	Om du säkerhetskopierar din enhet kan det sparade spelet också finnas i säkerhetskopian, som hanteras av Apple, Google eller dig.
+666	h2
+667	Köp
+668	p
+669	Andra världsdelar eller hela atlasen köps via App Store, eller Google Play på Android. Butiken sköter betalningen. Spelet frågar butiken om priserna och får en bekräftelse på vad du har köpt. Den sparas på din enhet och skickas inte till oss.
+670	p
+671	Från Apple ser vi bara sammanfattande försäljningsrapporter, till exempel hur många köp som har gjorts i vilket land. Google kan också visa oss enskilda beställningar, till exempel deras nummer, tid och land. Ingen av dem visar oss dina kortuppgifter. Hur de hanterar uppgifter förklarar de i sina integritetspolicyer: Apple, Google.
+672	h2
+673	När något skickas
+674	li
+675	Skriv till utvecklarna: spelet skickar inget av sig självt. Det öppnar din mejlapp med meddelandet klart: typen av meddelande, din text, spelets version och språket. Du läser det, kan ändra det och skickar det själv.
+676	li
+677	Mejl till supporten: vi använder din adress och ditt meddelande för att svara och raderar dem senast 12 månader efter det sista meddelandet. Vår mejl drivs av Google (Gmail), så ditt meddelande lagras där.
+678	li
+679	Dela en bild: bilden av din teckning eller atlas skapas på din enhet och hamnar bara där du skickar den. Den innehåller inte ditt namn, datumet eller din plats.
+680	li
+681	Länkar till källor: korten länkar till andra webbplatser. Om du trycker på en länk öppnas den i din webbläsare, och den webbplatsen ser din IP-adress.
+682	li
+683	Uppgifter från butiken: om du delar analysdata med utvecklare i enhetens inställningar kan Apple eller Google visa oss kraschrapporter och sammanfattande siffror.
+684	h2
+685	Varför vi får använda uppgifterna
+686	p
+687	Vi använder mejl för att vi har ett berättigat intresse av att svara dig. Om du skriver om ett köp gör vi det också för att hantera dina rättigheter kring köpet. Du måste inte ge oss några uppgifter; utan en mejladress kan vi bara inte svara. Vi fattar inga automatiserade beslut om dig och skapar ingen profil av dig.
+688	p
+689	Google kan behandla mejl utanför Europeiska unionen, främst i USA. Det sker med stöd av ramverket för dataskydd mellan EU och USA (EU–U.S. Data Privacy Framework) och standardavtalsklausuler. Apple och Google kan också behandla köpuppgifter utanför Europeiska unionen.
+690	h2
+691	Så raderar du uppgifter
+692	li
+693	Allt i spelet: Inställningar → Radera framsteg. Det raderar också statistik och meddelanden. Det du har köpt förblir ditt, och spelet hämtar det från butiken igen.
+694	li
+695	Bara statistiken: Inställningar → Radera statistik.
+696	li
+697	Om du raderar appen försvinner det sparade spelet från telefonen. När du har installerat den igen får du med Återställ köp tillbaka världsdelarna du har köpt, men inte dina framsteg.
+698	li
+699	Uppgifterna om ditt köp finns hos Apple eller Google; be dem direkt att radera dem.
+700	li
+701	Ett mejl du har skickat till oss: skriv till oss så raderar vi det.
+702	h2
+703	Dina rättigheter
+704	p
+705	Du kan begära att få se, rätta, radera eller flytta de uppgifter vi har om dig, begränsa användningen av dem eller invända mot den. Skriv bara till oss; vi svarar senast inom en månad. Från själva spelet har vi inga uppgifter, så det här gäller främst mejl. Du kan klaga hos myndigheten i ditt land; i Tjeckien är det dataskyddsmyndigheten Úřad pro ochranu osobních údajů.
+706	h2
+707	Barn
+708	p
+709	Spelet samlar inte in några uppgifter från barn och ber dem inte om några. Om ett barn vill skriva till oss, gör det tillsammans. Föräldrar kan godkänna barnets köp via Familjedelning hos Apple eller en familjegrupp på Google Play på Android.
+710	h2
+711	Ändringar
+712	p
+713	Om en ändring innebär att uppgifter börjar samlas in berättar vi det även i spelet.
+714	Västsaharas status är öppen.
+715	Den här gränsen är inte överenskommen.
+716	Den slutliga gränsen är inte fastställd.
+717	Gränsen på sjön är inte överenskommen.
+718	Ungefärlig kontrollinje. Jammu och Kashmirs slutliga status är inte överenskommen.
+719	Gränsen mellan Afghanistan och Pakistan är inte överenskommen.
+720	Den här gränsen håller fortfarande på att märkas ut.
+721	Internationella domstolen prövar frågan om det här territoriet.
+722	Den här sträckan är inte utmärkt.
+723	Nordirland
