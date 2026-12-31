@@ -70,3 +70,22 @@ Míst je 1 052 (211 tvarů, 841 měst). „Rozdíl“ = štítek se liší od č
 | 5 | eu | 58 | 77 | 13 | 0 |
 | 5 | rm | 285 | 467 | 4 | 0 |
 | 5 | ga | 63 | 105 | 20 | 0 |
+
+## Jména z vlastní znalosti, ověřená 31. 12.
+`over_rucne.py` je porovnal s už staženými Wikidaty (stejné místo v tomhle, blízkém nebo jiném jazyce latinkou), nic se nestahovalo. „Potvrzeno“ znamená, že přesně stejný tvar někde je, ne že ho v tomhle jazyce potvrdil rodilý mluvčí. Výsledek je u každého jména v `rucne.json`.
+
+| Jazyk | Celkem | Potvrzeno | Bez druhého zdroje | Která |
+|---|---|---|---|---|
+| sv | 3 | 0 | 3 | Demokratiska republiken Kongo, Republiken Kongo, Kyjiv |
+| da | 19 | 17 | 2 | Den Demokratiske Republik Congo, Vestpapua |
+| nb | 11 | 11 | 0 |  |
+| fi | 11 | 11 | 0 |  |
+| hu | 18 | 15 | 3 | Kelet-Malajzia, Nyugat-Malajzia, Nagy-Britannia |
+| ro | 52 | 48 | 4 | Republica Democrată Congo, Krîvîi Rih, Malaysia de Vest, Statele Unite |
+| pt-PT | 7 | 6 | 1 | Salónica |
+| hr | 94 | 90 | 4 | eMalahleni, Arvajher, Čojbalsan, Zapadna Malezija |
+| sl | 48 | 42 | 6 | Demokratična republika Kongo, Krivi Rih, eMalahleni, Arvajher, Sühbatar, Šri Lanka |
+| ms | 60 | 56 | 4 | eMalahleni, Côte d’Ivoire, Republik Dominican, Türkiye |
+| celkem | 323 | 296 | 27 | |
+
+Změněno na doložený tvar: Ulaangom (hr, sl), Chinggis (hr). Zbytek zůstává: běžná jména zemí a pravidelný přepis, anglický tvar by se mezi ostatní nehodil.
