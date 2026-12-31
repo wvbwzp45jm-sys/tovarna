@@ -1,0 +1,856 @@
+# Equatorial Guinea = 赤道幾內亞
+1836	věta	The mainland part, almost a rectangle.	Pevninská část státu, skoro obdélník.
+1837	název kusu	Mongomo	Mongomo
+1838	název kusu	The border with Gabon	Hranice s Gabonem
+1839	název kusu	The Muni River	Řeka Muni
+1840	nápověda	Curve left around the river mouth.	Doleva obloukem kolem ústí.
+1841	název kusu	Bata	Bata
+1842	název kusu	The Ntem River	Řeka Ntem
+1843	nápověda	Go up to the northernmost point and slant down.	Nahoru k nejsevernějšímu místu a šikmo dolů.
+# Eswatini = 史瓦帝尼
+1844	věta	A small oval between South Africa and Mozambique. It used to be called Swaziland.	Malý ovál mezi Jihoafrickou republikou a Mosambikem. Dřív se jmenoval Svazijsko.
+1845	název kusu	Lomahasha	Lomahasha
+1846	název kusu	The Lebombo Mountains	Hory Lebombo
+1847	nápověda	Go down, slightly right.	Dolů, mírně doprava.
+1848	název kusu	Lavumisa	Lavumisa
+1849	nápověda	Go left and then straight down.	Doleva a pak rovně dolů.
+1850	název kusu	Nhlangano	Nhlangano
+1851	nápověda	Go a long way left, then up at the end.	Dlouho doleva, na konci nahoru.
+1852	název kusu	Mankayane	Mankayane
+1853	nápověda	Go up to the left and then straight up.	Doleva nahoru a pak rovně nahoru.
+1854	název kusu	Mbabane	Mbabane
+1855	název kusu	Piggs Peak	Piggs Peak
+1856	nápověda	Go up to the northernmost point and then slant down to the right.	Nahoru k nejsevernějšímu místu a pak šikmo dolů doprava.
+# Iran = 伊朗
+1857	věta	A big slanting shape between the Caspian Sea on top and the Persian Gulf below.	Velký šikmý tvar mezi Kaspickým mořem nahoře a Perským zálivem dole.
+1858	název kusu	The Aras and the Caspian Sea	Aras a Kaspické moře
+1859	nápověda	Go down to the right, along the sea at the end.	Doprava dolů, na konci podle moře.
+1860	název kusu	Gorgan and Bojnurd	Gorgan a Bodžnúrd
+1861	nápověda	Go right in a big arch.	Doprava velkým obloukem.
+1862	název kusu	The border with Afghanistan	Hranice s Afghánistánem
+1863	nápověda	Go down in waves.	Dolů ve vlnách.
+1864	název kusu	Balochistan	Balúčistán
+1865	nápověda	Go down, with a tooth to the right and back.	Dolů, zub doprava a zpátky.
+1866	název kusu	Bandar Abbas	Bandar Abbás
+1867	nápověda	Go left along the coast to the Strait of Hormuz.	Doleva po pobřeží k Hormuzskému průlivu.
+1868	název kusu	Bushehr and Abadan	Búšehr a Abadán
+1869	název kusu	The Zagros Mountains	Hory Zagros
+# Turkmenistan = 土庫曼
+1870	věta	A low desert shape with the Caspian Sea and a bay on the left and a point at the bottom right.	Ležatý pouštní tvar, vlevo Kaspické moře se zálivem, vpravo dole špička.
+1871	název kusu	Dashoguz	Dašoguz
+1872	nápověda	Go right in steps, slowly down.	Doprava ve schodech, zvolna dolů.
+1873	název kusu	The Amu Darya River	Řeka Amudarja
+1874	název kusu	Ashgabat	Ašchabad
+1875	nápověda	Slant up to the left along the mountains.	Šikmo doleva nahoru podle hor.
+1876	název kusu	The Caspian coast	Kaspické pobřeží
+1877	nápověda	Go left and then up to the sea.	Doleva a pak nahoru k moři.
+1878	název kusu	Türkmenbaşy	Türkmenbaši
+1879	nápověda	Go up around the bay.	Nahoru kolem zálivu.
+1880	název kusu	The border with Kazakhstan	Hranice s Kazachstánem
+1881	nápověda	Go right in a gentle dip, down and up.	Doprava mírným obloukem dolů a nahoru.
+# Kazakhstan = 哈薩克
+1882	věta	A huge wide shape with the Caspian Sea at the bottom left and the Altai Mountains on the right.	Obrovský široký tvar, vlevo dole Kaspické moře, vpravo hory Altaj.
+1883	název kusu	Pavlodar and the Altai	Pavlodar a Altaj
+1884	nápověda	Go a long way right, slowly down.	Dlouho doprava, zvolna dolů.
+1885	název kusu	The border with China	Hranice s Čínou
+1886	název kusu	Almaty and Taraz	Almaty a Taraz
+1887	název kusu	Deserts by Uzbekistan	Pouště u Uzbekistánu
+1888	název kusu	Aktau	Aktau
+1889	nápověda	Go left, down and up again to the Caspian Sea.	Doleva, dolů a zase nahoru ke Kaspickému moři.
+1890	název kusu	Atyrau and Oral	Atyrau a Oral
+1891	nápověda	Go up around the sea.	Nahoru kolem moře.
+1892	název kusu	Aktobe and Kostanay	Aktobe a Kostanaj
+1893	nápověda	Go right in waves, then up at the end.	Doprava ve vlnách, na konci nahoru.
+# Jordan = 約旦
+1894	věta	An axe: a straight desert arm at the top right, a tiny bit of sea near Aqaba at the bottom.	Sekera: vpravo nahoře rovný výběžek pouště, dole krátký kousek moře u Akaby.
+1895	název kusu	The corner by Iraq	Roh u Iráku
+1896	nápověda	Go down, with a small tooth to the right.	Dolů, malý zub doprava.
+1897	název kusu	A straight line through the desert	Rovná čára pouští
+1898	název kusu	The big corner	Velký zalomený roh
+1899	nápověda	Slant down to the right and then go left.	Šikmo doprava dolů a pak doleva.
+1900	název kusu	Aqaba	Akaba
+1901	nápověda	Slant down to the left and then straight to the sea.	Šikmo doleva dolů a pak rovně k moři.
+1902	název kusu	Wadi Araba	Vádí al-Araba
+1903	název kusu	The Dead Sea and the Jordan River	Mrtvé moře a řeka Jordán
+1904	nápověda	Go up and then down to the right.	Nahoru a pak doprava dolů.
+1905	název kusu	The border with Syria	Hranice se Sýrií
+# Iraq = 伊拉克
+1906	věta	Mesopotamia: mountains on top, a desert corner on the left, a short coast at the bottom right.	Mezopotámie: nahoře hory, vlevo pouštní roh, vpravo dole krátké pobřeží.
+1907	název kusu	Sulaymaniyah	Sulajmáníja
+1908	název kusu	Amarah and Basra	Amára a Basra
+1909	název kusu	Shatt al-Arab and Kuwait	Šatt al-Arab a Kuvajt
+1910	nápověda	Go left and then slant down.	Doleva a pak šikmo dolů.
+1911	název kusu	The border near Rafha	Rafha
+1912	název kusu	The western desert	Západní poušť
+1913	název kusu	The corner by Jordan and the Euphrates	Roh u Jordánska a Eufrat
+1914	nápověda	Go up, slant right and up again.	Nahoru, šikmo doprava a zase nahoru.
+1915	název kusu	Zakho	Zachó
+# Kuwait = 科威特
+1916	věta	A small country in the corner of the Persian Gulf, Kuwait Bay biting in on the right. No islands.	Malý stát v koutě Perského zálivu, vpravo zakousnutá Kuvajtská zátoka. Bez ostrovů.
+1917	název kusu	Kuwait Bay	Kuvajtská zátoka
+1918	nápověda	Go left into the bay, then down and back.	Doleva do zátoky a pak dolů a zpátky.
+1919	název kusu	Ahmadi	Ahmadí
+1920	nápověda	Go down the coast, slanting right.	Dolů po pobřeží, šikmo doprava.
+1921	nápověda	Go straight left and then slant up.	Rovně doleva a pak šikmo nahoru.
+1922	název kusu	The desert border	Pouštní hranice
+1923	nápověda	Go straight left, slightly up.	Rovně doleva, mírně nahoru.
+1924	název kusu	Wadi al-Batin	Vádí al-Bátin
+1925	název kusu	The border with Iraq	Hranice s Irákem
+1926	nápověda	Go right and then slant down to the sea.	Doprava a pak šikmo dolů k moři.
+# Qatar = 卡達
+1927	věta	A peninsula like a thumb sticking up from Arabia into the Persian Gulf.	Poloostrov jako palec, který trčí z Arábie nahoru do Perského zálivu.
+1928	název kusu	Ras Laffan	Ras Laffán
+1929	nápověda	Go right and then down the coast.	Doprava a pak dolů po pobřeží.
+1930	název kusu	Doha	Dauhá
+1931	název kusu	Mesaieed	Mesaieed
+1932	název kusu	The border with Saudi Arabia	Hranice se Saúdskou Arábií
+1933	nápověda	Curve left.	Obloukem doleva.
+1934	název kusu	The west coast	Západní pobřeží
+1935	nápověda	Go a long way up.	Dlouho nahoru.
+1936	název kusu	Zekreet	Zekreet
+1937	nápověda	Go over a small bulge, up to the right.	Přes malý výběžek doprava nahoru.
+1938	název kusu	Zubarah	Zubára
+1939	nápověda	Go up the coast, slanting right.	Nahoru po pobřeží, šikmo doprava.
+# Oman = 阿曼
+1940	věta	A curved Indian Ocean coast on the right, straight desert lines on the left. No Musandam tip.	Vpravo oblouk pobřeží Indického oceánu, vlevo rovné čáry pouště. Bez cípu Musandam.
+1941	název kusu	Sohar and Muscat	Suhár a Maskat
+1942	název kusu	Sur	Súr
+1943	nápověda	Go right around the cape and then down to the left.	Doprava kolem mysu a pak doleva dolů.
+1944	název kusu	Duqm	Dukm
+1945	název kusu	Salalah	Salála
+1946	nápověda	Go left, slowly down.	Doleva, zvolna dolů.
+1947	název kusu	The border with Yemen	Hranice s Jemenem
+1948	název kusu	The Empty Quarter	Pustá čtvrť
+1949	název kusu	Buraimi	Buraimí
+1950	nápověda	Go up, bulging right in the middle.	Nahoru, uprostřed vyboulené doprava.
+# Yemen = 葉門
+1951	věta	At the foot of the Arabian Peninsula, with a corner by the Bab al-Mandab Strait. No Socotra.	Dole vlevo Arabského poloostrova, vlevo dole roh u průlivu Bab al-Mandab. Bez Sokotry.
+1952	název kusu	The border with Oman	Hranice s Ománem
+1953	nápověda	Slant straight down to the right and then left.	Rovně šikmo doprava dolů a pak doleva.
+1954	název kusu	Mukalla	Mukalla
+1955	nápověda	Go left along the coast, slowly down.	Doleva po pobřeží, zvolna dolů.
+1956	název kusu	Shabwah	Šabwa
+1957	název kusu	Aden and Hodeidah	Aden a Hudajda
+1958	nápověda	Go left and then up around the corner.	Doleva a za rohem nahoru.
+1959	název kusu	Saada	Saada
+1960	nápověda	Go up and then a long way right.	Nahoru a pak dlouho doprava.
+1961	nápověda	Go straight right, slightly up.	Rovně doprava, mírně nahoru.
+# Bangladesh = 孟加拉
+1962	věta	A country in the Ganges Delta almost surrounded by India, a tail towards Myanmar at the bottom right.	Země v deltě Gangy skoro celá obklopená Indií, vpravo dole ocásek k Myanmaru.
+1963	název kusu	Rangpur	Rangpur
+1964	nápověda	Slant down to the right in waves.	Šikmo doprava dolů ve vlnách.
+1965	název kusu	Mymensingh and Sylhet	Mymensingh a Sylhet
+1966	nápověda	Go a long way straight right.	Dlouho rovně doprava.
+1967	název kusu	Comilla	Komilla
+1968	nápověda	Go down to the left and back up again.	Doleva dolů a zase zpátky nahoru.
+1969	název kusu	The Chittagong Hills and Cox's Bazar	Čitágáonské hory a Cox's Bazar
+1970	nápověda	Go a long way down into the tip and back up.	Dlouho dolů do špičky a zpátky nahoru.
+1971	název kusu	The Ganges Delta	Delta Gangy
+1972	nápověda	Go left across the river mouths, slowly down.	Doleva přes ústí řek, zvolna dolů.
+1973	název kusu	Khulna and Rajshahi	Khulna a Rádžšáhí
+1974	nápověda	Go a long way up, slanting left.	Dlouho nahoru, šikmo doleva.
+1975	název kusu	Dinajpur	Dinádžpur
+1976	nápověda	Go up over a deep notch.	Nahoru přes hluboký zářez.
+# Sri Lanka = 斯里蘭卡
+1977	věta	An island like a teardrop below the southern tip of India, with the Jaffna Peninsula on top.	Ostrov jako slza pod jižní špičkou Indie, nahoře poloostrov Jaffna.
+1978	název kusu	Trincomalee	Trincomalee
+1979	název kusu	Batticaloa	Batticaloa
+1980	název kusu	Arugam Bay	Arugam
+1981	nápověda	Go down and slightly left.	Dolů a mírně doleva.
+1982	název kusu	Hambantota and Galle	Hambantota a Galle
+1983	nápověda	Curve left across the southernmost point.	Doleva obloukem přes nejjižnější místo.
+1984	název kusu	Colombo	Kolombo
+1985	nápověda	Go up the coast, slightly left.	Nahoru po pobřeží, mírně doleva.
+1986	název kusu	Mannar	Mannar
+1987	název kusu	Jaffna	Jaffna
+1988	nápověda	Go up over the peninsula and then down to the right.	Přes poloostrov nahoru a pak doprava dolů.
+# Vietnam = 越南
+1989	věta	A stretched letter S: wide on top, narrow in the middle, the Mekong Delta at the bottom.	Protáhlé písmeno S: nahoře široké, uprostřed úzké, dole delta Mekongu.
+1990	název kusu	Haiphong and Vinh	Haiphong a Vinh
+1991	nápověda	Go down to the left along the coast, then slant right.	Doleva dolů po pobřeží a pak šikmo doprava.
+1992	název kusu	Da Nang and Nha Trang	Da Nang a Nha Trang
+1993	nápověda	Go a long way down the coast.	Dlouho dolů po pobřeží.
+1994	název kusu	The Mekong Delta	Delta Mekongu
+1995	název kusu	The border with Cambodia	Hranice s Kambodžou
+1996	název kusu	The Annamite Range	Annamské pohoří
+1997	název kusu	Dien Bien Phu	Dien Bien Phu
+1998	nápověda	Go right and then up to the left.	Doprava a pak doleva nahoru.
+# Taiwan = 台灣
+1999	věta	A leaf-shaped island, pointed at the bottom, with steep mountains by the sea on the right.	Ostrov ve tvaru listu, dole do špičky, vpravo strmé hory u moře.
+2000	název kusu	Yilan	I-lan
+2001	nápověda	Go down the coast, slightly left.	Dolů po pobřeží, mírně doleva.
+2002	název kusu	Hualien	Chua-lien
+2003	nápověda	Go down, slowly left.	Dolů, zvolna doleva.
+2004	název kusu	Taitung	Tchaj-tung
+2005	nápověda	Slant down to the left into the tip.	Šikmo doleva dolů do špičky.
+2006	název kusu	Cape Eluanbi and Kaohsiung	Mys O-luan-pi a Kao-siung
+2007	nápověda	Go around the southern tip and then up to the left.	Přes jižní špičku a pak doleva nahoru.
+2008	název kusu	Tainan	Tchaj-nan
+2009	název kusu	Taichung	Tchaj-čung
+2010	nápověda	Slant a long way up to the right.	Dlouho šikmo doprava nahoru.
+2011	název kusu	Taipei	Tchaj-pej
+# Georgia = 喬治亞
+2012	věta	A low shape under the Caucasus ridge with the Black Sea on the left.	Ležatý tvar pod hřebenem Kavkazu, vlevo Černé moře.
+2013	název kusu	The mountains of Abkhazia	Abchazské hory
+2014	nápověda	Go right, slightly down.	Doprava, mírně dolů.
+2015	název kusu	The Caucasus ridge	Hřeben Kavkazu
+2016	název kusu	Kakheti	Kachetie
+2017	název kusu	Rustavi	Rustavi
+2018	nápověda	Go a long way left.	Dlouho doleva.
+2019	název kusu	Akhaltsikhe	Achalciche
+2020	nápověda	Go left, slightly up.	Doleva, mírně nahoru.
+2021	název kusu	Batumi and Poti	Batumi a Poti
+2022	název kusu	Sukhumi	Suchumi
+# Saudi Arabia = 沙烏地阿拉伯
+# Jména: Riyadh = 利雅德; Jeddah = 吉達; Mecca = 麥加; Medina = 麥地那; Dammam = 達曼; Hofuf = 胡富夫; Tabuk = 塔布克; Buraidah = 布賴代; Ta'if = 塔伊夫; Khamis Mushait = 海米斯穆謝特; Jubail = 朱拜勒; Ha'il = 哈伊勒; Hafar al-Batin = 哈費爾巴廷; Najran = 奈季蘭; Al-Kharj = 阿爾卡吉
+2023	věta	Most of the Arabian Peninsula, with the long Red Sea on the left and the Persian Gulf on the right.	Většina Arabského poloostrova: vlevo dlouhé Rudé moře, vpravo Perský záliv.
+2024	název kusu	Dammam	Dammám
+2025	nápověda	Slant down to the right along the gulf.	Šikmo doprava dolů po zálivu.
+2026	název kusu	The border with the Emirates	Hranice s Emiráty
+2027	nápověda	Go left and then down to the sea.	Doleva a pak dolů k moři.
+2028	název kusu	Jeddah and the Red Sea	Džidda a Rudé moře
+2029	název kusu	Tabuk	Tabúk
+# United Arab Emirates = 阿拉伯聯合大公國
+2030	věta	A corner of the Persian Gulf with a long coast on the left and a tip towards Hormuz at the top right.	Roh Perského zálivu: vlevo dlouhé pobřeží, vpravo nahoře špička k Hormuzu.
+2031	název kusu	Fujairah	Fudžajra
+2032	nápověda	Go down the coast, then left and down.	Dolů po pobřeží, pak doleva a dolů.
+2033	nápověda	Go down, slightly left.	Dolů, mírně doleva.
+2034	název kusu	The Liwa Oasis	Oáza Líwa
+2035	název kusu	Sila	Sila
+2036	nápověda	Go right over a small bulge.	Přes malý výběžek doprava.
+2037	název kusu	Ruwais	Ruvajs
+2038	nápověda	Go right along the coast.	Doprava po pobřeží.
+2039	název kusu	Abu Dhabi and Dubai	Abú Zabí a Dubaj
+# Israel = 以色列
+2040	věta	A long narrow shape with the Mediterranean on the left and a tip at the Red Sea below.	Dlouhý úzký tvar: vlevo Středozemní moře, dole špička u Rudého moře.
+2041	název kusu	The Sea of Galilee and Beit She'an	Galilejské jezero a Bejt Šean
+2042	nápověda	Go down, left and down again.	Dolů, doleva a zase dolů.
+2043	název kusu	Around the West Bank	Kolem Západního břehu
+2044	nápověda	Go down through a notch to the left, then right to the Dead Sea.	Zářezem doleva dolů a pak doprava k Mrtvému moři.
+2045	nápověda	Go a long way down, slightly left.	Dlouho dolů, mírně doleva.
+2046	název kusu	The Negev Desert	Negevská poušť
+2047	název kusu	Ashkelon and Tel Aviv	Aškelon a Tel Aviv
+2048	název kusu	Haifa	Haifa
+2049	název kusu	Upper Galilee	Horní Galilea
+2050	nápověda	Go right, up and then down.	Doprava, nahoru a pak dolů.
+# Palestine = 巴勒斯坦
+2051	věta	The West Bank is drawn, shaped like a bean. The Gaza Strip lies apart by the sea and is not drawn.	Kreslí se Západní břeh, tvar jako fazole. Pásmo Gazy leží zvlášť u moře a nekreslí se.
+2052	název kusu	Jenin	Dženín
+2053	nápověda	Go down to the right in two steps.	Doprava dolů ve dvou schodech.
+2054	název kusu	The Jordan Valley and Jericho	Údolí Jordánu a Jericho
+2055	nápověda	Go a long way down along the river.	Dlouho dolů podle řeky.
+2056	název kusu	The Dead Sea	Mrtvé moře
+2057	název kusu	Hebron	Hebron
+2058	nápověda	Go left and then curve up.	Doleva a pak obloukem nahoru.
+2059	název kusu	Bethlehem and East Jerusalem	Betlém a Východní Jeruzalém
+2060	nápověda	Go up to the right into a notch and back left.	Doprava nahoru do zářezu a zpátky doleva.
+2061	název kusu	Qalqilya and Tulkarm	Kalkílija a Tulkarm
+2062	nápověda	Go a long way up in waves, slowly right.	Dlouho nahoru ve vlnách, zvolna doprava.
+# Syria = 敘利亞
+2063	věta	A fan with a short Mediterranean coast on the left and a long straight desert line below.	Vějíř: vlevo krátké Středozemní moře, dole dlouhá rovná čára pouští.
+2064	nápověda	Slant a long way straight down to the left.	Dlouho rovně šikmo doleva dolů.
+2065	název kusu	The Golan Heights and Damascus	Golany a Damašek
+2066	nápověda	Go left around the corner and then up.	Doleva kolem rohu a pak nahoru.
+2067	název kusu	Tartus and Latakia	Tartús a Latákie
+2068	nápověda	Go left to the sea and up.	Doleva k moři a nahoru.
+2069	název kusu	Idlib and Aleppo	Idlib a Halab
+2070	nápověda	Go up and then right.	Nahoru a pak doprava.
+2071	název kusu	Qamishli	Kámišlí
+2072	nápověda	Go right, slowly up.	Doprava, zvolna nahoru.
+# Lebanon = 黎巴嫩
+2073	věta	A small slanting strip along the Mediterranean with mountains on the right.	Malý šikmý pruh podél Středozemního moře, vpravo hory.
+2074	název kusu	Hermel	Hermel
+2075	nápověda	Go down, bulging right.	Dolů s vypouklinou doprava.
+2076	název kusu	The Anti-Lebanon Mountains	Antilibanon
+2077	nápověda	Slant down to the left in waves.	Šikmo doleva dolů ve vlnách.
+2078	název kusu	Mount Hermon	Hermon
+2079	název kusu	The border with Israel	Hranice s Izraelem
+2080	nápověda	Go left to the sea.	Doleva k moři.
+2081	název kusu	Tyre and Sidon	Tyros a Sajda
+2082	název kusu	Beirut	Bejrút
+2083	název kusu	Tripoli	Tripolis
+2084	nápověda	Slant up to the right and then go right.	Šikmo doprava nahoru a pak doprava.
+# Armenia = 亞美尼亞
+2085	věta	A small mountain country narrowing down to the right towards Iran.	Malá hornatá země, která se zužuje doprava dolů k Íránu.
+2086	název kusu	Tavush	Tavuš
+2087	název kusu	The Lake Sevan side	Jezero Sevan
+2088	název kusu	Syunik	Sjunik
+2089	nápověda	Go down to the right in steps.	Doprava dolů ve schodech.
+2090	název kusu	Meghri	Meghri
+2091	nápověda	Go left around the southern tip and up.	Doleva kolem jižní špičky a nahoru.
+2092	název kusu	The plain below Ararat	Ararat
+2093	název kusu	Gyumri	Gjumri
+2094	nápověda	Go up, slowly left.	Nahoru, zvolna doleva.
+2095	název kusu	The border with Georgia	Hranice s Gruzií
+# Azerbaijan = 亞塞拜然
+2096	věta	The Caspian Sea on the right with the Baku peninsula. No Nakhchivan.	Vpravo Kaspické moře s výběžkem Baku. Bez Nachičevanu.
+2097	název kusu	Mountains by Dagestan	Hory u Dagestánu
+2098	nápověda	Go right, dipping down and up again.	Doprava obloukem dolů a zase nahoru.
+2099	název kusu	Baku	Baku
+2100	nápověda	Slant down to the right to the end of the peninsula.	Šikmo doprava dolů až na konec poloostrova.
+2101	název kusu	Lankaran	Lenkoran
+2102	nápověda	Go left and then a long way down.	Doleva a pak dlouho dolů.
+2103	název kusu	The border with Iran	Hranice s Íránem
+2104	nápověda	Go up to the left and then down.	Doleva nahoru a pak dolů.
+2105	název kusu	Karabakh	Karabach
+2106	nápověda	Go up in waves, slightly left.	Nahoru ve vlnách, mírně doleva.
+2107	název kusu	Ganja and Qazakh	Gandža a Kazach
+2108	nápověda	Go right and then up over a notch.	Doprava a pak nahoru přes zářez.
+# Uzbekistan = 烏茲別克
+2109	věta	Straight lines around the Aral Sea on the left, the Fergana Valley tip on the right.	Vlevo rovné čáry kolem Aralského jezera, vpravo cíp Ferganské kotliny.
+2110	název kusu	The Kyzylkum Desert	Kyzylkum
+2111	název kusu	Tashkent and Fergana	Taškent a Fergana
+2112	nápověda	Go right over a narrow bump.	Doprava přes úzký hrb.
+2113	název kusu	Samarkand and Termez	Samarkand a Termez
+2114	nápověda	Go a long way left and then down.	Dlouho doleva a pak dolů.
+2115	název kusu	Bukhara and Khiva	Buchara a Chiva
+2116	nápověda	Slant a long way up to the left along the river.	Dlouho šikmo doleva nahoru podle řeky.
+2117	název kusu	The Ustyurt Plateau	Ustjurt
+2118	nápověda	Go left and then straight up.	Doleva a pak rovně nahoru.
+2119	název kusu	The Aral Sea	Aralské jezero
+2120	nápověda	Curve right across the northernmost point and down again.	Doprava obloukem přes nejsevernější místo a zase dolů.
+# Kyrgyzstan = 吉爾吉斯
+2121	věta	The Tian Shan mountains, a tip towards China on the right, jaws around the Fergana Valley on the left.	Hory Ťan-šan: vpravo špička k Číně, vlevo otevřená tlama kolem Ferganské kotliny.
+2122	název kusu	Bishkek and Issyk-Kul	Biškek a Issyk-kul
+2123	nápověda	Go a long way right.	Dlouho doprava.
+2124	název kusu	Khan Tengri	Chan Tengri
+2125	nápověda	Go right into the tip and back down to the left.	Doprava do špičky a zpátky dolů doleva.
+2126	název kusu	Naryn	Naryn
+2127	název kusu	The Pamir side	Pamír
+2128	název kusu	Batken and Osh	Batken a Oš
+2129	nápověda	Go right and slant up.	Doprava a šikmo nahoru.
+2130	název kusu	Jalal-Abad	Džalalabad
+2131	nápověda	Go up to the left and right again.	Doleva nahoru a zase doprava.
+2132	název kusu	Talas	Talas
+# Tajikistan = 塔吉克
+2133	věta	Jagged mountains with the Khujand arm at the top left and the high Pamirs on the right.	Členité hory: vlevo nahoře výběžek Chudžandu, vpravo vysoký Pamír.
+2134	název kusu	The border with Kyrgyzstan	Hranice s Kyrgyzstánem
+2135	název kusu	Karakul	Karakul
+2136	název kusu	The Wakhan side	Vachán
+2137	název kusu	Khorugh and the Panj River	Chorog a Pjandž
+2138	nápověda	Go up over a high bump and then down to the left.	Nahoru přes vysoký hrb a pak doleva dolů.
+2139	název kusu	Shahritus	Šachritus
+2140	název kusu	Panjakent	Pandžakent
+2141	nápověda	Go left and then a long way up to the right.	Doleva a pak dlouho doprava nahoru.
+2142	název kusu	Khujand	Chudžand
+2143	nápověda	Go around the arm: up, right and back down.	Kolem výběžku: nahoru, doprava a zpátky dolů.
+# Afghanistan = 阿富汗
+2144	věta	A leaf with the narrow Wakhan finger sticking out at the top right towards China.	List, z kterého vpravo nahoře trčí úzký prst Vachán k Číně.
+2145	název kusu	The Wakhan and the Hindu Kush	Vachán a Hindúkuš
+2146	název kusu	Khyber and Kandahar	Chajbar a Kandahár
+2147	nápověda	Go left, slowly up.	Doleva, zvolna nahoru.
+2148	název kusu	Zaranj	Zarandž
+2149	nápověda	Go up, a little right first.	Nahoru, nejdřív kousek doprava.
+2150	název kusu	Herat	Herát
+2151	nápověda	Go up and right.	Nahoru a doprava.
+2152	název kusu	Mazar-i-Sharif	Mazáre Šaríf
+2153	nápověda	Go a long way right, slowly up.	Dlouho doprava, zvolna nahoru.
+2154	název kusu	Kunduz and Badakhshan	Kundúz a Badachšán
+2155	nápověda	Go right over a bump towards the Wakhan.	Doprava přes hrb k Vachánu.
+# Pakistan = 巴基斯坦
+2156	věta	A slanting shape along the Indus River with high mountains on top and the Arabian Sea below.	Šikmý tvar podél řeky Indus: nahoře vysoké hory, dole Arabské moře.
+2157	název kusu	Lahore and the Thar Desert	Láhaur a Thárská poušť
+2158	název kusu	Karachi	Karáčí
+2159	nápověda	Go down in steps and then left to the sea.	Dolů ve schodech a pak doleva k moři.
+2160	název kusu	Gwadar	Gvádar
+2161	název kusu	Quetta	Kvéta
+2162	nápověda	Go right and then up at the end.	Doprava a na konci nahoru.
+2163	název kusu	Peshawar and Chitral	Péšávar a Čitrál
+2164	nápověda	Go up in waves, slanting right.	Nahoru ve vlnách, šikmo doprava.
+2165	název kusu	The Karakoram	Karákóram
+2166	nápověda	Curve right across the northernmost point and then down.	Obloukem doprava přes nejsevernější místo a pak dolů.
+# India = 印度
+2167	věta	A big triangle into the Indian Ocean with an arm behind Bangladesh at the top right.	Velký trojúhelník do Indického oceánu, vpravo nahoře výběžek za Bangladéšem.
+2168	název kusu	Sikkim and Assam	Sikkim a Ásám
+2169	nápověda	Go right to the easternmost point and then down.	Doprava k nejvýchodnějšímu místu a pak dolů.
+2170	název kusu	Around Bangladesh and Kolkata	Kolem Bangladéše a Kalkata
+2171	nápověda	Go up, left around Bangladesh and down to the sea.	Nahoru, doleva kolem Bangladéše a dolů k moři.
+2172	název kusu	The Coromandel Coast	Koromandelské pobřeží
+2173	název kusu	The Malabar Coast	Malabárské pobřeží
+2174	název kusu	Gujarat and Rajasthan	Gudžarát a Rádžasthán
+2175	nápověda	Go left around the peninsula and then a long way up.	Doleva kolem poloostrova a pak dlouho nahoru.
+2176	název kusu	The Himalayas	Himálaj
+2177	nápověda	Go up over the top and then down to the right.	Nahoru přes vršek a pak doprava dolů.
+# Nepal = 尼泊爾
+2178	věta	A slanting rectangle under the Himalayas between India and China.	Šikmý obdélník pod Himálajem mezi Indií a Čínou.
+2179	název kusu	Humla	Humla
+2180	název kusu	Mustang	Mustang
+2181	název kusu	Mount Everest	Mount Everest
+2182	název kusu	Kangchenjunga	Kančendženga
+2183	nápověda	Go down and left around the corner.	Dolů a za rohem doleva.
+2184	název kusu	Birgunj	Birgandž
+2185	nápověda	Go a long way left, slowly up.	Dlouho doleva, zvolna nahoru.
+2186	název kusu	Nepalgunj	Népálgandž
+2187	název kusu	The Mahakali River	Řeka Mahákálí
+# Bhutan = 不丹
+2188	věta	A small Himalayan kingdom, a wide shape with a rounded top.	Malé království v Himálaji, široký tvar s oblým vrškem.
+2189	název kusu	Lunana	Lunana
+2190	nápověda	Go right, slowly down.	Doprava, zvolna dolů.
+2191	název kusu	Trashigang	Trašigang
+2192	nápověda	Go down and right.	Dolů a doprava.
+2193	název kusu	Samdrup Jongkhar	Samdrup Džongkhar
+2194	název kusu	Gelephu	Gelephu
+2195	nápověda	Go left, almost straight.	Doleva, téměř rovně.
+2196	název kusu	Phuentsholing	Phuentsholing
+2197	název kusu	Paro	Paro
+2198	název kusu	Gasa	Gasa
+# China = 中國
+2199	věta	A big rooster shape with the head at the top right and a bulging coast on the right. No Hainan Island.	Velký tvar jako kohout: vpravo nahoře hlava, vpravo vypouklé pobřeží. Bez ostrova Chaj-nan.
+2200	název kusu	Manchuria and Dalian	Mandžusko a Ta-lien
+2201	nápověda	Go right and then a long way down to the left.	Doprava a pak dlouho dolů doleva.
+2202	název kusu	Shanghai and Hong Kong	Šanghaj a Hongkong
+2203	nápověda	Go down the bulging coast and then left.	Dolů po vypouklém pobřeží a pak doleva.
+2204	název kusu	Guangxi and Yunnan	Kuang-si a Jün-nan
+2205	název kusu	Tibet and the Himalayas	Tibet a Himálaj
+2206	nápověda	Curve a long way left, slowly up.	Dlouho doleva obloukem, zvolna nahoru.
+2207	název kusu	Kashgar and the Tian Shan	Kašgar a Ťan-šan
+2208	název kusu	The Gobi	Gobi
+2209	nápověda	Go down to the right along Mongolia.	Doprava dolů podle Mongolska.
+2210	název kusu	Inner Mongolia	Vnitřní Mongolsko
+2211	nápověda	Go right and then up in steps.	Doprava a pak ve schodech nahoru.
+# Myanmar = 緬甸
+2212	věta	A kite with a long tail down and the Bay of Bengal on the left. It used to be called Burma.	Drak s dlouhým ocasem dolů, vlevo Bengálský záliv. Dřív se jmenoval Barma.
+2213	název kusu	The Shan Hills	Šanská vrchovina
+2214	nápověda	Go down to the right into the tip and back left.	Doprava dolů do špičky a zpátky doleva.
+2215	název kusu	The Karen Hills	Karenské hory
+2216	nápověda	Go a long way down, slowly right.	Dlouho dolů, zvolna doprava.
+2217	název kusu	The Tenasserim coast	Tenaserimské pobřeží
+2218	nápověda	Go around the southern tip and a long way up.	Kolem jižní špičky a dlouho nahoru.
+2219	název kusu	Yangon and the Irrawaddy Delta	Rangún a delta Iravadi
+2220	nápověda	Go left around the delta and then up.	Doleva kolem delty a pak nahoru.
+2221	název kusu	The Chin Hills	Čjinské hory
+2222	název kusu	The Kachin Hills	Kačjinské hory
+2223	nápověda	Go up to the northernmost point and then down.	Nahoru k nejsevernějšímu místu a pak dolů.
+# Thailand = 泰國
+# Jména: Bangkok = 曼谷; Hat Yai = 合艾; Surat Thani = 素叻他尼; Udon Thani = 烏隆塔尼; Chiang Mai = 清邁; Nakhon Ratchasima = 那空叻差是瑪; Pattaya = 芭達雅; Khon Kaen = 孔敬; Nakhon Si Thammarat = 那空是貪瑪叻; Nakhon Sawan = 那空沙旺; Phuket = 普吉; Chiang Rai = 清萊; Ubon Ratchathani = 烏汶叻差他尼; Hua Hin = 華欣; Phitsanulok = 彭世洛
+2224	věta	An elephant's head with the ear on the right and a long trunk down to Malaysia.	Hlava slona: vpravo ucho, dole dlouhý chobot k Malajsii.
+2225	název kusu	The Mekong	Mekong
+2226	nápověda	Curve right along the river and then down.	Doprava obloukem podle řeky a pak dolů.
+2227	název kusu	The Cambodian border and Bangkok	Hranice s Kambodžou a Bangkok
+2228	nápověda	Go left, down to the sea and up again to Bangkok.	Doleva, dolů k moři a zase nahoru k Bangkoku.
+2229	název kusu	Hua Hin and Songkhla	Hua Hin a Songkhla
+2230	nápověda	Go a long way down the Gulf of Thailand.	Dlouho dolů po Thajském zálivu.
+2231	název kusu	Phuket and Ranong	Phuket a Ranong
+2232	nápověda	Go left and then a long way up the Andaman Sea.	Doleva a pak dlouho nahoru po Andamanském moři.
+2233	název kusu	Kanchanaburi and Mae Sot	Kančanaburi a Mae Sot
+2234	nápověda	Go a long way up, slowly left.	Dlouho nahoru, zvolna doleva.
+2235	název kusu	Chiang Mai and Chiang Rai	Čiang Mai a Čiang Rai
+2236	nápověda	Go up, right and down again.	Nahoru, doprava a zase dolů.
+# Laos = 寮國
+2237	věta	A frying pan with wide mountains on top and a long handle along the Mekong below.	Pánvička: nahoře široké hory, dole dlouhá rukojeť podél Mekongu.
+2238	název kusu	Houaphanh	Hua Phan
+2239	nápověda	Go right and then back down to the left.	Doprava a pak zpátky doleva dolů.
+2240	nápověda	Slant a long way down to the right.	Dlouho šikmo doprava dolů.
+2241	název kusu	The Bolaven Plateau	Bolavenská plošina
+2242	nápověda	Go down, left and back up.	Dolů, doleva a zpátky nahoru.
+2243	název kusu	Savannakhet	Savannakhet
+2244	nápověda	Slant up to the left along the Mekong.	Šikmo doleva nahoru podle Mekongu.
+2245	název kusu	Vientiane	Vientiane
+2246	nápověda	Go left over the river bend.	Doleva přes oblouk řeky.
+2247	název kusu	Sainyabuli	Sajaburi
+2248	nápověda	Go up, then left at the end.	Nahoru, na konci doleva.
+2249	název kusu	Luang Namtha and Phongsaly	Luang Namtha a Phongsali
+2250	nápověda	Go up to the right to the northernmost point and then down.	Doprava nahoru k nejsevernějšímu místu a pak dolů.
+# Cambodia = 柬埔寨
+2251	věta	A rounded shape around the Tonle Sap lake with a short coast at the bottom left.	Oblý tvar kolem jezera Tonle Sap, vlevo dole krátké pobřeží.
+2252	název kusu	Ratanakiri	Ratanakiri
+2253	název kusu	Mondulkiri	Mondulkiri
+2254	název kusu	Svay Rieng	Svaj Rieng
+2255	nápověda	Go right around a bulge and then left.	Kolem výběžku doprava a pak doleva.
+2256	název kusu	Kampot and Sihanoukville	Kampot a Sihanoukville
+2257	nápověda	Go left along the coast, down first and then up.	Doleva po pobřeží, nejdřív dolů a pak nahoru.
+2258	název kusu	The Cardamom Mountains	Kardamomové hory
+2259	název kusu	Poipet and Siem Reap	Poipet a Siem Reap
+2260	název kusu	The Dangrek Mountains	Hory Dangrek
+# Timor-Leste = 東帝汶
+2261	věta	The right half of the island of Timor, a long shape with a horn at the bottom left. No Oecusse.	Pravá půlka ostrova Timor, protáhlý tvar s rohem vlevo dole. Bez enklávy Oecusse.
+2262	název kusu	The eastern cape	Východní mys
+2263	nápověda	Go right and down around the cape.	Doprava a kolem mysu dolů.
+2264	název kusu	Lospalos	Lospalos
+2265	nápověda	Go down to the left along the coast.	Doleva dolů po pobřeží.
+2266	název kusu	Viqueque	Viqueque
+2267	nápověda	Go a long way left, slowly down.	Dlouho doleva, zvolna dolů.
+2268	název kusu	Suai	Suai
+2269	nápověda	Slant down to the left and then go up.	Šikmo doleva dolů a pak nahoru.
+2270	název kusu	The border with Indonesia	Hranice s Indonésií
+2271	název kusu	Dili	Dili
+2272	název kusu	Baucau	Baucau
+# North Korea = 北韓
+2273	věta	Mountains above South Korea with a horn towards Russia at the top right and the Yellow Sea on the left.	Hory nad Jižní Koreou: vpravo nahoře růžek k Rusku, vlevo Žluté moře.
+2274	název kusu	Chongjin	Čchongdžin
+2275	název kusu	Hamhung and Wonsan	Hamhung a Wonsan
+2276	nápověda	Go down to the left around the bay and then right.	Doleva dolů kolem zálivu a pak doprava.
+2277	název kusu	The demarcation line and Haeju	Demarkační linie a Hädžu
+2278	název kusu	Nampo	Nampcho
+2279	nápověda	Go up across the bay and left at the end.	Nahoru přes záliv a na konci doleva.
+2280	název kusu	The Yalu River	Řeka Jalu
+2281	nápověda	Slant up to the right along the river.	Šikmo doprava nahoru podle řeky.
+2282	název kusu	Hyesan	Hjesan
+2283	nápověda	Go right over a notch.	Doprava přes zářez.
+2284	název kusu	The Tumen River border	Hranice u řeky Tumen
+# South Korea = 南韓
+# Jména: Seoul = 首爾; Busan = 釜山; Incheon = 仁川; Daegu = 大邱; Daejeon = 大田; Gwangju = 光州; Suwon = 水原; Ulsan = 蔚山; Goyang = 高陽; Changwon = 昌原; Cheongju = 清州; Cheonan = 天安; Jeonju = 全州; Gimhae = 金海; Pohang = 浦項
+2285	věta	A peninsula with a smooth coast on the right and a ragged one on the left and below. No Jeju Island.	Poloostrov: vpravo hladké pobřeží, vlevo a dole členité. Bez ostrova Čedžu.
+2286	název kusu	Gangneung	Kangnung
+2287	název kusu	Pohang and Ulsan	Pchohang a Ulsan
+2288	nápověda	Go down the coast.	Dolů po pobřeží.
+2289	název kusu	Busan	Pusan
+2290	nápověda	Go down to the left and then a long way left.	Doleva dolů a pak dlouho doleva.
+2291	název kusu	Yeosu	Josu
+2292	nápověda	Go left over the peninsulas, slowly down.	Doleva přes poloostrovy, zvolna dolů.
+2293	název kusu	Mokpo	Mokpcho
+2294	nápověda	Go up the ragged coast.	Nahoru po členitém pobřeží.
+2295	název kusu	Gunsan and Incheon	Kunsan a Inčchon
+2296	nápověda	Go a long way up over a bulge on the left.	Dlouho nahoru přes výběžek vlevo.
+2297	název kusu	The demarcation line	Demarkační linie
+2298	nápověda	Go right and then slant up to the sea.	Doprava a pak šikmo nahoru k moři.
+# Papua New Guinea = 巴布亞紐幾內亞
+2299	věta	The eastern half of New Guinea with a straight border on the left and a long bird's tail on the right.	Východní půlka ostrova Nová Guinea: vlevo rovná hranice, vpravo dlouhý ptačí ocas.
+2300	název kusu	Wewak and Madang	Wewak a Madang
+2301	název kusu	The Huon Peninsula and Lae	Poloostrov Huon a Lae
+2302	nápověda	Go right around the peninsula and then down.	Doprava kolem poloostrova a pak dolů.
+2303	název kusu	Popondetta and Alotau	Popondetta a Alotau
+2304	nápověda	Slant down to the right to the end of the tail.	Šikmo doprava dolů až na konec ocasu.
+2305	název kusu	Port Moresby	Port Moresby
+2306	název kusu	The Gulf of Papua	Papuánský záliv
+2307	nápověda	Curve left around the gulf.	Doleva obloukem kolem zálivu.
+2308	název kusu	The mouth of the Fly River	Ústí řeky Fly
+2309	nápověda	Go straight up, with a small bend in the middle.	Rovně nahoru, uprostřed malý ohyb.
+# New Zealand, South Island = 紐西蘭，南島
+2310	věta	The larger of the two islands, a slanting strip with the Southern Alps and fjords at the bottom left.	Větší z obou ostrovů, šikmý pás s Jižními Alpami. Dole vlevo fjordy.
+2311	název kusu	Nelson and Blenheim	Nelson a Blenheim
+2312	název kusu	Kaikoura	Kaikoura
+2313	název kusu	Christchurch	Christchurch
+2314	nápověda	Go around the bulge and then down to the left.	Kolem výběžku a pak doleva dolů.
+2315	název kusu	Dunedin	Dunedin
+2316	nápověda	Go a long way down, slanting left.	Dlouho dolů, šikmo doleva.
+2317	název kusu	Invercargill and Fiordland	Invercargill a Fiordland
+2318	název kusu	The Southern Alps	Jižní Alpy
+2319	název kusu	Greymouth and Westport	Greymouth a Westport
+2320	nápověda	Go up and right to the northernmost point.	Nahoru a doprava k nejsevernějšímu místu.
+# New Zealand, North Island = 紐西蘭，北島
+2321	věta	A long narrow neck to Auckland on top, a bulge on the right, the capital Wellington at the bottom.	Nahoře dlouhý úzký krk k Aucklandu, vpravo výběžek, dole hlavní město Wellington.
+2322	název kusu	Northland and Auckland	Northland a Auckland
+2323	název kusu	Coromandel and Tauranga	Coromandel a Tauranga
+2324	nápověda	Go up around the peninsula and then slant down to the right.	Nahoru kolem poloostrova a pak šikmo doprava dolů.
+2325	název kusu	East Cape and Gisborne	Východní mys a Gisborne
+2326	název kusu	Napier and Wairarapa	Napier a Wairarapa
+2327	nápověda	Go around the bay and then a long way down to the left.	Kolem zálivu a pak dlouho doleva dolů.
+2328	název kusu	Wellington and Whanganui	Wellington a Whanganui
+2329	nápověda	Go left and then up to the Taranaki volcano.	Doleva a pak nahoru k sopce Taranaki.
+2330	název kusu	New Plymouth	New Plymouth
+2331	nápověda	Go right around the volcano and then up.	Doprava kolem sopky a pak nahoru.
+2332	název kusu	The west coast of Northland	Západní pobřeží Northlandu
+# Viti Levu = 維提島
+2333	věta	Fiji's largest island, round like a pebble. The capital, Suva, lies on it.	Největší ostrov Fidži, oblý jako kámen. Leží na něm hlavní město Suva.
+2334	název kusu	Rakiraki	Rakiraki
+2335	název kusu	Korovou	Korovou
+2336	název kusu	Suva	Suva
+2337	název kusu	The Coral Coast	Korálové pobřeží
+2338	název kusu	Nadi	Nadi
+2339	název kusu	Lautoka	Lautoka
+2340	název kusu	Tavua	Tavua
+# France = 法國
+# Jména: Paris = 巴黎; Marseille = 馬賽; Toulouse = 圖盧茲; Lyon = 里昂; Nice = 尼斯; Nantes = 南特; Montpellier = 蒙皮立; Strasbourg = 史特拉斯堡; Bordeaux = 波爾多; Lille = 里耳; Rennes = 雷恩; Reims = 漢斯; Toulon = 土倫; Saint-Étienne = 聖德田; Le Havre = 利哈佛
+2341	věta	A hexagon with the nose of Brittany on the left and the thumb of Cotentin on top. You don't draw Corsica here.	Šestiúhelník s nosem Bretaně vlevo a palcem Cotentinu nahoře. Korsika se tu nekreslí.
+# Lithuania = 立陶宛
+# Jména: Vilnius = 維爾紐斯; Kaunas = 考納斯; Klaipėda = 克萊佩達; Šiauliai = 希奧利艾; Panevėžys = 帕內韋日斯; Alytus = 阿利圖斯; Marijampolė = 馬里揚波萊; Mažeikiai = 馬熱伊基艾; Jonava = 約納瓦; Utena = 烏泰納; Kėdainiai = 凱代尼艾; Telšiai = 特爾希艾; Ukmergė = 烏克梅爾蓋; Tauragė = 陶拉蓋; Visaginas = 維薩吉納斯
+2371	věta	A triangle with a wide top that narrows toward the south.	Trojúhelník se širokým vrškem, dole zúžený k jihu.
+# North Macedonia = 北馬其頓
+# Jména: Skopje = 史高比耶; Kumanovo = 庫馬諾沃; Bitola = 比托拉; Prilep = 普里萊普; Tetovo = 泰托沃; Štip = 什蒂普; Veles = 韋萊斯; Ohrid = 奧赫里德; Strumica = 斯特魯米察; Gostivar = 戈斯蒂瓦; Kavadarci = 卡瓦達爾齊; Kočani = 科查尼; Kičevo = 基切沃; Gevgelija = 蓋夫蓋利亞; Struga = 斯特魯加
+2408	nápověda	Slant down to the left, then go almost level toward the lakes.	Šikmo doleva dolů, pak skoro vodorovně k jezerům.
+# Paraguay = 巴拉圭
+2702	věta	Straight edges of the Chaco at the top left, a rounded side along the Paraná at the bottom right.	Vlevo nahoře rovné hrany Chaca, vpravo dole zaoblený kraj podle řeky Paraná.
+2703	název kusu	The Paraguay and Apa rivers	Řeky Paraguay a Apa
+2704	nápověda	Go down along the Paraguay River, then right along the Apa.	Dolů podle řeky Paraguay, pak doprava podle řeky Apa.
+2705	název kusu	Pedro Juan Caballero	Pedro Juan Caballero
+2706	nápověda	Go down and then a little to the right.	Dolů a pak kousek doprava.
+2707	název kusu	The Paraná and Ciudad del Este	Paraná a Ciudad del Este
+2708	nápověda	Go down along the Paraná River, then left at the end.	Dolů podle řeky Paraná, nakonec doleva.
+2709	název kusu	Encarnación and Pilar	Encarnación a Pilar
+2710	nápověda	Go left along the Paraná, then slant up to Asunción.	Doleva podle Parany, pak šikmo nahoru k Asunciónu.
+2711	název kusu	The Pilcomayo River	Řeka Pilcomayo
+2712	nápověda	Slant up to the left, almost straight.	Skoro rovně šikmo doleva nahoru.
+2713	název kusu	Western Chaco	Západní Chaco
+2714	nápověda	First go up to the left, then almost straight up.	Nejdřív doleva nahoru, pak skoro rovně nahoru.
+2715	název kusu	Northern Chaco	Severní Chaco
+2716	nápověda	Curve gently to the right.	Mírným obloukem doprava.
+# Bolivia = 玻利維亞
+2717	věta	Andes on the left, steps to the Pantanal on the right, a tip near Cobija at the top left. No coast.	Vlevo Andy, vpravo schody k Pantanalu, vlevo nahoře špička u Cobije. Bez moře.
+2718	název kusu	The Mamoré and Guaporé rivers	Řeky Mamoré a Guaporé
+2719	nápověda	Go down, then slant down to the right.	Dolů a pak šikmo doprava dolů.
+2720	název kusu	Santa Cruz and the Pantanal	Santa Cruz a Pantanal
+2721	nápověda	Go down and to the right in big steps.	Dolů a doprava ve velkých schodech.
+2722	název kusu	The Gran Chaco	Gran Chaco
+2723	nápověda	Make a flat arc to the left, then drop steeply down.	Plochým obloukem doleva, pak prudce dolů.
+2724	název kusu	Yacuíba and Bermejo	Yacuíba a Bermejo
+2725	nápověda	Go left, with a tooth pointing down in the middle.	Doleva, uprostřed zub dolů.
+2726	název kusu	The Andes by Chile	Andy u Chile
+2727	nápověda	Slant up to the left along the Andes.	Šikmo doleva nahoru podél And.
+2728	název kusu	Lake Titicaca	Jezero Titicaca
+2729	nápověda	Go up in ripples across Lake Titicaca.	Ve vlnkách nahoru přes jezero Titicaca.
+2730	název kusu	Cobija and Pando	Cobija a Pando
+2731	nápověda	Go up to the left into a tip and then right.	Nahoru doleva do špičky a pak doprava.
+# Peru = 秘魯
+2732	věta	A long slanting coast on the left, the wide Amazon region on top with a horn near Leticia.	Dlouhé šikmé pobřeží vlevo, nahoře široká Amazonie s růžkem u Leticie.
+2733	název kusu	The Putumayo River	Řeka Putumayo
+2734	nápověda	Go down to the right to the horn near Leticia, then back left.	Doprava dolů k růžku u Leticie, pak zpátky doleva.
+2735	název kusu	The Ucayali River	Řeka Ucayali
+2736	nápověda	Go down, first to the left and then to the right again.	Dolů, nejdřív doleva a pak zase doprava.
+2737	název kusu	Madre de Dios and Titicaca	Madre de Dios a Titicaca
+2738	nápověda	Go right and then a long way down across Lake Titicaca.	Doprava a pak dlouho dolů přes jezero Titicaca.
+2739	název kusu	Tacna and Arequipa	Tacna a Arequipa
+2740	nápověda	From the southernmost point, slant up to the left along the coast.	Od nejjižnějšího místa šikmo doleva nahoru po pobřeží.
+2741	název kusu	Lima and Trujillo	Lima a Trujillo
+2742	nápověda	Go a long way up to the left along the coast.	Dlouze nahoru doleva po pobřeží.
+2743	název kusu	Talara and Tumbes	Talara a Tumbes
+2744	nápověda	Go up around the bulge and then down to the right.	Nahoru kolem výběžku a pak doprava dolů.
+2745	název kusu	Mountains by Ecuador	Hory u Ekvádoru
+# Colombia = 哥倫比亞
+# Jména: Bogotá = 波哥大; Medellin = 麥德林; Cali = 卡利; Barranquilla = 巴蘭幾亞; Cartagena = 卡塔赫納; Cúcuta = 庫庫塔; Bucaramanga = 布卡拉曼加; Villavicencio = 比亞維森西奧; Santa Marta = 聖瑪爾塔; Ibagué = 伊瓦格; Valledupar = 巴耶杜帕爾; Montería = 蒙特里亞; Pereira = 佩雷拉; San Juan de Pasto = 帕斯托; Neiva = 內瓦
+2746	věta	The horn of Guajira on top, a narrow point to the Amazon at the bottom, a long coast on the left.	Nahoře růžek Guajiry, dole úzký cíp k Amazonce, vlevo dlouhé pobřeží.
+2747	název kusu	Guajira and Cúcuta	Guajira a Cúcuta
+2748	nápověda	From the northernmost cape, go down and left to Cúcuta.	Od nejsevernějšího mysu dolů a doleva k Cúcutě.
+2749	název kusu	The Arauca and Meta rivers	Řeky Arauca a Meta
+2750	nápověda	Go right and slightly down to the Orinoco.	Doprava a mírně dolů až k Orinoku.
+2751	název kusu	The Orinoco and Inírida	Orinoko a Inírida
+2752	nápověda	Go down along the Orinoco, then sharply left.	Dolů podle Orinoka, pak ostře doleva.
+2753	název kusu	Mitú and Leticia	Mitú a Leticia
+2754	nápověda	Go down, take a long line to the southernmost point at Leticia, then left.	Dolů, dlouhá čára k nejjižnějšímu cípu u Leticie, pak doleva.
+2755	nápověda	Slant up to the left along the river to the sea.	Šikmo doleva nahoru podle řeky až k moři.
+2756	název kusu	Buenaventura and Darién	Buenaventura a Darién
+2757	nápověda	Go up the Pacific coast to Panama.	Nahoru po pobřeží Tichého oceánu až k Panamě.
+2758	název kusu	Cartagena and Santa Marta	Cartagena a Santa Marta
+2759	nápověda	Go up to the right along the Caribbean.	Po Karibiku doprava nahoru.
+# Ecuador = 厄瓜多
+2760	věta	A tip in the Amazon region on the right, a notch near Guayaquil at the bottom left. No Galápagos.	Vpravo špička v Amazonii, vlevo dole zářez u Guayaquilu. Bez Galapág.
+2761	název kusu	Tulcán	Tulcán
+2762	nápověda	Go a long way down to the right from the sea.	Od moře dlouze doprava dolů.
+2763	název kusu	Nuevo Rocafuerte	Nuevo Rocafuerte
+2764	nápověda	Go right to the easternmost point, then down and left.	Doprava k nejvýchodnějšímu místu, pak dolů a doleva.
+2765	název kusu	The Pastaza River	Řeka Pastaza
+2766	název kusu	Zamora and Loja	Zamora a Loja
+2767	nápověda	Go down to the left to the southernmost point, then up to the left.	Doleva dolů k nejjižnějšímu místu a pak doleva nahoru.
+2768	název kusu	Machala and Guayaquil	Machala a Guayaquil
+2769	nápověda	Go up into the gulf, a little to the right on the way.	Nahoru do zálivu, cestou trochu doprava.
+2770	název kusu	Salinas and Manta	Salinas a Manta
+2771	nápověda	Go down to the left out of the gulf, then up past the cape.	Ze zálivu doleva dolů a za mysem nahoru.
+2772	název kusu	Esmeraldas	Esmeraldas
+# Uruguay = 烏拉圭
+2773	věta	A rounded shape: the straight Uruguay River on the left, the Río de la Plata at the bottom.	Zaoblený tvar: vlevo rovná řeka Uruguay, dole ústí Río de la Plata.
+2774	název kusu	Rivera and the Jaguarão River	Rivera a řeka Jaguarão
+2775	název kusu	Laguna Merín and La Paloma	Laguna Merín a La Paloma
+2776	název kusu	Montevideo and Colonia	Montevideo a Colonia
+2777	nápověda	Go a long way left along the coast, then up at the end.	Dlouze doleva po pobřeží, nakonec nahoru.
+2778	název kusu	Paysandú and Salto	Paysandú a Salto
+2779	nápověda	Go up along the Uruguay River.	Nahoru podle řeky Uruguay.
+2780	název kusu	Bella Unión and Artigas	Bella Unión a Artigas
+2781	nápověda	Go up a little to the northernmost point, then down to the right.	Kousek nahoru k nejsevernějšímu místu, pak doprava dolů.
+# Argentina = 阿根廷
+2782	věta	A long wedge, wide on top and narrow below, with the thumb of Misiones. No Tierra del Fuego.	Dlouhý klín: nahoře široký, dole úzký, vpravo nahoře palec Misiones. Bez Ohňové země.
+2783	název kusu	Formosa and Misiones	Formosa a Misiones
+2784	nápověda	Go down to the right, curve below Paraguay and go up into the thumb of Misiones.	Doprava dolů, pod Paraguayí do oblouku a nahoru do palce Misiones.
+2785	název kusu	Entre Ríos and Buenos Aires	Entre Ríos a Buenos Aires
+2786	nápověda	Go down to the left along the Uruguay River, then right again past Buenos Aires.	Doleva dolů podle řeky Uruguay, za Buenos Aires zase doprava.
+2787	název kusu	Mar del Plata and Valdés	Mar del Plata a Valdés
+2788	nápověda	Go left and down in steps around the Valdés Peninsula.	Doleva a ve schodech dolů kolem poloostrova Valdés.
+2789	název kusu	Santa Cruz	Santa Cruz
+2790	nápověda	Go down around the Gulf of San Jorge, then left and up.	Dolů kolem zálivu San Jorge, pak doleva a nahoru.
+2791	název kusu	Bariloche and Mendoza	Bariloche a Mendoza
+2792	nápověda	Go a long way up along the Andes.	Dlouho nahoru podél And.
+2793	název kusu	San Juan and Jujuy	San Juan a Jujuy
+2794	nápověda	Go up and a little to the right to the northernmost point.	Nahoru a trochu doprava až k nejsevernějšímu místu.
+# Chile = 智利
+2795	věta	A long narrow ribbon between the Andes and the sea. No Tierra del Fuego, islands or fjords.	Dlouhá úzká stuha mezi Andami a mořem. Bez Ohňové země, ostrovů a fjordů.
+2796	název kusu	The Atacama	Atacama
+2797	nápověda	Go down, bulging right first and then back left.	Dolů, nejdřív vyboč doprava a pak zpátky doleva.
+2798	název kusu	The Andes below Santiago	Andy pod Santiagem
+2799	nápověda	Go a long way down, almost straight.	Dlouze dolů, skoro rovně.
+2800	název kusu	Aysén and Punta Arenas	Aysén a Punta Arenas
+2801	nápověda	Go down, with a point to the right at the very end.	Dolů, úplně na konci cíp doprava.
+2802	název kusu	The Patagonian fjords	Fjordy Patagonie
+2803	nápověda	Go up, with a small bulge to the left past halfway.	Nahoru, nad půlkou malý výběžek doleva.
+2804	název kusu	Valdivia and Valparaíso	Valdivia a Valparaíso
+2805	nápověda	Go up the coast, slightly to the right.	Nahoru po pobřeží, mírně doprava.
+2806	název kusu	Caldera and Arica	Caldera a Arica
+# Suriname = 蘇利南
+2807	věta	Almost a square: a straight coast on top, a small bump at the bottom.	Skoro čtverec: nahoře rovné pobřeží, dole malý výběžek.
+2808	název kusu	The coast and Paramaribo	Pobřeží a Paramaribo
+2809	nápověda	Go almost straight right, with a small notch.	Skoro rovně doprava, s malým zářezem.
+2810	název kusu	The Maroni River	Řeka Maroni
+2811	nápověda	Go down along the river, slightly bowed in the middle.	Dolů podle řeky, uprostřed mírně prohnuté.
+2812	název kusu	The Tumucumaque Mountains	Hory Tumucumaque
+2813	nápověda	Go down and then left along the mountains.	Dolů a pak doleva podle hor.
+2814	název kusu	Sipaliwini	Sipaliwini
+2815	nápověda	Go down briefly to the southernmost point and left.	Krátce dolů k nejjižnějšímu místu a doleva.
+2816	název kusu	Coeroeni	Coeroeni
+2817	název kusu	The Corentyne River	Řeka Corentyne
+2818	nápověda	Go up and right in steps to the sea.	Nahoru a doprava ve schodech až k moři.
+# Guyana = 蓋亞那
+2819	věta	A tall shape with a waist: a wide coast on top, a tip at the bottom right.	Vysoký tvar s pasem: nahoře široké pobřeží, vpravo dole špička.
+2820	název kusu	Georgetown and the coast	Georgetown a pobřeží
+2821	nápověda	Go down along the river, stepping left.	Dolů podle řeky, ve schodech doleva.
+2822	název kusu	The upper Corentyne	Horní Corentyne
+2823	nápověda	Slant down to the right into a tip.	Šikmo doprava dolů do špičky.
+2824	název kusu	The Acarai Mountains	Hory Acarai
+2825	nápověda	Go left and slowly down to the southernmost point.	Doleva a zvolna dolů k nejjižnějšímu místu.
+2826	název kusu	The Takutu River	Řeka Takutu
+2827	nápověda	Go up to the left, then almost straight up.	Doleva nahoru, pak skoro rovně nahoru.
+2828	název kusu	Lethem and the Pakaraima Mountains	Lethem a hory Pakaraima
+2829	nápověda	Go up in waves, then slant left at the end.	Nahoru ve vlnách, nakonec šikmo doleva.
+2830	název kusu	The border with Venezuela	Hranice s Venezuelou
+2831	nápověda	Go up and in steps to the right to the sea.	Nahoru a ve schodech doprava k moři.
+# Venezuela = 委內瑞拉
+2832	věta	The Caribbean on top with the notch of Lake Maracaibo, a narrow point to the Amazon at the bottom.	Nahoře Karibik se zářezem jezera Maracaibo, dole úzký cíp k Amazonii.
+2833	název kusu	Caracas and Cumaná	Caracas a Cumaná
+2834	nápověda	Go right along the coast, dipping slightly down in the middle and back.	Doprava po pobřeží, uprostřed mělce dolů a zpátky.
+2835	název kusu	The Orinoco Delta	Delta Orinoka
+2836	nápověda	Go down across the delta, bulge right and then go down in waves.	Dolů přes deltu, výběžek doprava a pak ve vlnách dolů.
+2837	název kusu	Roraima and Parima	Roraima a Parima
+2838	nápověda	Go left along the mountains and then down.	Doleva podle hor a pak dolů.
+2839	název kusu	The upper Orinoco	Horní Orinoko
+2840	nápověda	From the southernmost point, go left and then up along the river.	Od nejjižnějšího místa doleva a pak nahoru podle řeky.
+2841	název kusu	The Meta and Arauca rivers	Řeky Meta a Arauca
+2842	nápověda	Go left, with a small step up in the middle.	Doleva, uprostřed kousek nahoru.
+2843	název kusu	Táchira and Maracaibo	Táchira a Maracaibo
+2844	nápověda	Go up almost to the sea, then right and down into the lake.	Nahoru skoro k moři, pak doprava a dolů do jezera.
+2845	název kusu	Coro and Paraguaná	Coro a Paraguaná
+2846	nápověda	Go up from the lake, add the small Paraguaná bump, then down to the right.	Z jezera nahoru, malý výběžek Paraguaná, pak doprava dolů.
+# Honshu = 本州
+2847	věta	Japan's largest island: a long curve with Tokyo at the bottom right.	Největší ostrov Japonska: dlouhý oblouk, vpravo dole Tokio.
+2848	název kusu	Hachinohe and Sendai	Hačinohe a Sendai
+2849	nápověda	Go down the coast, ending in the bay at Sendai.	Dolů po pobřeží, nakonec do zálivu u Sendaie.
+2850	název kusu	Tokyo and Hamamatsu	Tokio a Hamamacu
+2851	nápověda	Go down to Tokyo, then left past the bays.	Dolů k Tokiu a pak doleva přes zálivy.
+2852	název kusu	The Kii Peninsula and Osaka	Poloostrov Kii a Ósaka
+2853	nápověda	Go around the peninsula: down, left and back up.	Kolem poloostrova: dolů, doleva a zase nahoru.
+2854	název kusu	Okayama and Hiroshima	Okajama a Hirošima
+2855	nápověda	Go a long way left to the end of the island.	Dlouho doleva až na konec ostrova.
+2856	název kusu	Matsue and Tottori	Macue a Tottori
+2857	nápověda	Slant up and then go a long way right.	Šikmo nahoru a pak dlouho doprava.
+2858	název kusu	Kanazawa and the Noto Peninsula	Kanazawa a poloostrov Noto
+2859	nápověda	Slant up to the right, then go around a sharp spur.	Šikmo doprava nahoru, nakonec kolem ostrého výběžku.
+2860	název kusu	Niigata and Akita	Niigata a Akita
+2861	nápověda	Go a long way up, slanting right to Aomori.	Dlouho nahoru, šikmo doprava k Aomori.
+# Hokkaido = 北海道
+2862	věta	Japan's northern island, like a ray: points on the right, a curled tail at the bottom left.	Severní ostrov Japonska jako rejnok: vpravo hroty, vlevo dole zahnutý ocas.
+2863	název kusu	The Sea of Okhotsk coast	Pobřeží Ochotského moře
+2864	název kusu	Shiretoko and Nemuro	Poloostrovy Širetoko a Nemuro
+2865	nápověda	Go right to a long point, then down to the next one.	Doprava na dlouhý hrot a pak dolů k druhému.
+2866	název kusu	Kushiro and Cape Erimo	Kuširo a mys Erimo
+2867	nápověda	Go left and down to a point, then back up.	Doleva dolů na špičku a pak zpátky nahoru.
+2868	název kusu	Muroran and Hakodate	Muroran a Hakodate
+2869	nápověda	Go left around a round bay and down to Hakodate.	Doleva kolem kulatého zálivu a dolů k Hakodate.
+2870	název kusu	The west coast and Otaru	Západní pobřeží a Otaru
+2871	nápověda	Go a long way up, then right into the bay.	Dlouho nahoru, nakonec doprava do zálivu.
+2872	název kusu	Rumoi and Cape Soya	Rumoi a mys Sója
+# Kyushu = 九州
+2873	věta	Japan's southwestern island: ragged Nagasaki on the left, Kagoshima Bay at the bottom.	Jihozápadní ostrov Japonska: vlevo členitý poloostrov Nagasaki, dole záliv Kagošima.
+2874	název kusu	Kitakyushu and Oita	Kitakjúšú a Óita
+2875	nápověda	Go down and right around a rounded peninsula.	Dolů a doprava kolem kulatého poloostrova.
+2876	název kusu	Miyazaki	Mijazaki
+2877	název kusu	Kagoshima Bay	Záliv Kagošima
+2878	nápověda	Go left, with a deep detour up into the bay and back.	Doleva, uprostřed hluboko nahoru do zálivu a zpět.
+2879	název kusu	Kumamoto	Kumamoto
+2880	nápověda	Go up the coast, slightly right.	Nahoru po pobřeží, mírně doprava.
+2881	název kusu	Nagasaki and Sasebo	Nagasaki a Sasebo
+2882	nápověda	Go around the bay and the peninsula: up, down and then left.	Kolem zálivu a poloostrova: nahoru, dolů a pak doleva.
+2883	název kusu	Fukuoka	Fukuoka
+# Shikoku = 四國
+2884	věta	The smallest of Japan's four big islands. Two capes at the bottom with a bay between them.	Nejmenší ze čtyř velkých ostrovů Japonska. Dole dva mysy a mezi nimi záliv.
+2885	název kusu	Takamatsu and Tokushima	Takamacu a Tokušima
+2886	nápověda	Go right and down around the corner.	Doprava a za rohem dolů.
+2887	název kusu	Cape Muroto	Mys Muroto
+2888	nápověda	Slant down to the left to a point and then up.	Šikmo doleva dolů na špičku a pak nahoru.
+2889	název kusu	Kochi and Tosa Bay	Kóči a záliv Tosa
+2890	nápověda	Curve down to the left along the bay.	Doleva dolů obloukem podél zálivu.
+2891	název kusu	Cape Ashizuri	Mys Ašizuri
+2892	nápověda	Go down around the southernmost tip and left.	Dolů kolem nejjižnější špičky a doleva.
+2893	název kusu	Uwajima	Uwadžima
+2894	nápověda	Go up the jagged coast, slightly left.	Nahoru po zubatém pobřeží, mírně doleva.
+2895	název kusu	Matsuyama	Macujama
+2896	název kusu	The Inland Sea coast	Pobřeží Vnitřního moře
+2897	nápověda	Go a long way right, with a small bay in the middle.	Dlouho doprava, uprostřed malý záliv.
+# Kalimantan, part of Borneo = 加里曼丹，婆羅洲的一部分
+2898	věta	The Indonesian part of Borneo. The border with Malaysia is on top, the rest is coast.	Indonéská část Bornea. Nahoře hranice s Malajsií, zbytek je pobřeží.
+2899	název kusu	Tarakan	Tarakan
+2900	nápověda	Go right to the sea and then down.	Doprava k moři a pak dolů.
+2901	název kusu	Samarinda and Balikpapan	Samarinda a Balikpapan
+2902	nápověda	Go around the point and then down, slanting left.	Kolem hrotu a pak dolů, šikmo doleva.
+2903	název kusu	Banjarmasin	Bandžarmasin
+2904	nápověda	Go down to the southern corner and then left.	Dolů na jižní roh a pak doleva.
+2905	název kusu	The bays of the Java Sea	Zálivy Jávského moře
+2906	nápověda	Go left along a gently wavy coast.	Doleva po mírně zvlněném pobřeží.
+2907	název kusu	Pontianak	Pontianak
+2908	nápověda	Go up and around the north-western tip at the end.	Nahoru, na konci kolem severozápadní špičky.
+2909	název kusu	The border with Sarawak	Hranice se Sarawakem
+2910	nápověda	Go right along the border, slowly up.	Doprava po hranici, zvolna nahoru.
+2911	název kusu	The border with Sabah	Hranice se Sabahem
+2912	nápověda	Slant up and to the right.	Šikmo nahoru a doprava.
+# Sumatra = 蘇門答臘島
+2913	věta	A long island slanting from the top left to the bottom right.	Dlouhý ostrov šikmo zleva nahoře doprava dolů.
+2914	název kusu	Medan	Medan
+2915	název kusu	Riau and Jambi	Riau a Jambi
+2916	nápověda	Keep going right and down past the river mouths.	Dál doprava dolů, přes ústí řek.
+2917	název kusu	Palembang and Lampung	Palembang a Lampung
+2918	nápověda	Go down around a rounded bulge to the southern end.	Dolů kolem oblého výběžku až na jižní konec.
+2919	název kusu	Bengkulu	Bengkulu
+2920	název kusu	Padang	Padang
+2921	nápověda	Go a long way up and left, almost straight.	Dlouho nahoru a doleva, skoro rovně.
+2922	název kusu	Sibolga and Meulaboh	Sibolga a Meulaboh
+2923	nápověda	Keep going left and up, to the north-west.	Dál doleva a nahoru, na severozápad.
+2924	název kusu	Banda Aceh	Banda Aceh
+2925	nápověda	Go around the tip and then right.	Kolem špičky a pak doprava.
+# Western New Guinea = 西巴布亞
+2926	věta	The Indonesian half of New Guinea. A bird's head on the left, a straight border on the right.	Indonéská půlka Nové Guineje. Vlevo ptačí hlava, vpravo rovná hranice.
+2927	název kusu	Manokwari and Cenderawasih Bay	Manokwari a záliv Cenderawasih
+2928	nápověda	Go down into a large bay, then slant up to the right.	Dolů do velkého zálivu a pak šikmo doprava nahoru.
+2929	název kusu	Jayapura	Jayapura
+2930	název kusu	The border with Papua New Guinea	Hranice s Papuou-Novou Guineou
+2931	název kusu	Merauke	Merauke
+2932	nápověda	Slant up to the left, with a bump in the middle.	Šikmo doleva nahoru, uprostřed výstupek.
+2933	název kusu	Timika	Timika
+2934	název kusu	The bays near Bintuni	Zálivy u Bintuni
+2935	nápověda	Go left around the peninsula and then up.	Doleva kolem poloostrova a pak nahoru.
+2936	název kusu	Sorong and the Bird's Head	Sorong a Ptačí hlava
+2937	nápověda	Curve right over the top of the head.	Obloukem doprava přes temeno hlavy.
+# Sulawesi = 蘇拉威西島
+2938	věta	Four long peninsulas, a little like the letter K.	Čtyři dlouhé poloostrovy, trochu jako písmeno K.
+2939	název kusu	Poso and Luwuk	Poso a Luwuk
+2940	nápověda	Go down into the bay, then right to the end of the arm.	Dolů do zálivu a pak doprava na konec ramene.
+2941	název kusu	The Gulf of Tolo and Kendari	Záliv Tolo a Kendari
+2942	nápověda	Go left into the gulf, then down, slanting right.	Doleva do zálivu a pak dolů, šikmo doprava.
+2943	název kusu	Kolaka	Kolaka
+2944	nápověda	Go left and then up into the gulf.	Doleva a pak nahoru do zálivu.
+2945	název kusu	The Gulf of Bone	Záliv Bone
+2946	nápověda	Go down the narrow peninsula.	Dolů po úzkém poloostrově.
+2947	název kusu	Makassar and Palu	Makassar a Palu
+2948	nápověda	Go a long way up the whole west coast.	Dlouho nahoru po celém západním pobřeží.
+2949	název kusu	The northern arm	Severní rameno
+2950	nápověda	Go right along the top of the narrow arm.	Doprava po horní straně úzkého ramene.
+2951	název kusu	Manado and Gorontalo	Manado a Gorontalo
+2952	nápověda	Go around the tip at Manado, then a long way left.	Kolem špičky u Manada a pak dlouho doleva.
+# Java = 爪哇島
+2953	věta	A narrow island on its side. Jakarta at the top left, Surabaya on the right.	Úzký ostrov na ležato. Vlevo nahoře Jakarta, vpravo Surabaya.
+2954	název kusu	Jakarta and Cirebon	Jakarta a Cirebon
+2955	název kusu	Semarang	Semarang
+2956	nápověda	Go right over the bump of the Muria Peninsula.	Doprava přes hrb poloostrova Muria.
+2957	název kusu	Surabaya and Banyuwangi	Surabaya a Banyuwangi
+2958	nápověda	Go right and then down to the end of the island.	Doprava a pak dolů na konec ostrova.
+2959	název kusu	Malang, Yogyakarta and Cilacap	Malang, Yogyakarta a Cilacap
+2960	název kusu	The Sunda Strait	Sundský průliv
+2961	nápověda	Go a short way left and up.	Krátce doleva a nahoru.
+# Luzon = 呂宋島
+2962	věta	Broad at the top with a narrow tail below. Manila Bay is halfway down on the left.	Nahoře široký, dole úzký ocas. Uprostřed vlevo záliv s Manilou.
+2963	název kusu	Aparri and the north-east corner	Aparri a severovýchodní roh
+2964	nápověda	Go right to the corner and then down.	Doprava na roh a pak dolů.
+2965	název kusu	Baler and Infanta	Baler a Infanta
+2966	název kusu	Daet and Caramoan	Daet a Caramoan
+2967	nápověda	Go right along the ragged peninsula.	Doprava po členitém poloostrově.
+2968	název kusu	Legazpi and Sorsogon	Legazpi a Sorsogon
+2969	nápověda	Go down to the end of the tail, then up and left.	Dolů na konec ocasu a pak nahoru, doleva.
+2970	název kusu	Bondoc and Batangas	Bondoc a Batangas
+2971	nápověda	Go down and up around a narrow tip, then left.	Kolem úzké špičky dolů a nahoru, pak doleva.
+2972	název kusu	Manila and Bataan	Manila a Bataan
+2973	nápověda	Go into Manila Bay, then a long way up.	Do Manilského zálivu a pak dlouho nahoru.
+2974	název kusu	Dagupan and Vigan	Dagupan a Vigan

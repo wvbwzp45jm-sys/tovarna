@@ -2,12 +2,13 @@
 """Celý nový jazyk Mapema jedním číslovaným seznamem. python3 -X utf8 -I preklad.py <příkaz> <jazyk> [kořen Mapema]
   podklad  → prace/<jazyk>/zdroj-NN.tsv (číslo, druh, anglicky, česky; řádek # Jména = jména, která ve hře budou)
   kontrola → projde prace/<jazyk>/preklad-NN.tsv (číslo, překlad)
+  hotovo   → jen nl a zh-Hant: co už hra přeložené má a angličtina se od té doby nezměnila, uloží do prace/<jazyk>/hotovo.json; podklad to vynechá, vloz to nechá, jak je
   vloz     → totéž a zapíše app/*-texty, app/texty, app/zasady, data/jazyky, data/karty
 Stejná věta tvaru se překládá jednou. Jména jsou z jmena/jmena/<jazyk>.json, chybějící zůstanou anglicky."""
 import json, os, pathlib, re, sys
 T = pathlib.Path(__file__).resolve().parent; PRIKAZ, J = sys.argv[1:3]; K = pathlib.Path(sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/kod/mapy-karty-preklad"))
 P = T / "prace" / J; cti = lambda p: json.loads(pathlib.Path(p).read_text(encoding="utf-8")); DAVKA = 24000
-SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
+SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), nl=("duizend", "."), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
 UI = ["texty", "karty-texty", "kout-texty", "nabidka-texty", "oslava-texty", "vyprava-texty", "zasady"]
 def listy(o, c=()):
     if isinstance(o, str): yield c, o
@@ -69,6 +70,40 @@ def jednotky():
         for d, n, x in ((a, b, q[c]) for part in o.get("casti") or [] for q in part["kusy"] for a, b, c in (("j", "název kusu", "jmeno"), ("h", "nápověda", "pomucka"))):
             if (d, x["en"]) not in bylo: bylo.add((d, x["en"])); r.append(((d, x["en"]), n, x["en"], x["cs"]))
     ven.append(("Dílky samostatných částí", "", r)); return ven
+def hotovo():
+    """Klíč → dosavadní překlad. Staré znění (nl je z 28. 12.) se pozná podle angličtiny v commitu STARY."""
+    import subprocess
+    STARY = "27bf3714"
+    def tehdy(f):
+        r = subprocess.run(["git", "-C", str(K), "show", f"{STARY}:{f}"], capture_output=True, text=True); return json.loads(r.stdout) if r.returncode == 0 else {}
+    PRELOZIT = {"proc.zpameti", "tvar.rada.zpameti", "rada.nedokonceny", "rada.navUmis"}   # angličtina se změnila po překladu
+    h = {}
+    for u in UI:
+        p = K / f"app/{u}/{J}.json"
+        if not p.is_file(): continue
+        x = cti(p)
+        for q, s in listy(cti(K / f"app/{u}/en.json")):
+            t = na(x, q)
+            if not t and q[-1] in ("one", "other"):   # čínština má jen other, někde rovnou větu
+                v = x
+                for k in q[:-1]: v = v.get(k, {}) if isinstance(v, dict) else {}
+                t = v if isinstance(v, str) else v.get("other", "") if isinstance(v, dict) else ""
+            if t and ".".join(map(str, q)) not in PRELOZIT: h[("ui", u, *q)] = t
+    d = cti(K / f"data/jazyky/{J}.json"); stare = {}
+    for f in ["data/obsah.json", *(str(p.relative_to(K)) for p in (K / "data").glob("*/obsah.json"))]: stare.update(tehdy(f))
+    for k, o in tvary().items():
+        s = stare.get(k)
+        if not s: continue
+        if d["vety"].get(k) and s["veta"]["en"] == o["veta"]["en"]: h.setdefault(("v", o["veta"]["en"]), d["vety"][k])
+        kusy, tehdejsi = d["kusy"].get(k, []), s["kusy"]
+        if len(kusy) < len(o["kusy"]) or len(tehdejsi) != len(o["kusy"]): continue
+        for q, t, x in zip(o["kusy"], tehdejsi, kusy):
+            for a, c in (("j", "jmeno"), ("h", "pomucka")):
+                if q[c]["en"] == t[c]["en"] and x[c]: h.setdefault((a, q[c]["en"]), x[c])
+    for k, v in d.get("casti", {}).items():
+        for i, x in enumerate(v): h["casti", k, i] = x
+    P.mkdir(parents=True, exist_ok=True); (P / "hotovo.json").write_text(json.dumps([[list(k), v] for k, v in h.items()], ensure_ascii=False, indent=0) + "\n", encoding="utf-8"); print(len(h), "hotových textů")
+HOT = {tuple(k): v for k, v in cti(P / "hotovo.json")} if (P / "hotovo.json").is_file() else {}
 def podklad():
     P.mkdir(parents=True, exist_ok=True); [q.unlink() for q in P.glob("zdroj-*.tsv")]
     n, c, buf, L = 0, 0, [], 0
@@ -78,8 +113,11 @@ def podklad():
     for h, s, r in jednotky():
         if not r: continue
         if L > DAVKA: zapis()
-        buf.append("# " + h); s and buf.append("# Jména: " + s)
-        for _, d, e, cs in r: n += 1; buf.append(f"{n}\t{d}\t{e}\t{cs}".replace("\n", "\\n")); L += len(e)
+        if any(k not in HOT for k, *_ in r): buf.append("# " + h); s and buf.append("# Jména: " + s)
+        for k, d, e, cs in r:
+            n += 1
+            if k in HOT: continue
+            buf.append(f"{n}\t{d}\t{e}\t{cs}".replace("\n", "\\n")); L += len(e)
     zapis(); (P / "zeme.txt").write_text("\n".join(f"{o['jmeno']['en']} = {JM['tvary'].get(k, '?')}" for k, o in tvary().items()) + "\n", encoding="utf-8")
     print(n, "řádků,", c, "souborů")
 def kontrola():
@@ -99,6 +137,7 @@ def kontrola():
     o = {}
     for n, (k, d, e, c) in enumerate(U, 1):
         p = pr.pop(n, None)
+        if p is None and k in HOT: o[k] = HOT[k]; continue
         if p is None: zle.append(f"{n} chybí: {e[:50]}"); continue
         if sorted(re.findall(r"\{\w+\}", p)) != sorted(re.findall(r"\{\w+\}", e)): zle.append(f"{n} proměnné: {p[:80]}")
         if re.search("[–—]", p) and not re.search("[–—]", e): zle.append(f"{n} pomlčka: {p[:80]}")
@@ -140,9 +179,14 @@ def mnozne(o):   # ro: tvar few je other bez „de“ (2 țări × 20 de țări)
     if not isinstance(o, dict): return o
     o = {k: mnozne(v) for k, v in o.items()}
     return {"one": o["one"], "few": re.sub(r"^de ", "", re.sub(r"(\{\w+\})([ \u00a0])de ", r"\1\2", o["other"])), **{k: v for k, v in o.items() if k != "one"}} if set(o) == {"one", "other"} else o
+def cinske(o, u, c=()):   # čínština množné číslo nemá: jen other, nebo rovnou věta jako dosud
+    if isinstance(o, list): return [cinske(v, u, c) for v in o]
+    if not isinstance(o, dict): return o
+    if set(o) == {"one", "other"}: return o["other"] if u == "nabidka-texty" else {"other": o["other"]}
+    return {k: cinske(v, u, c + (k,)) for k, v in o.items()}
 def pis(p, x): p.write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 def vloz(o):
-    for u in UI: x = dosad(cti(K / f"app/{u}/en.json"), ("ui", u), o); pis(K / f"app/{u}/{J}.json", mnozne(x) if J == "ro" else slovanske(x) if J in MNOZNA else x)
+    for u in UI: x = dosad(cti(K / f"app/{u}/en.json"), ("ui", u), o); pis(K / f"app/{u}/{J}.json", mnozne(x) if J == "ro" else slovanske(x) if J in MNOZNA else cinske(x, u) if J[:2] == "zh" else x)
     vz, tv = cti(K / "data/jazyky/de.json"), tvary(); d = {"tvary": dict(sorted(JM["tvary"].items())), "mesta": dict(sorted(JM["mesta"].items()))}
     d["vety"] = {k: o["v", tv[k]["veta"]["en"]] for k in vz["vety"]}; d["kusy"] = {k: [{"jmeno": o["j", q["jmeno"]["en"]], "pomucka": o["h", q["pomucka"]["en"]]} for q in tv[k]["kusy"] + [q for c in tv[k].get("casti") or [] for q in c["kusy"]]] for k in vz["kusy"]}
     d["casti"] = {k: [o["casti", k, i] for i in range(len(v))] for k, v in vz["casti"].items()}; d["hranice"] = {e: o["n", e] for e in vz["hranice"]}; pis(K / f"data/jazyky/{J}.json", d)
@@ -151,7 +195,8 @@ def vloz(o):
         if ("p", f) in o: a["foto"]["popis"][J] = o["p", f]
         pis(K / "data/karty" / f, a)
     print("vloženo")
-if PRIKAZ == "podklad": podklad()
+if PRIKAZ == "hotovo": hotovo()
+elif PRIKAZ == "podklad": podklad()
 else:
     o, zle, var = kontrola(); print("\n".join(zle)); print("-- upozornění"); print("\n".join(var))
     if PRIKAZ == "vloz":

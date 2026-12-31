@@ -1,0 +1,621 @@
+# Karta mesto erdenet (蒙古)
+5850	udaje.lezi	in the north of Mongolia	na severu Mongolska
+5851	udaje.obyvatel	about 110 thousand	asi 110 tisíc
+5852	vety.0	It grew up around a big mine in the 1970s.	Vyrostl v 70. letech kolem velkého dolu.
+5853	vety.1	It is the second-largest city in the country.	Je to druhé největší město země.
+# Karta mesto moron (蒙古)
+5854	udaje.lezi	in the northwest of Mongolia	na severozápadě Mongolska
+5855	udaje.obyvatel	about 47 thousand	asi 47 tisíc
+5856	vety.0	It grew up around a monastery founded in the early 19th century.	Vyrostl u kláštera, který tu založili na začátku 19. století.
+5857	vety.1	The monastery was destroyed in 1937.	Klášter v roce 1937 zničili.
+# Karta mesto olgij (蒙古)
+5858	udaje.lezi	in the far west of Mongolia, by the Khovd River	na úplném západě Mongolska, u řeky Chovd
+5859	udaje.obyvatel	about 29 thousand	asi 29 tisíc
+5860	vety.0	Every October a festival here shows off the art of hunting with eagles.	Každý říjen tu bývá slavnost, kde lidé ukazují lov s orly.
+5861	vety.1	Most people here are Kazakhs, and Kazakh is spoken here.	Žijí tu hlavně Kazaši a mluví se tu kazašsky.
+# Karta mesto sajnsand (蒙古)
+5862	udaje.lezi	in the Gobi Desert in southeastern Mongolia	v poušti Gobi na jihovýchodě Mongolska
+5863	udaje.obyvatel	about 21 thousand	asi 21 tisíc
+5864	vety.0	The Trans-Mongolian Railway runs through it.	Vede tudy Transmongolská železnice.
+5865	vety.1	It has a large solar power plant and a wind farm.	U města stojí velká solární i větrná elektrárna.
+# Karta mesto suchbatar (蒙古)
+5866	udaje.lezi	in northern Mongolia, on the Orkhon River	na severu Mongolska, na řece Orchon
+5867	udaje.obyvatel	about 19 thousand	asi 19 tisíc
+5868	vety.0	It was founded only in 1940 and named after the revolutionary Damdin Sükhbaatar.	Vzniklo až v roce 1940 a jméno má po revolucionáři Damdinu Süchbátarovi.
+5869	vety.1	It has Mongolia's northernmost train station, and the next stop is in Russia.	Je tu nejsevernější stanice mongolské železnice, další už je v Rusku.
+# Karta mesto ulanbatar (蒙古)
+5870	udaje.lezi	in north central Mongolia, on the Tuul River	na severu středního Mongolska, na řece Túl
+5871	udaje.obyvatel	about 1.8 million	asi 1,8 milionu
+5872	vety.0	Before it settled down, it moved more than twenty times.	Než se usadil, přestěhoval se víc než dvacetkrát.
+5873	vety.1	No capital city is colder on average over the year.	Žádné hlavní město není v ročním průměru studenější.
+# Karta mesto ulangom (蒙古)
+5874	udaje.lezi	on the slopes of Kharkhiraa mountain, near Uvs Lake	na svahu hory Charchirá, nedaleko jezera Uvs
+5875	vety.0	In the Uvs region around the city, people dance the biyelgee. Yurts are small, so they dance half sitting.	V okolním kraji Uvs se tančí bijelge. V jurtě je málo místa, a tak se tančí i napůl vsedě.
+5876	vety.1	It is one of the coldest places in Mongolia, with winters as cold as minus 45 °C.	Patří k nejchladnějším místům Mongolska, v zimě bývá až minus 45 °C.
+# Karta mesto berlin (德國)
+# Jména: Berlin = 柏林; Hamburg = 漢堡; Munich = 慕尼黑; Cologne = 科隆; Frankfurt = 美茵河畔法蘭克福; Düsseldorf = 杜塞道夫; Leipzig = 萊比錫; Stuttgart = 斯圖加特; Dortmund = 多特蒙德; Bremen = 布萊梅; Essen = 埃森; Dresden = 德累斯頓; Nuremberg = 紐倫堡; Hanover = 漢諾威; Wuppertal = 伍珀塔爾
+5877	udaje.lezi	on the Spree river, in the northeast of Germany	na řece Sprévě, na severovýchodě Německa
+5878	udaje.obyvatel	about 3.7 million	asi 3,7 milionu
+5879	vety.0	From 1961 to 1989 the Berlin Wall divided it into West and East.	V letech 1961 až 1989 ho Berlínská zeď dělila na západní a východní část.
+5880	vety.1	The city looks after more than a thousand bridges.	Město se stará o víc než tisíc mostů.
+5881	popis fotky	The Old National Gallery seen from a boat on the Spree.	Stará národní galerie z lodi na Sprévě.
+# Karta mesto bremy (德國)
+5882	udaje.lezi	on the Weser River, in northwest Germany	na řece Vezeře, na severozápadě Německa
+5883	udaje.obyvatel	about 590 thousand	asi 590 tisíc
+5884	vety.0	By the town hall stands a statue of the Town Musicians: a donkey, dog, cat and rooster.	U radnice stojí socha zvířat z pohádky o brémských muzikantech: osel, pes, kočka a kohout.
+5885	vety.1	It lies inland, yet together with Bremerhaven it has one of the largest ports in Germany.	Leží ve vnitrozemí, a přesto má s Bremerhavenem jeden z největších přístavů v Německu.
+5886	popis fotky	The cathedral and the Bürgerschaft, the parliament building.	Katedrála a budova parlamentu Bürgerschaft.
+# Karta mesto dortmund (德國)
+5887	udaje.lezi	in the eastern Ruhr region, on the Emscher River	na východě Porúří, na řece Emscher
+5888	udaje.obyvatel	about 600 thousand	asi 600 tisíc
+5889	vety.0	It withstood a great siege in 1389. "As firm as Dortmund" is still its motto.	V roce 1389 ustál velké obléhání. Dodnes má heslo „pevný jako Dortmund“.
+5890	vety.1	Its Christmas tree tops 40 meters, built from over a thousand spruces. It is said to be the world's biggest.	Vánoční strom tu má přes 40 metrů. Skládá se z víc než tisícovky smrků, prý je největší na světě.
+5891	popis fotky	The Altes Stadthaus, a former city hall building.	Stará radnice Altes Stadthaus.
+# Karta mesto drazdany (德國)
+5892	udaje.lezi	on the Elbe River, in Saxony	na Labi, v Sasku
+5893	udaje.obyvatel	about 560 thousand	asi 560 tisíc
+5894	vety.0	The name comes from the Sorbian language and has to do with forest.	Jméno pochází z lužické srbštiny a souvisí s lesem.
+5895	vety.1	Its Christmas market dates from 1434 and is one of the oldest in the world.	Vánoční trh se tu koná od roku 1434 a patří k nejstarším na světě.
+5896	popis fotky	The old town across the Elbe.	Staré město přes řeku Labe.
+# Karta mesto dusseldorf (德國)
+5897	udaje.lezi	on the Rhine, in North Rhine-Westphalia	na Rýně, v Severním Porýní-Vestfálsku
+5898	udaje.obyvatel	about 620 thousand	asi 620 tisíc
+5899	vety.0	The name means village on the Düssel, a small river that joins the Rhine here.	Jméno znamená vesnice na říčce Düssel, která se tu vlévá do Rýna.
+5900	vety.1	Lights on the TV tower here show the time. They are said to be the largest clock of their kind in the world.	Světla na zdejší televizní věži ukazují čas. Prý jsou to největší hodiny svého druhu na světě.
+5901	popis fotky	The Rhine embankment with the TV tower.	Nábřeží Rýna s televizní věží.
+# Karta mesto essen (德國)
+5902	udaje.lezi	in the middle of the Ruhr region, in North Rhine-Westphalia	uprostřed Porúří, v Severním Porýní-Vestfálsku
+5903	udaje.obyvatel	about 570 thousand	asi 570 tisíc
+5904	vety.0	The name may recall the ash trees that once grew here.	Jméno možná připomíná jasany, které tu kdysi rostly.
+5905	vety.1	Its former Zollverein mine is nicknamed the most beautiful coal mine in the world.	Zdejšímu bývalému dolu Zollverein se přezdívá nejkrásnější uhelný důl na světě.
+# Karta mesto frankfurtnadmohanem (德國)
+5906	udaje.lezi	on the river Main, in the west of Germany	na Mohanu, na západě Německa
+5907	udaje.obyvatel	about 760 thousand	asi 760 tisíc
+5908	vety.0	It is home to the European Central Bank, which looks after the euro.	Sídlí tu Evropská centrální banka, která se stará o euro.
+5909	vety.1	The poet Goethe was born here.	Narodil se tu básník Goethe.
+# Karta mesto hamburk (德國)
+5910	udaje.lezi	on the Elbe, about 110 kilometers from the sea	na Labi, asi 110 kilometrů od moře
+5911	udaje.obyvatel	about 1.9 million	asi 1,9 milionu
+5912	vety.0	It is a city and one of Germany's states at the same time.	Je to město a zároveň jedna z německých spolkových zemí.
+5913	vety.1	Its port is called Germany's gateway to the world.	Jeho přístavu se říká německá brána do světa.
+# Karta mesto hannover (德國)
+5914	udaje.lezi	on the Leine River, in Lower Saxony	na řece Leine, v Dolním Sasku
+5915	udaje.obyvatel	about 520 thousand	asi 520 tisíc
+5916	vety.0	From 1714 to 1837 it shared its rulers with Great Britain.	V letech 1714 až 1837 měl stejné panovníky jako Velká Británie.
+5917	vety.1	The elevator up the town hall dome runs at a slant, said to be unique in the world.	Výtah do kopule radnice jede šikmo, což prý nemá na světě obdoby.
+5918	popis fotky	The New Town Hall by its pond.	Nová radnice u jezírka.
+# Karta mesto kolinnadrynem (德國)
+5919	udaje.lezi	on the Rhine, in the west of Germany	na Rýně, na západě Německa
+5920	udaje.obyvatel	about 1 million	asi 1 milion
+5921	vety.0	Work on its cathedral began in 1248 and finished only in 1880.	Katedrálu začali stavět v roce 1248 a dokončili ji až roku 1880.
+5922	vety.1	It is the fourth-largest city in Germany.	Je to čtvrté největší město Německa.
+# Karta mesto lipsko (德國)
+5923	udaje.lezi	in Saxony, on the White Elster River	v Sasku, na řece Bílý Halštrov
+5924	udaje.obyvatel	about 620 thousand	asi 620 tisíc
+5925	vety.0	The name is traditionally traced to a Slavic word for the linden tree, but some linguists doubt it.	Jméno se tradičně vykládá ze slovanského slova pro lípu. Někteří jazykovědci o tom ale pochybují.
+5926	vety.1	The composer Johann Sebastian Bach lived here from 1723 until his death.	Skladatel Johann Sebastian Bach tu žil od roku 1723 až do smrti.
+5927	popis fotky	The inner city with St. Thomas Church.	Vnitřní město s kostelem svatého Tomáše.
+# Karta mesto mnichov (德國)
+5928	udaje.lezi	on the river Isar, in the south of Germany	na řece Isar, na jihu Německa
+5929	udaje.obyvatel	about 1.5 million	asi 1,5 milionu
+5930	vety.0	Oktoberfest, the world's largest folk festival, takes place here every year.	Každý rok se tu koná Oktoberfest, největší lidová slavnost na světě.
+5931	vety.1	It is the capital of Bavaria.	Je hlavním městem Bavorska.
+# Karta mesto norimberk (德國)
+5932	udaje.lezi	in northern Bavaria, on the Pegnitz River	na severu Bavorska, na řece Pegnitz
+5933	udaje.obyvatel	about 530 thousand	asi 530 tisíc
+5934	vety.0	Germany's first railway ran from here to nearby Fürth in 1835.	První německá železnice vedla roku 1835 odsud do sousedního města Fürth.
+5935	vety.1	A local specialty is gingerbread, eaten mainly around Christmas.	Místní specialitou je perník, který se jí hlavně o Vánocích.
+5936	popis fotky	The old town from the Sinwell Tower.	Staré město z věže Sinwellturm.
+# Karta mesto stuttgart (德國)
+5937	udaje.lezi	on the Neckar River, in Baden-Württemberg	na řece Neckar, v Bádensku-Württembersku
+5938	udaje.obyvatel	about 610 thousand	asi 610 tisíc
+5939	vety.0	The name recalls a stud farm. It probably stood here in the 10th century, but no written proof survives.	Jméno připomíná hřebčín. Nejspíš tu stál už v 10. století, písemný důkaz ale chybí.
+5940	vety.1	It has the world's first concrete TV tower.	Stojí tu první betonová televizní věž na světě.
+5941	popis fotky	The New Palace and the Jubilee Column on Schlossplatz.	Nový zámek a Jubilejní sloup na náměstí Schlossplatz.
+# Karta mesto wuppertal (德國)
+5942	udaje.lezi	in the valley of the Wupper River, south of the Ruhr	v údolí řeky Wupper, jižně od Porúří
+5943	udaje.obyvatel	about 360 thousand	asi 360 tisíc
+5944	vety.0	Since 1901 a suspension railway has run above the river, its cars hanging from the track.	Nad řekou tu od roku 1901 jezdí visutá dráha, vagony visí pod kolejí.
+5945	vety.1	In 1950 a young elephant named Tuffi fell from it into the river with only minor injuries.	V roce 1950 z ní spadlo do řeky slůně Tuffi, ale vyvázlo jen s lehkým zraněním.
+5946	popis fotky	The Beyenburg district.	Čtvrť Beyenburg.
+# Karta mesto aba (奈及利亞)
+# Jména: Lagos = 拉哥斯; Kano = 卡諾; Ibadan = 伊巴丹; Abuja = 阿布加; Benin City = 貝南城; Port Harcourt = 哈科特港; Enugu = 埃努古; Jos = 喬斯; Maiduguri = 邁杜古里; Ilorin = 伊洛林; Zaria = 扎里亞; Kaduna = 卡杜納; Ogbomosho = 奧博莫紹; Warri = 瓦里; Aba = 阿巴
+5947	udaje.lezi	in the south, on the west bank of the Aba River	na jihu země, na západním břehu řeky Aba
+5948	vety.0	The city began as a market town and is still known for its skilled craftspeople.	Město vzniklo jako tržiště a dodnes je známé šikovnými řemeslníky.
+5949	vety.1	The local soccer club, Enyimba, is nicknamed the People's Elephant.	Zdejšímu fotbalovému klubu Enyimba se přezdívá Lidový slon.
+# Karta mesto abuja (奈及利亞)
+5950	udaje.lezi	in the middle of the country, below the huge Aso Rock	uprostřed země, pod obří skálou Aso
+5951	vety.0	It has been the capital since 1991, when it replaced Lagos. It was built to a plan.	Hlavním městem je od roku 1991, předtím to byl Lagos. Postavili ji podle plánu.
+5952	vety.1	The National Mosque and the National Christian Center face each other across one avenue.	Národní mešita a národní křesťanské centrum tu stojí naproti sobě přes jednu ulici.
+# Karta mesto benincity (奈及利亞)
+5953	udaje.lezi	in the south of the country	na jihu země
+5954	vety.0	In 1691 a Portuguese captain wrote that its straight streets ran as far as the eye could see.	Portugalský kapitán v roce 1691 psal, že zdejší rovné ulice vedou, kam až oko dohlédne.
+5955	vety.1	Igun Street is home to metalworkers. Bronze casting made the city famous.	Na ulici Igun pracují kovolijci. Právě odlévání bronzu město proslavilo.
+# Karta mesto enugu (奈及利亞)
+5956	udaje.lezi	in the south, at the foot of a long steep slope	na jihu země, na úpatí dlouhého srázu
+5957	udaje.obyvatel	about 880 thousand	asi 880 tisíc
+5958	vety.0	The name means hilltop, yet the city lies at the bottom of a slope.	Jméno znamená vrchol kopce. Město ale leží dole pod svahem.
+5959	vety.1	A festival of masks is held here. In 2019 it began with a parade of over 100 masked figures.	Koná se tu slavnost masek. V roce 2019 začala průvodem, ve kterém šlo přes sto masek.
+# Karta mesto ibadan (奈及利亞)
+5960	udaje.lezi	in the southwest, about 120 kilometers from Lagos	na jihozápadě země, asi 120 kilometrů od Lagosu
+5961	vety.0	The name may mean by the edge of the meadow. The city lies where forest turns into grassland.	Jméno možná znamená na kraji louky. Město leží tam, kde les přechází v travnatou krajinu.
+5962	vety.1	One of the first TV stations in Africa started broadcasting from here in 1959.	V roce 1959 odtud začala vysílat jedna z prvních televizí v Africe.
+# Karta mesto ilorin (奈及利亞)
+5963	udaje.lezi	north of Lagos, where the forest turns into savanna	severně od Lagosu, kde se les mění v savanu
+5964	udaje.obyvatel	about 780 thousand	asi 780 tisíc
+5965	vety.0	According to tradition, it is named after a stone used for sharpening iron.	Jméno má podle vyprávění po kameni, na kterém se brousilo železo.
+5966	vety.1	At the durbar festival, the emir leads a procession of about 500 decorated horses.	Na slavnosti durbar tu za emírem jede průvod asi 500 ozdobených koní.
+# Karta mesto jos (奈及利亞)
+5967	udaje.lezi	almost in the middle of the country, on the Jos Plateau	skoro uprostřed země, na náhorní plošině Jos
+5968	vety.0	It lies over a kilometer above sea level, so it is cooler. Sometimes it even hails.	Leží víc než kilometr nad mořem, proto je tu chladněji. Občas padají i kroupy.
+5969	vety.1	It is called Tin City. Trains used to carry local tin all the way to the coast.	Říká se mu Cínové město. Cín z okolí odvážely vlaky až k moři.
+# Karta mesto kaduna (奈及利亞)
+5970	udaje.lezi	in the north, on the Kaduna River	na severu země, na řece Kaduna
+5971	vety.0	The name is said to mean crocodiles. Another explanation is that it comes from a word for river.	Jméno prý znamená krokodýli. Podle jiného výkladu je ze slova pro řeku.
+5972	vety.1	The city has a large racecourse, and polo is played inside it.	Ve městě je velká dostihová dráha a uvnitř ní se hraje pólo.
+# Karta mesto kano (奈及利亞)
+5973	udaje.lezi	in the north, in the savanna south of the Sahel	na severu země, v savaně jižně od Sahelu
+5974	vety.0	Cloth is still dyed in old pits in the ground here. Kano is famous for the blue dye indigo.	Ve starém městě se látky pořád barví v jamách v zemi. Kano proslavila modrá barva indigo.
+5975	vety.1	The old Kurmi Market is here. The ruler Rumfa officially opened it in the 15th century.	Je tu staré tržiště Kurmi. V 15. století ho úředně otevřel vládce Rumfa.
+# Karta mesto lagos (奈及利亞)
+5976	udaje.lezi	in the southwest, by a lagoon and the Atlantic Ocean	na jihozápadě země, u laguny a Atlantského oceánu
+5977	vety.0	The name is Portuguese and means lakes. Local people also call it Eko.	Jméno je z portugalštiny a znamená jezera. Místní mu říkají také Eko.
+5978	vety.1	Paul McCartney recorded an album here too.	Své album tu natáčel i Paul McCartney.
+# Karta mesto maiduguri (奈及利亞)
+5979	udaje.lezi	in the northeast, on the Ngadda River	na severovýchodě země, u řeky Ngadda
+5980	vety.0	The river here does not flow all year. It disappears into swamps in the area around Lake Chad.	Řeka tu neteče celý rok. V kraji kolem Čadského jezera se ztratí v bažinách.
+5981	vety.1	Tall trees grow along the main streets and protect people from the strong sun.	Podél velkých ulic rostou vysoké stromy, které chrání před prudkým sluncem.
+# Karta mesto ogbomosho (奈及利亞)
+5982	udaje.lezi	in the southwest of the country	na jihozápadě země
+5983	vety.0	The city's first ruler, in the 17th century, was Ogunlola, a hunter and expert archer.	Prvním vládcem města byl v 17. století Ogunlola, lovec a výborný lukostřelec.
+5984	vety.1	A tortoise named Alagba lived at the royal palace. Legend says it lived for over 300 years.	V královském paláci tu žila želva Alagba. Podle pověsti se dožila přes 300 let.
+# Karta mesto portharcourt (奈及利亞)
+5985	udaje.lezi	in the south, on the Bonny River in the Niger Delta	na jihu země, v deltě Nigeru na řece Bonny
+5986	vety.0	The port was built in 1912 but had no name until August 1913.	Přístav postavili v roce 1912, ale jméno dostal až v srpnu 1913.
+5987	vety.1	In 2014 it was the World Book Capital, and it has its own book festival.	V roce 2014 bylo Světovým hlavním městem knihy. Pořádá se tu i knižní festival.
+# Karta mesto warri (奈及利亞)
+5988	udaje.lezi	in the south, on the Warri River in the Niger Delta	na jihu země, v deltě Nigeru na řece Warri
+5989	vety.0	A Dutch map from 1705 calls this area Awyri. Only later did the name settle as Warri.	Na holandské mapě z roku 1705 se zdejší kraj jmenuje Awyri. Až později se ustálilo Warri.
+5990	vety.1	People here speak their own kind of Pidgin, known all over Nigeria.	Mluví se tu zvláštní pidžinovou angličtinou, kterou zná celá Nigérie.
+# Karta mesto zaria (奈及利亞)
+5991	udaje.lezi	in the north of the country	na severu země
+5992	vety.0	It is named after the sister of the famous Queen Amina.	Jméno má po sestře slavné královny Aminy.
+5993	vety.1	Wide robes called babban riga are embroidered by hand here, once mostly by men, later by women too.	Ručně se tu vyšívají široké pláště babban riga. Dřív to dělali hlavně muži, později i ženy.
+# Karta mesto almere (荷蘭)
+# Jména: Amsterdam = 阿姆斯特丹; Rotterdam = 鹿特丹; The Hague = 海牙; Utrecht = 烏特勒支; Eindhoven = 恩荷芬; Groningen = 格羅寧根; Almere = 阿爾梅勒; Tilburg = 蒂爾堡; Breda = 佈雷達; Nijmegen = 奈梅亨; Arnhem = 阿納姆; Apeldoorn = 阿珀爾多倫; Haarlem = 哈倫; Amersfoort = 阿默斯福特; Enschede = 恩斯赫德
+5994	udaje.lezi	in Flevoland, across the water from Amsterdam	ve Flevolandu, přes vodu naproti Amsterodamu
+5995	udaje.obyvatel	about 230 thousand	asi 230 tisíc
+5996	vety.0	It is the newest city in the Netherlands, and its first house was finished in 1976.	Je to nejmladší nizozemské město, první dům tu dostavěli roku 1976.
+5997	vety.1	In the mid-20th century this was still water, and people turned it into land.	Ještě v polovině 20. století tu byla voda, pevninu tu udělali lidé.
+5998	popis fotky	The city center across the Weerwater lake.	Střed města přes jezero Weerwater.
+# Karta mesto amersfoort (荷蘭)
+5999	udaje.lezi	in the province of Utrecht, on the Eem River	v provincii Utrecht, na řece Eem
+6000	udaje.obyvatel	about 160 thousand	asi 160 tisíc
+6001	vety.0	In 1661 hundreds of people dragged a huge boulder into town because of a bet.	Roku 1661 sem stovky lidí kvůli sázce dotáhly obří balvan.
+6002	vety.1	Its church tower is the reference point for Dutch maps.	Zdejší kostelní věž je vztažným bodem pro nizozemské mapy.
+6003	popis fotky	Saint George's Church above the roofs of the town.	Kostel svatého Jiří nad střechami města.
+# Karta mesto amsterodam (荷蘭)
+6004	udaje.lezi	on the Amstel river, in the west of the Netherlands	na řece Amstel, na západě Nizozemska
+6005	udaje.obyvatel	about 920 thousand	asi 920 tisíc
+6006	vety.0	It is the capital, yet the government sits in The Hague.	Je hlavním městem, ale vláda sídlí v Haagu.
+6007	vety.1	People throw old bicycles into the canals, and barges have to fish them out.	Lidé tu házejí stará kola do kanálů a čluny je pak musí lovit ze dna.
+6008	popis fotky	A canal under the arch of a bridge.	Kanál pod obloukem mostu.
+# Karta mesto apeldoorn (荷蘭)
+6009	udaje.lezi	in the middle of the Netherlands, by the Veluwe ridge	uprostřed Nizozemska, na okraji vrchoviny Veluwe
+6010	udaje.obyvatel	about 170 thousand	asi 170 tisíc
+6011	vety.0	At the local Apenheul zoo, many of the monkeys walk freely among the visitors.	V místní zoo Apenheul chodí opice volně mezi návštěvníky.
+6012	vety.1	Het Loo Palace began as a hunting lodge and became a favorite of the royal family.	Palác Het Loo býval loveckým zámečkem, pak si ho oblíbila královská rodina.
+6013	popis fotky	Het Loo Palace with its garden.	Palác Het Loo se zahradou.
+# Karta mesto arnhem (荷蘭)
+6014	udaje.lezi	in the eastern Netherlands, on the Rhine	na východě Nizozemska, na Rýně
+6015	udaje.obyvatel	about 170 thousand	asi 170 tisíc
+6016	vety.0	Through a ship of the same name, it gave its name to Arnhem Land in northern Australia.	Přes loď stejného jména se podle něj jmenuje Arnhemská země na severu Austrálie.
+6017	vety.1	It is the only Dutch city with trolleybuses.	Jako jediné nizozemské město má trolejbusy.
+6018	popis fotky	The Willemsplein square.	Náměstí Willemsplein.
+# Karta mesto breda (荷蘭)
+6019	udaje.lezi	in the south of the Netherlands, where the Mark and Aa meet	na jihu Nizozemska, na soutoku řek Mark a Aa
+6020	udaje.obyvatel	about 190 thousand	asi 190 tisíc
+6021	vety.0	The name may mean the broad Aa, after the river.	Jméno možná znamená široká Aa, podle řeky.
+6022	vety.1	In 1590 Dutch soldiers got into the city hidden in a boat full of peat.	Roku 1590 se do města dostali nizozemští vojáci ukrytí v lodi s rašelinou.
+6023	popis fotky	Breda Castle across the water.	Zámek v Bredě za vodou.
+# Karta mesto eindhoven (荷蘭)
+6024	udaje.lezi	in the south of the Netherlands	na jihu Nizozemska
+6025	udaje.obyvatel	about 250 thousand	asi 250 tisíc
+6026	vety.0	Philips was founded here and started out making light bulbs.	Vznikla tu firma Philips a začínala se žárovkami.
+6027	vety.1	In a hundred years it grew from a small town into the fifth-largest Dutch city.	Za sto let vyrostl z malého městečka v páté největší nizozemské město.
+# Karta mesto enschede (荷蘭)
+6028	udaje.lezi	in the eastern Netherlands, right by the German border	na východě Nizozemska, hned u hranic s Německem
+6029	udaje.obyvatel	about 160 thousand	asi 160 tisíc
+6030	vety.0	The name may mean near the border.	Jméno možná znamená u hranice.
+6031	vety.1	A stone wall cost too much, so ditches, palisades and hedges protected the town.	Kamenná hradba byla moc drahá, tak město chránily příkopy, palisády a živé ploty.
+6032	popis fotky	The Rijksmuseum Twenthe.	Muzeum Rijksmuseum Twenthe.
+# Karta mesto groningen (荷蘭)
+6033	udaje.lezi	in the north of the Netherlands	na severu Nizozemska
+6034	udaje.obyvatel	about 230 thousand	asi 230 tisíc
+6035	vety.0	Legend says it was founded by exiles from Troy.	Podle pověsti ho založili uprchlíci z Tróje.
+6036	vety.1	It is known as the World Cycling City, and bikes are the most common way to get around here.	Říká se mu světové město kol, lidé tu po městě jezdí nejčastěji na kole.
+# Karta mesto haag (荷蘭)
+6037	udaje.lezi	on the west coast of the Netherlands	na západním pobřeží Nizozemska
+6038	udaje.obyvatel	about 570 thousand	asi 570 tisíc
+6039	vety.0	The Dutch government sits here, although the capital is Amsterdam.	Sídlí tu nizozemská vláda, i když hlavní město je Amsterodam.
+6040	vety.1	The International Court of Justice meets here too.	Zasedá tu i Mezinárodní soudní dvůr.
+# Karta mesto haarlem (荷蘭)
+6041	udaje.lezi	on the Spaarne River, between Amsterdam and the dunes	na řece Spaarne, mezi Amsterodamem a mořskými dunami
+6042	udaje.obyvatel	about 170 thousand	asi 170 tisíc
+6043	vety.0	The name probably means home on a forested dune.	Jméno nejspíš znamená domov na zalesněné duně.
+6044	vety.1	In the 17th century people here paid outrageous prices for tulip bulbs.	V 17. století tu za cibulky tulipánů lidé platili neuvěřitelné ceny.
+6045	popis fotky	The Grote Markt with the great church.	Náměstí Grote Markt s velkým kostelem.
+# Karta mesto nijmegen (荷蘭)
+6046	udaje.lezi	in the eastern Netherlands, on the Waal near Germany	na východě Nizozemska, na řece Waal u hranic s Německem
+6047	udaje.obyvatel	about 190 thousand	asi 190 tisíc
+6048	vety.0	The Romans called it Ulpia Noviomagus. The word Ulpia recalls the emperor Trajan.	Římané mu říkali Ulpia Noviomagus. Slovo Ulpia připomíná císaře Trajána.
+6049	vety.1	Every July tens of thousands of people come here to walk for four days.	Každý červenec se sem sjedou desetitisíce lidí a čtyři dny chodí pěšky.
+6050	popis fotky	The city on the bank of the Waal.	Město na břehu řeky Waal.
+# Karta mesto rotterdam (荷蘭)
+6051	udaje.lezi	in the southwest of the Netherlands, in the Rhine and Meuse delta	na jihozápadě Nizozemska, v deltě Rýna a Mázy
+6052	udaje.obyvatel	about 660 thousand	asi 660 tisíc
+6053	vety.0	It has the largest port in Europe.	Má největší přístav v Evropě.
+6054	vety.1	It is named after a dam that people built on the Rotte river around 1270.	Jmenuje se po hrázi na říčce Rotte, kterou lidé postavili kolem roku 1270.
+# Karta mesto tilburg (荷蘭)
+6055	udaje.lezi	in the south of the Netherlands, in North Brabant	na jihu Nizozemska, v Severním Brabantsku
+6056	udaje.obyvatel	about 230 thousand	asi 230 tisíc
+6057	vety.0	It was known as the wool capital of the Netherlands.	Říkalo se mu hlavní město vlny.
+6058	vety.1	Poor farmers here did not sell the wool from their sheep but wove it at home themselves.	Zdejší chudí sedláci vlnu ze svých ovcí neprodávali, ale sami ji doma tkali.
+6059	popis fotky	High-rise buildings around the station.	Výškové domy kolem nádraží.
+# Karta mesto utrecht (荷蘭)
+6060	udaje.lezi	in the middle of the Netherlands	uprostřed Nizozemska
+6061	udaje.obyvatel	about 380 thousand	asi 380 tisíc
+6062	vety.0	Its Dom Tower is the tallest church tower in the Netherlands.	Věž zdejšího dómu je nejvyšší kostelní věž v Nizozemsku.
+6063	vety.1	The missionary Willibrord settled here in 696, and Christianity then spread from here.	Roku 696 se tu usadil misionář Willibrord a křesťanství se pak šířilo odsud.
+# Karta mesto alesund (挪威)
+# Jména: Oslo = 奧斯陸; Bergen = 卑爾根; Trondheim = 特隆赫姆; Stavanger = 斯塔萬格; Kristiansand = 克里斯蒂安桑; Fredrikstad = 腓特烈斯塔; Tromsø = 特羅姆瑟; Ålesund = 奧勒孫; Skien = 希恩; Bodø = 博德; Arendal = 阿倫達爾; Haugesund = 海於格松; Hamar = 哈馬爾; Molde = 莫爾德; Lillehammer = 利勒哈默爾
+6064	udaje.lezi	on islands off Norway, in Møre og Romsdal county	na ostrovech u norského pobřeží, v kraji Møre og Romsdal
+6065	udaje.obyvatel	about 55 thousand	asi 55 tisíc
+6066	vety.0	Many of its houses were built within a few years in the Art Nouveau style.	Spoustu domů tu během pár let postavili v ozdobném secesním slohu.
+6067	vety.1	Legend says that Rollo, the first of the dukes of Normandy, came from a nearby island.	Podle pověsti pocházel z nedalekého ostrova Rollo, praotec normandských vévodů.
+# Karta mesto arendal (挪威)
+6068	udaje.lezi	in Norway, at the mouth of the Nidelva River	v Norsku u ústí řeky Nidelva
+6069	udaje.obyvatel	about 46 thousand	asi 46 tisíc
+6070	vety.0	Its name may mean valley of the eagle river.	Jeho jméno možná znamená údolí orlí řeky.
+6071	vety.1	The great town fires spared the Tyholmen quarter. Old wooden houses still stand there.	Velké požáry se čtvrti Tyholmen vyhnuly. Dodnes v ní stojí staré dřevěné domy.
+# Karta mesto bergen (挪威)
+6072	udaje.lezi	on the west coast of Norway	na západním pobřeží Norska
+6073	udaje.obyvatel	about 290 thousand	asi 290 tisíc
+6074	vety.0	It is called the city of seven mountains.	Říká se mu město sedmi hor.
+6075	vety.1	It is the second-largest city in Norway.	Je to druhé největší norské město.
+# Karta mesto bodo (挪威)
+6076	udaje.lezi	in northern Norway, just north of the Arctic Circle	na severu Norska, kousek za polárním kruhem
+6077	udaje.obyvatel	about 55 thousand	asi 55 tisíc
+6078	vety.0	In summer the sun does not set here at all for several weeks.	V létě tu několik týdnů slunce vůbec nezapadá.
+6079	vety.1	Nearby is Saltstraumen, one of the strongest tidal currents in the world.	Nedaleko je Saltstraumen, jeden z nejsilnějších přílivových proudů na světě.
+# Karta mesto fredrikstad (挪威)
+6080	udaje.lezi	where the Glomma River meets the sea	tam, kde se řeka Glomma vlévá do moře
+6081	udaje.obyvatel	about 85 thousand	asi 85 tisíc
+6082	vety.0	It is named after King Frederick, and its name means Fredrik's Town.	Jmenuje se po králi Frederikovi a jeho jméno znamená Fredrikovo město.
+6083	vety.1	The old town is the best preserved fortified town in Northern Europe.	Staré město je nejlépe zachované opevněné město v severní Evropě.
+# Karta mesto hamar (挪威)
+6084	udaje.lezi	on the shore of Mjøsa, Norway's largest lake	na břehu Mjøsy, největšího norského jezera
+6085	udaje.obyvatel	about 30 thousand	asi 30 tisíc
+6086	vety.0	A sports hall here is called the Viking Ship because of its shape.	Stojí tu hala, které se kvůli jejímu tvaru říká Vikinská loď.
+6087	vety.1	Speed skaters raced in that hall at the 1994 Winter Olympics.	V té hale se na zimní olympiádě 1994 závodilo v rychlobruslení.
+# Karta mesto haugesund (挪威)
+6088	udaje.lezi	on the Karmsundet strait in southwestern Norway	u úžiny Karmsund na jihozápadě Norska
+6089	udaje.obyvatel	about 39 thousand	asi 39 tisíc
+6090	vety.0	It grew thanks to herring, which used to fill the sea around it.	Vyrostlo díky sleďům, kterých v moři kolem bývala spousta.
+6091	vety.1	Harald Fairhair, the first king of Norway, lived just a short way from here.	Kousek odtud bydlel Harald Krásnovlasý, první norský král.
+# Karta mesto kristiansand (挪威)
+6092	udaje.lezi	on the south coast of Norway	na jižním pobřeží Norska
+6093	vety.0	It was founded in 1641.	Založili ho v roce 1641.
+6094	vety.1	It lies on the Skagerrak strait, facing Denmark.	Leží u průlivu Skagerrak, naproti Dánsku.
+# Karta mesto lillehammer (挪威)
+6095	udaje.lezi	at the northern end of Lake Mjøsa, among mountains	na severním konci jezera Mjøsa, mezi horami
+6096	udaje.obyvatel	about 29 thousand	asi 29 tisíc
+6097	vety.0	The Winter Olympic Games were held here in 1994.	Roku 1994 se tu konaly zimní olympijské hry.
+6098	vety.1	Maihaugen is the largest open-air museum in Norway, with over a hundred old buildings.	Maihaugen je největší skanzen v Norsku a stojí v něm přes sto starých budov.
+# Karta mesto molde (挪威)
+6099	udaje.lezi	by a fjord on the Romsdal Peninsula	u fjordu na poloostrově Romsdal
+6100	udaje.obyvatel	about 33 thousand	asi 33 tisíc
+6101	vety.0	It is nicknamed the Town of Roses.	Přezdívá se mu město růží.
+6102	vety.1	Every July it hosts one of the most famous jazz festivals in Europe.	Každý červenec tu hraje jazzový festival, který patří k nejslavnějším v Evropě.
+# Karta mesto oslo (挪威)
+6103	udaje.lezi	in the south of Norway, at the end of the Oslofjord	na jihu Norska, na konci Oslofjordu
+6104	udaje.obyvatel	about 720 thousand	asi 720 tisíc
+6105	vety.0	After a fire in 1624 it was rebuilt and renamed Christiania after the king.	Po požáru v roce 1624 ho postavili znovu a přejmenovali na Christiania podle krále.
+6106	vety.1	The Nobel Peace Prize is awarded here every year.	Každý rok se tu předává Nobelova cena míru.
+6107	popis fotky	Akershus Fortress.	Pevnost Akershus.
+# Karta mesto skien (挪威)
+6108	udaje.lezi	in Telemark county, on the Skienselva River	v kraji Telemark, na řece Skienselva
+6109	udaje.obyvatel	about 55 thousand	asi 55 tisíc
+6110	vety.0	Henrik Ibsen, the famous playwright, was born here.	Narodil se tu Henrik Ibsen, slavný autor divadelních her.
+6111	vety.1	In the center the water splits into two waterfalls around Klosterøya island.	V centru se voda dělí na dva vodopády kolem ostrova Klosterøya.
+# Karta mesto stavanger (挪威)
+6112	udaje.lezi	in the southwest of Norway	na jihozápadě Norska
+6113	vety.0	It is called the oil capital.	Říká se mu hlavní město ropy.
+6114	vety.1	Old wooden houses from the 18th and 19th centuries stand in its center.	Ve středu města stojí staré dřevěné domy z 18. a 19. století.
+# Karta mesto tromso (挪威)
+6115	udaje.lezi	on an island far north of the Arctic Circle	na ostrově daleko za polárním kruhem
+6116	udaje.obyvatel	about 80 thousand	asi 80 tisíc
+6117	vety.0	In the 19th century people began to call it the Paris of the North.	V 19. století se mu začalo říkat Paříž severu.
+6118	vety.1	When the sun returns after the polar night, people here celebrate the Day of the Sun.	Když se po polární noci vrátí slunce, slaví tu Den slunce.
+# Karta mesto trondheim (挪威)
+6119	udaje.lezi	in the middle of Norway, on Trondheim Fjord	uprostřed Norska, na břehu Trondheimského fjordu
+6120	udaje.obyvatel	about 220 thousand	asi 220 tisíc
+6121	vety.0	It used to be called Nidaros.	Dřív se jmenoval Nidaros.
+6122	vety.1	Nidaros Cathedral stands here over the grave of Saint Olav.	Nad hrobem svatého Olafa tu stojí Nidaroská katedrála.
+# Karta mesto belostok (波蘭)
+# Jména: Warsaw = 華沙; Kraków = 克拉科夫; Wrocław = 弗羅茨瓦夫; Łódź = 羅茲; Poznań = 波茲南; Gdańsk = 格但斯克; Szczecin = 什切青; Lublin = 盧布林; Bydgoszcz = 比得哥什; Białystok = 比亞韋斯托克; Katowice = 卡托維茲; Częstochowa = 琴斯托霍瓦; Radom = 拉多姆; Toruń = 托倫; Rzeszów = 熱舒夫
+6123	udaje.lezi	in northeastern Poland, not far from Belarus	na severovýchodě Polska, nedaleko Běloruska
+6124	udaje.obyvatel	about 290 thousand	asi 290 tisíc
+6125	vety.0	The name means white river, after the stream that flows through it.	Jméno znamená bílá řeka, město ho má podle toku, který jím protéká.
+6126	vety.1	L. L. Zamenhof, the creator of Esperanto, lived here when he was young.	V mládí tu žil Ludvík Zamenhof, který vymyslel esperanto.
+6127	popis fotky	A street with the basilica in the background.	Ulice s bazilikou v pozadí.
+# Karta mesto bydhost (波蘭)
+6128	udaje.lezi	in northern Poland, where the Brda meets the Vistula	na severu Polska, u soutoku Brdy a Visly
+6129	udaje.obyvatel	about 320 thousand	asi 320 tisíc
+6130	vety.0	Its architecture and green spaces earned it the nickname Little Berlin.	Za architekturu a zeleň si vysloužila přezdívku Malý Berlín.
+6131	vety.1	An 18th-century canal here linked the Vistula with the way to the Oder.	Průplav z 18. století tu propojil cestu z Visly do Odry.
+6132	popis fotky	The Stary Rynek square from above.	Náměstí Stary Rynek shora.
+# Karta mesto censtochova (波蘭)
+6133	udaje.lezi	in southern Poland, on the Warta River	na jihu Polska, na řece Vartě
+6134	udaje.obyvatel	about 200 thousand	asi 200 tisíc
+6135	vety.0	Millions of pilgrims come here to see the icon of the Black Madonna.	Miliony poutníků sem jezdí za obrazem Černé Madony.
+6136	vety.1	A museum in an old match factory shows how matches were made.	Ve staré továrně na sirky je muzeum, které ukazuje, jak se sirky dělaly.
+6137	popis fotky	The city center from the tower of Jasna Góra Monastery.	Střed města z věže kláštera Jasná Hora.
+# Karta mesto gdansk (波蘭)
+6138	udaje.lezi	in northern Poland, on the Baltic coast	na severu Polska, na břehu Baltského moře
+6139	udaje.obyvatel	about 490 thousand	asi 490 tisíc
+6140	vety.0	St. Mary's Church is one of the largest brick churches in the world.	Kostel Panny Marie patří k největším cihlovým kostelům na světě.
+6141	vety.1	St. Dominic's Fair, held in the city, dates back to 1260.	Jarmark svatého Dominika se tu poprvé konal už roku 1260.
+6142	popis fotky	The Długie Pobrzeże waterfront.	Nábřeží Długie Pobrzeże.
+# Karta mesto katovice (波蘭)
+6143	udaje.lezi	in southern Poland, in Upper Silesia	na jihu Polska, v Horním Slezsku
+6144	udaje.obyvatel	about 280 thousand	asi 280 tisíc
+6145	vety.0	Its Spodek arena looks like a flying saucer, and the name really means saucer.	Hala Spodek vypadá jako létající talíř a její jméno opravdu znamená podšálek.
+6146	vety.1	A watershed crosses the city: one river heads for the Oder, another for the Vistula.	Městem vede rozvodí, jedna říčka míří k Odře a druhá k Visle.
+6147	popis fotky	The Rynek, the main square.	Náměstí Rynek v centru.
+# Karta mesto krakov (波蘭)
+6148	udaje.lezi	on the Vistula, in the south of Poland	na Visle, na jihu Polska
+6149	udaje.obyvatel	about 800 thousand	asi 800 tisíc
+6150	vety.0	Legend says a ruler called Krakus founded it above a cave where the Wawel Dragon lived.	Podle pověsti ho založil vládce Krak nad jeskyní, kde bydlel wawelský drak.
+6151	vety.1	Kings ruled Poland from here. By 1609 their court had gradually moved to Warsaw.	Králové odtud vládli Polsku. Do roku 1609 se jejich dvůr postupně přestěhoval do Varšavy.
+# Karta mesto lodz (波蘭)
+6152	udaje.lezi	in the middle of Poland, southwest of Warsaw	uprostřed Polska, jihozápadně od Varšavy
+6153	udaje.obyvatel	about 650 thousand	asi 650 tisíc
+6154	vety.0	Its name is Polish for boat.	Polsky se píše Łódź a znamená to loď.
+6155	vety.1	It grew rich on textile mills.	Zbohatla na továrnách na látky.
+# Karta mesto lublin (波蘭)
+6156	udaje.lezi	in eastern Poland, on the Bystrzyca River	na východě Polska, na řece Bystrzyca
+6157	udaje.obyvatel	about 330 thousand	asi 330 tisíc
+6158	vety.0	In 1569 Poland and Lithuania agreed here to form one common state.	Roku 1569 se tu Polsko a Litva dohodly na společném státu.
+6159	vety.1	In late July it hosts the largest new circus festival in Poland.	Koncem července tu bývá velký festival nového cirkusu, největší v Polsku.
+6160	popis fotky	A panorama of the old town.	Panorama starého města.
+# Karta mesto poznan (波蘭)
+6161	udaje.lezi	on the River Warta, in the west of Poland	na řece Wartě, na západě Polska
+6162	udaje.obyvatel	about 550 thousand	asi 550 tisíc
+6163	vety.0	Every day at noon two metal goats appear on the town hall. The first clock with goats was put up here in 1551.	Každý den v poledne se na radnici ukážou dva kovoví kozlíci. První hodiny s kozlíky tu měli už v roce 1551.
+6164	vety.1	Special filled croissants are eaten here on St Martin's Day.	Na svatého Martina se tu jedí zvláštní rohlíky s náplní.
+# Karta mesto radom (波蘭)
+6165	udaje.lezi	in east-central Poland, south of Warsaw	ve středu východního Polska, jižně od Varšavy
+6166	udaje.obyvatel	about 200 thousand	asi 200 tisíc
+6167	vety.0	The name means a stronghold that belonged to a man called Radomir.	Jméno znamená hradiště, které patřilo Radomírovi.
+6168	vety.1	For many years it hosted the largest air show in Poland.	Řadu let se tu konala největší letecká přehlídka v Polsku.
+6169	popis fotky	Moniuszki Street in the center.	Ulice Moniuszki.
+# Karta mesto resov (波蘭)
+6170	udaje.lezi	in southeastern Poland, on the Wisłok River	na jihovýchodě Polska, na řece Wisłok
+6171	udaje.obyvatel	about 200 thousand	asi 200 tisíc
+6172	vety.0	Aircraft engines are built here, and the local aerospace group is called Aviation Valley.	Staví se tu letecké motory, sdružení zdejších leteckých firem se jmenuje Letecké údolí.
+6173	vety.1	It burned down several times but recovered, because it stood where two main trade routes crossed.	Několikrát vyhořel, ale vždy se vzpamatoval, protože ležel na křižovatce obchodních cest.
+6174	popis fotky	The town hall on the square.	Radnice na náměstí.
+# Karta mesto stetin (波蘭)
+6175	udaje.lezi	on the Oder, in northwestern Poland near Germany	na Odře, na severozápadě Polska u německých hranic
+6176	udaje.obyvatel	about 390 thousand	asi 390 tisíc
+6177	vety.0	It lies on both banks of the Oder and on several large islands in between.	Leží na obou březích Odry a na několika velkých ostrovech mezi nimi.
+6178	vety.1	The famous people born or based here include Empress Catherine the Great of Russia.	K jeho slavným rodákům a obyvatelům patří ruská carevna Kateřina Veliká.
+6179	popis fotky	The city and the Oder river from the air.	Město a řeka Odra z letadla.
+# Karta mesto torun (波蘭)
+6180	udaje.lezi	on the Vistula, in the northern half of Poland	na Visle, v severní polovině Polska
+6181	udaje.obyvatel	about 200 thousand	asi 200 tisíc
+6182	vety.0	The astronomer Nicolaus Copernicus was born here in 1473.	Roku 1473 se tu narodil astronom Mikuláš Koperník.
+6183	vety.1	It is famous for gingerbread, which the young Chopin loved.	Proslavil ji perník, chutnal i mladému Chopinovi.
+6184	popis fotky	The old town across the Vistula.	Staré město přes řeku Vislu.
+# Karta mesto varsava (波蘭)
+6185	udaje.lezi	on the Vistula, in east-central Poland	na Visle, uprostřed východního Polska
+6186	udaje.obyvatel	about 1.9 million	asi 1,9 milionu
+6187	vety.0	It began as a small fishing town.	Začínala jako malé rybářské městečko.
+6188	vety.1	It became the capital gradually, as King Sigismund III moved his court here from Kraków by 1609.	Hlavním městem se stávala postupně. Král Zikmund III. sem do roku 1609 stěhoval dvůr z Krakova.
+6189	popis fotky	Houses on the Old Town square.	Domy na náměstí ve Starém Městě.
+# Karta mesto vratislav (波蘭)
+6190	udaje.lezi	on the Oder, in the southwest of Poland	na Odře, na jihozápadě Polska
+6191	udaje.obyvatel	about 670 thousand	asi 670 tisíc
+6192	vety.0	Little statues of dwarfs stand in its streets and have become its symbol.	Po ulicích tu stojí sošky trpaslíků a jsou symbolem města.
+6193	vety.1	It used to be known by its German name, Breslau.	Dřív se jí německy říkalo Breslau.
+# Karta mesto aveiro (葡萄牙)
+# Jména: Lisbon = 里斯本; Porto = 波多; Braga = 布拉加; Coimbra = 科英布拉; Setúbal = 塞圖巴; Aveiro = 阿威羅; Viseu = 維塞烏; Guimarães = 吉馬朗伊什; Leiria = 萊里亞; Faro = 法魯; Portimão = 波爾蒂芒; Póvoa de Varzim = 波瓦-迪瓦爾津; Évora = 埃武拉; Viana do Castelo = 維亞納堡; Castelo Branco = 布朗庫堡
+6194	udaje.lezi	by a lagoon on the Atlantic coast	u laguny na pobřeží Atlantiku
+6195	udaje.obyvatel	about 60 thousand	asi 60 tisíc
+6196	vety.0	Its canals and boats have earned it the name Venice of Portugal.	Kvůli kanálům a lodím se mu říká portugalské Benátky.
+6197	vety.1	A local treat is ovos moles, a sweet made from eggs.	Mlsá se tu sladkost ovos moles, která se dělá z vajec.
+# Karta mesto braga (葡萄牙)
+6198	udaje.lezi	in the northwest of Portugal	na severozápadě Portugalska
+6199	vety.0	It has the oldest cathedral in Portugal.	Stojí tu nejstarší katedrála v Portugalsku.
+6200	vety.1	The Romans called the city Bracara Augusta.	Za Římanů se město jmenovalo Bracara Augusta.
+# Karta mesto castelobranco (葡萄牙)
+6201	udaje.lezi	inland in central Portugal, next to Spain	ve vnitrozemí středního Portugalska, u Španělska
+6202	udaje.obyvatel	about 34 thousand	asi 34 tisíc
+6203	vety.0	The name means white castle. The Templars built the town and its fortress.	Jméno znamená bílý hrad. Město i pevnost tu založili templáři.
+6204	vety.1	The bishop's garden has statues of kings and zodiac signs set among ponds.	V biskupské zahradě stojí mezi jezírky sochy králů i znamení zvěrokruhu.
+# Karta mesto coimbra (葡萄牙)
+6205	udaje.lezi	on the river Mondego, in central Portugal	na řece Mondego, uprostřed Portugalska
+6206	vety.0	It is home to the oldest university in Portugal.	Je tu nejstarší portugalská univerzita.
+6207	vety.1	It was the capital of Portugal before Lisbon.	Dřív než Lisabon byla hlavním městem Portugalska.
+# Karta mesto evora (葡萄牙)
+6208	udaje.lezi	in southern Portugal, in the Alentejo region	na jihu Portugalska, v kraji Alentejo
+6209	udaje.obyvatel	about 40 thousand	asi 40 tisíc
+6210	vety.0	Its name is said to come from a Celtic word for the yew tree.	Jméno prý pochází z keltského slova pro tis.
+6211	vety.1	A Roman temple almost two thousand years old stands in the middle of town.	Uprostřed města stojí římský chrám starý skoro dva tisíce let.
+# Karta mesto faro (葡萄牙)
+6212	udaje.lezi	in southern Portugal, on the Ria Formosa lagoon	na jihu Portugalska, u laguny Ria Formosa
+6213	udaje.obyvatel	about 49 thousand	asi 49 tisíc
+6214	vety.0	It is the capital of the Algarve. The southernmost point of mainland Portugal, a cape, belongs to it too.	Je to hlavní město kraje Algarve. Patří k němu i mys, který je nejjižnějším bodem pevninského Portugalska.
+6215	vety.1	Boats take people to the beaches on the little islands off the city.	Na pláže na ostrůvcích před městem se jezdí lodí.
+# Karta mesto guimaraes (葡萄牙)
+6216	udaje.lezi	in northern Portugal, in a valley among hills	na severu Portugalska, v údolí mezi kopci
+6217	udaje.obyvatel	about 55 thousand	asi 55 tisíc
+6218	vety.0	It is called the cradle of Portugal, and the first king is said to be born here.	Říká se mu kolébka Portugalska, prý se tu narodil první portugalský král.
+6219	vety.1	A cable car runs from the center to the top of Mount Penha.	Z centra vede kabinková lanovka na horu Penha.
+# Karta mesto leiria (葡萄牙)
+6220	udaje.lezi	on the Lis River, about halfway between Lisbon and Porto	na řece Lis, zhruba v půli cesty z Lisabonu do Porta
+6221	udaje.obyvatel	about 55 thousand	asi 55 tisíc
+6222	vety.0	Timber from the Pine Forest of Leiria went into the ships of Portuguese explorers.	Z borového lesa Pinhal de Leiria bylo dřevo na lodě portugalských mořeplavců.
+6223	vety.1	A castle stands on the hill above the old town.	Nad starým městem stojí na kopci hrad.
+# Karta mesto lisabon (葡萄牙)
+6224	udaje.lezi	where the River Tagus meets the Atlantic	u ústí řeky Tejo do Atlantiku
+6225	udaje.obyvatel	about 550 thousand	asi 550 tisíc
+6226	vety.0	It has the world's oldest bookstore still in business, dating from 1732.	Je tu nejstarší dosud otevřené knihkupectví na světě. Vzniklo v roce 1732.
+6227	vety.1	The city is far older than the shop. It was founded by the Phoenicians, seafarers of ancient times.	Město je ale mnohem starší než knihkupectví. Založili ho Féničané, starověcí mořeplavci.
+6228	popis fotky	The 25 de Abril Bridge across the Tagus.	Most 25. dubna přes řeku Tejo.
+# Karta mesto portimao (葡萄牙)
+6229	udaje.lezi	in the Algarve, on the Arade River	v Algarve, na řece Arade
+6230	udaje.obyvatel	about 44 thousand	asi 44 tisíc
+6231	vety.0	Its museum is housed in a former sardine cannery.	Muzeum tu sídlí v bývalé továrně na sardinkové konzervy.
+6232	vety.1	In the hills nearby there is a race track for cars and motorcycles.	Poblíž v kopcích je závodní okruh pro auta i motorky.
+# Karta mesto porto (葡萄牙)
+6233	udaje.lezi	in the north of Portugal, at the mouth of the Douro	na severu Portugalska, u ústí řeky Douro
+6234	udaje.obyvatel	about 230 thousand	asi 230 tisíc
+6235	vety.0	Port wine is named after it.	Podle Porta se jmenuje portské víno.
+6236	vety.1	It is the second-largest city in Portugal.	Je to druhé největší město Portugalska.
+# Karta mesto povoadevarzim (葡萄牙)
+6237	udaje.lezi	on the coast, halfway between the Minho and Douro rivers	na pobřeží, v půli cesty mezi řekami Minho a Douro
+6238	udaje.obyvatel	about 41 thousand	asi 41 tisíc
+6239	vety.0	Eça de Queiroz, one of the great Portuguese writers, was born here.	Narodil se tu Eça de Queiroz, jeden z nejvýznamnějších portugalských spisovatelů.
+6240	vety.1	Fishermen here marked their belongings with their own signs, called siglas.	Rybáři si tu značili věci vlastními znaky zvanými siglas.
+# Karta mesto setubal (葡萄牙)
+6241	udaje.lezi	southeast of Lisbon, at the mouth of the river Sado	jihovýchodně od Lisabonu, u ústí řeky Sado
+6242	vety.0	Dolphins live in the Sado estuary.	V ústí řeky Sado žijí delfíni.
+6243	vety.1	When Arabs ruled here, they called the city Shetubr. Over time that became Setúbal.	Když tu vládli Arabové, říkali městu Šetubr. Z toho se časem stalo Setúbal.
+# Karta mesto vianadocastelo (葡萄牙)
+6244	udaje.lezi	in northern Portugal, at the mouth of the Lima River	na severu Portugalska, u ústí řeky Lima
+6245	udaje.obyvatel	about 36 thousand	asi 36 tisíc
+6246	vety.0	The railway bridge over the Lima River was designed by Gustave Eiffel.	Železniční most přes řeku Lima navrhl Gustave Eiffel.
+6247	vety.1	A large sanctuary called Santa Luzia stands on the mountain above the city.	Na hoře nad městem stojí velká svatyně zvaná Santa Luzia.
+# Karta mesto viseu (葡萄牙)
+6248	udaje.lezi	in central Portugal	ve středním Portugalsku
+6249	udaje.obyvatel	about 60 thousand	asi 60 tisíc
+6250	vety.0	The hero Viriathus, who resisted the Romans, is said to have lived nearby.	Žil prý v jeho okolí Viriathus, hrdina, který vzdoroval Římanům.
+6251	vety.1	Local craftspeople are known for their black pottery.	Zdejší řemeslníci jsou známí černou keramikou.
+# Karta mesto baden (奧地利)
+# Jména: Vienna = 維也納; Graz = 格拉茨; Linz = 林茲; Salzburg = 薩爾茨堡; Innsbruck = 因斯布魯克; Klagenfurt = 克拉根福; Wels = 韋爾斯; Villach = 菲拉赫; St. Pölten = 聖珀爾滕; Wiener Neustadt = 維也納新城; Dornbirn = 多恩比恩; Steyr = 施泰爾; Feldkirch = 費爾德基希; Baden = 維也納巴登; Krems = 多瑙河畔克雷姆斯
+6252	udaje.lezi	south of Vienna, in the Vienna Woods	jižně od Vídně, ve Vídeňském lese
+6253	udaje.obyvatel	about 26 thousand	asi 26 tisíc
+6254	vety.0	It is named after its hot springs, and there are fourteen of them.	Jméno má podle horkých pramenů, je jich tu čtrnáct.
+6255	vety.1	The composer Ludwig van Beethoven stayed here several times.	Několikrát tu pobýval skladatel Ludwig van Beethoven.
+6256	popis fotky	The town hall building.	Budova radnice.
+# Karta mesto dornbirn (奧地利)
+6257	udaje.lezi	in western Austria, in the Rhine Valley below Mount Karren	na západě Rakouska, v údolí Rýna pod horou Karren
+6258	udaje.obyvatel	about 49 thousand	asi 49 tisíc
+6259	vety.0	Its emblem shows pears, but its name has nothing to do with them.	Má ve znaku hrušky, jméno s nimi ale nemá nic společného.
+6260	vety.1	In 1881 the emperor opened a telephone line here, probably the first of its kind in Austria-Hungary.	Roku 1881 tu císař zahájil provoz telefonu, nejspíš prvního svého druhu v Rakousku-Uhersku.
+6261	popis fotky	The town in the valley, seen from a mountain.	Město v údolí při pohledu z hory.
+# Karta mesto feldkirch (奧地利)
+6262	udaje.lezi	in western Austria, by Switzerland and Liechtenstein	na západě Rakouska, u Švýcarska a Lichtenštejnska
+6263	udaje.obyvatel	about 37 thousand	asi 37 tisíc
+6264	vety.0	The westernmost point of Austria is here, where three countries meet.	Leží tu nejzápadnější bod Rakouska, kde se setkávají tři země.
+6265	vety.1	Its Cat Tower may be named after cannons with lion heads that people called cats.	Kočičí věž má jméno možná podle děl se lví hlavou, kterým lidé říkali kočky.
+6266	popis fotky	The Marktplatz, a market square with a fountain.	Tržní náměstí Marktplatz s kašnou.
+# Karta mesto innsbruck (奧地利)
+6267	udaje.lezi	on the River Inn, in the Alps	na řece Inn, v Alpách
+6268	udaje.obyvatel	about 130 thousand	asi 130 tisíc
+6269	vety.0	Its name means bridge over the Inn.	Jméno znamená most přes Inn.
+6270	vety.1	It has hosted the Winter Olympics twice, in 1964 and 1976.	Zimní olympijské hry tu byly dvakrát, v letech 1964 a 1976.
+# Karta mesto klagenfurt (奧地利)
+6271	udaje.lezi	in Carinthia, on the lake Wörthersee	v Korutanech, u jezera Wörthersee
+6272	udaje.obyvatel	about 110 thousand	asi 110 tisíc
+6273	vety.0	Legend says it was founded after brave men killed a winged dragon.	Podle pověsti vznikl tam, kde stateční muži přemohli okřídleného draka.
+6274	vety.1	The name sounds like ford of lament, but experts explain it in different ways.	Jméno zní jako brod nářku, vědci ho ale vykládají různě.
+6275	popis fotky	The town seen from above, with a church tower in the middle.	Město při pohledu z výšky, s věží kostela uprostřed.
+# Karta mesto kremze (奧地利)
+6276	udaje.lezi	on the Danube, at the end of the Wachau valley	na Dunaji, na konci údolí Wachau
+6277	udaje.obyvatel	about 25 thousand	asi 25 tisíc
+6278	vety.0	In the Middle Ages it was almost as large as Vienna.	Ve středověku byla skoro stejně velká jako Vídeň.
+6279	vety.1	In the 12th century, the first Austrian coin, the Krems pfennig, was minted here.	Ve 12. století se tu razila první rakouská mince, kremžský fenik.
+# Karta mesto linec (奧地利)
+6280	udaje.lezi	on the Danube, about 30 kilometers from Czechia	na Dunaji, asi 30 kilometrů od českých hranic
+6281	udaje.obyvatel	about 210 thousand	asi 210 tisíc
+6282	vety.0	Linzer torte is named after it.	Jmenuje se po něm linecký dort.
+6283	vety.1	It grew on the site of the Roman settlement of Lentia.	Vyrostl na místě římské osady Lentia.
+# Karta mesto salcburk (奧地利)
+6284	udaje.lezi	on the Salzach River, below the Alps, near Germany	na řece Salzach, pod Alpami, u hranic s Německem
+6285	udaje.obyvatel	about 160 thousand	asi 160 tisíc
+6286	vety.0	Wolfgang Amadeus Mozart was born here.	Narodil se tu Wolfgang Amadeus Mozart.
+6287	vety.1	It grew rich mainly on salt.	Zbohatl hlavně na soli.
+# Karta mesto sanktpolten (奧地利)
+6288	udaje.lezi	in Lower Austria, on the Traisen River	v Dolních Rakousích, na řece Traisen
+6289	udaje.obyvatel	about 60 thousand	asi 60 tisíc
+6290	vety.0	It is named after Saint Hippolytus, whose name got shortened over time.	Jmenuje se podle svatého Hippolyta, jen se jeho jméno časem zkomolilo.
+6291	vety.1	It became the capital of Lower Austria only in 1986. Before that, the state was run from Vienna.	Hlavním městem Dolních Rakous je až od roku 1986, předtím se země řídila z Vídně.
+# Karta mesto steyr (奧地利)
+6292	udaje.lezi	in Upper Austria, where the Steyr and Enns rivers meet	v Horních Rakousích, na soutoku řek Steyr a Enže
+6293	udaje.obyvatel	about 38 thousand	asi 38 tisíc
+6294	vety.0	It was a town of blacksmiths, who turned iron mostly into knives and weapons.	Bývalo městem kovářů, ze železa tu dělali hlavně nože a zbraně.
+6295	vety.1	Its old town is one of the best preserved in Austria.	Staré město patří k nejzachovalejším v Rakousku.
+6296	popis fotky	A view across the old town.	Pohled přes staré město.
+# Karta mesto styrskyhradec (奧地利)
+6297	udaje.lezi	on the river Mur, in the southeast of Austria	na řece Mur, na jihovýchodě Rakouska
+6298	udaje.obyvatel	about 310 thousand	asi 310 tisíc
+6299	vety.0	The townspeople saved their clock tower by paying Napoleon's army a ransom.	Hodinovou věž zachránili lidé tím, že za ni zaplatili Napoleonovu vojsku.
+6300	vety.1	It is the second-largest city in Austria.	Je to druhé největší město Rakouska.
+# Karta mesto viden (奧地利)
+6301	udaje.lezi	on the Danube, in the east of Austria	na Dunaji, na východě Rakouska
+6302	udaje.obyvatel	about 2 million	asi 2 miliony
+6303	vety.0	The Romans built a camp here in the 1st century and called it Vindobona.	Římané tu v 1. století postavili tábor a říkali mu Vindobona.
+6304	vety.1	Not counting suburbs, it has more people than any other city on the Danube.	Ze všech měst na Dunaji má nejvíc obyvatel, když se nepočítají předměstí.
+6305	popis fotky	St Stephen's Cathedral.	Katedrála svatého Štěpána.
+# Karta mesto videnskenovemesto (奧地利)
+6306	udaje.lezi	in Lower Austria, south of Vienna	v Dolních Rakousích, jižně od Vídně
+6307	udaje.obyvatel	about 50 thousand	asi 50 tisíc
+6308	vety.0	The ransom for the English king Richard the Lionheart paid for its fortress.	Stavbu zdejší pevnosti zaplatilo výkupné za anglického krále Richarda Lví srdce.
+6309	vety.1	A canal starts here that was meant to reach Trieste but was never finished.	Začíná tu průplav, který měl vést až do Terstu, ale nikdy ho nedokončili.
+6310	popis fotky	A market on the Hauptplatz.	Trh na náměstí Hauptplatz.
+# Karta mesto villach (奧地利)
+6311	udaje.lezi	in Carinthia, on the Drava River	v Korutanech, na řece Drávě
+6312	udaje.obyvatel	about 65 thousand	asi 65 tisíc
+6313	vety.0	On carnival Saturday a big parade goes through the city. Thousands of people in costume take part.	O masopustní sobotě tu městem projde velký průvod. Jdou v něm tisíce lidí v maskách.
+6314	vety.1	For more than seven hundred years it belonged to the bishops of Bamberg.	Přes sedm set let patřil biskupům z Bamberku.
+# Karta mesto wels (奧地利)
+6315	udaje.lezi	in Upper Austria, on the Traun River near Linz	v Horních Rakousích, na řece Traun kousek od Lince
+6316	udaje.obyvatel	about 65 thousand	asi 65 tisíc
+6317	vety.0	The Romans called it Ovilava or Ovilavis. That name is based on a Celtic word.	Římané mu říkali Ovilava nebo Ovilavis. To jméno vychází z keltského slova.
+6318	vety.1	In Roman times it was the capital of a province.	Za Římanů byl hlavním městem jedné z provincií.
+6319	popis fotky	The town from the hill near Marienwarte.	Město z kopce u Marienwarte.
+# Karta mesto alexandrupoli (希臘)
+# Jména: Athens = 雅典; Thessaloniki = 塞薩洛尼基; Patras = 帕特雷; Larissa = 拉里薩; Heraklion = 伊拉克利翁; Volos = 沃洛斯; Ioannina = 約阿尼納; Chalcis = 哈爾基斯; Trikala = 特里卡拉; Alexandroupolis = 亞歷山德魯波利斯; Katerini = 卡泰里尼; Xanthi = 克桑西; Serres = 塞雷; Kalamata = 卡拉馬塔; Rhodes = 羅得
+6320	udaje.lezi	a port in Greek Thrace, in the northeast of the country	přístav v řecké Thrákii, na severovýchodě země
+6321	udaje.obyvatel	about 70 thousand	asi 70 tisíc
+6322	vety.0	It is named after King Alexander of Greece, who visited the city in 1920.	Jmenuje se po řeckém králi Alexandrovi, který město roku 1920 navštívil.
+6323	vety.1	The lighthouse on the seaside promenade is the symbol of the city.	Znakem města je maják na pobřežní promenádě.
+# Karta mesto atheny (希臘)
+6324	udaje.lezi	in the southeast of mainland Greece, close to the sea	na jihovýchodě pevninského Řecka, kousek od moře
+6325	udaje.obyvatel	about 640 thousand	asi 640 tisíc
+6326	vety.0	The first people settled here more than five thousand years ago.	První lidé se tu usadili už před víc než pěti tisíci lety.
+6327	vety.1	No other capital on the European mainland lies farther south.	Na evropské pevnině neleží žádné hlavní město jižněji.
+6328	popis fotky	The Parthenon on the Acropolis.	Parthenon na Akropoli.
+# Karta mesto chalkis (希臘)
+6329	udaje.lezi	on Euboea, at the narrowest point of the Euripus Strait	na ostrově Euboia, u nejužšího místa úžiny Euripos
+6330	udaje.obyvatel	about 65 thousand	asi 65 tisíc
+6331	vety.0	The current in the strait here changes direction every six hours.	Proud v úžině pod městem každých šest hodin obrací směr.
+6332	vety.1	The famous philosopher Aristotle spent the last year of his life here.	Poslední rok života tu strávil slavný filozof Aristotelés.
+# Karta mesto heraklion (希臘)
+6333	udaje.lezi	on the north coast of Crete	na severním pobřeží Kréty
+6334	udaje.obyvatel	about 140 thousand	asi 140 tisíc
+6335	vety.0	Knossos, the palace of the ancient Minoans, is right next to it.	Hned vedle leží Knóssos, palác starých Mínojců.
+6336	vety.1	It is the largest city on Crete.	Je největším městem Kréty.
+# Karta mesto ioannina (希臘)
+6337	udaje.lezi	on the shore of Lake Pamvotis, in northwestern Greece	na břehu jezera Pamvotis, na severozápadě Řecka
+6338	udaje.obyvatel	about 65 thousand	asi 65 tisíc
+6339	vety.0	The name probably means the place of Saint John.	Jméno nejspíš znamená místo svatého Jana.
+6340	vety.1	The powerful Ali Pasha ruled from here over large parts of Greece and Albania.	Vládl odsud mocný Alí Paša, kterému patřil velký kus Řecka i Albánie.
+# Karta mesto kalamata (希臘)
+6341	udaje.lezi	in the southern Peloponnese, on the Messenian Gulf	na jihu Peloponésu, u Messénského zálivu
+6342	udaje.obyvatel	about 60 thousand	asi 60 tisíc
+6343	vety.0	It is famous for its olives, olive oil and the Kalamatianos dance.	Proslavily ho olivy, olivový olej a tanec kalamatianos.
+6344	vety.1	When the Greeks rose up for freedom in 1821, this was the first major town to be freed.	Když Řekové roku 1821 povstali za svobodu, bylo to první osvobozené větší město.

@@ -3190,5 +3190,89 @@
    "קאלי",
    "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
   ]
+ },
+ "nl": {
+  "mesta/kolumbie/cucuta": [
+   "Cúcuta",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/nigerie/abuja": [
+   "Abuja",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/usa/jacksonville": [
+   "Jacksonville",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/usa/sanantonio": [
+   "San Antonio",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/fajjum": [
+   "Fajoem",
+   "bez členu, jako ostatní města"
+  ],
+  "mesta/egypt/mansura": [
+   "Mansoera",
+   "bez členu, jako ostatní města"
+  ]
+ },
+ "zh-Hant": {
+  "mesta/egypt/zakazik": [
+   "宰加濟格",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/nigerie/ilorin": [
+   "伊洛林",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/nigerie/zaria": [
+   "扎里亞",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/saudskaarabie/dzubajl": [
+   "朱拜勒",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "哈費爾巴廷",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/saudskaarabie/nadzran": [
+   "奈季蘭",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/thajsko/khonkaen": [
+   "孔敬",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/jiznikorea/cchonan": [
+   "天安",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/jiznikorea/kimhe": [
+   "金海",
+   "štítek zh ve zjednodušeném písmu přepsaný do tradičního"
+  ],
+  "mesta/indonesie/padang": [
+   "巴東",
+   "štítek zh; zh-hant má Batang, jiné město"
+  ],
+  "mesta/thajsko/huahin": [
+   "華欣",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/usa/washington": [
+   "華盛頓",
+   "krátká podoba"
+  ],
+  "mesta/indonesie/jambi": [
+   "占碑",
+   "štítek zh-hant, bez slova město"
+  ],
+  "mesta/kanadastat/stjohns": [
+   "聖約翰斯",
+   "štítek zh-tw"
+  ]
  }
 }

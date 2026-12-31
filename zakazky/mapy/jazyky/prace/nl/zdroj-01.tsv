@@ -1,0 +1,756 @@
+# Ovládání: app/texty
+22	ui proc.zpameti	Draw your three new shapes from memory first. You can add more now, but then more shapes will be waiting for you.	Tři nové tvary nejdřív nakresli zpaměti. Další můžeš přidat, jen jich bude čekat víc najednou.
+26	ui tvar.rada.zpameti	Three shapes are waiting for their first drawing from memory. You can draw another one, but then more shapes will be waiting for you.	Tři tvary čekají na první kreslení zpaměti. Klidně kresli dál, jen jich bude víc najednou.
+69	ui vysledek.carky	The dashed stretch is not scored.	Čárkovaný úsek se nehodnotí.
+71	ui rada.nedokonceny	The outline does not end where it began. Next time, take it all the way back to the start.	Obrys nekončí tam, kde začal. Příště ho dotáhni až na začátek.
+144	ui druh.uzemi	territory	území
+153	ui atlas.dalsiSvetadil	Another continent. Locked for now.	Další světadíl. Zatím zamčený.
+179	ui atlas.nemame	We do not have this country yet.	Tuhle zemi zatím nemáme.
+219	ui pokyn.nabidkaKrouzky	Your line does not pass through all the circles yet. Keep going, or check it as it is.	Čára ještě nevede přes všechny kroužky. Pokračuj, nebo ji vyhodnoť takhle.
+305	ui rada.navUmis	You did it: {co}! Nearly everything matches.	{co} máš v ruce! Skoro všude sedí.
+# Ovládání: app/nabidka-texty
+557	ui smazani	You keep your purchases. Get them back with Restore purchases.	Nákupy ti zůstanou, vrátíš je přes Obnovit nákupy.
+# Ovládání: app/oslava-texty
+595	ui cela	{kde} is complete	{kde} je celá
+596	ui celaMnozne	{kde} is complete	{kde} jsou celé
+597	ui mapa	{kde}: the whole map with a stamp, {n} of {n}	{kde}: celá mapa a razítko {n} z {n}
+598	ui zemi.one	country	země
+599	ui zemi.other	countries	zemí
+600	ui zemiU.one	territory	území
+601	ui zemiU.other	countries and territories	zemí a území
+602	ui presnost	average accuracy	průměrná přesnost
+603	ui nejlepsi	your best, {p}	nejpovedenější, {p}
+604	ui dni.one	day since your first drawing	den od první kresby
+605	ui dni.other	days since your first drawing	dní od první kresby
+606	ui znovu	Replay the celebration	Přehrát oslavu
+# Ovládání: app/zasady
+634	ui 0.0	h2	h2
+635	ui 0.1	In short	Ve zkratce
+636	ui 1.0	li	li
+637	ui 1.1	The game has no account and no server of its own. Your drawings, progress and settings stay on your device.	Hra nemá účet ani vlastní server. Kresby, postup a nastavení zůstávají v tvém zařízení.
+638	ui 2.0	li	li
+639	ui 2.1	It has no ads and no analytics that would send anything.	Nejsou v ní reklamy ani měření, které by něco posílalo.
+640	ui 3.0	li	li
+641	ui 3.1	Apple handles payments, or Google Play on Android. We never see your card.	Platby vyřizuje Apple, na Androidu Google Play. Tvoji kartu nevidíme.
+642	ui 4.0	li	li
+643	ui 4.1	We learn something about you only if you write to us.	O tobě se něco dozvíme jen tehdy, když nám napíšeš.
+644	ui 5.0	h2	h2
+645	ui 5.1	Who is responsible	Kdo za hru odpovídá
+646	ui 6.0	p	p
+647	ui 6.1	We have no data protection officer. You can write to {adresa}.	Pověřence pro ochranu údajů nemáme. Napsat můžeš na {adresa}.
+648	ui 7.0	h2	h2
+649	ui 7.1	What stays on your device	Co zůstává v zařízení
+650	ui 8.0	p	p
+651	ui 8.1	The game does not send us any of this:	Tyhle údaje nám hra neposílá:
+652	ui 9.0	li	li
+653	ui 9.1	your drawings, results, atlas and review schedule,	kresby, výsledky, atlas a plán opakování,
+654	ui 10.0	li	li
+655	ui 10.1	your settings,	nastavení,
+656	ui 11.0	li	li
+657	ui 11.1	your country, based on your phone settings, SIM card or app store, so the game can pick a good first country and the continent you get for free; it does not check your location,	země podle nastavení telefonu, SIM karty nebo obchodu s aplikacemi, aby hra vybrala vhodnou první zemi a světadíl, který máš zdarma; polohu nezjišťuje,
+658	ui 12.0	li	li
+659	ui 12.1	what you have bought and whether a purchase is waiting for approval,	co máš koupené a jestli nějaký nákup čeká na schválení,
+660	ui 13.0	li	li
+661	ui 13.1	statistics: how many times you opened the game, the number of drawings and the days you drew; you can turn counting off in Settings,	statistiky: počet otevření hry, kreseb a dní s kreslením; počítání jde v Nastavení vypnout,
+662	ui 14.0	li	li
+663	ui 14.1	messages to the developers that you wrote in the game.	zprávy vývojářům, které napíšeš ve hře.
+664	ui 15.0	p	p
+665	ui 15.1	If you back up your device, the saved game may also be in that backup, which is managed by Apple, Google or you.	Pokud si zařízení zálohuješ, může být uložená hra i v záloze, kterou spravuje Apple, Google nebo ty.
+666	ui 16.0	h2	h2
+667	ui 16.1	Purchases	Nákupy
+668	ui 17.0	p	p
+669	ui 17.1	Other continents or the whole atlas are bought through the App Store, or Google Play on Android. The store handles the payment. The game asks the store for the prices and receives confirmation of what you have bought. It keeps that on your device and does not send it to us.	Další světadíly nebo celý atlas se kupují přes App Store, na Androidu přes Google Play. Platbu vyřizuje obchod. Hra se ho zeptá na ceny a dostane od něj potvrzení, co máš koupené. To si uloží v zařízení a nám ho neposílá.
+670	ui 18.0	p	p
+671	ui 18.1	From Apple we see only summary sales reports, such as how many purchases were made in which country. Google may also show us individual orders, for example their number, time and country. Neither shows us your card details. Their privacy policies explain how they handle data: Apple, Google.	Od Applu vidíme jen souhrnné přehledy prodejů, třeba kolik nákupů proběhlo v které zemi. Google nám může ukázat i jednotlivé objednávky, například jejich číslo, čas a zemi. Údaje o tvojí kartě nám neukáže ani jeden. Jak s údaji zachází, píšou v zásadách Apple a Google.
+672	ui 19.0	h2	h2
+673	ui 19.1	When something is sent	Kdy něco odejde
+674	ui 20.0	li	li
+675	ui 20.1	Write to the developers: the game sends nothing by itself. It opens your email app with the message ready: the kind of message, your text, the game version and the language. You read it, can change it, and send it yourself.	Napsat vývojářům: hra sama nic neodešle. Otevře tvoji poštu s hotovou zprávou, v ní je druh zprávy, tvůj text, verze hry a jazyk. Přečteš si ji, můžeš ji upravit a odešleš ji ty.
+676	ui 21.0	li	li
+677	ui 21.1	E-mail to support: we use your address and message to reply and delete them no later than 12 months after the last message. Our mailbox is run by Google (Gmail), so your message is stored there.	E-mail na podporu: tvoji adresu a zprávu použijeme k odpovědi a smažeme nejpozději 12 měsíců od poslední zprávy. Schránku nám provozuje Google (Gmail), zpráva je tedy uložená u něj.
+678	ui 22.0	li	li
+679	ui 22.1	Sharing a picture: the picture of your drawing or atlas is made on your device and goes only where you send it. It does not contain your name, the date or your location.	Sdílení obrázku: obrázek kresby nebo atlasu vznikne v zařízení a odejde jen tam, kam ho pošleš. Tvoje jméno, datum ani poloha v něm nejsou.
+680	ui 23.0	li	li
+681	ui 23.1	Links to sources: cards link to other websites. If you tap a link, it opens in your browser and that website will see your IP address.	Odkazy na zdroje: na kartách jsou odkazy na cizí stránky. Když na některý klepneš, otevře se v prohlížeči a ta stránka uvidí tvoji IP adresu.
+682	ui 24.0	li	li
+683	ui 24.1	Data from the store: if you share analytics with developers in your device settings, Apple or Google may show us crash reports and summary figures.	Údaje od obchodu: když v nastavení zařízení sdílíš analýzy s vývojáři, může nám Apple nebo Google ukázat hlášení o pádech a souhrnná čísla.
+684	ui 25.0	h2	h2
+685	ui 25.1	Why we may use the data	Proč smíme údaje použít
+686	ui 26.0	p	p
+687	ui 26.1	We use e-mails because we have a legitimate interest in answering you. If you write about a purchase, also to handle your rights related to it. You do not have to give us any data; without an e-mail address we just cannot reply. We make no automated decisions about you and build no profile of you.	E-maily používáme, protože máme oprávněný zájem ti odpovědět. Když řešíš nákup, i kvůli vyřízení tvých práv z něj. Žádný údaj nám dávat nemusíš, bez e-mailové adresy ti jen nemůžeme odpovědět. Sami o tobě automaticky nerozhodujeme ani si nevytváříme tvůj profil.
+688	ui 27.0	p	p
+689	ui 27.1	Google may process e-mails outside the European Union, mainly in the USA. It relies on the EU–U.S. Data Privacy Framework and on standard contractual clauses. Apple and Google may also process purchase data outside the European Union.	Google může e-maily zpracovávat i mimo Evropskou unii, hlavně v USA. Opírá se přitom o rámec EU–USA pro ochranu údajů a o standardní smluvní doložky. Apple a Google můžou mimo Evropskou unii zpracovávat i údaje o nákupu.
+690	ui 28.0	h2	h2
+691	ui 28.1	How to delete data	Jak údaje smazat
+692	ui 29.0	li	li
+693	ui 29.1	Everything in the game: Settings → Delete progress. This also deletes statistics and messages. What you have bought stays yours, and the game loads it from the store again.	Všechno ve hře: Nastavení → Smazat postup. Smaže i statistiky a zprávy. Co máš koupené, zůstává tvoje a hra si to znovu načte z obchodu.
+694	ui 30.0	li	li
+695	ui 30.1	Statistics only: Settings → Delete statistics.	Jen statistiky: Nastavení → Smazat statistiky.
+696	ui 31.0	li	li
+697	ui 31.1	Deleting the app removes the saved game from your phone. After reinstalling, Restore purchases brings back the continents you bought, but not your progress.	Smazáním appky zmizí z telefonu i uložená hra. Po nové instalaci vrátí Obnovit nákupy koupené světadíly, postup ne.
+698	ui 32.0	li	li
+699	ui 32.1	Apple or Google holds the data about your purchase; ask them directly to delete it.	Údaje o nákupu má Apple nebo Google, o jejich smazání požádej přímo je.
+700	ui 33.0	li	li
+701	ui 33.1	An e-mail you sent us: write to us and we will delete it.	E-mail, který jsi nám poslal: napiš nám a smažeme ho.
+702	ui 34.0	h2	h2
+703	ui 34.1	Your rights	Tvoje práva
+704	ui 35.0	p	p
+705	ui 35.1	You can ask to see, correct, delete or transfer the data we hold about you, to restrict its use, or object to it. Just write to us; we reply within one month at the latest. We hold none from the game itself, so this mainly concerns e-mails. You can complain to the authority in your country; in Czechia it is the Office for Personal Data Protection.	Můžeš chtít údaje, které o tobě máme, vidět, opravit, smazat, přenést jinam, omezit jejich použití nebo proti němu vznést námitku. Stačí nám napsat, odpovíme nejpozději do měsíce. Z hry samotné žádné nemáme, půjde tedy hlavně o e-maily. Stěžovat si můžeš u úřadu ve své zemi, v Česku je to Úřad pro ochranu osobních údajů.
+706	ui 36.0	h2	h2
+707	ui 36.1	Children	Děti
+708	ui 37.0	p	p
+709	ui 37.1	The game does not collect any data from children or ask them for it. If a child wants to write to us, please do it together. Parents can approve a child's purchases through Family Sharing at Apple, or a Google Play family group on Android.	Hra od dětí žádné údaje nesbírá a nežádá je. Když nám chce napsat dítě, ať to udělá s rodičem. Nákupy dítěte může rodič schvalovat, u Applu přes Rodinné sdílení, na Androidu přes rodinnou skupinu Google Play.
+710	ui 38.0	h2	h2
+711	ui 38.1	Changes	Změny
+712	ui 39.0	p	p
+713	ui 39.1	If a change adds data collection, we will also tell you in the game.	O změně, která přidá sběr údajů, dáme vědět i ve hře.
+# Poznámky ke sporným hranicím
+714	poznámka	The status of Western Sahara is open.	Status Západní Sahary je otevřený.
+715	poznámka	This border has not been agreed.	Hranice není dohodnutá.
+716	poznámka	The final border has not been determined.	Konečná hranice není určená.
+717	poznámka	The border on the lake has not been agreed.	Hranice na jezeře není dohodnutá.
+718	poznámka	Approximate Line of Control. The final status of Jammu and Kashmir has not been agreed.	Přibližná linie kontroly. Konečný status Džammú a Kašmíru není dohodnutý.
+719	poznámka	The border between Afghanistan and Pakistan has not been agreed.	Hranice Afghánistánu a Pákistánu není dohodnutá.
+720	poznámka	This border is still being marked out.	Hranice se teprve vytyčuje.
+721	poznámka	The International Court of Justice is deciding on this territory.	O území rozhoduje Mezinárodní soudní dvůr.
+722	poznámka	This stretch has not been marked out.	Úsek není vytyčený.
+# Vltava = Moldau
+788	nápověda	Go straight north past Orlík, then bend up to the right toward Slapy.	Kolem Orlíku rovně na sever, pak se stočí doprava nahoru ke Slapům.
+# Sicily = Sicilië
+820	nápověda	Follow a long coast to the right that slowly climbs toward Messina.	Dlouhé pobřeží doprava, které zvolna stoupá k Messině.
+# Loire = Loire
+849	věta	A great arc: up from the bottom, a peak at Orléans, then left toward the Atlantic.	Velký oblouk: zdola nahoru, u Orléansu vrchol a odtud doleva k Atlantiku.
+# Slovakia = Slowakije
+# Jména: Bratislava = Bratislava; Košice = Košice; Prešov = Prešov; Žilina = Žilina; Nitra = Nitra; Banská Bystrica = Banská Bystrica; Trnava = Trnava; Trenčín = Trenčín; Martin = Martin; Poprad = Poprad; Prievidza = Prievidza; Zvolen = Zvolen; Považská Bystrica = Považská Bystrica; Nové Zámky = Nové Zámky; Michalovce = Michalovce
+947	nápověda	Jump down, run left along the Danube, then climb toward Bratislava.	Skočí dolů, běží doleva podél Dunaje a pak stoupá k Bratislavě.
+# Tunisia = Tunesië
+1252	věta	A tall shape: a horn towards Sicily on top, two gulfs on the right, a point in the Sahara. No Djerba.	Vysoký tvar: nahoře růžek k Sicílii, vpravo dva zálivy, dole špička v Sahaře. Bez Džerby.
+1253	název kusu	Hammamet and Mahdia	Hammamet a Mahdia
+1254	nápověda	Go down around a gulf that bites in to the left.	Dolů kolem zálivu, který je zakousnutý doleva.
+1255	název kusu	Sfax and Gabès	Sfax a Gabès
+1256	nápověda	Go down to the left to the bottom of the gulf, then down to the right.	Doleva dolů na dno zálivu, pak doprava dolů.
+1257	název kusu	The border with Libya	Hranice s Libyí
+1258	nápověda	Go down and slant left.	Dolů a šikmo doleva.
+1259	název kusu	The Saharan point	Saharská špička
+1260	nápověda	Go down to the southernmost point and straight up.	Dolů k nejjižnějšímu místu a rovně nahoru.
+1261	název kusu	The desert border with Algeria	Pouštní hranice s Alžírskem
+1263	název kusu	Mountains by Algeria	Hory u Alžírska
+1264	nápověda	Go up and slowly right.	Nahoru a zvolna doprava.
+1265	název kusu	Bizerte and Tunis	Bizerta a Tunis
+1266	nápověda	Go up to the northernmost point, then right across the bay to the horn.	Nahoru k nejsevernějšímu místu, pak doprava přes záliv k růžku.
+# Algeria = Algerije
+1267	věta	A big wedge: the coast on top, long straight lines across the Sahara below.	Velký klín: nahoře pobřeží, dole dlouhé rovné čáry přes Saharu.
+1268	název kusu	Annaba and Tébessa	Annaba a Tébessa
+1269	nápověda	Go down along Tunisia, rippling to the right.	Dolů podle Tuniska, ve vlnkách doprava.
+1270	nápověda	Go down and slant right at the end.	Dolů a na konci šikmo doprava.
+1271	název kusu	The border with Niger	Hranice s Nigerem
+1272	nápověda	Slant down to the left.	Šikmo doleva dolů.
+1273	název kusu	The border with Mali and Mauritania	Hranice s Mali a Mauritánií
+1274	nápověda	A long straight line up to the left.	Dlouhá rovná čára doleva nahoru.
+1275	název kusu	Tindouf and Béchar	Tindúf a Béchar
+1276	nápověda	Go up a little, then in steps up to the right.	Kousek nahoru, pak ve schodech doprava nahoru.
+1277	název kusu	Oran and Algiers	Oran a Alžír
+1278	nápověda	Go up to the sea and then right along the coast.	Nahoru k moři a pak doprava po pobřeží.
+# Libya = Libië
+1279	věta	The deep Gulf of Sidra on top, straight Saharan lines on the right and at the bottom.	Nahoře hluboký záliv Velká Syrta, vpravo a dole rovné čáry Saharou.
+1280	název kusu	The Gulf of Sidra and Benghazi	Velká Syrta a Benghází
+1281	nápověda	Go down to the right to the bottom of the gulf, then curve up and right.	Doprava dolů na dno zálivu, pak obloukem nahoru a doprava.
+1282	název kusu	The border with Egypt	Hranice s Egyptem
+1283	nápověda	A long, almost straight line down.	Dlouhá, skoro rovná čára dolů.
+1284	název kusu	The border with Chad	Hranice s Čadem
+1285	nápověda	Slant straight up to the left.	Rovně šikmo doleva nahoru.
+1286	nápověda	Go left, with a small bump down and then up.	Doleva, malý hrb dolů a pak nahoru.
+1287	název kusu	Ghat and Ghadames	Ghát a Ghadámis
+1288	nápověda	Go up along Algeria.	Nahoru podle Alžírska.
+1289	název kusu	Tripoli and Misrata	Tripolis a Misuráta
+1290	nápověda	Go up to the northernmost point, then down to the right along the coast.	Nahoru k nejsevernějšímu místu, pak doprava dolů po pobřeží.
+# Chad = Tsjaad
+1291	věta	A tall shape: straight Saharan edges on top, Lake Chad on the left, pointed at the bottom.	Vysoký tvar: nahoře rovné hrany Sahary, vlevo jezero Čad, dole do špičky.
+1292	nápověda	Slant straight down to the right.	Rovně šikmo doprava dolů.
+1293	název kusu	The border with Sudan	Hranice se Súdánem
+1294	nápověda	Go straight down and then down in steps.	Rovně dolů a pak dolů ve schodech.
+1295	název kusu	The Central African border	Středoafrická hranice
+1296	název kusu	The south and N'Djamena	Jih a N'Djamena
+1297	nápověda	Go left to the southernmost point, then up to the capital.	Doleva k nejjižnějšímu místu, pak nahoru k hlavnímu městu.
+1298	název kusu	Lake Chad	Jezero Čad
+1299	nápověda	Go up to the left and then up to the right.	Nahoru doleva a pak doprava nahoru.
+1300	nápověda	Go almost straight up to the northernmost point.	Skoro rovně nahoru až k nejsevernějšímu místu.
+# Niger = Niger
+1301	věta	A wide wedge with a narrow tail to the Niger River at the bottom left and the Sahara at the top right.	Široký klín: vlevo dole úzký cíp k řece Niger, vpravo nahoře Sahara.
+1302	nápověda	Go right and then slant down.	Doprava a pak šikmo dolů.
+1303	nápověda	Go down, slanting left from halfway.	Dolů, od půlky šikmo doleva.
+1304	název kusu	Diffa and Gouré	Diffa a Gouré
+1305	nápověda	Go left in a shallow curve.	Doleva mělkým obloukem.
+1306	název kusu	The border with Nigeria	Hranice s Nigérií
+1307	nápověda	Go a long way left in waves, then down at the end.	Dlouho doleva ve vlnách, nakonec dolů.
+1308	název kusu	The Niger River and Niamey	Řeka Niger a Niamey
+1309	nápověda	From the southernmost point, slant up to the left.	Od nejjižnějšího místa šikmo doleva nahoru.
+1310	název kusu	The border with Mali	Hranice s Mali
+1311	nápověda	Go right and then almost straight up.	Doprava a pak skoro rovně nahoru.
+1312	název kusu	The border with Algeria	Hranice s Alžírskem
+1313	nápověda	Slant straight up to the right.	Rovně šikmo doprava nahoru.
+# Mali = Mali
+1314	věta	Two triangles joined at the tips: the Sahara on top, the green south at the bottom left.	Dva trojúhelníky spojené špičkami: nahoře Sahara, vlevo dole zelený jih.
+1315	nápověda	A long straight line down to the right.	Dlouhá rovná čára doprava dolů.
+1316	název kusu	Ménaka and Gao	Ménaka a Gao
+1317	nápověda	Go down and then slant left.	Dolů a pak šikmo doleva.
+1318	název kusu	The border with Burkina Faso	Hranice s Burkinou Faso
+1319	nápověda	Go down to the left in steps.	Ve schodech doleva dolů.
+1320	název kusu	The border with Ivory Coast and Guinea	Hranice s Pobřežím slonoviny a Guineou
+1321	nápověda	Go left in waves and then up.	Ve vlnách doleva a pak nahoru.
+1322	název kusu	Kayes	Kayes
+1323	nápověda	Go up and then a long way straight right.	Nahoru a pak dlouho rovně doprava.
+1324	název kusu	The border with Mauritania	Hranice s Mauritánií
+1325	nápověda	Go almost straight up.	Skoro rovně nahoru.
+# Senegal = Senegal
+1326	věta	A rounded head facing left to the sea. The Gambia cuts in from the coast.	Oblá hlava doleva k moři. Z pobřeží je dovnitř zaříznutá Gambie.
+1327	název kusu	The Falémé River	Řeka Falémé
+1328	nápověda	Slant down to the right along the rivers.	Šikmo doprava dolů podle řek.
+1329	název kusu	The border with Guinea	Hranice s Guineou
+1330	nápověda	Go a long way left, almost straight.	Dlouho doleva, skoro rovně.
+1331	název kusu	Ziguinchor	Ziguinchor
+1332	nápověda	Go left to the sea, up and right again.	Doleva k moři, nahoru a zase doprava.
+1333	název kusu	Around The Gambia	Kolem Gambie
+1334	nápověda	Go right around the end of The Gambia and back left.	Doprava kolem konce Gambie a zpátky doleva.
+1335	název kusu	Saloum and Dakar	Saloum a Dakar
+1336	nápověda	Go left and then slant up to the westernmost point.	Doleva a pak šikmo nahoru k nejzápadnějšímu místu.
+1337	název kusu	Saint-Louis	Saint-Louis
+1338	nápověda	Slant up to the right along the coast.	Šikmo doprava nahoru po pobřeží.
+1339	název kusu	The Senegal River	Řeka Senegal
+1340	nápověda	Follow the river right in a flat curve.	Plochým obloukem doprava podle řeky.
+# The Gambia = Gambia
+1341	věta	A long narrow strip along the Gambia River, lying entirely inside Senegal.	Dlouhý úzký pruh podél řeky Gambie, který leží celý uvnitř Senegalu.
+1342	název kusu	The eastern end	Východní konec
+1343	nápověda	Curve right, down and back left.	Obloukem doprava, dolů a zpátky doleva.
+1344	název kusu	Basse and Janjanbureh	Basse a Janjanbureh
+1345	název kusu	Mansa Konko	Mansa Konko
+1346	nápověda	Go down in steps to the left.	Dolů ve schodech doleva.
+1347	název kusu	Brikama and Banjul	Brikama a Banjul
+1348	nápověda	Go straight left to the sea, up and right across the river mouth.	Rovně doleva k moři, nahoru a doprava přes ústí řeky.
+1349	název kusu	Kerewan	Kerewan
+1350	nápověda	Go straight right.	Rovně doprava.
+1351	název kusu	The northern bend	Severní oblouk
+1352	nápověda	Go up over the bend and then down to the right.	Nahoru přes oblouk a pak doprava dolů.
+# Guinea-Bissau = Guinee-Bissau
+1353	věta	A straight border on top, a ragged coast below. No Bijagós Islands.	Rovná hranice nahoře, dole členité pobřeží. Bez Bijagóských ostrovů.
+1354	název kusu	The straight border with Senegal	Rovná hranice se Senegalem
+1355	název kusu	Gabú	Gabú
+1356	nápověda	Go down, with a notch to the left in the middle.	Dolů, uprostřed zářez doleva.
+1357	název kusu	Boé	Boé
+1358	nápověda	Go left and slightly down.	Doleva a mírně dolů.
+1359	název kusu	Catió	Catió
+1360	nápověda	Go down to the southernmost point and then up to the left.	Dolů k nejjižnějšímu místu a pak doleva nahoru.
+1361	název kusu	Bissau	Bissau
+1362	nápověda	Go up to the mouth of the Geba and then left.	Nahoru k ústí Geby a pak doleva.
+1363	název kusu	The mouth of the Cacheu	Ústí řeky Cacheu
+1364	nápověda	Go up to the left in steps.	Ve schodech doleva nahoru.
+1365	název kusu	The border near the sea	Hranice u moře
+1366	nápověda	Go right, slightly up.	Doprava, mírně nahoru.
+# Ghana = Ghana
+1367	věta	A tall rectangle: a straight border on top, the slanting Gulf of Guinea coast below.	Vysoký obdélník: nahoře rovná hranice, dole šikmé pobřeží Guinejského zálivu.
+1368	název kusu	Bawku and the Oti River	Bawku a řeka Oti
+1369	nápověda	Go down and slowly right.	Dolů a zvolna doprava.
+1370	název kusu	Volta and Ho	Volta a Ho
+1371	nápověda	Go down, with a point to the right at the end and back left.	Dolů, na konci cíp doprava a zpátky doleva.
+1372	název kusu	Accra and Cape Coast	Accra a Cape Coast
+1373	nápověda	Go left and slightly down along the coast.	Doleva a mírně dolů po pobřeží.
+1374	název kusu	Axim	Axim
+1375	nápověda	Go left along the coast and then up.	Doleva po pobřeží a pak nahoru.
+1376	název kusu	Sunyani	Sunyani
+1377	nápověda	Go up and slant right.	Nahoru a šikmo doprava.
+1378	název kusu	The Black Volta River	Řeka Černá Volta
+1379	nápověda	Go almost straight right.	Skoro rovně doprava.
+# Togo = Togo
+1380	věta	A narrow tall strip from the savanna to the sea, with a short coast at the bottom.	Úzký vysoký pruh od savany k moři, dole krátké pobřeží.
+1381	název kusu	Kara	Kara
+1382	nápověda	Go down and right in two moves.	Dolů a ve dvou krocích doprava.
+1383	název kusu	The Mono River	Řeka Mono
+1384	nápověda	Go a long way straight down, with a small bend at the end.	Dlouho rovně dolů, na konci malý oblouček.
+1385	název kusu	Lomé	Lomé
+1386	nápověda	Go left along the short coast and then up.	Doleva po krátkém pobřeží a pak nahoru.
+1387	název kusu	Kpalimé	Kpalimé
+1388	nápověda	Go up in small ripples.	Nahoru, malé vlnky.
+1389	název kusu	The Togo Mountains	Hory Togo
+1390	nápověda	Go up in big waves, slowly left.	Nahoru ve velkých vlnách, zvolna doleva.
+1391	název kusu	Dapaong	Dapaong
+1392	nápověda	Slant up to the left and then go straight right.	Šikmo doleva nahoru a pak rovně doprava.
+# Benin = Benin
+1393	věta	A torch: a narrow handle by the sea, widening upwards to the Niger River.	Pochodeň: dole úzká rukojeť u moře, nahoře se rozšiřuje k řece Niger.
+1394	název kusu	Malanville and Kandi	Malanville a Kandi
+1395	nápověda	Slant down to the right.	Šikmo doprava dolů.
+1396	název kusu	Nikki and Parakou	Nikki a Parakou
+1397	nápověda	Go straight down to the sea.	Rovně dolů až k moři.
+1398	název kusu	Cotonou	Cotonou
+1399	nápověda	Go left along the coast and a little up.	Doleva po pobřeží a kousek nahoru.
+1400	název kusu	The straight border with Togo	Rovná hranice s Togem
+1401	nápověda	Go straight up.	Rovně nahoru.
+1402	název kusu	Natitingou	Natitingou
+1403	nápověda	Go up, slanting left and finally right.	Nahoru, šikmo doleva a nakonec doprava.
+1404	název kusu	W National Park	Park W
+1405	nápověda	Go right and then up to the northernmost point.	Doprava a pak nahoru k nejsevernějšímu místu.
+# Burkina Faso = Burkina Faso
+1406	věta	A landlocked country with a straight border with Ghana below and a bulge at the bottom left.	Vnitrozemský stát: dole rovná hranice s Ghanou, vlevo dole výběžek.
+1407	název kusu	Sebba	Sebba
+1408	název kusu	Diapaga	Diapaga
+1409	nápověda	Go right to the easternmost point, down and back left.	Doprava k nejvýchodnějšímu místu, dolů a zpátky doleva.
+1410	název kusu	The border with Ghana	Hranice s Ghanou
+1411	nápověda	Go almost straight left.	Skoro rovně doleva.
+1412	název kusu	Gaoua and Banfora	Gaoua a Banfora
+1413	nápověda	Go down to the southernmost point and then curve left.	Dolů k nejjižnějšímu místu a pak obloukem doleva.
+1414	název kusu	Bobo-Dioulasso	Bobo-Dioulasso
+1415	nápověda	Go up in big waves.	Nahoru ve velkých vlnách.
+1416	název kusu	Tougan	Tougan
+1417	nápověda	Go up to the right in steps.	Ve schodech doprava nahoru.
+1418	název kusu	Djibo	Djibo
+1419	nápověda	Slant up to the right to the northernmost point.	Šikmo doprava nahoru k nejsevernějšímu místu.
+# Nigeria = Nigeria
+# Jména: Lagos = Lagos; Kano = Kano; Ibadan = Ibadan; Abuja = Abuja; Benin City = Benin City; Port Harcourt = Port Harcourt; Enugu = Enugu; Jos = Jos; Maiduguri = Maiduguri; Ilorin = Ilorin; Zaria = Zaria; Kaduna = Kaduna; Ogbomosho = Ogbomosho; Warri = Warri; Aba = Aba
+1420	věta	A wide shape with a wavy border on top and the bulging Niger Delta below.	Široký tvar: nahoře vlnitá hranice, dole vypouklá delta řeky Niger.
+1421	název kusu	Kano and Maiduguri	Kano a Maiduguri
+1422	nápověda	Go right in waves, then down at the end.	Doprava ve vlnách, na konci dolů.
+1423	název kusu	The Mandara Mountains and Yola	Hory Mandara a Yola
+1424	název kusu	The border with Cameroon	Hranice s Kamerunem
+1425	nápověda	Go up to the left over a bump and then down to the sea.	Doleva nahoru přes hrb a pak dolů k moři.
+1426	název kusu	The Niger Delta and Lagos	Delta Nigeru a Lagos
+1427	nápověda	Go left around the delta and then up to Lagos.	Doleva kolem delty a pak nahoru k Lagosu.
+1428	název kusu	The border with Benin	Hranice s Beninem
+1429	název kusu	Sokoto and Katsina	Sokoto a Katsina
+1430	nápověda	Curve up to the northernmost point and then right.	Obloukem nahoru k nejsevernějšímu místu a pak doprava.
+# Central African Republic = Centraal-Afrikaanse Republiek
+1431	věta	A low shape in the middle of Africa with a peak on top and the Ubangi River below.	Ležatý tvar uprostřed Afriky, nahoře vrchol, dole řeka Ubangi.
+1432	název kusu	The border with South Sudan	Hranice s Jižním Súdánem
+1433	název kusu	Obo and Zemio	Obo a Zemio
+1434	nápověda	Go left, slightly down.	Doleva, mírně dolů.
+1435	název kusu	The Ubangi River	Řeka Ubangi
+1436	nápověda	Go left in a flat curve.	Doleva plochým obloukem.
+1437	název kusu	Bangui	Bangui
+1438	nápověda	Go down to the left to the southernmost point.	Doleva dolů k nejjižnějšímu místu.
+1439	nápověda	Curve up.	Obloukem nahoru.
+1440	název kusu	The Logone River	Řeka Logone
+1441	nápověda	Go right in ripples, slightly up.	Doprava ve vlnkách, mírně nahoru.
+1442	název kusu	Birao	Birao
+1443	nápověda	Slant up to the right to the northernmost point and then down.	Šikmo doprava nahoru k nejsevernějšímu místu a pak dolů.
+# Mauritania = Mauritanië
+1444	věta	Steps of straight lines at the top left, the Atlantic on the left, the Senegal River below.	Schody z rovných čar vlevo nahoře, vlevo Atlantik, dole řeka Senegal.
+1445	nápověda	Slant down to the right and a little back left.	Šikmo doprava dolů a kousek zpátky doleva.
+1446	název kusu	The long border with Mali	Dlouhá hranice s Mali
+1447	nápověda	Go almost straight down.	Skoro rovně dolů.
+1448	název kusu	The southern border with Mali	Hranice s Mali na jihu
+1449	nápověda	Go left, straight at first, then over a tooth down and up.	Doleva, nejdřív rovně, pak přes zub dolů a nahoru.
+1450	název kusu	The Senegal River and Nouakchott	Řeka Senegal a Nuakšott
+1451	nápověda	Go left to the sea and up the coast.	Doleva k moři a nahoru po pobřeží.
+1452	název kusu	Nouadhibou	Nuadhibú
+1453	nápověda	Go up and then straight right.	Nahoru a pak rovně doprava.
+1454	název kusu	Zouérat	Zuérat
+1455	nápověda	Go up in one big step to the right.	Nahoru ve velkém schodu doprava.
+1456	název kusu	Bir Moghrein	Bir Mogrejn
+1457	nápověda	Go straight right and then straight up.	Rovně doprava a pak rovně nahoru.
+# Liberia = Liberia
+1458	věta	A slanting shape: a long coast at the bottom left, forest bulges at the top right.	Šikmý tvar: vlevo dole dlouhé pobřeží, vpravo nahoře výběžky do pralesa.
+1459	název kusu	The Nimba Mountains	Hory Nimba
+1460	nápověda	Go down, then curve up to the right.	Dolů, pak obloukem doprava nahoru.
+1461	název kusu	The Cestos River	Řeka Cestos
+1462	nápověda	Curve down.	Obloukem dolů.
+1463	název kusu	The Cavalla River	Řeka Cavalla
+1464	název kusu	The lower Cavalla	Dolní Cavalla
+1465	nápověda	Go down to the sea.	Dolů až k moři.
+1466	název kusu	Harper and Greenville	Harper a Greenville
+1467	nápověda	Slant up to the left along the coast.	Šikmo doleva nahoru po pobřeží.
+1468	název kusu	Buchanan and Monrovia	Buchanan a Monrovia
+1469	nápověda	Slant a long way up to the left along the coast.	Dlouho šikmo doleva nahoru po pobřeží.
+1470	název kusu	Voinjama	Voinjama
+# Cameroon = Kameroen
+1471	věta	A triangle with a long neck to Lake Chad and a short coast on the left.	Trojúhelník s dlouhým krkem k jezeru Čad, vlevo krátké pobřeží.
+1472	nápověda	Go down to the left, then down in a bulging curve.	Doleva dolů, pak vypouklým obloukem dolů.
+1473	název kusu	Berbérati and Ouésso	Berbérati a Ouésso
+1474	nápověda	Go down and slant right.	Dolů a šikmo doprava.
+1475	název kusu	The border with Gabon and Congo	Hranice s Gabonem a Kongem
+1476	nápověda	Go a long way almost straight left.	Dlouho skoro rovně doleva.
+1477	název kusu	Douala and the Nigerian border	Douala a hranice s Nigérií
+1478	nápověda	Go up the coast and then curve right.	Nahoru po pobřeží a pak obloukem doprava.
+1479	název kusu	The Mandara Mountains	Hory Mandara
+1480	nápověda	Slant up to the right.	Šikmo doprava nahoru.
+1481	název kusu	The neck to Lake Chad	Krk k jezeru Čad
+1482	nápověda	Go up to the northernmost point and back down.	Nahoru k nejsevernějšímu místu a zpátky dolů.
+# Republic of the Congo = Congo-Brazzaville
+1483	věta	A slanting strip along the Congo River with a short coast at the bottom left. The capital is Brazzaville.	Šikmý pruh podél řeky Kongo, vlevo dole malý kousek moře. Hlavní město je Brazzaville.
+1484	název kusu	The Ubangi and Congo rivers	Řeky Ubangi a Kongo
+1485	nápověda	Go a long way down and slowly left along the rivers.	Dlouho dolů a zvolna doleva podle řek.
+1486	název kusu	Brazzaville	Brazzaville
+1487	nápověda	Go left in waves.	Doleva ve vlnách.
+1488	název kusu	Pointe-Noire	Pointe-Noire
+1489	nápověda	Slant up to the left along the coast and then go up.	Šikmo doleva nahoru po pobřeží a pak nahoru.
+1490	název kusu	The Chaillu Massif	Masiv Chaillu
+1491	nápověda	Go right in waves.	Doprava ve vlnách.
+1492	název kusu	The border near Franceville	Franceville
+1493	nápověda	Go up, with a ripple to the left in the middle.	Nahoru, uprostřed vlnka doleva.
+1494	název kusu	Souanké	Souanké
+1495	nápověda	Go left, up and then a long way right.	Doleva, nahoru a pak dlouho doprava.
+1496	název kusu	Ouésso	Ouésso
+1497	nápověda	Go up and then right across the northernmost point.	Nahoru a pak doprava přes nejsevernější místo.
+# Democratic Republic of the Congo = Congo-Kinshasa
+1498	věta	A giant in the middle of Africa with a narrow arm to the sea and the Katanga tip at the bottom right.	Obr uprostřed Afriky. Vlevo úzký výběžek k moři, vpravo dole cíp Katangy.
+1499	název kusu	The Great Lakes	Velká jezera
+1500	nápověda	Slant left and then go down along the lakes.	Šikmo doleva a pak dolů podle jezer.
+1501	název kusu	Lake Mweru and the Katanga tip	Jezero Mweru a cíp Katangy
+1502	nápověda	Go down to the left, then right into the tip.	Doleva dolů, pak doprava do cípu.
+1503	název kusu	Lubumbashi	Lubumbashi
+1504	nápověda	Go left and slightly up in waves.	Doleva a mírně nahoru ve vlnách.
+1505	název kusu	The border with Angola	Hranice s Angolou
+1506	nápověda	Go up and then left in steps.	Nahoru a pak doleva ve schodech.
+1507	název kusu	The arm to the sea	Výběžek k moři
+1508	nápověda	Go up and left to the sea, then back right.	Nahoru a doleva k moři, pak zpátky doprava.
+1509	název kusu	The Congo and Ubangi rivers	Řeky Kongo a Ubangi
+1510	nápověda	Slant up to the right along the rivers.	Šikmo doprava nahoru podle řek.
+1511	název kusu	The northern border	Severní hranice
+1512	nápověda	Go right, slanting down at the end.	Doprava, na konci šikmo dolů.
+# Angola = Angola
+1513	věta	Almost a square: the Atlantic on the left, a straight border below. No Cabinda.	Skoro čtverec: vlevo Atlantik, dole rovná hranice. Bez Cabindy.
+1514	název kusu	Lunda	Lunda
+1515	nápověda	Go right over a boxy bump up and then down.	Doprava přes hranatý výběžek nahoru a pak dolů.
+1516	název kusu	Cazombo	Cazombo
+1517	nápověda	A square bump: right, down and back left.	Čtvercový výběžek: doprava, dolů a zpátky doleva.
+1518	název kusu	The border with Zambia	Hranice se Zambií
+1519	nápověda	Go straight down, slanting right at the end.	Rovně dolů, na konci šikmo doprava.
+1520	název kusu	The border with Namibia	Hranice s Namibií
+1521	název kusu	Namibe and Benguela	Namibe a Benguela
+1522	nápověda	Go up and slant right along the coast.	Nahoru a šikmo doprava po pobřeží.
+1523	název kusu	Luanda	Luanda
+1524	nápověda	Go up the coast and slowly left.	Nahoru po pobřeží a zvolna doleva.
+1525	název kusu	The Congo River and M'banza-Kongo	Řeka Kongo a M'banza-Kongo
+# Zambia = Zambia
+1526	věta	Two lobes like a butterfly, with the tip of the Congo cutting in from above.	Dva laloky jako motýl, mezi nimi shora zaříznutý cíp Konga.
+1527	název kusu	Chipata	Chipata
+1528	nápověda	Go down and then slant a long way left.	Dolů a pak dlouho šikmo doleva.
+1529	název kusu	Lusaka and Lake Kariba	Lusaka a jezero Kariba
+1530	nápověda	Go down and slant left along the Zambezi.	Dolů a šikmo doleva podle řeky Zambezi.
+1531	název kusu	Livingstone	Livingstone
+1532	nápověda	Curve left and then go straight up.	Doleva obloukem a pak rovně nahoru.
+1533	název kusu	Zambezi	Zambezi
+1534	nápověda	Go right and then straight up.	Doprava a pak rovně nahoru.
+1535	název kusu	The Copperbelt	Měděný pás
+1536	nápověda	Go down to the right in waves into the notch.	Doprava dolů ve vlnách do zářezu.
+1537	název kusu	Lakes Bangweulu and Mweru	Jezera Bangweulu a Mweru
+1538	nápověda	Go up to the left out of the tip.	Nahoru doleva z cípu ven.
+1539	název kusu	Mbala	Mbala
+1540	nápověda	Go up to the right to the northernmost point, then slant down.	Doprava nahoru k nejsevernějšímu místu, pak šikmo dolů.
+# Zimbabwe = Zimbabwe
+1541	věta	A rounded shape between the Zambezi on top and the Limpopo below.	Zaoblený tvar mezi řekami Zambezi nahoře a Limpopo dole.
+1542	název kusu	The upper border with Mozambique	Hranice s Mosambikem nahoře
+1543	název kusu	Mutare	Mutare
+1544	nápověda	Go down in ripples.	Dolů ve vlnkách.
+1545	název kusu	The Save River	Řeka Save
+1546	název kusu	The Limpopo and Shashe rivers	Řeky Limpopo a Shashe
+1547	nápověda	Go left and up.	Doleva a nahoru.
+1548	název kusu	Plumtree and Victoria Falls	Plumtree a Viktoriiny vodopády
+1549	nápověda	Slant up to the left and then go right.	Šikmo doleva nahoru a pak doprava.
+1550	název kusu	Lake Kariba	Jezero Kariba
+# Botswana = Botswana
+1551	věta	A landlocked Kalahari country with straight lines on the left and a tip near the Limpopo on the right.	Vnitrozemský stát v Kalahari: vlevo rovné čáry, vpravo špička u Limpopa.
+1552	název kusu	Kasane	Kasane
+1553	název kusu	Francistown and the Limpopo	Francistown a Limpopo
+1554	nápověda	Go down to the right to the easternmost point and then left.	Doprava dolů k nejvýchodnějšímu místu a pak doleva.
+1555	název kusu	Gaborone	Gaborone
+1556	nápověda	Go down to the left and then slightly up.	Doleva dolů a pak mírně nahoru.
+1557	název kusu	The Molopo River	Řeka Molopo
+1558	nápověda	Go up, slanting left at first.	Nahoru, nejdřív šikmo doleva.
+1559	nápověda	Go a little right and then straight up.	Kousek doprava a pak rovně nahoru.
+1560	název kusu	The Okavango Delta	Delta Okavanga
+1561	nápověda	Go right, with a tooth pointing down in the middle.	Doprava, uprostřed zub dolů.
+# Mozambique = Mozambique
+1562	věta	A long S-shaped coast, Malawi cutting in at the top, the Tete arm on the left.	Dlouhé pobřeží ve tvaru S, nahoře zaříznuté Malawi, vlevo výběžek Tete.
+1563	název kusu	Pemba and Nacala	Pemba a Nacala
+1564	nápověda	Go straight down the coast.	Rovně dolů po pobřeží.
+1565	název kusu	Quelimane and Beira	Quelimane a Beira
+1566	nápověda	Slant a long way down to the left along the coast.	Dlouho šikmo doleva dolů po pobřeží.
+1567	název kusu	Inhambane and Maputo	Inhambane a Maputo
+1568	nápověda	Go down and then curve left to Maputo.	Dolů a pak obloukem doleva k Maputu.
+1569	název kusu	The border with South Africa and Zimbabwe	Hranice s Jihoafrickou republikou a Zimbabwe
+1570	nápověda	Go up, bulging left in the middle.	Nahoru, uprostřed vypoukle doleva.
+1571	název kusu	Tete	Tete
+1572	nápověda	An arm: left, up and then right.	Výběžek: doleva, nahoru a pak doprava.
+1573	název kusu	Around Malawi	Kolem Malawi
+1574	nápověda	Go down around the tip of Malawi and back up.	Dolů kolem špičky Malawi a zase nahoru.
+1575	název kusu	The Ruvuma River	Řeka Rovuma
+1576	nápověda	Go right and slightly up along the river.	Doprava a mírně nahoru podle řeky.
+# Uganda = Oeganda
+1577	věta	A rounded square on the equator with a straight line across Lake Victoria below.	Zakulacený čtverec na rovníku, dole rovná čára přes Viktoriino jezero.
+1578	název kusu	Mount Elgon and Lake Victoria	Hora Elgon a Viktoriino jezero
+1579	nápověda	Go down to the left into the lake.	Doleva dolů do jezera.
+1580	název kusu	Across Lake Victoria	Přes Viktoriino jezero
+1581	nápověda	Go straight left.	Rovně doleva.
+1582	název kusu	Kabale and Lake Edward	Kabale a Edwardovo jezero
+1583	nápověda	Go down to the left and then up.	Doleva dolů a pak nahoru.
+1584	název kusu	The Rwenzori and Lake Albert	Rwenzori a Albertovo jezero
+1585	název kusu	Arua	Arua
+1586	nápověda	Go up and a little left.	Nahoru a trochu doleva.
+1587	název kusu	Moyo and Nimule	Moyo a Nimule
+1588	název kusu	Karamoja	Karamoja
+1589	nápověda	Go up to the northernmost point and then a long way down.	Nahoru k nejsevernějšímu místu a pak dlouho dolů.
+# Rwanda = Rwanda
+1590	věta	A small mountain country with Lake Kivu on the left and a horn towards Uganda on top.	Malá hornatá země: vlevo jezero Kivu, nahoře růžek k Ugandě.
+1591	název kusu	Akagera National Park	Park Akagera
+1592	název kusu	The Kagera River	Řeka Kagera
+1593	nápověda	Go down.	Dolů.
+1594	název kusu	Kirehe and Bugesera	Kirehe a Bugesera
+1595	nápověda	Go left in waves and then down.	Doleva ve vlnách a pak dolů.
+1596	název kusu	The Akanyaru River and Nyungwe	Řeka Akanyaru a Nyungwe
+1597	nápověda	Go left, straight at first and then up.	Doleva, nejdřív rovně a pak nahoru.
+1598	název kusu	Lake Kivu	Jezero Kivu
+1599	nápověda	Go up and right along the lake.	Nahoru a doprava podle jezera.
+1600	název kusu	The Virunga volcanoes	Sopky Virunga
+1601	nápověda	Go right across the volcanoes.	Doprava přes sopky.
+1602	název kusu	Byumba	Byumba
+# Burundi = Burundi
+1603	věta	A heart with a sharp edge on the left, where Lake Tanganyika lies.	Srdce s ostrou hranou vlevo, kde leží jezero Tanganika.
+1604	název kusu	Cankuzo	Cankuzo
+1605	nápověda	Go right in waves and a little down.	Doprava ve vlnách a kousek dolů.
+1606	název kusu	Ruyigi and Rutana	Ruyigi a Rutana
+1607	nápověda	Slant a long way down to the left.	Dlouho šikmo doleva dolů.
+1608	název kusu	Makamba	Makamba
+1609	nápověda	Go down to the left to the southernmost point and up to the lake.	Doleva dolů k nejjižnějšímu místu a nahoru k jezeru.
+1610	název kusu	Tanganyika and Bujumbura	Tanganika a Bujumbura
+1611	nápověda	Go up along the lake and slowly left.	Nahoru podle jezera a zvolna doleva.
+1612	název kusu	The border with Rwanda	Hranice se Rwandou
+1613	nápověda	Go right, dipping down and then up.	Doprava obloukem dolů a pak nahoru.
+1614	název kusu	Kirundo and Muyinga	Kirundo a Muyinga
+1615	nápověda	Go right across the northernmost point and then down.	Doprava přes nejsevernější místo a pak dolů.
+# Lesotho = Lesotho
+1616	věta	A mountainous oval lying entirely inside South Africa.	Hornatý ovál, který leží celý uvnitř Jihoafrické republiky.
+1617	název kusu	The Maloti Mountains	Hory Maloti
+1618	název kusu	Mokhotlong and Sani	Mokhotlong a Sani
+1619	nápověda	Curve down and back left.	Obloukem dolů a zpátky doleva.
+1620	název kusu	Qacha's Nek	Qacha's Nek
+1621	název kusu	Quthing	Quthing
+1622	nápověda	Go left across the southernmost point and then up.	Doleva přes nejjižnější místo a pak nahoru.
+1623	název kusu	Mafeteng	Mafeteng
+1624	název kusu	Maseru	Maseru
+1625	nápověda	Slant up to the right along the Caledon River.	Šikmo doprava nahoru podle řeky Caledon.
+1626	název kusu	Butha-Buthe	Butha-Buthe
+1627	nápověda	Go up to the right to the northernmost point.	Doprava nahoru k nejsevernějšímu místu.
+# Tanzania = Tanzania
+1628	věta	A rounded shape between Lake Victoria, Lake Tanganyika and the ocean. No Zanzibar.	Oblý tvar mezi Viktoriiným jezerem, Tanganikou a oceánem. Bez Zanzibaru.
+1629	název kusu	Kilimanjaro and Tanga	Kilimandžáro a Tanga
+1630	nápověda	Go down to the right to the sea and then left along the coast.	Doprava dolů k moři a pak doleva po pobřeží.
+1631	název kusu	Dar es Salaam and Mtwara	Dar es Salaam a Mtwara
+1632	nápověda	Go down the coast, then right at the end.	Dolů po pobřeží, na konci doprava.
+1633	název kusu	The Ruvuma River and Lake Malawi	Řeka Rovuma a jezero Malawi
+1634	nápověda	Go left along the river and then up the lake.	Doleva podle řeky a pak nahoru jezerem.
+1635	název kusu	Mbeya and Tunduma	Mbeya a Tunduma
+1636	název kusu	Lake Tanganyika	Jezero Tanganika
+1637	nápověda	Go up along the lake, slanting left.	Nahoru podle jezera, šikmo doleva.
+1638	název kusu	Kigoma and Ngara	Kigoma a Ngara
+1639	nápověda	Go up in waves and to the right.	Nahoru ve vlnách a doprava.
+1640	název kusu	Lake Victoria and the Serengeti	Viktoriino jezero a Serengeti
+1641	nápověda	Go straight right across the lake and then slant down.	Rovně doprava přes jezero a pak šikmo dolů.
+# Namibia = Namibië
+1642	věta	A long desert coast on the left and the thin Zambezi finger pointing out at the top right.	Vlevo dlouhé pouštní pobřeží, vpravo nahoře úzký prst Zambezi, který ukazuje na východ.
+1643	nápověda	Go right, almost straight.	Doprava, skoro rovně.
+1644	název kusu	The Zambezi Strip	Pruh Zambezi
+1645	nápověda	A thin finger: right, turn around and back left.	Úzký prst: doprava, otoč se a zpátky doleva.
+1646	název kusu	The border with Botswana	Hranice s Botswanou
+1647	nápověda	Go straight down and a little left.	Rovně dolů a kousek doleva.
+1648	název kusu	The Kalahari	Kalahari
+1649	nápověda	A long straight line down.	Dlouhá rovná čára dolů.
+1650	název kusu	The Orange River	Řeka Oranje
+1651	nápověda	Go left in waves along the river, then up at the end.	Doleva ve vlnách podle řeky, na konci nahoru.
+1652	název kusu	Lüderitz	Lüderitz
+1653	nápověda	Go up the coast.	Nahoru po pobřeží.
+1654	název kusu	Swakopmund and the Skeleton Coast	Swakopmund a Pobřeží koster
+1655	nápověda	Go up and slant left along the coast.	Nahoru a šikmo doleva po pobřeží.
+# Ivory Coast = Ivoorkust
+1656	věta	Almost a square, with the gently curved Gulf of Guinea coast below.	Skoro čtverec, dole mírně prohnuté pobřeží Guinejského zálivu.
+1657	název kusu	Korhogo and Bouna	Korhogo a Bouna
+1658	nápověda	Go down, slightly left in the middle.	Dolů, uprostřed mírně doleva.
+1659	název kusu	Abidjan and San-Pédro	Abidžan a San-Pédro
+1660	nápověda	Go a long way left along the coast, slowly down.	Dlouho doleva po pobřeží, zvolna dolů.
+1661	nápověda	Go up and then left.	Nahoru a pak doleva.
+1662	název kusu	Man	Man
+1663	nápověda	Go up in waves.	Nahoru ve vlnách.
+1664	název kusu	Touba and Odienné	Touba a Odienné
+1665	nápověda	Make a tooth to the right and then go up.	Zub doprava a pak nahoru.
+1666	nápověda	Go right in waves to the northernmost point.	Doprava ve vlnách k nejsevernějšímu místu.
+# Morocco = Marokko
+1667	věta	The slanting Atlantic coast on the left, a tip near Gibraltar on top, tapering at the bottom left.	Šikmé pobřeží Atlantiku vlevo, nahoře špička u Gibraltaru, vlevo dole do cípu.
+1668	název kusu	The Rif and Oujda	Rif a Udžda
+1669	nápověda	Go right along the Mediterranean and then down.	Doprava po Středozemním moři a pak dolů.
+1670	název kusu	Figuig and the Atlas	Figuig a Atlas
+1671	název kusu	The Draa River	Řeka Draa
+1672	nápověda	Go left and then down.	Doleva a pak dolů.
+1673	název kusu	The border with Western Sahara	Hranice se Západní Saharou
+1674	nápověda	Go straight left to the sea.	Rovně doleva až k moři.
+1675	název kusu	Tan-Tan	Tan-Tan
+1676	název kusu	Agadir	Agadir
+1677	název kusu	Casablanca and Tangier	Casablanca a Tanger
+1678	nápověda	Slant up to the right to the Strait of Gibraltar.	Šikmo doprava nahoru až ke Gibraltarskému průlivu.
+# Western Sahara = Westelijke Sahara
+1679	věta	Straight lines along meridians and parallels, a slanting Atlantic coast on the left. Its status is open.	Rovné čáry podle poledníků a rovnoběžek, vlevo šikmé pobřeží Atlantiku. Status je otevřený.
+1680	název kusu	Bir Lehlou	Bir Lahlu
+1681	nápověda	Go straight down and then straight left.	Rovně dolů a pak rovně doleva.
+1682	název kusu	The 12° west meridian	Poledník 12° západně
+1683	nápověda	Go straight down.	Rovně dolů.
+1684	název kusu	The big step	Velký schod
+1685	název kusu	The southern border	Jižní hranice
+1686	název kusu	Dakhla	Dachla
+1687	název kusu	Laayoune	Al-Ajún
+1688	nápověda	Slant a long way up to the right along the coast.	Dlouho šikmo doprava nahoru po pobřeží.
+1689	název kusu	The border with Morocco	Hranice s Marokem
+# Egypt = Egypte
+# Jména: Cairo = Caïro; Alexandria = Alexandrië; Port Said = Port Said; Suez = Suez; Mansoura = Mansoera; Tanta = Tanta; Asyut = Assioet; Faiyum = Fajoem; Ismailia = Ismailia; Zagazig = Zagazig; Aswan = Aswan; Damanhur = Damanhur; Damietta = Damietta; Minya = Minya; Luxor = Luxor
+1690	věta	Almost a square with straight borders on the left and below, the Sinai triangle at the top right.	Skoro čtverec s rovnou hranicí vlevo a dole, vpravo nahoře trojúhelník Sinaje.
+1691	název kusu	Sinai	Sinaj
+1692	nápověda	Go right, down to the south of Sinai and back up the Gulf of Suez.	Doprava, dolů k jihu Sinaje a zpátky nahoru Suezským zálivem.
+1693	název kusu	The Red Sea	Rudé moře
+1694	nápověda	Slant down to the right along the coast.	Šikmo doprava dolů po pobřeží.
+1695	nápověda	A long straight line to the left.	Dlouhá rovná čára doleva.
+1696	název kusu	Alexandria and the Nile Delta	Alexandrie a delta Nilu
+# Sudan = Soedan
+1697	věta	A big block: a straight border on top, the Red Sea at the top right, a jagged border below.	Velký blok: nahoře rovná hranice, vpravo nahoře Rudé moře, dole zubatá hranice.
+1698	název kusu	Port Sudan	Port Súdán
+1699	nápověda	Go down the coast, right and back left.	Dolů po pobřeží, doprava a zpátky doleva.
+1700	název kusu	Kassala and the Blue Nile	Kassala a Modrý Nil
+1701	nápověda	Go down and slowly left.	Dolů a zvolna doleva.
+1702	název kusu	The White Nile and Kordofan	Bílý Nil a Kordofán
+1703	nápověda	Go left over a tall tooth, up and down.	Doleva přes vysoký zub nahoru a dolů.
+1704	název kusu	South Darfur	Jižní Dárfúr
+1705	nápověda	Go left in a gentle curve.	Doleva mírným obloukem.
+1706	nápověda	Go up, slanting left first and then right.	Nahoru, nejdřív šikmo doleva a pak doprava.
+1707	název kusu	The Libyan Desert	Libyjská poušť
+1708	nápověda	Go straight up, with one step to the right.	Rovně nahoru, jeden schod doprava.
+1709	nápověda	A long straight line to the right.	Dlouhá rovná čára doprava.
+# South Sudan = Zuid-Soedan
+1710	věta	A wide shape around the White Nile with a narrow chimney on top and a rounded left end.	Široký tvar kolem Bílého Nilu, nahoře úzký komínek, vlevo oblý konec.
+1711	název kusu	Renk	Renk
+1712	název kusu	The Sobat River	Řeka Sobat
+1713	nápověda	Make a notch to the left, then slant down to the right.	Zářez doleva a pak šikmo doprava dolů.
+1714	název kusu	Kapoeta	Kapoeta
+1715	nápověda	Go down to the right into the corner and then left.	Doprava dolů do rohu a pak doleva.
+1716	název kusu	Juba and Yei	Juba a Yei
+1717	nápověda	Go left in waves, slightly up.	Doleva ve vlnách, mírně nahoru.
+1718	nápověda	Slant a long way up to the left.	Dlouho šikmo doleva nahoru.
+1719	název kusu	Raga	Raga
+1720	nápověda	Go up over a bend and then right.	Nahoru přes oblouk a pak doprava.
+1721	název kusu	Bentiu and Malakal	Bentiu a Malakal
+1722	nápověda	Go right in waves and up into the chimney.	Doprava ve vlnách a nahoru do komínku.
+# Kenya = Kenia
+1723	věta	The Indian Ocean coast at the bottom right, a straight border on the right, a slanting one at the bottom left.	Vpravo dole pobřeží Indického oceánu, vpravo rovná hranice, vlevo dole šikmá čára.
+1724	název kusu	Lake Turkana	Jezero Turkana
+1725	nápověda	Go right and slant down.	Doprava a šikmo dolů.
+1726	název kusu	Moyale and Mandera	Moyale a Mandera
+1727	nápověda	Go right over a bump and then down.	Doprava přes hrb a pak dolů.
+1728	název kusu	The border with Somalia	Hranice se Somálskem
+1729	název kusu	Lamu and Mombasa	Lamu a Mombasa
+1730	nápověda	Slant down to the left along the coast.	Šikmo doleva dolů po pobřeží.
+1731	název kusu	Kilimanjaro	Kilimandžáro
+1732	nápověda	A long slanting line up to the left, with a small bend by the mountain.	Dlouhá šikmá čára doleva nahoru, u hory malý ohyb.
+1733	název kusu	Lake Victoria and Mount Elgon	Viktoriino jezero a Elgon
+1734	název kusu	Lokichoggio	Lokichoggio
+1735	nápověda	Go up, bulging left first and then right.	Nahoru, nejdřív vypoukle doleva a pak doprava.
+# Ethiopia = Ethiopië
+1736	věta	A mountain country with the big Ogaden triangle pointing right.	Horská země s velkým trojúhelníkem Ogadenu, který míří doprava.
+1737	název kusu	The Afar Depression	Afarská proláklina
+1738	nápověda	Go down and make a tooth to the right.	Dolů a zub doprava.
+1739	název kusu	The upper border with Somalia	Hranice se Somálskem nahoře
+1740	nápověda	Slant down to the right into the tip.	Šikmo doprava dolů až do špičky.
+1741	název kusu	The lower border with Somalia	Hranice se Somálskem dole
+1742	nápověda	Slant straight down to the left.	Rovně šikmo doleva dolů.
+1743	název kusu	Dolo and Moyale	Dolo a Moyale
+1744	nápověda	Go left in waves, slightly down.	Doleva ve vlnách, mírně dolů.
+1745	název kusu	The Omo River	Řeka Omo
+1746	název kusu	Gambela and Metema	Gambela a Metema
+1747	nápověda	Go a long way up and slant right.	Dlouho nahoru a šikmo doprava.
+1748	název kusu	Tigray	Tigraj
+1749	nápověda	Go right across the northernmost point.	Doprava přes nejsevernější místo.
+# Eritrea = Eritrea
+1750	věta	A wide triangle at the top left with a long tail down the Red Sea to the right. No islands.	Vlevo nahoře široký trojúhelník, doprava dolů dlouhý ocas podél Rudého moře. Bez ostrovů.
+1751	název kusu	The Sahel coast	Sahel
+1752	nápověda	Slant down and right along the coast.	Šikmo dolů a doprava po pobřeží.
+1753	název kusu	Massawa	Massawa
+1754	nápověda	Go down to the right around the gulf.	Doprava dolů kolem zálivu.
+1755	název kusu	Assab	Assab
+1756	nápověda	Slant a long way down to the right along the sea.	Dlouho šikmo doprava dolů po moři.
+1757	název kusu	The Danakil	Danakil
+1758	nápověda	Go back up to the left, parallel to the coast.	Zpátky doleva nahoru souběžně s pobřežím.
+1759	název kusu	The Mereb River	Řeka Mereb
+1760	nápověda	Go left over some teeth.	Doleva přes zuby.
+1761	název kusu	Teseney	Teseney
+1762	nápověda	Go up, slightly right.	Nahoru, mírně doprava.
+1763	název kusu	Mountains by Sudan	Hory u Súdánu
+# Djibouti = Djibouti
+1764	věta	A letter C open to the right, with the Gulf of Tadjoura in the middle.	Písmeno C otevřené doprava: uprostřed záliv Tadjoura.
+1765	název kusu	The Bab al-Mandab Strait	Průliv Bab al-Mandab
+1766	název kusu	The Gulf of Tadjoura	Záliv Tadjoura
+1767	nápověda	Go down to the left to the bottom of the gulf and back right to the capital.	Doleva dolů na dno zálivu a zpátky doprava k hlavnímu městu.
+1768	název kusu	Ali Sabieh	Ali Sabieh
+1769	název kusu	Lake Abbe	Jezero Abbe
+1770	nápověda	Go up.	Nahoru.
+1771	název kusu	The border with Ethiopia	Hranice s Etiopií
+1772	název kusu	Moussa Ali	Moussa Ali
+1773	nápověda	Go right, down first and then up.	Doprava, nejdřív dolů a pak nahoru.
+# Somalia = Somalië
+1774	věta	The Horn of Africa: a figure 7 with a sharp notch on the left and a long coast on the right.	Africký roh: číslice 7 s ostrým zářezem vlevo, vpravo dlouhé pobřeží.
+1775	název kusu	Cape Hafun and Eyl	Mys Hafun a Eyl
+1776	nápověda	Go down and then slant left along the coast.	Dolů a pak šikmo doleva po pobřeží.
+1777	název kusu	Mogadishu and Kismayo	Mogadišo a Kismaayo
+1778	nápověda	Slant a long way down to the left to the southernmost point.	Dlouho šikmo doleva dolů až k nejjižnějšímu místu.
+1779	název kusu	The border with Kenya	Hranice s Keňou
+1780	název kusu	Luuq and Beledweyne	Luuq a Beledweyne
+1781	název kusu	The Ogaden notch	Zářez Ogadenu
+1782	nápověda	Slant up to the right into the tip and then left.	Šikmo doprava nahoru do špičky a pak doleva.
+1783	název kusu	Hargeisa and Berbera	Hargeisa a Berbera
+1784	nápověda	Go up to the left to the sea and then down to the right.	Doleva nahoru k moři a pak doprava dolů.
+1785	název kusu	The Gulf of Aden	Adenský záliv
+1786	nápověda	Go right along the coast, slowly up.	Doprava po pobřeží, zvolna nahoru.
+# Malawi = Malawi
+1787	věta	A long narrow shape along Lake Malawi with a point towards the Zambezi at the bottom.	Dlouhý úzký tvar podél jezera Malawi, dole špička k řece Zambezi.
+1788	název kusu	Karonga and the upper lake	Karonga a jezero nahoře
+1789	nápověda	Go right to the lake and then down.	Doprava k jezeru a pak dolů.
+1790	název kusu	Nkhotakota	Nkhotakota
+1791	nápověda	Go left and then down the lake.	Doleva a pak dolů jezerem.
+1792	název kusu	Mangochi	Mangochi
+1793	název kusu	Mulanje and Nsanje	Mulanje a Nsanje
+1794	nápověda	Go down, left and down into the tip.	Dolů, doleva a dolů až do špičky.
+1795	název kusu	Mwanza and Dedza	Mwanza a Dedza
+1796	nápověda	Slant up to the left, then go up and left.	Šikmo doleva nahoru, pak nahoru a doleva.
+1797	název kusu	Mchinji	Mchinji
+1798	nápověda	Go up to the left and then back right.	Doleva nahoru a pak zpátky doprava.
+1799	název kusu	The Nyika Plateau	Plošina Nyika
+1800	nápověda	Go a long way up in waves.	Dlouho nahoru ve vlnách.
+# Guinea = Guinee
+1801	věta	A big hook with the sea on the left, curling down around Sierra Leone on the right.	Velký háček: vlevo moře, vpravo se stáčí dolů kolem Sierry Leone.
+1802	název kusu	Labé and Siguiri	Labé a Siguiri
+1803	název kusu	Kankan and Beyla	Kankan a Beyla
+1804	název kusu	Nzérékoré	Nzérékoré
+1805	nápověda	Go left in steps, down and up again.	Doleva ve schodech, dolů a zase nahoru.
+1806	název kusu	Guéckédou	Guéckédou
+1807	nápověda	Go left and then up.	Doleva a pak nahoru.
+1808	název kusu	The border with Sierra Leone	Hranice se Sierrou Leone
+1809	nápověda	Go left and then slant down to the sea.	Doleva a pak šikmo dolů k moři.
+1810	název kusu	Conakry	Conakry
+1811	název kusu	Boké and Koundara	Boké a Koundara
+# Sierra Leone = Sierra Leone
+1812	věta	A round shape with a notched coast on the left and a point at the bottom.	Kulatý tvar, vlevo moře se zářezy, dole do špičky.
+1813	název kusu	Koidu	Koidu
+1814	nápověda	Go down, with a hook to the right at the end.	Dolů a na konci háček doprava.
+1815	název kusu	The border with Liberia	Hranice s Libérií
+1816	nápověda	Slant down to the left to the southernmost point.	Šikmo doleva dolů k nejjižnějšímu místu.
+1817	název kusu	Sulima and Bonthe	Sulima a Bonthe
+1818	název kusu	Freetown	Freetown
+1819	název kusu	Kambia	Kambia
+1820	nápověda	Go up and then slant right.	Nahoru a pak šikmo doprava.
+1821	název kusu	The Loma Mountains	Hory Loma
+1822	nápověda	Go right across the flat top and then down.	Doprava přes rovný vršek a pak dolů.
+# Gabon = Gabon
+1823	věta	On the equator: a point near Port-Gentil on the left, a boxy chimney on top.	Na rovníku: vlevo špička u Port-Gentilu, nahoře hranatý komínek.
+1824	název kusu	Minvoul and Mékambo	Minvoul a Mékambo
+1825	nápověda	Go down, right and down again.	Dolů, doprava a zase dolů.
+1826	název kusu	Franceville	Franceville
+1827	nápověda	Go right and then down.	Doprava a pak dolů.
+1828	nápověda	Go left over a bump.	Doleva přes hrb.
+1829	název kusu	Ndindi	Ndindi
+1830	nápověda	Go down in waves and then left.	Dolů ve vlnách a pak doleva.
+1831	název kusu	Mayumba and Port-Gentil	Mayumba a Port-Gentil
+1832	nápověda	Slant a long way up to the left to the westernmost point.	Dlouho šikmo doleva nahoru k nejzápadnějšímu místu.
+1833	název kusu	Libreville	Libreville
+1834	název kusu	Oyem	Oyem
+1835	nápověda	Go straight up and then straight right.	Rovně nahoru a pak rovně doprava.
