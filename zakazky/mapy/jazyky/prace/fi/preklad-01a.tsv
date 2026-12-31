@@ -1,0 +1,300 @@
+1	Takaisin
+2	{n} %
+3	{n} km
+4	{n} maili
+5	{n} mailia
+6	tänään
+7	huomenna
+8	{n} päivän kuluttua
+9	{n} päivän kuluttua
+10	Tänään
+11	Kertaa
+12	Jatka piirtämistä
+13	Sinulla on keskeneräinen piirros: {co}. Viivasi on yhä tallessa.
+14	Aloita ensimmäisestä muodosta. Seuraa ensin viivaa ja kokeile sitten pelkillä pisteillä.
+15	Uusi muoto: {co}
+16	Tämä riittää tälle päivälle. Mitään ei katoa.
+17	Muuta ei ole tänään odottamassa.
+18	viimeksi se meni ohi
+19	tänään ilman viivaa
+20	aika virkistää muistia
+21	Olet piirtänyt tänään jo paljon. Voit silti lisätä uuden muodon, mutta huomenna on sitten enemmän kerrattavaa.
+22	Piirrä ensin kolme uutta muotoasi muistista. Voit lisätä muita jo nyt, mutta silloin useampi muoto jää odottamaan sinua.
+23	Olet piirtänyt kaikki muodot.
+24	Olet piirtänyt kaikki avatut muodot.
+25	Olet piirtänyt tänään jo paljon. Jatka toki, jos haluat, mutta huomenna on sitten enemmän kerrattavaa.
+26	Kolme muotoa odottaa ensimmäistä piirtämistä muistista. Voit piirtää vielä yhden, mutta silloin useampi muoto jää odottamaan sinua.
+27	Keski-Eurooppa
+28	Eurooppa
+29	Maailma
+30	ei vielä piirretty
+31	Edistymistäsi ei juuri nyt tallenneta. Se katoaa, kun suljet pelin.
+32	Viimeisin tallennus oli vioittunut. Jatkat varmuuskopiosta.
+33	Seuraa
+34	Pisteillä
+35	Vähemmän pisteitä
+36	Kaksi pistettä
+37	Ei pisteitä
+38	Koko viiva on näkyvissä.
+39	Pisteitä jokaisen palan varrella.
+40	Pisteitä vain palojen liitoskohdissa.
+41	Tyhjä kartta ja vain kaksi pistettä.
+42	Vain alkukohta, ei muita pisteitä.
+43	Piirrä ensimmäistä kertaa
+44	Piirrä
+45	Tasot
+46	paras {p}
+47	Katso tarkkaan. Muoto katoaa, ja sitten piirrät sen.
+48	Jatka viivasi päästä toiseen renkaaseen.
+49	Jatka viivasi päässä olevasta renkaasta tai tyhjennä viiva.
+50	Täydennä pala: {kus}. {pomucka}
+51	Seuraa viivaa renkaiden välillä: {kus}. {pomucka}
+52	Seuraa viivaa koko matka ympäri takaisin alkuun. Aloita täytetystä renkaasta.
+53	Seuraa viivaa täytetystä renkaasta toiseen päähän ja nosta sormi siellä.
+54	Piirrä ääriviiva kaikkien renkaiden kautta ja palaa alkuun.
+55	Piirrä joki kaikkien renkaiden kautta, täytetystä renkaasta toiseen päähän.
+56	Piirrä {co} molempien renkaiden kautta ja takaisin alkuun.
+57	Piirrä koko joki renkaasta toiseen.
+58	Piirrä koko ääriviiva muistista. Se alkaa renkaasta.
+59	Piirrä koko joki muistista. Se alkaa renkaasta.
+60	Piirustuspaperi: {co}
+61	Kumoa
+62	Tyhjennä
+63	Kurkkaa: näytä muoto hetken aikaa
+64	Viivasi on tyhjennetty.
+65	Palauta
+66	{n}/3 tähteä
+67	sinun viivasi
+68	oikea viiva
+69	Katkoviivalla merkittyä osuutta ei arvioida.
+70	Viiva on liian lyhyt, yritä uudelleen.
+71	Ääriviiva ei pääty siihen, mistä se alkoi. Vie se ensi kerralla takaisin alkuun asti.
+72	Mutkat puuttuvat. Katso, missä viiva kääntyy.
+73	Muoto on oikein, mutta se on kokonaan noin {km} sivussa. Suunta: {smer}.
+74	Muoto on oikein, se on vain liian suuri.
+75	Muoto on oikein, se on vain liian pieni.
+76	Kaikki osuu kohdalleen.
+77	Eniten ohi: {kus}, noin {km}.
+78	Melkein. Eniten ohi: {kus}, noin {km}.
+79	Onnistui. Eniten ohi: {kus}, noin {km}.
+80	Tämä pala osuu kohdalleen.
+81	Noin {km} ohi.
+82	Aiemmin ero oli {km}.
+83	Aiemmin: {a}.
+84	Paras tuloksesi, aiemmin {a}.
+85	Paras tuloksesi tällä tasolla: {a}.
+86	pohjoinen
+87	koillinen
+88	itä
+89	kaakko
+90	etelä
+91	lounas
+92	länsi
+93	luode
+94	Piirrä kaikki uudelleen
+95	Harjoittele palaa
+96	Sama pala uudelleen
+97	Vielä kerran
+98	Uudelleen mallin kanssa
+99	Nyt ilman mallia
+100	Seuraava
+101	Nyt vain pisteillä
+102	Vaikeampi taso
+103	Takaisin atlakseen
+104	Takaisin atlakseen
+105	Tältä päivältä valmista
+106	Siirry atlakseen
+107	Kaupungit
+108	Sijoita kaupunkeja
+109	{n}/{z}: missä on {mesto}?
+110	{mesto}: osuma, vain {km} ohi.
+111	{mesto}: {km} ohi.
+112	Asetukset
+113	Ääni ja värinä
+114	Äänet
+115	Musiikki
+116	Värinä
+117	Äänten voimakkuus
+118	Musiikin voimakkuus
+119	Hiljainen
+120	Keskitaso
+121	Kova
+122	Kieli
+123	Tietoa aineistosta
+124	Karttojen muodot ovat peräisin Natural Earth -aineistosta (public domain), ja ne on yksinkertaistettu, jotta ne voi piirtää sormella. Ne eivät sovellu mittaamiseen eivätkä navigointiin.
+125	Poistaa piirrokset, tulokset, kertaussuunnitelman, asetukset, viestit ja tilastot.
+126	Poista edistyminen
+127	Poistetaanko kaikki edistyminen?
+128	Poistaa piirrokset, tulokset, kertaussuunnitelman, asetukset, viestit ja tilastot. Tätä ei voi kumota.
+129	Säilytä
+130	Poista kaikki
+131	Väri on hieman haalistunut. Yksi piirtäminen palauttaa sen.
+132	Värit ovat hieman haalistuneet. Yksi piirtäminen palauttaa kunkin värin.
+133	tänään ilman viivaa
+134	viimeksi se onnistui vasta avun kanssa
+135	Vielä {n} odottaa huomiseen.
+136	Vielä {n} odottaa huomiseen.
+137	Kertaa loputkin
+138	Silti uusi muoto
+139	Piirrä muistista: {co}
+140	uuden yrityksen arvoinen
+141	joki
+142	saari
+143	maa
+144	alue
+145	Kurkkaa
+146	Kurkkasit välillä. Kokeile huomenna kurkkaamatta.
+147	Viivoja on liikaa päällekkäin. Piirrä muoto yhdellä viivalla.
+148	Maanosa
+149	Mitä näytetään
+150	Piirretty {n}/{z}
+151	Täällä ei ole vielä mitään.
+152	lukittu
+153	Toinen maanosa. Toistaiseksi lukittu.
+154	Koko maailma
+155	Eurooppa
+156	Afrikka
+157	Aasia
+158	Pohjois-Amerikka
+159	Etelä-Amerikka
+160	Australia ja Oseania
+161	Kaikki
+162	Maat
+163	Joet
+164	Saaret
+165	Tämä muoto on toistaiseksi lukittu.
+166	Muodossa on kaksi osaa, aloita kummasta tahansa.
+167	Nyt toinen osa. Aloita sen täytetystä renkaasta.
+168	Britannia
+169	Yksi osa puuttuu kokonaan: {cast}.
+170	Muodossa on kaksi osaa. Aloita kummasta tahansa ja palaa sen alkuun. Vie kumpikin osa omien renkaidensa kautta.
+171	{cast} on väärässä paikassa, liian kaukana. Suunta: {smer}.
+172	{cast} on liian suuri.
+173	{cast} on liian pieni.
+174	{cast} on väärän muotoinen. Katso, missä viiva taipuu.
+175	Loput on tehty puolestasi. Kokeile nyt renkaiden avulla.
+176	Loput on tehty puolestasi.
+177	Hae nimellä
+178	Täällä ei ole sellaista muotoa.
+179	Tätä maata meillä ei vielä ole.
+180	Tekstin koko
+181	Kuten puhelimessa
+182	Vähennä liikettä
+183	Pelkkiä lukumääriä tällä laitteella. Mitään ei lähetetä itsestään.
+184	Peli avattu: {spusteni}. Piirroksia: {kresby}. Piirtopäiviä: {dny}.
+185	Laske tilastoja
+186	Poista tilastot
+187	Kirjoita kehittäjille
+188	Sähköpostisovelluksesi avautuu, ja viesti on siinä valmiina. Lähetät sen itse.
+189	Viestin tyyppi
+190	Ongelma
+191	Idea
+192	Tykkään pelistä
+193	Viesti
+194	Avaa sähköposti
+195	Viesti on tallennettu.
+196	Kopioi osoite
+197	Osoite kopioitu.
+198	Tallennetut viestit
+199	Poista viesti
+200	Kopioi
+201	Kopioitu. Voit liittää tekstin viestiin tai sähköpostiin.
+202	Kopiointi ei toimi täällä. Teksti on valittuna, kopioi se käsin.
+203	Tietosuojaseloste
+204	Tekijät ja lisenssit
+205	Kartat
+206	Fontit
+207	Kirjastot
+208	Karttojen muodot, public domain. Yksinkertaistettu ja muokattu sormella piirtämistä varten.
+209	Lähde: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Lisenssin koko teksti
+214	Lisenssin teksti ei latautunut.
+215	Tarkista näin
+216	Yhdistetty, tarkistetaan heti.
+217	Tarkistus {n} sekunnin kuluttua. Jatka piirtämistä koskettamalla paperia.
+218	Viivasi ei ole vielä perillä. Jatka tai tarkista se näin.
+219	Viivasi ei kulje vielä kaikkien renkaiden kautta. Jatka tai tarkista se näin.
+220	Yhdistä puolestani
+221	Viivasi ei ole vielä palannut alkuun. Jatka tai napauta Yhdistä puolestani.
+222	harjoiteltava pala
+223	Oma atlaksesi
+224	Lähennä
+225	Loitonna
+226	Koko Eurooppa
+227	Koko {kde}
+228	{kde}, piirretty {n}/{z} maata. Kaikki maat ovat luettelossa kartan alla.
+229	Euroopan kartta, piirretty {n}/{z} maata. Kaikki maat ovat luettelossa kartan alla.
+230	{kde} · {n}/{z} maata
+231	Eurooppa · {n}/{z} maata
+232	Maailma · {n}/{z} maata
+233	{n}/{z}
+234	Kaikki muodot ja haku
+235	Alueittain
+236	Maailman ympäri
+237	{n}/{z} maata
+238	Seuraava: {co}
+239	Puuttuvat tähdet
+240	{n} maalla on jo kolme tähteä
+241	{n} maalla on jo kolme tähteä
+242	atlaksessasi
+243	haalistuu
+244	Keski-Eurooppa
+245	Länsi-Eurooppa
+246	Pohjois-Eurooppa
+247	Etelä-Eurooppa
+248	Kaakkois-Eurooppa
+249	Itä-Eurooppa
+250	Pohjois-Afrikka
+251	Länsi-Afrikka
+252	Keski-Afrikka
+253	Itä-Afrikka
+254	Eteläinen Afrikka
+255	Länsi-Aasia
+256	Keski-Aasia
+257	Etelä-Aasia
+258	Itä-Aasia
+259	Kaakkois-Aasia
+260	{co}: kertaus {kdy}
+261	Toinen taso
+262	Harjoittele palaa
+263	oikea ääriviiva
+264	Jatka viivasi päästä takaisin alkuun.
+265	Jatka viivasi päästä joen toiseen päähän.
+266	Avaa kaupunkikartta
+267	Maat
+268	Mitä kartalla näytetään
+269	{co}: kaupungit
+270	Kaupunkikartta: {co}. Kaikki kaupungit ovat luettelossa kartan alla.
+271	Osaat {n}/{z}
+272	osaat
+273	{n}/{z}
+274	Montako kaupunkia harjoitellaan
+275	Kaikki {n}
+276	Kaikki kaupungit
+277	Et ole vielä piirtänyt tätä maata. Kaupunkikartalla näkyy sen ääriviiva.
+278	Kartta: {co}. Nuolinäppäimet siirtävät pistettä, Enter asettaa sen paikalleen.
+279	Oikein {n}/{z}.
+280	Kaikki on paikallaan.
+281	Ei haittaa, yritä uudelleen.
+282	sinun pisteesi
+283	oikea paikka
+284	Yritä uudelleen: {mesto}
+285	Seuraava kierros
+286	Kaupunkikartalle
+287	Kertaa kaupungit: {co}
+288	Euroopan kartta pääkaupunkeineen. Kaikki maat ovat luettelossa kartan alla.
+289	Eurooppa · osaat {n}/{z} kaupunkia
+290	Kaupungit eivät latautuneet. Yritä uudelleen.
+291	kaupunki {mesto}
+292	Kaupungit: Wikidata (CC0) ja kansalliset tilastovirastot. Rajat: Natural Earth.
+293	Ensimmäiset {n}
+294	Takaisin harjoiteltavaksi: {co}.
+295	Jos nimi ei mahtunut kartalle, pisteen vieressä on sen numero luettelosta.
+296	Osaat kaupungin, kun osut siihen kahdella eri kierroksella. Jos et myöhemmin osu, se palaa harjoiteltavaksi.
+297	Ohi menivät: {co}.
+298	{mesto} ({km})
+299	Piirrä {co} sormella viivaa pitkin.
+300	Voit nostaa sormen milloin vain ja jatkaa siitä, mihin viiva päättyy.

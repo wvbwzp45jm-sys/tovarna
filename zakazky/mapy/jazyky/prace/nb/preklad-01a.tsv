@@ -1,8 +1,8 @@
 1	Tilbake
 2	{n} %
-3	{n} km
-4	{n} mile
-5	{n} miles
+3	{n} km
+4	{n} mile
+5	{n} miles
 6	i dag
 7	i morgen
 8	om {n} dag
@@ -79,7 +79,7 @@
 79	Den sitter. Største avvik: {kus}, omtrent {km}.
 80	Den biten stemmer.
 81	Omtrent {km} unna.
-82	Sist var det {km}.
+82	Før var det {km}.
 83	Før: {a}.
 84	Din beste, opp fra {a}.
 85	Din beste på dette nivået: {a}.
@@ -121,7 +121,7 @@
 121	Høyt
 122	Språk
 123	Om dataene
-124	Kartformene kommer fra Natural Earth (offentlig eiendom) og er forenklet slik at du kan tegne dem med fingeren. De egner seg ikke til måling eller navigasjon.
+124	Kartformene kommer fra Natural Earth (public domain) og er forenklet slik at du kan tegne dem med fingeren. De egner seg ikke til måling eller navigasjon.
 125	Sletter tegninger, resultater, repetisjonsplanen, innstillinger, meldinger og statistikk.
 126	Slett fremgang
 127	Slette all fremgang?
@@ -182,7 +182,7 @@
 182	Reduser bevegelse
 183	Bare tall på denne enheten. Ingenting sendes av seg selv.
 184	Spillet åpnet: {spusteni}. Tegninger: {kresby}. Dager med tegning: {dny}.
-185	Før statistikk
+185	Registrer statistikk
 186	Slett statistikk
 187	Skriv til utviklerne
 188	E-postappen din åpnes med meldingen klar. Du sender den selv.
@@ -205,7 +205,7 @@
 205	Kart
 206	Skrifter
 207	Biblioteker
-208	Kartformer, offentlig eiendom. Forenklet og tilpasset for tegning med fingeren.
+208	Kartformer, falt i det fri (public domain). Forenklet og tilpasset for tegning med fingeren.
 209	Kilde: ©swisstopo
 210	SIL Open Font License 1.1
 211	MIT License
@@ -298,7 +298,7 @@
 298	{mesto} ({km})
 299	Følg {co} med fingeren.
 300	Løft fingeren når du vil, og fortsett der streken slutter.
-301	Tegn gjennom ringene. Det holder på en prikk.
+301	Tegn gjennom ringene. Omtrentlig er godt nok.
 302	Tegn {co} etter hukommelsen.
 303	Bare denne biten {kde}, på nært hold og med linjen. Én eneste bit, så er du ferdig.
 304	Nå er den på kartet! Ringene blir værende.

@@ -1,0 +1,14 @@
+# číslo	nové znění	druh	proč
+2	{n} %	jazyk	pevná mezera před %, stejně jako u km
+18	den stemte ikke sist	jazyk	tvar „bommet“ nezní norsky, minout může jen hráč
+84	Ditt beste resultat, opp fra {a}.	jazyk	„Din beste“ bez podstatného jména je kalk
+85	Ditt beste resultat på dette nivået: {a}.	jazyk	„Din beste“ bez podstatného jména je kalk
+172	{cast} er for stort.	jazyk	Storbritannia i Nord-Irland jsou středního rodu
+173	{cast} er for lite.	jazyk	Storbritannia i Nord-Irland jsou středního rodu
+208	Kartformer, public domain. Forenklet og tilpasset for tegning med fingeren.	jazyk	slovníček: nechat „public domain“, jednotně s 124
+411	Beliggenhet: {kde}. Naboer: {co}.	jazyk	poloha země je Beliggenhet, jako na kartě
+412	Beliggenhet: {kde}. Nærmeste land i spillet: {co}.	jazyk	poloha země je Beliggenhet, jako na kartě
+475	Din rekord	jazyk	„Din beste“ bez podstatného jména je kalk
+494	public domain	jazyk	slovníček: nechat „public domain“
+538	{co}: {smer} for det første landet.	jazyk	norsky „nord for“, ne „mot nord fra“
+568	Se en reklame og få et ekstra ark	vyznam	znělo jako list určený k dívání na reklamu
