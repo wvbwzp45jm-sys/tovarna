@@ -9,6 +9,8 @@
 - Brzdí to tři věci: velikost appky (už u 1. dávky), kód schvalovače pro iPhone (každá dávka) a písmo pro rumunštinu, řečtinu a azbuku.
 
 ## Dávky
+Podle soupisu Vydavatelství z 31. 12. (`~/kod/studio/produkty/mapy/JAZYKY-OBCHODU.md`, 8c7bcea) ukáže App Store v našich zemích z dalších dávek jen katalánštinu, ruštinu a zjednodušenou čínštinu, Google Play 31 z 35 jazyků.
+
 Lidé = miliony uživatelů internetu v našich zemích, strop trhu, ne odhad hráčů. Bez hvězdičky z podkladu Výzkumu, s hvězdičkou můj odhad.
 Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí: všude Unicode CLDR 49, máme v počítači. Jména měst: NE = Natural Earth už máme (506 z 691 starších měst), W = musí se stáhnout z Wikidat.
 
@@ -37,7 +39,7 @@ Nizozemština a tradiční čínština už ve hře jsou, chybí jim karty 73 tva
 ### 2. dávka: zbytek Evropy a Kavkaz, 15 jazyků (asi 75 mil.)
 | Jazyk | Lidé | Obchod | Písmo | Poznámka |
 |---|---|---|---|---|
-| ruština | 26 | A G | azbuka | Kazachstán, Kyrgyzstán; hra přeložená, chybí karty. Není to vydání v Rusku |
+| ruština | 26 | A G | azbuka | Kazachstán, Kyrgyzstán; hra přeložená, chybí karty. Není to vydání v Rusku. Stránku App Store v ruštině uvidí jen Ukrajina a USA |
 | katalánština | 8* | A G | latinka | |
 | srbština | 7* | G | azbuka | |
 | ázerbájdžánština | 8* | G | ə v našem písmu chybí | |
@@ -56,19 +58,19 @@ Nizozemština a tradiční čínština už ve hře jsou, chybí jim karty 73 tva
 ### 3. dávka: velké jazyky Asie a Afriky, 7 jazyků (asi 200 mil.)
 | Jazyk | Lidé | Obchod | Písmo | Poznámka |
 |---|---|---|---|---|
-| bengálština | 89 | A G | systémové | Bangladéš je jen na Google Play |
+| bengálština | 89 | G | systémové | Bangladéš je jen na Google Play; App Store ji ukazuje jen v Indii, kde nevycházíme |
 | filipínština | 35 | G | latinka | hodně lidí tam hraje anglicky |
 | svahilština | 27 | G | latinka | totéž |
 | amharština | 12* | G | systémové | jen Google Play |
 | barmština | 20* | G | systémové | |
 | zjednodušená čínština | 12 | A G | systémové | Singapur; hra přeložená, chybí karty |
-| tamilština | 4* | A G | systémové | Srí Lanka, Singapur |
+| tamilština | 4* | G | systémové | Srí Lanka, Singapur; App Store ji ukazuje jen v Indii, kde nevycházíme |
 
 ### 4. dávka: Střední a jihovýchodní Asie, 8 jazyků (asi 75 mil.)
 uzbečtina 24 (jen ve hře), perština pro Afghánistán 5* (G, zprava doleva), kazaština 15* (G), khmerština 10* (G), sinhálština 9* (G), kyrgyzština 5* (G), laoština 5* (G), mongolština 3* (G). Města všude W.
 
 ### 5. dávka: jazyky dvojjazyčných zemí a poslední malé, 5 jazyků
-afrikánština a zulština (Jižní Afrika, G), baskičtina (G), rétorománština (G), irština (jen ve hře). Skoro všichni umějí i jazyk, který už máme, přínos je malý.
+afrikánština (Jižní Afrika, G), zulština (Jižní Afrika, stránku nemá ani na Google Play, jen ve hře), baskičtina (G), rétorománština (G), irština (jen ve hře). Skoro všichni umějí i jazyk, který už máme, přínos je malý.
 Hindština a vietnamština: hra je má přeložené, úřední jazyk žádné naší země to ale není a dohromady přidají asi 3 mil. lidí. Zapnout je můžeme kdykoli po doplnění karet.
 
 ## Co nejde nebo nedoporučuju
