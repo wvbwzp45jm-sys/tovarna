@@ -1,0 +1,291 @@
+343	Átvitel másik telefonra
+344	A haladásod szöveges kóddal költözik. Nem kell hozzá fiók, sem hálózat.
+345	Erről a telefonról
+346	Hozz létre egy kódot, és küldd át a másik telefonodra. Vásárlás, üzenet és statisztika nincs benne.
+347	Kód létrehozása
+348	A kódod
+349	Másolás
+350	Küldés
+351	A kód másolva.
+352	Itt nem működik a másolás. A kód ki van jelölve, másold ki kézzel.
+353	Erre a telefonra
+354	Illeszd be a másik telefonod kódját
+355	Kód beolvasása
+356	Országok
+357	Városok
+358	Kártyák
+359	A kódban: {a}. Most ezen a telefonon: {b}.
+360	Az ezen a telefonon lévő haladás helyére a kódban lévő haladás kerül.
+361	Haladás cseréje
+362	A haladásod kicserélve. Amíg nem kezdesz rajzolni, visszavonhatod.
+363	Visszavonás
+364	A haladásodat nem sikerült menteni. Semmi sem változott.
+365	Előbb illessz be egy kódot.
+366	Ez nem Mapemo-kód. Semmi sem változott.
+367	A kód hiányos vagy hibás. Másold ki újra az egészet.
+368	Ez túl hosszú ahhoz, hogy kód legyen. Semmi sem változott.
+369	A kód a játék újabb verziójából származik. Előbb frissítsd a Mapemót ezen a telefonon.
+370	Ez a telefon nem tudja kicsomagolni a kódot. Frissítsd a rendszerét.
+371	Kép megosztása
+372	Kép
+373	Megosztás
+374	Bezárás
+375	A kép letöltve.
+376	A képet nem sikerült megosztani.
+377	,
+378	: {co}
+379	Már elég országot tudsz az első folyódhoz.
+380	Csak a kis térképen látható narancssárga darabot rajzold le.
+381	Jegyezd meg a formát.
+382	Megvan, rajzolok
+383	Csak a narancssárga darabot.
+384	A legnagyobb eltérés {kde} van, kb. {km}.
+385	Majdnem. A legnagyobb eltérés {kde} van, kb. {km}.
+386	Megvan. A legnagyobb eltérés {kde} van, kb. {km}.
+387	Eddig {n} országod van
+388	Eddig {n} országod van
+389	Következő ország: {co}
+390	Szép munka
+391	Hozzáadás még ma: {co}
+392	Hozzáadás: {co}
+393	Találd meg a városokat: {co}
+394	A te világod
+395	Megrajzolt határok
+396	Pontok nélkül
+397	{n} ország
+398	{n} ország
+399	kb. {co}
+400	Merre tovább?
+401	Válaszd ki a következő országot
+402	szomszéd: {co}
+403	Rajzold le: {co}
+404	Mi lesz ez?
+405	Nem ez az: {co}. Próbálj egy másikat.
+406	Igen, ez az: {co}.
+407	Az időd: {cas}.
+408	Legjobb idő: {cas}.
+409	Új legjobb idő: {cas}.
+410	Hozzáadás az atlaszhoz
+411	Fekvése: {kde}. Szomszédai: {co}.
+412	Fekvése: {kde}. A legközelebbi országok a játékban: {co}.
+413	Kezdjük otthon: {co}.
+414	A hazád nincs benne a játékban. A legközelebbi: {co}.
+415	A többi forma egyelőre zárolva van.
+416	Kezdés
+417	Az én országom
+418	Válaszd ki az országodat. A térkép onnan bővül tovább.
+419	Ez a te országod: {co}?
+420	A térkép innen bővül majd tovább. Minden megmarad, amit megrajzoltál.
+421	Igen
+422	Nem, maradjon
+423	A térkép ettől az országtól bővül a szomszédai felé.
+424	{k} / {n}
+425	{k} / {n}
+426	Ez a sziget még nem illik a helyére. Próbáld újra, vagy fejezd be később.
+427	Következő: {co}
+428	Befejezem később
+429	Rakd össze
+430	Kis térkép: {co}
+431	Szigetenként rajzolod: {co}.
+432	A szigetek a helyükön vannak.
+433	A kicsik maguktól a helyükre kerültek.
+434	Szigetek hozzáadása
+435	Befejezés: {co}, {kolik}
+436	Leggyengébb: {co}, {p}.
+437	a szárazföld
+438	Javítás: {co}
+439	Más befejezetlen országok
+440	{kde} · {n} / {z} ország és terület
+441	Világ · {n} / {z} ország és terület
+442	{kde}, megrajzolva {n} / {z} ország és terület. Mindegyik szerepel a térkép alatti listában.
+443	{n} terület
+444	{n} ország és terület
+445	Eddig ennyid van: {co}
+446	Ma: {co}. A tieid maradnak.
+447	Húzd az ujjad a térképen, a pont az ujjad fölött van.
+448	A lila pont a helyes hely.
+449	A legnagyobb eltérés: {kus}.
+450	Majdnem. A legnagyobb eltérés: {kus}.
+451	Megvan. A legnagyobb eltérés: {kus}.
+452	A legnagyobb eltérés {kde} van.
+453	Majdnem. A legnagyobb eltérés {kde} van.
+454	Megvan. A legnagyobb eltérés {kde} van.
+455	Az USA államai
+456	amerikai állam
+457	Válaszd ki a következő államot
+458	Válaszd ki a következő államot.
+459	Másik állam
+460	Német tartományok
+461	német tartomány
+462	Válaszd ki a következő tartományt
+463	Válaszd ki a következő tartományt.
+464	Másik tartomány
+465	A határon túlra
+466	messze a többitől
+467	A térkép nem töltődött be. Próbáld újra.
+468	Vissza: {co}
+469	ezzel együtt jár: {co}
+470	A darabok a helyükön vannak.
+471	Ez a darab még nem illik a helyére. Próbáld újra, vagy fejezd be később.
+472	Darabonként rajzolod: {co}.
+473	{co}:
+474	Kártya megnyitva: {co}
+475	A legjobbad
+476	Rajzold le: {co}
+477	Mutasd az atlaszban
+478	A te rajzod: {co}
+479	Segédpontok: {co}
+480	{co} a térképen
+481	Miről ismered fel a formát
+482	Így néz ki
+483	Történet
+484	Két csillag nyitja meg a kártyát.
+485	Rajzold le legalább két csillagra, és megnyílik a történet, a fotó és az adatok: {co}.
+486	Rajzold le legalább két csillagra, és megnyílik a történet és az adatok: {co}.
+487	A kártyát az nyitja meg, ha először eltalálod ezt a várost a térképen.
+488	Bezárás
+489	Források
+490	Adatok
+491	Történet
+492	Határok
+493	Fotó
+494	public domain
+495	átméretezve
+496	körbevágva
+497	színek módosítva
+498	retusálva
+499	A módosított változatra ugyanaz a licenc érvényes: {licence}.
+500	Főváros
+501	Legnagyobb város
+502	Terület
+503	Szomszédai
+504	Hossza
+505	Útja
+506	Torkolata
+507	Tenger
+508	Népesség
+509	Fekvése
+510	kártya megnyitva
+511	még nincs kártya
+512	két csillagért megkapod
+513	Megnyitott kártyák
+514	Kártyák
+515	{n} / {z}
+516	Kártyatípus
+517	Mind
+518	Országok
+519	Folyók és szigetek
+520	Városok
+521	Keresés
+522	Megnyitva
+523	Két csillagért megkapod
+524	Városkártyák: találd meg a várost a térképen
+525	Nincs találat.
+526	Újdonság: kártyák országokhoz és városokhoz. Már {n} kártyád van.
+527	Újdonság: kártyák országokhoz és városokhoz. Már {n} kártyád van.
+528	Nézd meg
+529	Az egész környék
+530	Rajzold le emlékezetből: {co}. Bárhová, majd a helyére kerül.
+531	Most mellé: {co}. Illeszd össze őket.
+532	Rajzold nagyobbra.
+533	Mindhárom összeillik.
+534	{co}: {km} távolsággal arrébb van a helye, irány: {smer}.
+535	{co}: a valóságban kisebb.
+536	{co}: a valóságban nagyobb.
+537	{co}: a forma tér el a legjobban.
+538	{co}: az első országhoz képest az irány: {smer}.
+539	{co}: merre van az első országtól ({k})?
+540	Folytasd a vonal végétől.
+541	Próbáld újra
+542	Tanuld meg emlékezetből lerajzolni: {zeme} és {cela}
+543	Tanuld meg emlékezetből lerajzolni: {cela}
+544	{n} folyó
+545	{n} folyó
+546	{n} sziget
+547	{n} sziget
+548	{n} város
+549	{n} város
+550	Ingyen már megvan: {co}
+551	Most rögtön ingyen: {co}
+552	Egyszer fizetsz. Nincs előfizetés.
+553	A korábban megvett kontinensek ára nem vonódik le az atlasz árából.
+554	Vásárlás: {co}
+555	Vásárlás: {co}, {cena}
+556	Vásárlások visszaállítása
+557	A vásárlásaid megmaradnak. Ezzel kapod vissza őket: Vásárlások visszaállítása.
+558	Visszaállítva: {co}
+559	Nincs korábbi vásárlás.
+560	A vásárlás jóváhagyásra vár.
+561	Ez nem sikerült. Próbáld újra.
+562	Az árat most nem lehet betölteni.
+563	Megvetted, de a térkép nem töltődött be. Indítsd újra a játékot.
+564	Próbáld újra
+565	Próbavásárlás, nem kerül pénzbe.
+566	Nyisd meg
+567	Bezárás
+568	Plusz lap egy reklámért
+569	Most nincs reklám. Próbáld meg később.
+570	Európa
+571	Afrika
+572	Ázsia
+573	Észak-Amerika
+574	Dél-Amerika
+575	Európa további országai
+576	Afrika további országai
+577	Ázsia további országai
+578	Észak-Amerika további országai
+579	Dél-Amerika további országai
+580	a teljes atlasz
+581	további országok
+582	Ezt kapod: {co}
+583	A teljes atlasz ezt adja hozzá: {co}
+584	A hazai kontinensed ingyenes: {kde}
+585	Néhány kis ország nincs benne a játékban (például {co}).
+586	{kde} a tiéd
+587	A teljes atlasz a tiéd
+588	A teljes atlasz
+589	Megnyitva: {co}
+590	Rajzold le: {zeme}
+591	Mutasd a térképen
+592	Vásárlások
+593	megvéve
+594	hazai, ingyenes
+595	{kde} kész van
+596	{kde} kész van
+597	{kde}: az egész térkép pecséttel, {n} / {n}
+598	ország
+599	ország
+600	terület
+601	ország és terület
+602	átlagos pontosság
+603	a legjobbad, {p}
+604	nap az első rajzod óta
+605	nap az első rajzod óta
+606	Ünneplés újra
+607	Utazás
+608	Útvonalaim
+609	{od} → {kam}
+610	Útvonal: {od}, úti cél: {kam}
+611	Országok, amelyeken áthaladsz
+612	hajó legfeljebb {n}×
+613	Rajzolj útvonalat a narancssárga ponttól az úti célig, a térkép alatt felsorolt országokon át.
+614	Ezúttal nincsenek határok. Vajon merre húzódnak?
+615	Az úti cél nincs rajta a térképen. Vidd az útvonalat oda, ahol szerinted van.
+616	Itt van
+617	Kezdd a narancssárga pontnál: {co}.
+618	Folytasd a vonal végétől.
+619	Próbáld újra
+620	Pontosan a terv szerint.
+621	Telitalálat. {co}: {km} a vonal végétől.
+622	{co}: {km} a vonaladtól, irány: {smer}.
+623	{co}: {km} a vonal végétől, irány: {smer}.
+624	Az úti cél máshol van. {co}: {km} a vonal végétől, irány: {smer}.
+625	Nincs a tervben: {co}.
+626	Terven kívüli országok: {n}.
+627	Egy része a tengeren át vezetett.
+628	Hajóutak: {n}. Elég ennyi: {z}.
+629	áthaladtál
+630	kimaradt
+631	Itt vagy: {co}. Merre tovább?
+632	{co}, hajóval
+633	másik ország

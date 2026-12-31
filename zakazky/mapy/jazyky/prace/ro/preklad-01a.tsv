@@ -1,0 +1,298 @@
+1	Înapoi
+2	{n}%
+3	{n} km
+4	{n} milă
+5	{n} de mile
+6	azi
+7	mâine
+8	peste {n} zi
+9	peste {n} de zile
+10	Azi
+11	Repetă
+12	Continuă desenul
+13	Ai un desen neterminat: {co}. Linia ta e tot acolo.
+14	Începe cu prima ta formă. Urmează linia, apoi încearcă doar cu puncte.
+15	Formă nouă: {co}
+16	Ajunge pe azi. Nu se pierde nimic.
+17	Azi nu te mai așteaptă nimic.
+18	data trecută nu s-a potrivit
+19	azi fără linie
+20	e timpul pentru o recapitulare
+21	Ai lucrat destul azi. Poți adăuga o formă nouă, doar că mâine vei avea mai multe de repetat.
+22	Desenează mai întâi din memorie cele trei forme noi. Poți adăuga altele și acum, dar te vor aștepta mai multe deodată.
+23	Ai desenat toate formele.
+24	Ai desenat toate formele deblocate.
+25	Ai lucrat destul azi. Desenează mai departe dacă vrei, doar că mâine vei avea mai multe de repetat.
+26	Trei forme așteaptă primul desen din memorie. Poți desena încă una, dar te vor aștepta mai multe deodată.
+27	Europa Centrală
+28	Europa
+29	Lume
+30	încă de desenat
+31	Progresul tău nu se salvează acum. Se va pierde când închizi jocul.
+32	Ultima salvare era deteriorată. Continui dintr-o copie de rezervă.
+33	Urmează
+34	Cu puncte
+35	Mai puține puncte
+36	Două puncte
+37	Fără puncte
+38	Se vede toată linia.
+39	Puncte de-a lungul fiecărei bucăți.
+40	Puncte doar unde se întâlnesc bucățile.
+41	O hartă goală cu doar două puncte.
+42	Doar începutul, fără alte puncte.
+43	Desenează pentru prima dată
+44	Desenează
+45	Niveluri
+46	record {p}
+47	Privește forma. Va dispărea și o vei desena tu.
+48	Continuă de la capătul liniei tale până la celălalt cerc.
+49	Continuă din cercul de la capătul liniei tale sau șterge linia.
+50	Completează bucata: {kus}. {pomucka}
+51	Urmează linia dintre cercuri: {kus}. {pomucka}
+52	Urmează linia de jur împrejur până la început. Pornește din cercul plin.
+53	Urmează linia de la cercul plin până la celălalt capăt și ridică degetul acolo.
+54	Desenează conturul prin toate cercurile și întoarce-te la început.
+55	Desenează râul prin toate cercurile, de la cel plin până la celălalt capăt.
+56	Desenează: {co}. Treci prin ambele cercuri și întoarce-te la început.
+57	Desenează tot râul, de la un cerc la celălalt.
+58	Desenează tot conturul din memorie. Începe din cerc.
+59	Desenează tot râul din memorie. Începe din cerc.
+60	Foaie de desen: {co}
+61	Anulează
+62	Șterge
+63	Trage cu ochiul: vezi forma pentru o clipă
+64	Linia ta e ștearsă.
+65	Adu-o înapoi
+66	{n} din 3 stele
+67	linia ta
+68	cea reală
+69	Porțiunea întreruptă nu se punctează.
+70	Linia e prea scurtă, mai încearcă.
+71	Conturul nu se termină unde a început. Data viitoare du-l până înapoi la început.
+72	Lipsesc curbele. Uită-te unde cotește linia.
+73	Forma e bună, dar e deplasată toată cu circa {km} prea mult spre {smer}.
+74	Forma e bună, doar că e prea mare.
+75	Forma e bună, doar că e prea mică.
+76	Totul se potrivește.
+77	Cel mai departe: {kus}, la circa {km}.
+78	Aproape. Cel mai departe: {kus}, la circa {km}.
+79	Ți-a ieșit. Cel mai departe: {kus}, la circa {km}.
+80	Bucata asta se potrivește.
+81	La circa {km} distanță.
+82	Înainte: {km}.
+83	Înainte: {a}.
+84	Recordul tău, înainte era {a}.
+85	Recordul tău la acest nivel: {a}.
+86	nord
+87	nord-est
+88	est
+89	sud-est
+90	sud
+91	sud-vest
+92	vest
+93	nord-vest
+94	Desenează tot din nou
+95	Exersează bucata
+96	Din nou bucata asta
+97	Încă o dată
+98	Din nou, cu model
+99	Acum fără model
+100	Înainte
+101	Acum doar cu puncte
+102	Nivel mai greu
+103	Înapoi la atlas
+104	Înapoi la atlas
+105	Gata pe azi
+106	Mergi la atlas
+107	Orașe
+108	Pune orașele pe hartă
+109	{n} din {z}: unde este {mesto}?
+110	{mesto}: nimerit, la numai {km} distanță.
+111	{mesto}: la {km} distanță.
+112	Setări
+113	Sunet și vibrații
+114	Sunete
+115	Muzică
+116	Vibrații
+117	Volumul sunetelor
+118	Volumul muzicii
+119	Încet
+120	Mediu
+121	Tare
+122	Limbă
+123	Despre date
+124	Formele de pe hartă provin din Natural Earth (public domain) și sunt simplificate ca să le poți desena cu degetul. Nu sunt potrivite pentru măsurători sau navigație.
+125	Șterge desenele, rezultatele, planul de recapitulare, setările, mesajele și statisticile.
+126	Șterge progresul
+127	Ștergi tot progresul?
+128	Șterge desenele, rezultatele, planul de recapitulare, setările, mesajele și statisticile. Acțiunea nu poate fi anulată.
+129	Păstrează
+130	Șterge tot
+131	Culoarea s-a estompat puțin. Un singur desen o readuce.
+132	Culorile s-au estompat puțin. Câte un desen o readuce pe fiecare.
+133	azi fără linie
+134	data trecută s-a potrivit doar cu puțin ajutor
+135	Încă {n} formă așteaptă până mâine.
+136	Încă {n} de forme așteaptă până mâine.
+137	Repetă și restul
+138	Totuși, o formă nouă
+139	Desenează din memorie: {co}
+140	merită încă o încercare
+141	râu
+142	insulă
+143	țară
+144	teritoriu
+145	Trage cu ochiul
+146	Ai tras cu ochiul. Mâine încearcă fără.
+147	Sunt prea multe linii una peste alta. Desenează forma dintr-o singură linie.
+148	Continent
+149	Ce se afișează
+150	Desenate: {n} din {z}
+151	Încă nu e nimic aici.
+152	cu lacăt
+153	Alt continent. Deocamdată e blocat.
+154	Toată lumea
+155	Europa
+156	Africa
+157	Asia
+158	America de Nord
+159	America de Sud
+160	Australia și Oceania
+161	Toate
+162	Țări
+163	Râuri
+164	Insule
+165	Forma asta e blocată deocamdată.
+166	Forma are două părți, începe cu oricare.
+167	Acum cealaltă parte. Începe din cercul ei plin.
+168	Marea Britanie
+169	Lipsește o parte întreagă: {cast}.
+170	Forma are două părți. Începe cu oricare și întoarce-te la începutul ei. Trece fiecare parte prin cercurile ei.
+171	{cast} nu e la locul potrivit, e prea mult spre {smer}.
+172	{cast} e prea mare.
+173	{cast} e prea mică.
+174	{cast} nu are forma potrivită. Uită-te unde cotește linia.
+175	Restul e completat pentru tine. Acum încearcă cu cercuri.
+176	Restul e completat pentru tine.
+177	Caută după nume
+178	Aici nu există o astfel de formă.
+179	Încă nu avem țara asta.
+180	Mărimea textului
+181	Ca pe telefon
+182	Redu mișcarea
+183	Doar numărători pe acest dispozitiv. Nimic nu se trimite de la sine.
+184	Deschideri ale jocului: {spusteni}. Desene: {kresby}. Zile cu desen: {dny}.
+185	Ține statistici
+186	Șterge statisticile
+187	Scrie dezvoltatorilor
+188	Se deschide aplicația ta de e-mail cu mesajul pregătit. Îl trimiți tu.
+189	Tipul mesajului
+190	Problemă
+191	Idee
+192	Îmi place
+193	Mesaj
+194	Deschide e-mailul
+195	Mesajul e salvat.
+196	Copiază adresa
+197	Adresa e copiată.
+198	Mesaje salvate
+199	Șterge mesajul
+200	Copiază
+201	Copiat. Poți lipi textul într-un mesaj sau într-un e-mail.
+202	Copierea nu funcționează aici. Textul e selectat, copiază-l manual.
+203	Politica de confidențialitate
+204	Mențiuni și licențe
+205	Hărți
+206	Fonturi
+207	Biblioteci
+208	Formele de pe hartă, public domain. Simplificate și adaptate pentru desenul cu degetul.
+209	Sursa: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Textul complet al licenței
+214	Textul licenței nu s-a încărcat.
+215	Verifică așa
+216	S-a unit, verific imediat.
+217	Verific în {n} s. Atinge foaia ca să desenezi mai departe.
+218	Linia ta nu a ajuns încă la capăt. Continuă sau verific-o așa cum e.
+219	Linia ta nu trece încă prin toate cercurile. Continuă sau verific-o așa cum e.
+220	Unește-o pentru mine
+221	Linia ta nu s-a întors încă la început. Continuă sau atinge „Unește-o pentru mine”.
+222	bucată de exersat
+223	Atlasul tău
+224	Mărește
+225	Micșorează
+226	Toată Europa
+227	{kde}, toată harta
+228	{kde}, țări desenate: {n} din {z}. Toate țările sunt în lista de sub hartă.
+229	Harta Europei, țări desenate: {n} din {z}. Toate țările sunt în lista de sub hartă.
+230	{kde} · țări: {n} din {z}
+231	Europa · țări: {n} din {z}
+232	Lume · țări: {n} din {z}
+233	{n} din {z}
+234	Toate formele și căutare
+235	Pe regiuni
+236	În jurul lumii
+237	Țări: {n} din {z}
+238	Urmează: {co}
+239	Stele lipsă
+240	{n} țară are deja trei stele
+241	{n} de țări au deja trei stele
+242	în atlasul tău
+243	se estompează
+244	Europa Centrală
+245	Europa de Vest
+246	Europa de Nord
+247	Europa de Sud
+248	Europa de Sud-Est
+249	Europa de Est
+250	Africa de Nord
+251	Africa de Vest
+252	Africa Centrală
+253	Africa de Est
+254	Africa Australă
+255	Asia de Vest
+256	Asia Centrală
+257	Asia de Sud
+258	Asia de Est
+259	Asia de Sud-Est
+260	{co}: repeți {kdy}
+261	Alt nivel
+262	Exersează o bucată
+263	conturul real
+264	Continuă de la capătul liniei tale înapoi până la început.
+265	Continuă de la capătul liniei tale până la celălalt capăt al râului.
+266	Deschide harta orașelor
+267	Țări
+268	Ce se afișează pe hartă
+269	{co}: orașe
+270	Harta orașelor: {co}. Toate orașele sunt în lista de sub hartă.
+271	Știi {n} din {z}
+272	știut
+273	{n} din {z}
+274	Câte orașe exersezi
+275	Toate ({n})
+276	Toate orașele
+277	Încă nu ai desenat țara asta. Harta orașelor îi va arăta conturul.
+278	Hartă: {co}. Săgețile mută punctul, Enter îl fixează.
+279	Corecte: {n} din {z}.
+280	Totul e la locul lui.
+281	Nu-i nimic, mai încearcă.
+282	punctul tău
+283	locul corect
+284	Încearcă din nou: {mesto}
+285	Runda următoare
+286	La harta orașelor
+287	Repetă orașele: {co}
+288	Harta Europei cu capitalele. Toate țările sunt în lista de sub hartă.
+289	Europa · orașe știute: {n} din {z}
+290	Orașele nu s-au încărcat. Mai încearcă o dată.
+291	orașul {mesto}
+292	Orașe: Wikidata (CC0) și institutele naționale de statistică. Granițe: Natural Earth.
+293	Primele {n}
+294	Înapoi la exersat: {co}.
+295	Unde numele nu a încăput, punctul are numărul din listă.
+296	Știi un oraș după ce îl nimerești în două runde diferite. Dacă îl ratezi mai târziu, se întoarce la exersat.
+297	Ratate: {co}.
+298	{mesto} ({km})

@@ -7,7 +7,7 @@ Stejná věta tvaru se překládá jednou. Jména jsou z jmena/jmena/<jazyk>.jso
 import json, os, pathlib, re, sys
 T = pathlib.Path(__file__).resolve().parent; PRIKAZ, J = sys.argv[1:3]; K = pathlib.Path(sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/kod/mapy-karty-preklad"))
 P = T / "prace" / J; cti = lambda p: json.loads(pathlib.Path(p).read_text(encoding="utf-8")); DAVKA = 24000
-SEVER = ("sv", "da", "nb", "fi"); TIS = dict(sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
+SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
 UI = ["texty", "karty-texty", "kout-texty", "nabidka-texty", "oslava-texty", "vyprava-texty", "zasady"]
 def listy(o, c=()):
     if isinstance(o, str): yield c, o
@@ -105,16 +105,18 @@ def kontrola():
         if "\u00a0" in e and k[0] == "ui" and "\u00a0" not in p: var.append(f"{n} pevná mezera: {p[:60]}")
         if J in TIS:   # jednotně: cirka 41 000
             t, od = TIS[J]; p = re.sub(rf"\b(\d+)[ \u00a0]{t}\b", lambda m: m[1] + od + "000", p)
-            if J == "da" and k[0] != "ui": p = re.sub(r"(?<![\d,.])(\d{1,3})[ \u00a0](?=\d{3}(?!\d))", "\\1.", p)
+            if J in ("da", "ro") and k[0] != "ui": p = re.sub(r"(?<![\d,.])(\d{1,3})[ \u00a0](?=\d{3}(?!\d))", "\\1.", p)
+        if J in RIMSKE and k[0] != "ui": q0, p = p, re.sub(r"\b(?:X{0,2}(?:IX|IV|V?I{0,3}))\b(?=-lea|$|[ ,.;-])", lambda m: str(sum({"I": 1, "V": 5, "X": 10}[c] * (-1 if m[0][i + 1:i + 2] and {"I": 1, "V": 5, "X": 10}[m[0][i + 1]] > {"I": 1, "V": 5, "X": 10}[c] else 1) for i, c in enumerate(m[0]))) if m[0] and J != "hu" and "entur" in e else m[0], p)
+        else: q0 = p
         e0, e = e, re.sub(r"(\d+)(?:st|nd|rd|th)[ -]centur(?:y|ies)", lambda m: f"{int(m[1]) - 1}00", e) if J in SEVER else e; e = re.sub(r"([\d.,]+) thousand", lambda m: m[1] + "000" if "." not in m[1] else m[0], e)
         ce = lambda s: sorted(re.sub(r"\D", "", x) for x in re.findall(r"\d[\d.,\u00a0\u202f ]*", s))
         if k[0] != "ui" and "".join(ce(p)) != "".join(ce(e)): var.append(f"{n} čísla: {e[:70]} → {p[:70]}")
-        e = e0
+        e, p = e0, q0
         if d == "nápověda" and len(p) > 90: zle.append(f"{n} nápověda {len(p)} znaků: {p}")
         if d == "název kusu" and len(p) > 45: var.append(f"{n} název {len(p)}: {p}")
         if len(p) > 1.6 * len(e) + 12: var.append(f"{n} dlouhé ({len(e)}→{len(p)}): {p[:70]}")
         if p == e and len(e) > 25: var.append(f"{n} stejné jako anglicky: {p[:60]}")
-        if J in SEVER: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
+        if J in SEVER or J in TIS: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
         if d == "udaje.obyvatel" and J in TIS: p = re.sub("[\u00a0.]000\\b(?!\u00a0)", "\u00a0" + TIS[J][0], p)   # karty.py chce počet lidí zaokrouhleně slovem
         o[k] = e[:len(e) - len(e.lstrip())] + p.strip() + e[len(e.rstrip()):]   # mezery na kraji (oddělovač ve výčtu) drží podle angličtiny
     for n in pr: zle.append(f"{n} navíc")
@@ -125,9 +127,14 @@ def kontrola():
     print(len(o), "z", len(U), "přeloženo |", len(zle), "chyb,", len(var), "upozornění"); return o, zle, var
 def dosad(vzor, cesta, o):
     return {k: dosad(v, cesta + (k,), o) for k, v in vzor.items()} if isinstance(vzor, dict) else [dosad(v, cesta + (i,), o) for i, v in enumerate(vzor)] if isinstance(vzor, list) else o.get(cesta, vzor)
+def mnozne(o):   # ro: tvar few je other bez „de“ (2 țări × 20 de țări)
+    if isinstance(o, list): return [mnozne(v) for v in o]
+    if not isinstance(o, dict): return o
+    o = {k: mnozne(v) for k, v in o.items()}
+    return {"one": o["one"], "few": re.sub(r"(\{\w+\})([ \u00a0])de ", r"\1\2", o["other"]), **{k: v for k, v in o.items() if k != "one"}} if set(o) == {"one", "other"} else o
 def pis(p, x): p.write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 def vloz(o):
-    for u in UI: pis(K / f"app/{u}/{J}.json", dosad(cti(K / f"app/{u}/en.json"), ("ui", u), o))
+    for u in UI: x = dosad(cti(K / f"app/{u}/en.json"), ("ui", u), o); pis(K / f"app/{u}/{J}.json", mnozne(x) if J == "ro" else x)
     vz, tv = cti(K / "data/jazyky/de.json"), tvary(); d = {"tvary": dict(sorted(JM["tvary"].items())), "mesta": dict(sorted(JM["mesta"].items()))}
     d["vety"] = {k: o["v", tv[k]["veta"]["en"]] for k in vz["vety"]}; d["kusy"] = {k: [{"jmeno": o["j", q["jmeno"]["en"]], "pomucka": o["h", q["pomucka"]["en"]]} for q in tv[k]["kusy"] + [q for c in tv[k].get("casti") or [] for q in c["kusy"]]] for k in vz["kusy"]}
     d["casti"] = {k: [o["casti", k, i] for i in range(len(v))] for k, v in vz["casti"].items()}; d["hranice"] = {e: o["n", e] for e in vz["hranice"]}; pis(K / f"data/jazyky/{J}.json", d)

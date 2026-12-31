@@ -1,0 +1,342 @@
+1	Vissza
+2	{n}%
+3	{n} km
+4	{n} mérföld
+5	{n} mérföld
+6	ma
+7	holnap
+8	{n} nap múlva
+9	{n} nap múlva
+10	Ma
+11	Ismétlés
+12	Rajzolj tovább
+13	Van egy befejezetlen rajzod: {co}. A vonalad még megvan.
+14	Kezdd az első formával. Kövesd a vonalát, aztán próbáld meg csak pontokkal.
+15	Új forma: {co}
+16	Mára ennyi elég. Semmi sem vész el.
+17	Mára nem vár több feladat.
+18	legutóbb nem volt pontos
+19	ma vonal nélkül
+20	ideje felfrissíteni
+21	Ma már sokat rajzoltál. Új formát még hozzáadhatsz, csak holnap több lesz az ismételnivaló.
+22	Előbb rajzold le emlékezetből a három új formát. Most is hozzáadhatsz még, de akkor több forma vár majd rád.
+23	Minden formát megrajzoltál.
+24	Minden megnyitott formát megrajzoltál.
+25	Ma már sokat rajzoltál. Ha van kedved, folytasd, csak holnap több lesz az ismételnivaló.
+26	Három forma vár arra, hogy először rajzold le emlékezetből. Rajzolhatsz még egyet, de akkor több forma vár majd rád.
+27	Közép-Európa
+28	Európa
+29	Világ
+30	még nincs megrajzolva
+31	A haladásod most nem mentődik. Ha bezárod a játékot, elvész.
+32	Az utolsó mentés megsérült. Biztonsági mentésből folytatod.
+33	Kövesd
+34	Pontokkal
+35	Kevesebb pont
+36	Két pont
+37	Pontok nélkül
+38	Az egész vonal látszik.
+39	Pontok minden darab mentén.
+40	Pontok csak ott, ahol a darabok találkoznak.
+41	Vaktérkép, mindössze két ponttal.
+42	Csak a kezdőpont, más pont nincs.
+43	Rajzold le először
+44	Rajzolj
+45	Szintek
+46	legjobb: {p}
+47	Nézd meg jól. A forma eltűnik, és te rajzolod le.
+48	Folytasd a vonalad végétől a másik gyűrűig.
+49	Folytasd a vonalad végén lévő gyűrűnél, vagy töröld a vonalat.
+50	Pótold ezt a darabot: {kus}. {pomucka}
+51	Kövesd a vonalat a gyűrűk között: {kus}. {pomucka}
+52	Kövesd a vonalat körbe, vissza a kezdőpontig. A teli gyűrűnél kezdj.
+53	Kövesd a vonalat a teli gyűrűtől a másik végéig, és ott emeld fel az ujjad.
+54	Rajzold le a körvonalat az összes gyűrűn át, és térj vissza a kezdőponthoz.
+55	Rajzold le a folyót az összes gyűrűn át, a telitől a másik végéig.
+56	Rajzold le mindkét gyűrűn át, vissza a kezdőpontig: {co}.
+57	Rajzold le az egész folyót az egyik gyűrűtől a másikig.
+58	Rajzold le emlékezetből az egész körvonalat. A gyűrűnél kezdődik.
+59	Rajzold le emlékezetből az egész folyót. A gyűrűnél kezdődik.
+60	Rajzlap: {co}
+61	Vissza
+62	Törlés
+63	Puskázz: a forma egy pillanatra megjelenik
+64	A vonalad törölve.
+65	Visszaállítás
+66	3 csillagból {n}
+67	a te vonalad
+68	a valódi
+69	A szaggatott szakasz nem számít az értékelésbe.
+70	Túl rövid a vonal, próbáld újra.
+71	A körvonal nem ott ér véget, ahol kezdődött. Legközelebb vidd vissza egészen a kezdőpontig.
+72	Hiányoznak a kanyarok. Figyeld, hol fordul a vonal.
+73	Megvan a forma, de az egész elcsúszott, kb. ennyivel: {km}. Irány: {smer}.
+74	Megvan a forma, csak túl nagy.
+75	Megvan a forma, csak túl kicsi.
+76	Az egész a helyén van.
+77	A legnagyobb eltérés: {kus}, kb. {km}.
+78	Majdnem. A legnagyobb eltérés: {kus}, kb. {km}.
+79	Megvan. A legnagyobb eltérés: {kus}, kb. {km}.
+80	Ez a darab a helyén van.
+81	Kb. {km} eltérés.
+82	Korábban {km} volt.
+83	Korábban: {a}.
+84	Ez a legjobb eredményed, korábban: {a}.
+85	A legjobb eredményed ezen a szinten: {a}.
+86	észak
+87	északkelet
+88	kelet
+89	délkelet
+90	dél
+91	délnyugat
+92	nyugat
+93	északnyugat
+94	Rajzold újra az egészet
+95	Gyakorold ezt a darabot
+96	Újra ezt a darabot
+97	Még egyszer
+98	Újra, mintával
+99	Most minta nélkül
+100	Tovább
+101	Most csak pontokkal
+102	Nehezebb szint
+103	Vissza az atlaszhoz
+104	Vissza az atlaszhoz
+105	Mára kész
+106	Irány az atlasz
+107	Városok
+108	Helyezz el városokat
+109	{n} / {z}: hol van {mesto}?
+110	{mesto}: találat, csak {km} eltérés.
+111	{mesto}: {km} eltérés.
+112	Beállítások
+113	Hang és rezgés
+114	Hangok
+115	Zene
+116	Rezgés
+117	Hangok hangereje
+118	Zene hangereje
+119	Halk
+120	Közepes
+121	Hangos
+122	Nyelv
+123	Az adatokról
+124	A térképformák a Natural Earth adataiból származnak (public domain), és egyszerűsítettük őket, hogy ujjal is le lehessen rajzolni. Mérésre és navigációra nem alkalmasak.
+125	Törli a rajzokat, az eredményeket, az ismétlési tervet, a beállításokat, az üzeneteket és a statisztikát.
+126	Haladás törlése
+127	Törlöd az összes haladást?
+128	Törli a rajzokat, az eredményeket, az ismétlési tervet, a beállításokat, az üzeneteket és a statisztikát. Ezt nem lehet visszavonni.
+129	Megtartom
+130	Minden törlése
+131	A szín kicsit megfakult. Egyetlen rajz visszahozza.
+132	A színek kicsit megfakultak. Mindegyiket egyetlen rajz visszahozza.
+133	ma vonal nélkül
+134	legutóbb csak segítséggel sikerült
+135	Még {n} vár holnapig.
+136	Még {n} vár holnapig.
+137	Ismételd át a többit is
+138	Mégis új forma
+139	Rajzold le emlékezetből: {co}
+140	megér még egy próbát
+141	folyó
+142	sziget
+143	ország
+144	terület
+145	Puskázz
+146	Most puskáztál. Holnap próbáld meg nélküle.
+147	Túl sok vonal van egymáson. Rajzold le a formát egyetlen vonallal.
+148	Kontinens
+149	Mit mutasson
+150	Megrajzolva: {n} / {z}
+151	Itt még nincs semmi.
+152	zárolva
+153	Egy másik kontinens. Egyelőre zárolva.
+154	Az egész világ
+155	Európa
+156	Afrika
+157	Ázsia
+158	Észak-Amerika
+159	Dél-Amerika
+160	Ausztrália és Óceánia
+161	Mind
+162	Országok
+163	Folyók
+164	Szigetek
+165	Ez a forma egyelőre zárolva van.
+166	A forma két részből áll, bármelyikkel kezdheted.
+167	Most a másik rész. A saját teli gyűrűjénél kezdd.
+168	Nagy-Britannia
+169	Egy egész rész hiányzik: {cast}.
+170	A forma két részből áll. Bármelyikkel kezdheted, és térj vissza a kezdőpontjához. Mindegyik részt a saját gyűrűin át vezesd.
+171	{cast} rossz helyen van, túlságosan elcsúszott. Irány: {smer}.
+172	{cast} túl nagy.
+173	{cast} túl kicsi.
+174	{cast} formája nem jó. Figyeld, hol kanyarodik a vonal.
+175	A többit megrajzoltuk helyetted. Most próbáld meg a gyűrűkkel.
+176	A többit megrajzoltuk helyetted.
+177	Keresés név szerint
+178	Itt nincs ilyen forma.
+179	Ez az ország még nincs meg nálunk.
+180	Betűméret
+181	Mint a telefonon
+182	Kevesebb mozgás
+183	Csak számlálók ezen az eszközön. Maguktól nem mennek el sehova.
+184	Játékindítások: {spusteni}. Rajzok: {kresby}. Rajzolós napok: {dny}.
+185	Statisztika számlálása
+186	Statisztika törlése
+187	Írj a fejlesztőknek
+188	Megnyílik a levelezőappod a kész üzenettel. Te magad küldöd el.
+189	Üzenet típusa
+190	Hiba
+191	Ötlet
+192	Tetszik
+193	Üzenet
+194	E-mail megnyitása
+195	Az üzenet mentve.
+196	Cím másolása
+197	Cím másolva.
+198	Mentett üzenetek
+199	Üzenet törlése
+200	Másolás
+201	Másolva. Beillesztheted egy üzenetbe vagy e-mailbe.
+202	Itt nem működik a másolás. A szöveg ki van jelölve, másold ki kézzel.
+203	Adatvédelmi tájékoztató
+204	Közreműködők és licencek
+205	Térképek
+206	Betűtípusok
+207	Programkönyvtárak
+208	Térképformák, public domain. Egyszerűsítve és az ujjal rajzoláshoz igazítva.
+209	Forrás: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	A licenc teljes szövege
+214	A licenc szövege nem töltődött be.
+215	Értékeld így
+216	Összeért, máris értékeljük.
+217	Értékelés {n} s múlva. Ha még rajzolnál, érintsd meg a papírt.
+218	A vonalad még nem ért célba. Folytasd, vagy értékeltesd így.
+219	A vonalad még nem megy át az összes gyűrűn. Folytasd, vagy értékeltesd így.
+220	Kösd össze helyettem
+221	A vonalad még nem ért vissza a kezdőponthoz. Folytasd, vagy koppints erre: Kösd össze helyettem.
+222	gyakorolni való darab
+223	A te atlaszod
+224	Nagyítás
+225	Kicsinyítés
+226	Egész Európa
+227	Egész {kde}
+228	{kde}, megrajzolva {n} / {z} ország. Az összes ország listája a térkép alatt van.
+229	Európa térképe, megrajzolva {n} / {z} ország. Az összes ország listája a térkép alatt van.
+230	{kde} · {n} / {z} ország
+231	Európa · {n} / {z} ország
+232	Világ · {n} / {z} ország
+233	{n} / {z}
+234	Minden forma és keresés
+235	Régiók szerint
+236	A világ körül
+237	{n} / {z} ország
+238	Következő: {co}
+239	Hiányzó csillagok
+240	{n} országnak már megvan a három csillaga
+241	{n} országnak már megvan a három csillaga
+242	az atlaszodban
+243	halványul
+244	Közép-Európa
+245	Nyugat-Európa
+246	Észak-Európa
+247	Dél-Európa
+248	Délkelet-Európa
+249	Kelet-Európa
+250	Észak-Afrika
+251	Nyugat-Afrika
+252	Közép-Afrika
+253	Kelet-Afrika
+254	Afrika déli része
+255	Nyugat-Ázsia
+256	Közép-Ázsia
+257	Dél-Ázsia
+258	Kelet-Ázsia
+259	Délkelet-Ázsia
+260	Ismétlés {kdy}: {co}
+261	Másik szint
+262	Gyakorolj egy darabot
+263	valódi körvonal
+264	Folytasd a vonalad végétől vissza a kezdőpontig.
+265	Folytasd a vonalad végétől a folyó másik végéig.
+266	Várostérkép megnyitása
+267	Országok
+268	Mit mutasson a térkép
+269	{co}: városok
+270	Várostérkép: {co}. Az összes város listája a térkép alatt van.
+271	Ennyit tudsz: {n} / {z}
+272	tudod
+273	{n} / {z}
+274	Hány várost gyakorolsz
+275	Mind: {n}
+276	Minden város
+277	Ezt az országot még nem rajzoltad le. A várostérkép megmutatja a körvonalát.
+278	Térkép: {co}. A nyílbillentyűkkel mozgatod a pontot, az Enterrel leteszed.
+279	Helyes: {n} / {z}.
+280	Minden a helyén van.
+281	Semmi baj, próbáld újra.
+282	a te pontod
+283	a helyes hely
+284	Próbáld újra: {mesto}
+285	Következő kör
+286	A várostérképhez
+287	Városok ismétlése: {co}
+288	Európa térképe a fővárosokkal. Az összes ország listája a térkép alatt van.
+289	Európa · {n} / {z} várost tudsz
+290	A városok nem töltődtek be. Próbáld újra.
+291	{mesto} városa
+292	Városok: Wikidata (CC0) és nemzeti statisztikai hivatalok. Határok: Natural Earth.
+293	Az első {n}
+294	Újra gyakorolni való: {co}.
+295	Ahol a név nem fért el, a pont mellett a listabeli száma áll.
+296	Egy várost akkor tudsz, ha két különböző körben is eltalálod. Ha később elvéted, visszakerül a gyakorlásba.
+297	Nem talált: {co}.
+298	{mesto} ({km})
+299	Kövesd az ujjaddal: {co}.
+300	Bármikor felemelheted az ujjad, aztán folytasd ott, ahol a vonal véget ér.
+301	Rajzolj a gyűrűkön át. Elég nagyjából.
+302	Rajzold le emlékezetből: {co}.
+303	Csak ez a darab {kde}, közelről és vonallal. Egyetlen darab, és kész is vagy.
+304	Már a térképen van! A gyűrűk megmaradnak.
+305	Sikerült: {co}! Szinte minden egyezik.
+306	Már a térképen van!
+307	Próbáld meg még egyszer a vonal mentén.
+308	Előbb próbáld meg a vonalat követve.
+309	Ez a darab kész.
+310	Egyezik!
+311	Ott marad a térképeden.
+312	Próbáld vonal nélkül
+313	Tovább a térképre
+314	Kívülről tudom
+315	Kövesd a vonalat
+316	Vissza a térképre
+317	bal felül
+318	felül
+319	jobb felül
+320	bal oldalt
+321	középen
+322	jobb oldalt
+323	bal alul
+324	alul
+325	jobb alul
+326	Kezdd itt
+327	Válaszd ki a következő országot.
+328	Másik kontinens
+329	Másik ország
+330	Térkép, megrajzolva: {co}.
+331	Mára kész
+332	Ma egy ország. A tiéd marad.
+333	Ma {n} ország. A tieid maradnak.
+334	Most nem
+335	Emlékeztess holnap
+336	Olvasás és mozgás
+337	Játék
+338	Alkalmazás
+339	Rajzold akkorára, amekkorára csak tudod.
+340	Rajzold akkorára, amekkorára csak tudod.
+341	próbáld újra
+342	Utolsó próba: {a}. Fuss neki újra.

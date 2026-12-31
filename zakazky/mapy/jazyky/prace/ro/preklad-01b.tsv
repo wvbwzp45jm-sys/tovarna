@@ -1,0 +1,335 @@
+299	Urmează linia cu degetul: {co}.
+300	Ridică degetul oricând vrei și continuă de unde se termină linia.
+301	Desenează trecând prin cercuri. E bine și aproximativ.
+302	Desenează din memorie: {co}.
+303	Doar bucata asta {kde}, de aproape și cu linie. O singură bucată și ai terminat.
+304	E pe hartă! Cercurile rămân.
+305	Ți-a ieșit: {co}! Aproape totul se potrivește.
+306	E pe hartă!
+307	Mai încearcă o dată pe linie.
+308	Încearcă mai întâi să urmezi linia.
+309	Bucata asta e gata.
+310	Se potrivește!
+311	Rămâne pe harta ta.
+312	Încearcă fără linie
+313	Mai departe, la hartă
+314	O știu pe de rost
+315	Urmează linia
+316	Înapoi la hartă
+317	în stânga sus
+318	în partea de sus
+319	în dreapta sus
+320	în stânga
+321	în mijloc
+322	în dreapta
+323	în stânga jos
+324	în partea de jos
+325	în dreapta jos
+326	Începe aici
+327	Alege următoarea țară.
+328	Alt continent
+329	Altă țară
+330	Hartă, desenate: {co}.
+331	Gata pe azi
+332	O țară azi. Rămâne a ta.
+333	{n} de țări azi. Rămân ale tale.
+334	Nu acum
+335	Amintește-mi mâine
+336	Citire și mișcare
+337	Joc
+338	Aplicație
+339	Desenează cât poți de mare.
+340	Desenează cât poți de mare.
+341	mai încearcă
+342	Ultima încercare: {a}. Mai încearcă o dată.
+343	Mută pe alt telefon
+344	Progresul tău se mută printr-un cod text. Nu ai nevoie de cont sau de rețea.
+345	De pe acest telefon
+346	Creează un cod și trimite-l pe celălalt telefon. Nu conține achiziții, mesaje sau statistici.
+347	Creează codul
+348	Codul tău
+349	Copiază
+350	Trimite
+351	Codul e copiat.
+352	Copierea nu funcționează aici. Codul e selectat, copiază-l manual.
+353	Pe acest telefon
+354	Lipește codul de pe celălalt telefon
+355	Citește codul
+356	Țări
+357	Orașe
+358	Fișe
+359	În cod: {a}. Acum pe acest telefon: {b}.
+360	Progresul de pe acest telefon va fi înlocuit cu cel din cod.
+361	Înlocuiește progresul
+362	Progresul tău a fost înlocuit. Poți anula până începi să desenezi.
+363	Anulează
+364	Progresul tău nu a putut fi salvat. Nu s-a schimbat nimic.
+365	Lipește mai întâi un cod.
+366	Acesta nu este un cod Mapemo. Nu s-a schimbat nimic.
+367	Codul e incomplet sau are o eroare. Copiază din nou tot codul.
+368	E prea lung ca să fie un cod. Nu s-a schimbat nimic.
+369	Codul e dintr-o versiune mai nouă a jocului. Actualizează mai întâi Mapemo pe acest telefon.
+370	Acest telefon nu poate despacheta codul. Actualizează-i sistemul.
+371	Distribuie imaginea
+372	Imagine
+373	Distribuie
+374	Închide
+375	Imaginea a fost descărcată.
+376	Imaginea nu a putut fi distribuită.
+377	,
+378	: {co}
+379	Știi destule țări pentru primul tău râu.
+380	Desenează doar bucata portocalie de pe harta mică.
+381	Ține minte forma.
+382	Am înțeles, desenez
+383	Doar bucata portocalie.
+384	Cel mai departe e o bucată {kde}, la circa {km}.
+385	Aproape. Cel mai departe e o bucată {kde}, la circa {km}.
+386	Ți-a ieșit. Cel mai departe e o bucată {kde}, la circa {km}.
+387	Până acum ai {n} țară
+388	Până acum ai {n} de țări
+389	Următoarea țară: {co}
+390	Frumos lucrat
+391	Adaugă azi: {co}
+392	Adaugă: {co}
+393	Găsește orașele: {co}
+394	Lumea ta
+395	Granițe desenate
+396	Fără puncte
+397	{n} țară
+398	{n} de țări
+399	circa {co}
+400	Încotro mai departe?
+401	Alege următoarea țară
+402	vecin: {co}
+403	Desenează: {co}
+404	Ce-o să fie?
+405	Nu e {co}. Încearcă alta.
+406	Da, e {co}.
+407	Timpul tău: {cas}.
+408	Cel mai bun timp: {cas}.
+409	Nou record de timp: {cas}.
+410	Adaugă în atlas
+411	Așezare: {kde}. Vecini: {co}.
+412	Așezare: {kde}. Cele mai apropiate țări din joc: {co}.
+413	Să începem de acasă: {co}.
+414	Țara ta nu e în joc. Cea mai apropiată: {co}.
+415	Celelalte forme sunt blocate deocamdată.
+416	Începe
+417	Țara mea
+418	Alege-ți țara. Harta crește de acolo.
+419	Asta e țara ta: {co}?
+420	Harta va crește de aici. Păstrezi tot ce ai desenat.
+421	Da
+422	Nu, las-o așa
+423	Harta crește de la țara asta spre vecinii ei.
+424	{k} din {n}
+425	{k} din {n}
+426	Insula asta încă nu se potrivește. Mai încearcă sau termin-o mai târziu.
+427	Urmează: {co}
+428	Termină mai târziu
+429	Pune totul laolaltă
+430	Hartă mică: {co}
+431	Se desenează insulă cu insulă: {co}.
+432	Insulele sunt la locurile lor.
+433	Cele mici s-au completat singure.
+434	Adaugă insulele
+435	Termină: {co}, {kolik}
+436	Cel mai slab: {co}, {p}.
+437	partea continentală
+438	Corectează: {co}
+439	Alte țări neterminate
+440	{kde} · țări și teritorii: {n} din {z}
+441	Lume · țări și teritorii: {n} din {z}
+442	{kde}, țări și teritorii desenate: {n} din {z}. Toate sunt în lista de sub hartă.
+443	{n} teritoriu
+444	{n} de țări și teritorii
+445	Până acum ai {co}
+446	Azi: {co}. Rămân ale tale.
+447	Trage pe hartă, punctul stă deasupra degetului.
+448	Punctul mov e locul corect.
+449	Cel mai departe: {kus}.
+450	Aproape. Cel mai departe: {kus}.
+451	Ți-a ieșit. Cel mai departe: {kus}.
+452	Cel mai departe e o bucată {kde}.
+453	Aproape. Cel mai departe e o bucată {kde}.
+454	Ți-a ieșit. Cel mai departe e o bucată {kde}.
+455	Statele din SUA
+456	stat din SUA
+457	Alege următorul stat
+458	Alege următorul stat.
+459	Alt stat
+460	Landurile Germaniei
+461	land german
+462	Alege următorul land
+463	Alege următorul land.
+464	Alt land
+465	Dincolo de graniță
+466	departe de celelalte
+467	Harta nu s-a încărcat. Mai încearcă o dată.
+468	Înapoi: {co}
+469	vine odată cu {co}
+470	Bucățile sunt la locurile lor.
+471	Bucata asta încă nu se potrivește. Mai încearcă sau termin-o mai târziu.
+472	Se desenează bucată cu bucată: {co}.
+473	{co}:
+474	Fișă deblocată: {co}
+475	Recordul tău
+476	Desenează: {co}
+477	Arată în atlas
+478	Desenul tău: {co}
+479	Puncte de sprijin: {co}
+480	{co} pe hartă
+481	Cum recunoști forma
+482	Cum arată locul
+483	Poveste
+484	Două stele deblochează fișa.
+485	Desenează de cel puțin două stele: {co}. Deblochezi povestea, fotografia și datele.
+486	Desenează de cel puțin două stele: {co}. Deblochezi povestea și datele.
+487	Fișa se deblochează când nimerești prima dată orașul pe hartă.
+488	Închide
+489	Surse
+490	Date
+491	Poveste
+492	Granițe
+493	Foto
+494	public domain
+495	redimensionată
+496	decupată
+497	culori ajustate
+498	retușată
+499	Versiunea modificată are aceeași licență, {licence}.
+500	Capitală
+501	Cel mai mare oraș
+502	Suprafață
+503	Vecini
+504	Lungime
+505	Trece prin
+506	Se varsă în
+507	Mare
+508	Populație
+509	Așezare
+510	fișă deblocată
+511	încă fără fișă
+512	o primești la două stele
+513	Fișe deblocate
+514	Fișe
+515	{n} din {z}
+516	Tipul fișei
+517	Toate
+518	Țări
+519	Râuri și insule
+520	Orașe
+521	Caută
+522	Deblocate
+523	Le primești la două stele
+524	Fișe de orașe: găsește orașul pe hartă
+525	Nu s-a găsit nimic.
+526	Noutate: fișe pentru țări și orașe. Ai deja {n} fișă.
+527	Noutate: fișe pentru țări și orașe. Ai deja {n} de fișe.
+528	Aruncă o privire
+529	Tot colțul
+530	Desenează din memorie: {co}. Oriunde, forma se așază singură la locul ei.
+531	Acum alături: {co}. Fă-le să se potrivească.
+532	Desenează mai mare.
+533	Toate trei se potrivesc.
+534	{co}: locul corect e cu {km} mai spre {smer}.
+535	{co}: în realitate, suprafața e mai mică.
+536	{co}: în realitate, suprafața e mai mare.
+537	{co}: forma diferă cel mai mult.
+538	{co}: spre {smer} de prima țară.
+539	{co}: în ce direcție față de prima țară ({k})?
+540	Continuă de la capătul liniei.
+541	Mai încearcă
+542	Învață să desenezi din memorie: {zeme} și {cela}
+543	Învață să desenezi din memorie {cela}
+544	{n} râu
+545	{n} de râuri
+546	{n} insulă
+547	{n} de insule
+548	{n} oraș
+549	{n} de orașe
+550	Ai deja gratuit: {co}
+551	Gratuit chiar acum: {co}
+552	Plătești o singură dată. Fără abonament.
+553	Continentele cumpărate anterior nu se scad din prețul atlasului.
+554	Cumpără {co}
+555	Cumpără {co} cu {cena}
+556	Restabilește achizițiile
+557	Achizițiile rămân ale tale. Le recuperezi cu „Restabilește achizițiile”.
+558	Achiziții restabilite: {co}
+559	Nu s-a găsit nicio achiziție anterioară.
+560	Achiziția așteaptă aprobarea.
+561	Nu a mers. Mai încearcă o dată.
+562	Prețul nu poate fi încărcat acum.
+563	Cumpărat, dar harta nu s-a încărcat. Repornește jocul.
+564	Mai încearcă
+565	Achiziție de test, nu se plătește nimic.
+566	Deblochează
+567	Închide
+568	O foaie în plus pentru o reclamă
+569	Acum nu e nicio reclamă. Încearcă mai târziu.
+570	Europa
+571	Africa
+572	Asia
+573	America de Nord
+574	America de Sud
+575	alte țări din Europa
+576	alte țări din Africa
+577	alte țări din Asia
+578	alte țări din America de Nord
+579	alte țări din America de Sud
+580	tot atlasul
+581	alte țări
+582	Primești: {co}
+583	Tot atlasul adaugă: {co}
+584	Continentul tău de acasă e gratuit: {kde}
+585	Unele țări mici nu sunt în joc (de exemplu {co}).
+586	{kde} e a ta
+587	Tot atlasul e al tău
+588	Tot atlasul
+589	Deblocat: {co}
+590	Desenează: {zeme}
+591	Arată pe hartă
+592	Achiziții
+593	cumpărat
+594	acasă, gratuit
+595	{kde} e completă
+596	{kde} sunt complete
+597	{kde}: toată harta cu ștampilă, {n} din {n}
+598	țară
+599	țări
+600	teritoriu
+601	țări și teritorii
+602	precizie medie
+603	cel mai reușit desen, {p}
+604	zi de la primul tău desen
+605	zile de la primul tău desen
+606	Reia sărbătoarea
+607	Călătorie
+608	Traseele mele
+609	{od} → {kam}
+610	Traseu: {od}, destinația {kam}
+611	Țări de traversat
+612	barca de max. {n}×
+613	Desenează un traseu de la punctul portocaliu la destinație, prin țările de sub hartă.
+614	De data asta fără granițe. Pe unde trec?
+615	Destinația nu e pe hartă. Du traseul până unde crezi că se află.
+616	E aici
+617	Începe din punctul portocaliu, {co}.
+618	Continuă de la capătul liniei.
+619	Mai încearcă
+620	Exact după plan.
+621	La țintă. {co}: la {km} de capătul liniei.
+622	{co}: la {km} de linia ta, spre {smer}.
+623	{co}: la {km} de capătul liniei, spre {smer}.
+624	Destinația e în altă parte. {co}: la {km} de capătul liniei, spre {smer}.
+625	În afara planului: {co}.
+626	Țări în afara planului: {n}.
+627	O parte a trecut peste mare.
+628	Drumuri cu barca: {n}. Ajung {z}.
+629	traversată
+630	ratată
+631	Ești aici: {co}. Încotro mai departe?
+632	{co}, cu barca
+633	altă țară
