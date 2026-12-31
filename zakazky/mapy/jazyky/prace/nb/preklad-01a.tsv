@@ -1,0 +1,329 @@
+1	Tilbake
+2	{n} %
+3	{n} km
+4	{n} mile
+5	{n} miles
+6	i dag
+7	i morgen
+8	om {n} dag
+9	om {n} dager
+10	I dag
+11	Repeter
+12	Tegn videre
+13	Du har en uferdig tegning: {co}. Streken din er der fortsatt.
+14	Start med den første formen din. Følg linjen, og prøv deretter med bare prikker.
+15	Ny form: {co}
+16	Det holder for i dag. Ingenting går tapt.
+17	Ingenting mer venter i dag.
+18	den bommet sist
+19	i dag uten linjen
+20	på tide å friske den opp
+21	Du har gjort mye i dag. Du kan fortsatt legge til en ny form, men da blir det mer å repetere i morgen.
+22	Tegn de tre nye formene dine etter hukommelsen først. Du kan legge til flere nå, men da blir det flere former som venter på deg.
+23	Du har tegnet alle formene.
+24	Du har tegnet alle formene som er låst opp.
+25	Du har gjort mye i dag. Tegn gjerne videre, det blir bare mer å repetere i morgen.
+26	Tre former venter på å bli tegnet etter hukommelsen for første gang. Du kan tegne en til, men da blir det flere former som venter på deg.
+27	Sentral-Europa
+28	Europa
+29	Verden
+30	ikke tegnet ennå
+31	Fremgangen din blir ikke lagret akkurat nå. Den går tapt når du lukker spillet.
+32	Den siste lagringen var skadet. Du fortsetter fra en sikkerhetskopi.
+33	Følg
+34	Med prikker
+35	Færre prikker
+36	To prikker
+37	Uten prikker
+38	Hele linjen er synlig.
+39	Prikker langs hver bit.
+40	Prikker bare der bitene møtes.
+41	Et blankt kart med bare to prikker.
+42	Startpunktet og ingen andre prikker.
+43	Tegn den for første gang
+44	Tegn
+45	Nivåer
+46	beste {p}
+47	Ta en titt. Formen forsvinner, og så tegner du den.
+48	Fortsett fra enden av streken din til den andre ringen.
+49	Fortsett ved ringen i enden av streken din, eller tøm.
+50	Fyll inn biten: {kus}. {pomucka}
+51	Følg linjen mellom ringene: {kus}. {pomucka}
+52	Følg linjen hele veien rundt til starten. Begynn ved den fylte ringen.
+53	Følg linjen fra den fylte ringen til den andre enden, og løft fingeren der.
+54	Tegn omrisset gjennom alle ringene og gå tilbake til starten.
+55	Tegn elva gjennom alle ringene, fra den fylte til den andre enden.
+56	Tegn {co} gjennom begge ringene og tilbake til starten.
+57	Tegn hele elva fra den ene ringen til den andre.
+58	Tegn hele omrisset etter hukommelsen. Det starter ved ringen.
+59	Tegn hele elva etter hukommelsen. Den starter ved ringen.
+60	Tegneark: {co}
+61	Angre
+62	Tøm
+63	Tjuvtitt: vis formen et øyeblikk
+64	Streken din er fjernet.
+65	Hent den tilbake
+66	{n} av 3 stjerner
+67	streken din
+68	den virkelige
+69	Den stiplede strekningen teller ikke med.
+70	Streken er for kort, prøv igjen.
+71	Omrisset slutter ikke der det begynte. Neste gang tar du det helt tilbake til starten.
+72	Svingene mangler. Se etter hvor linjen bøyer av.
+73	Formen sitter, men hele ligger omtrent {km} for langt mot {smer}.
+74	Formen sitter, den er bare for stor.
+75	Formen sitter, den er bare for liten.
+76	Alt stemmer.
+77	Største avvik: {kus}, omtrent {km}.
+78	Nesten. Største avvik: {kus}, omtrent {km}.
+79	Den sitter. Største avvik: {kus}, omtrent {km}.
+80	Den biten stemmer.
+81	Omtrent {km} unna.
+82	Sist var det {km}.
+83	Før: {a}.
+84	Din beste, opp fra {a}.
+85	Din beste på dette nivået: {a}.
+86	nord
+87	nordøst
+88	øst
+89	sørøst
+90	sør
+91	sørvest
+92	vest
+93	nordvest
+94	Tegn alt på nytt
+95	Øv på den biten
+96	Den biten igjen
+97	Én gang til
+98	Igjen, med hjelpelinje
+99	Nå uten hjelpelinjen
+100	Neste
+101	Nå med bare prikker
+102	Vanskeligere nivå
+103	Tilbake til atlaset
+104	Tilbake til atlaset
+105	Ferdig for i dag
+106	Gå til atlaset
+107	Byer
+108	Plasser byer
+109	{n} av {z}: Hvor ligger {mesto}?
+110	{mesto}: treff, bare {km} unna.
+111	{mesto}: {km} unna.
+112	Innstillinger
+113	Lyd og vibrasjon
+114	Lyder
+115	Musikk
+116	Vibrasjon
+117	Lydvolum
+118	Musikkvolum
+119	Lavt
+120	Middels
+121	Høyt
+122	Språk
+123	Om dataene
+124	Kartformene kommer fra Natural Earth (offentlig eiendom) og er forenklet slik at du kan tegne dem med fingeren. De egner seg ikke til måling eller navigasjon.
+125	Sletter tegninger, resultater, repetisjonsplanen, innstillinger, meldinger og statistikk.
+126	Slett fremgang
+127	Slette all fremgang?
+128	Sletter tegninger, resultater, repetisjonsplanen, innstillinger, meldinger og statistikk. Dette kan ikke angres.
+129	Behold
+130	Slett alt
+131	Fargen har falmet litt. Én tegning henter den tilbake.
+132	Fargene har falmet litt. Én tegning henter hver av dem tilbake.
+133	i dag uten linjen
+134	sist stemte den bare med litt hjelp
+135	{n} til venter til i morgen.
+136	{n} til venter til i morgen.
+137	Repeter resten også
+138	Ny form likevel
+139	Tegn etter hukommelsen: {co}
+140	verdt et nytt forsøk
+141	elv
+142	øy
+143	land
+144	territorium
+145	Tjuvtitt
+146	Du tok en tjuvtitt. Prøv uten i morgen.
+147	Det er for mange streker oppå hverandre. Tegn formen med én strek.
+148	Verdensdel
+149	Hva som vises
+150	{n} av {z} tegnet
+151	Ingenting her ennå.
+152	låst
+153	En annen verdensdel. Låst foreløpig.
+154	Hele verden
+155	Europa
+156	Afrika
+157	Asia
+158	Nord-Amerika
+159	Sør-Amerika
+160	Australia og Oseania
+161	Alle
+162	Land
+163	Elver
+164	Øyer
+165	Denne formen er låst foreløpig.
+166	Formen har to deler, start med hvilken du vil.
+167	Nå den andre delen. Start ved den fylte ringen der.
+168	Storbritannia
+169	En hel del mangler: {cast}.
+170	Formen har to deler. Start med hvilken du vil, og gå tilbake til starten på den. Tegn hver del gjennom sine egne ringer.
+171	{cast} er på feil sted, for langt mot {smer}.
+172	{cast} er for stor.
+173	{cast} er for liten.
+174	{cast} har feil form. Se etter hvor linjen bøyer av.
+175	Resten er gjort for deg. Prøv nå med ringene.
+176	Resten er gjort for deg.
+177	Søk etter navn
+178	Det finnes ingen slik form her.
+179	Dette landet har vi ikke ennå.
+180	Tekststørrelse
+181	Som på telefonen
+182	Reduser bevegelse
+183	Bare tall på denne enheten. Ingenting sendes av seg selv.
+184	Spillet åpnet: {spusteni}. Tegninger: {kresby}. Dager med tegning: {dny}.
+185	Før statistikk
+186	Slett statistikk
+187	Skriv til utviklerne
+188	E-postappen din åpnes med meldingen klar. Du sender den selv.
+189	Type melding
+190	Problem
+191	Idé
+192	Jeg liker det
+193	Melding
+194	Åpne e-post
+195	Meldingen er lagret.
+196	Kopier adressen
+197	Adressen er kopiert.
+198	Lagrede meldinger
+199	Slett meldingen
+200	Kopier
+201	Kopiert. Du kan lime det inn i en melding eller en e-post.
+202	Kopiering fungerer ikke her. Teksten er markert, kopier den for hånd.
+203	Personvernerklæring
+204	Kreditering og lisenser
+205	Kart
+206	Skrifter
+207	Biblioteker
+208	Kartformer, offentlig eiendom. Forenklet og tilpasset for tegning med fingeren.
+209	Kilde: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Hele lisensteksten
+214	Lisensteksten ble ikke lastet inn.
+215	Vurder den som den er
+216	Streken henger sammen, nå vurderes den.
+217	Vurderes om {n} s. Trykk på arket for å tegne videre.
+218	Streken din er ikke fremme ennå. Fortsett, eller få den vurdert som den er.
+219	Streken din går ikke gjennom alle ringene ennå. Fortsett, eller få den vurdert som den er.
+220	Koble sammen for meg
+221	Streken din er ikke tilbake ved starten ennå. Fortsett, eller trykk på Koble sammen for meg.
+222	bit å øve på
+223	Atlaset ditt
+224	Zoom inn
+225	Zoom ut
+226	Hele Europa
+227	Hele {kde}
+228	{kde}, {n} av {z} land tegnet. Alle landene står i listen under kartet.
+229	Kart over Europa, {n} av {z} land tegnet. Alle landene står i listen under kartet.
+230	{kde} · {n} av {z} land
+231	Europa · {n} av {z} land
+232	Verden · {n} av {z} land
+233	{n} av {z}
+234	Alle former og søk
+235	Etter område
+236	Jorda rundt
+237	{n} av {z} land
+238	Neste: {co}
+239	Manglende stjerner
+240	{n} land har allerede tre stjerner
+241	{n} land har allerede tre stjerner
+242	i atlaset ditt
+243	falmer
+244	Sentral-Europa
+245	Vest-Europa
+246	Nord-Europa
+247	Sør-Europa
+248	Sørøst-Europa
+249	Øst-Europa
+250	Nord-Afrika
+251	Vest-Afrika
+252	Sentral-Afrika
+253	Øst-Afrika
+254	Det sørlige Afrika
+255	Vest-Asia
+256	Sentral-Asia
+257	Sør-Asia
+258	Øst-Asia
+259	Sørøst-Asia
+260	Du repeterer {co} {kdy}
+261	Et annet nivå
+262	Øv på en bit
+263	virkelig omriss
+264	Fortsett fra enden av streken din tilbake til starten.
+265	Fortsett fra enden av streken din til den andre enden av elva.
+266	Åpne bykartet
+267	Land
+268	Hva som vises på kartet
+269	{co}: byer
+270	Bykart: {co}. Alle byene står i listen under kartet.
+271	Du kan {n} av {z}
+272	kan
+273	{n} av {z}
+274	Hvor mange byer du vil øve på
+275	Alle {n}
+276	Alle byer
+277	Du har ikke tegnet dette landet ennå. Bykartet viser omrisset av det.
+278	Kart: {co}. Piltastene flytter punktet, Enter plasserer det.
+279	{n} av {z} er riktige.
+280	Alt er på plass.
+281	Det gjør ingenting, prøv igjen.
+282	punktet ditt
+283	riktig sted
+284	Prøv igjen: {mesto}
+285	Neste runde
+286	Til bykartet
+287	Repeter byer: {co}
+288	Kart over Europa med hovedsteder. Alle landene står i listen under kartet.
+289	Europa · du kan {n} av {z} byer
+290	Byene ble ikke lastet inn. Prøv igjen.
+291	byen {mesto}
+292	Byer: Wikidata (CC0) og nasjonale statistikkbyråer. Grenser: Natural Earth.
+293	De første {n}
+294	Må øves på igjen: {co}.
+295	Der det ikke var plass til navnet, har prikken nummeret fra listen.
+296	Du kan en by når du har truffet den i to forskjellige runder. Bommer du på den senere, må du øve på den igjen.
+297	Bom: {co}.
+298	{mesto} ({km})
+299	Følg {co} med fingeren.
+300	Løft fingeren når du vil, og fortsett der streken slutter.
+301	Tegn gjennom ringene. Det holder på en prikk.
+302	Tegn {co} etter hukommelsen.
+303	Bare denne biten {kde}, på nært hold og med linjen. Én eneste bit, så er du ferdig.
+304	Nå er den på kartet! Ringene blir værende.
+305	Du klarte det: {co}! Nesten alt stemmer.
+306	Nå er den på kartet!
+307	Prøv en gang til langs linjen.
+308	Prøv å følge linjen først.
+309	Den biten er ferdig.
+310	Det stemmer!
+311	Den blir værende på kartet ditt.
+312	Prøv uten linjen
+313	Videre til kartet
+314	Jeg kan den utenat
+315	Følg linjen
+316	Tilbake til kartet
+317	øverst til venstre
+318	øverst
+319	øverst til høyre
+320	til venstre
+321	i midten
+322	til høyre
+323	nederst til venstre
+324	nederst
+325	nederst til høyre
+326	Start her
+327	Velg neste land.
+328	En annen verdensdel
+329	Et annet land

@@ -465,6 +465,142 @@
   "tvary/myanmar": [
    "Myanmar",
    "CLDR bez závorky"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/portelizabeth": [
+   "Gqeberha",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/ukrajina/odesa": [
+   "Odesa",
+   "pravidlo: přepis z ukrajinštiny"
+  ],
+  "tvary/vanualevu": [
+   "Vanua Levu",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "tvary/zapadnipapua": [
+   "Vestpapua",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/australie/bunbury": [
+   "Bunbury",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/cernahora/budva": [
+   "Budva",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/madagaskar/ambilobe": [
+   "Ambilobe",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/mongolsko/arvajcher": [
+   "Arvaikheer",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/mongolsko/moron": [
+   "Mörön",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Sükhbaatar",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Al-Kharj",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Batin",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/saudskaarabie/nadzran": [
+   "Najran",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/mongolsko/chovd": [
+   "Khovd",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgii",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/belorusko/baranavicy": [
+   "Baranavitjy",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/belorusko/barysav": [
+   "Barysaw",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/belorusko/navapolack": [
+   "Navapolatsk",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/kolumbie/cali": [
+   "Cali",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kolumbie/cartagena": [
+   "Cartagena",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kuba/lastunas": [
+   "Las Tunas",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kuba/guantanamo": [
+   "Guantánamo",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kuba/sanctispiritus": [
+   "Sancti Spíritus",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/lucembursko/bettembourg": [
+   "Bettembourg",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/nigerie/ogbomosho": [
+   "Ogbomosho",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/severnimakedonie/kocani": [
+   "Kočani",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/slovinsko/novomesto": [
+   "Novo mesto",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/turecko/izmir": [
+   "Izmir",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/usa/newyork": [
+   "New York",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/usa/washington": [
+   "Washington",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kypr/kyrenia": [
+   "Kyrenia",
+   "pravidlo EU: Kypr, ne turecké jméno"
+  ],
+  "mesta/japonsko/kitakjusu": [
+   "Kitakyushu",
+   "bez čárek jako ostatní japonská jména"
   ]
  },
  "fi": {
@@ -522,7 +658,107 @@
   ],
   "mesta/saudskaarabie/chamismusajt": [
    "Khamis Mushait",
-   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+   "sjednocený přepis"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/portelizabeth": [
+   "Gqeberha",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/ukrajina/odesa": [
+   "Odesa",
+   "pravidlo: přepis z ukrajinštiny"
+  ],
+  "mesta/bosna/gradiska": [
+   "Gradiška",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/irsko/carlow": [
+   "Carlow",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/irsko/navan": [
+   "Navan",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/irsko/swords": [
+   "Swords",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/madagaskar/ambilobe": [
+   "Ambilobe",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Sühbaatar",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Al-Kharj",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Batin",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/kypr/larnaka": [
+   "Larnaka",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/mexiko/puebla": [
+   "Puebla",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/moldavsko/ceadirlunga": [
+   "Ceadîr-Lunga",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/alexandrupoli": [
+   "Alexandroupoli",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/chalkis": [
+   "Chalkida",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/kalamata": [
+   "Kalamata",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/rhodos": [
+   "Rodos",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/serres": [
+   "Serres",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/trikala": [
+   "Trikala",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/xanthi": [
+   "Xanthi",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/turecko/izmir": [
+   "Izmir",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/usa/sanjose": [
+   "San Jose",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/japonsko/kitakjusu": [
+   "Kitakyushu",
+   "bez čárek jako ostatní japonská jména"
   ]
  },
  "nb": {
@@ -580,7 +816,139 @@
   ],
   "mesta/nigerie/benincity": [
    "Benin City",
-   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+   "název článku, „by“ k jménu nepatří"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/portelizabeth": [
+   "Gqeberha",
+   "nové úřední jméno, stejně jako ve švédštině"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/ukrajina/odesa": [
+   "Odesa",
+   "pravidlo: přepis z ukrajinštiny"
+  ],
+  "mesta/moldavsko/ribnita": [
+   "Rîbnița",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/moldavsko/slobozia": [
+   "Slobozia",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/severnimakedonie/kicevo": [
+   "Kičevo",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/slovensko/povazskabystrica": [
+   "Považská Bystrica",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/slovinsko/murskasobota": [
+   "Murska Sobota",
+   "z vlastní znalosti: jméno latinkou, stejné jako v ostatních jazycích hry"
+  ],
+  "mesta/belorusko/homel": [
+   "Homel",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/belorusko/vitebsk": [
+   "Vitsebsk",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgii",
+   "sjednocený přepis, z vlastní znalosti"
+  ],
+  "mesta/cernahora/hercegnovi": [
+   "Herceg Novi",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kuba/ciegodeavila": [
+   "Ciego de Ávila",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kuba/sanctispiritus": [
+   "Sancti Spíritus",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/kypr/pafos": [
+   "Pafos",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/lucembursko/bettembourg": [
+   "Bettembourg",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/lucembursko/lucemburk": [
+   "Luxembourg",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/madarsko/kecskemet": [
+   "Kecskemét",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/madarsko/tatabanya": [
+   "Tatabánya",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/mexiko/aguascalientes": [
+   "Aguascalientes",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/mexiko/chihuahua": [
+   "Chihuahua",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/mexiko/puebla": [
+   "Puebla",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/moldavsko/bender": [
+   "Bender",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/nemecko/frankfurtnadmohanem": [
+   "Frankfurt am Main",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/recko/ioannina": [
+   "Ioannina",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/severnimakedonie/gevgelija": [
+   "Gevgelija",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/severnimakedonie/kocani": [
+   "Kočani",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/severnimakedonie/stip": [
+   "Štip",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/slovinsko/domzale": [
+   "Domžale",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/spanelsko/vitoriagasteiz": [
+   "Vitoria-Gasteiz",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/usa/washington": [
+   "Washington",
+   "štítek má slovo navíc, chybu nebo jiné písmo"
+  ],
+  "mesta/japonsko/kitakjusu": [
+   "Kitakyushu",
+   "bez čárek jako ostatní japonská jména"
   ]
  },
  "sk": {

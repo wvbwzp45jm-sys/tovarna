@@ -18,7 +18,7 @@ C = json.loads(subprocess.run(["node", T + "/cldr.cjs", " ".join(L)], input=json
 ne = {}
 for x in cti(K + "ne-data/ne_10m_populated_places.geojson")["features"]: q = x["properties"].get("WIKIDATAID"); q and ne.setdefault(q, x["properties"])
 bez = lambda s: re.sub(r"\s*[\(（].*?[\)）]", "", s).split(",")[0].strip()
-def pismo(l, s): return l not in PISMO or all(PISMO[l] in unicodedata.name(c, "") for c in s if c.isalpha())
+def pismo(l, s): return all(PISMO.get(l, "LATIN") in unicodedata.name(c, "") or l not in PISMO and "MODIFIER" in unicodedata.name(c, "") for c in s if c.isalpha())
 RUCNE = cti(T + "/rucne.json")
 vse, chybi, rozd = {}, {}, []; jiny = {}
 if __name__ == "__main__":

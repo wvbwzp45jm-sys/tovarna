@@ -1,0 +1,11 @@
+{
+ "da": {"jmeno": "Dansk", "telefon": "da-DK", "guinea": "Ny Guinea",
+  "pojistka": {"start": "Spillet startede ikke.", "beh": "Noget gik galt.", "veta": "Prøv igen. Dine gemte fremskridt er der stadig.", "znovu": "Prøv igen", "zavrit": "Luk"},
+  "federace": {"au-tas": "Tasmanien", "br-df": "Forbundsdistriktet", "ca-nl": "Newfoundland og Labrador", "mx-mex": "Delstaten Mexico", "us-ca": "Californien", "us-mi-1": "Michigans nedre halvø", "us-mi-2": "Michigans øvre halvø"}},
+ "nb": {"jmeno": "Norsk bokmål", "telefon": "nb-NO", "guinea": "Ny-Guinea",
+  "pojistka": {"start": "Spillet startet ikke.", "beh": "Noe gikk galt.", "veta": "Prøv igjen. Fremgangen din er fortsatt lagret.", "znovu": "Prøv igjen", "zavrit": "Lukk"},
+  "federace": {"au-tas": "Tasmania", "br-df": "Føderaldistriktet", "ca-nl": "Newfoundland og Labrador", "mx-mex": "Delstaten Mexico", "mx-cmx": "Mexico by", "us-ca": "California", "us-mi-1": "Michigans nedre halvøy", "us-mi-2": "Michigans øvre halvøy"}},
+ "fi": {"jmeno": "Suomi", "telefon": "fi-FI", "guinea": "Uusi-Guinea",
+  "pojistka": {"start": "Peli ei käynnistynyt.", "beh": "Jokin meni vikaan.", "veta": "Yritä uudelleen. Tallennettu edistymisesi on tallessa.", "znovu": "Yritä uudelleen", "zavrit": "Sulje"},
+  "federace": {"au-wa": "Länsi-Australia", "au-nt": "Pohjoisterritorio", "au-sa": "Etelä-Australia", "au-nsw": "Uusi Etelä-Wales", "au-tas": "Tasmania", "au-act": "Australian pääkaupunkiterritorio", "br-df": "Liittopiiri", "ca-bc": "Brittiläinen Kolumbia", "ca-qc": "Quebec", "ca-nl": "Newfoundland ja Labrador", "ca-nt": "Luoteisterritoriot", "ca-pe": "Prinssi Edwardin saari", "mx-mex": "Méxicon osavaltio", "mx-cmx": "México", "de-sn": "Saksi", "de-by": "Baijeri", "de-ni": "Ala-Saksi", "de-nw": "Nordrhein-Westfalen", "de-mv": "Mecklenburg-Etu-Pommeri", "de-hh": "Hampuri", "de-st": "Saksi-Anhalt", "de-be": "Berliini", "at-3": "Ala-Itävalta", "at-4": "Ylä-Itävalta", "us-nd": "Pohjois-Dakota", "us-sd": "Etelä-Dakota", "us-ca": "Kalifornia", "us-nm": "New Mexico", "us-hi": "Havaiji", "us-sc": "Etelä-Carolina", "us-nc": "Pohjois-Carolina", "us-wv": "Länsi-Virginia", "us-mi-1": "Michiganin alaniemimaa", "us-mi-2": "Michiganin yläniemimaa"}}
+}

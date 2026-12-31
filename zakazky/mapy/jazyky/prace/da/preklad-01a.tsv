@@ -1,0 +1,330 @@
+1	Tilbage
+2	{n} %
+3	{n} km
+4	{n} mile
+5	{n} miles
+6	i dag
+7	i morgen
+8	om {n} dag
+9	om {n} dage
+10	I dag
+11	Repetér
+12	Tegn videre
+13	Du har en tegning, der ikke er færdig: {co}. Din streg er der stadig.
+14	Begynd med din første form. Følg linjen, og prøv så kun med prikker.
+15	Ny form: {co}
+16	Det er nok for i dag. Intet går tabt.
+17	Der venter ikke mere i dag.
+18	den var ved siden af sidst
+19	i dag uden linjen
+20	tid til at genopfriske den
+21	Du har lavet rigeligt i dag. Du kan stadig tilføje en ny form, der bliver bare mere at repetere i morgen.
+22	Tegn først dine tre nye former efter hukommelsen. Du kan godt tilføje flere nu, men så venter der flere former på dig.
+23	Du har tegnet alle former.
+24	Du har tegnet alle de former, der er låst op.
+25	Du har lavet rigeligt i dag. Tegn bare videre, hvis du har lyst, der bliver bare mere at repetere i morgen.
+26	Tre former venter på at blive tegnet efter hukommelsen for første gang. Du kan godt tegne en til, men så venter der flere former på dig.
+27	Centraleuropa
+28	Europa
+29	Verden
+30	ikke tegnet endnu
+31	Dine fremskridt bliver ikke gemt lige nu. De går tabt, når du lukker spillet.
+32	Det seneste gemte spil var beskadiget. Du fortsætter fra en sikkerhedskopi.
+33	Følg
+34	Med prikker
+35	Færre prikker
+36	To prikker
+37	Ingen prikker
+38	Hele linjen er synlig.
+39	Prikker langs alle dele.
+40	Prikker kun der, hvor delene mødes.
+41	Et blindkort med kun to prikker.
+42	Kun starten og ingen andre prikker.
+43	Tegn den for første gang
+44	Tegn
+45	Niveauer
+46	bedste {p}
+47	Se godt på formen. Den forsvinder, og så skal du tegne den.
+48	Fortsæt fra enden af din streg til den anden ring.
+49	Fortsæt ved ringen for enden af din streg, eller ryd den.
+50	Udfyld delen: {kus}. {pomucka}
+51	Følg linjen mellem ringene: {kus}. {pomucka}
+52	Følg linjen hele vejen rundt til start. Begynd ved den udfyldte ring.
+53	Følg linjen fra den udfyldte ring til den anden ende, og løft fingeren der.
+54	Tegn omridset gennem alle ringene, og vend tilbage til start.
+55	Tegn floden gennem alle ringene, fra den udfyldte til den anden ende.
+56	Tegn {co} gennem begge ringe og tilbage til start.
+57	Tegn hele floden fra den ene ring til den anden.
+58	Tegn hele omridset efter hukommelsen. Det begynder ved ringen.
+59	Tegn hele floden efter hukommelsen. Den begynder ved ringen.
+60	Tegnepapir: {co}
+61	Fortryd
+62	Ryd
+63	Smugkig: vis formen et øjeblik
+64	Din streg er ryddet.
+65	Hent den tilbage
+66	{n} af 3 stjerner
+67	din streg
+68	den rigtige
+69	Det stiplede stykke tæller ikke med.
+70	Stregen er for kort, prøv igen.
+71	Omridset slutter ikke der, hvor det begyndte. Før det helt tilbage til start næste gang.
+72	Svingene mangler. Læg mærke til, hvor linjen drejer.
+73	Du har formen, men det hele ligger cirka {km} for langt mod {smer}.
+74	Du har formen, den er bare for stor.
+75	Du har formen, den er bare for lille.
+76	Det hele passer.
+77	Længst ved siden af: {kus}, cirka {km}.
+78	Næsten. Længst ved siden af: {kus}, cirka {km}.
+79	Den sidder. Længst ved siden af: {kus}, cirka {km}.
+80	Den del passer.
+81	Cirka {km} ved siden af.
+82	Før var det {km}.
+83	Før: {a}.
+84	Dit bedste resultat, før var det {a}.
+85	Dit bedste på dette niveau: {a}.
+86	nord
+87	nordøst
+88	øst
+89	sydøst
+90	syd
+91	sydvest
+92	vest
+93	nordvest
+94	Tegn det hele igen
+95	Øv den del
+96	Den del igen
+97	En gang til
+98	Igen med hjælpelinje
+99	Nu uden hjælpelinje
+100	Næste
+101	Nu kun med prikker
+102	Sværere niveau
+103	Tilbage til atlasset
+104	Tilbage til atlasset
+105	Færdig for i dag
+106	Gå til atlasset
+107	Byer
+108	Placér byer
+109	{n} af {z}: Hvor ligger {mesto}?
+110	{mesto}: ramt, kun {km} ved siden af.
+111	{mesto}: {km} ved siden af.
+112	Indstillinger
+113	Lyd og vibration
+114	Lyde
+115	Musik
+116	Vibration
+117	Lydstyrke: lyde
+118	Lydstyrke: musik
+119	Lav
+120	Mellem
+121	Høj
+122	Sprog
+123	Om dataene
+124	Kortets former kommer fra Natural Earth (offentligt eje) og er forenklet, så du kan tegne dem med en finger. De egner sig ikke til opmåling eller navigation.
+125	Sletter tegninger, resultater, repetitionsplan, indstillinger, beskeder og statistik.
+126	Slet fremskridt
+127	Vil du slette alle fremskridt?
+128	Sletter tegninger, resultater, repetitionsplan, indstillinger, beskeder og statistik. Det kan ikke fortrydes.
+129	Behold
+130	Slet alt
+131	Farven er falmet lidt. En enkelt tegning henter den tilbage.
+132	Farverne er falmet lidt. En enkelt tegning henter hver af dem tilbage.
+133	i dag uden linjen
+134	sidst passede den kun med lidt hjælp
+135	{n} mere venter til i morgen.
+136	{n} mere venter til i morgen.
+137	Repetér også resten
+138	Ny form alligevel
+139	Tegn efter hukommelsen: {co}
+140	værd at prøve igen
+141	flod
+142	ø
+143	land
+144	territorium
+145	Smugkig
+146	Du smugkiggede. Prøv uden i morgen.
+147	Der er for mange streger oven i hinanden. Tegn formen med én streg.
+148	Verdensdel
+149	Hvad skal vises
+150	{n} af {z} tegnet
+151	Her er ikke noget endnu.
+152	låst
+153	En anden verdensdel. Låst indtil videre.
+154	Hele verden
+155	Europa
+156	Afrika
+157	Asien
+158	Nordamerika
+159	Sydamerika
+160	Australien og Oceanien
+161	Alle
+162	Lande
+163	Floder
+164	Øer
+165	Denne form er låst indtil videre.
+166	Formen består af to dele, begynd med den, du har lyst til.
+167	Nu den anden del. Begynd ved dens udfyldte ring.
+168	Storbritannien
+169	Der mangler en hel del af formen: {cast}.
+170	Formen består af to dele. Begynd med en af dem, og vend tilbage til dens start. Før hver del gennem dens egne ringe.
+171	{cast} ligger det forkerte sted, for langt mod {smer}.
+172	{cast} er for stort.
+173	{cast} er for lille.
+174	{cast} har den forkerte form. Læg mærke til, hvor linjen drejer.
+175	Resten er tegnet færdig for dig. Prøv nu med ringene.
+176	Resten er tegnet færdig for dig.
+177	Søg efter navn
+178	Den form findes ikke her.
+179	Det land har vi ikke endnu.
+180	Tekststørrelse
+181	Som på telefonen
+182	Reducer bevægelse
+183	Kun optællinger på denne enhed. Intet bliver sendt af sig selv.
+184	Spillet åbnet: {spusteni}. Tegninger: {kresby}. Dage med tegning: {dny}.
+185	Før statistik
+186	Slet statistik
+187	Skriv til udviklerne
+188	Din mailapp åbner med beskeden klar. Du sender den selv.
+189	Type besked
+190	Problem
+191	Idé
+192	Jeg kan lide det
+193	Besked
+194	Åbn mail
+195	Beskeden er gemt.
+196	Kopiér adresse
+197	Adressen er kopieret.
+198	Gemte beskeder
+199	Slet beskeden
+200	Kopiér
+201	Kopieret. Du kan sætte det ind i en besked eller en e-mail.
+202	Kopiering virker ikke her. Teksten er markeret, kopiér den selv.
+203	Privatlivspolitik
+204	Kreditering og licenser
+205	Kort
+206	Skrifttyper
+207	Biblioteker
+208	Kortets former, offentligt eje (public domain). Forenklet og tilpasset, så de kan tegnes med en finger.
+209	Kilde: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Hele licensteksten
+214	Licensteksten blev ikke indlæst.
+215	Bedøm den, som den er
+216	Forbundet, bliver bedømt nu.
+217	Bedømmes om {n} s. Rør ved papiret for at tegne videre.
+218	Din streg er ikke fremme endnu. Fortsæt, eller bedøm den, som den er.
+219	Din streg går ikke gennem alle ringene endnu. Fortsæt, eller bedøm den, som den er.
+220	Forbind for mig
+221	Din streg er ikke tilbage ved start endnu. Fortsæt, eller tryk på Forbind for mig.
+222	del, du kan øve
+223	Dit atlas
+224	Zoom ind
+225	Zoom ud
+226	Hele Europa
+227	Hele {kde}
+228	{kde}, {n} af {z} lande tegnet. Alle lande står på listen under kortet.
+229	Kort over Europa, {n} af {z} lande tegnet. Alle lande står på listen under kortet.
+230	{kde} · {n} af {z} lande
+231	Europa · {n} af {z} lande
+232	Verden · {n} af {z} lande
+233	{n} af {z}
+234	Alle former og søgning
+235	Efter region
+236	Verden rundt
+237	{n} af {z} lande
+238	Næste: {co}
+239	Manglende stjerner
+240	{n} land har allerede tre stjerner
+241	{n} lande har allerede tre stjerner
+242	i dit atlas
+243	falmer
+244	Centraleuropa
+245	Vesteuropa
+246	Nordeuropa
+247	Sydeuropa
+248	Sydøsteuropa
+249	Østeuropa
+250	Nordafrika
+251	Vestafrika
+252	Centralafrika
+253	Østafrika
+254	Det sydlige Afrika
+255	Vestasien
+256	Centralasien
+257	Sydasien
+258	Østasien
+259	Sydøstasien
+260	Du skal repetere {co} {kdy}
+261	Et andet niveau
+262	Øv en del
+263	det rigtige omrids
+264	Fortsæt fra enden af din streg tilbage til start.
+265	Fortsæt fra enden af din streg til den anden ende af floden.
+266	Åbn bykortet
+267	Lande
+268	Hvad skal vises på kortet
+269	{co}: byer
+270	Bykort: {co}. Alle byer står på listen under kortet.
+271	Du kan {n} af {z}
+272	kan du
+273	{n} af {z}
+274	Hvor mange byer vil du øve
+275	Alle {n}
+276	Alle byer
+277	Du har ikke tegnet dette land endnu. Bykortet viser dets omrids.
+278	Kort: {co}. Piletasterne flytter punktet, Enter placerer det.
+279	{n} af {z} er rigtige.
+280	Alt er på plads.
+281	Det gør ikke noget, prøv igen.
+282	dit punkt
+283	det rigtige sted
+284	Prøv igen: {mesto}
+285	Næste runde
+286	Til bykortet
+287	Repetér byer: {co}
+288	Kort over Europa med hovedstæder. Alle lande står på listen under kortet.
+289	Europa · du kan {n} af {z} byer
+290	Byerne blev ikke indlæst. Prøv igen.
+291	byen {mesto}
+292	Byer: Wikidata (CC0) og nationale statistikkontorer. Grænser: Natural Earth.
+293	De første {n}
+294	Skal øves igen: {co}.
+295	Hvor et navn ikke kunne være der, har prikken sit nummer fra listen.
+296	Du kan en by, når du har ramt den i to forskellige runder. Rammer du ved siden af senere, skal den øves igen.
+297	Ikke ramt: {co}.
+298	{mesto} ({km})
+299	Følg {co} med fingeren.
+300	Løft fingeren, når du vil, og fortsæt der, hvor stregen slutter.
+301	Tegn gennem ringene. Det behøver ikke være helt præcist.
+302	Tegn {co} efter hukommelsen.
+303	Kun denne del {kde}, tæt på og med linjen. Bare én del, så er du færdig.
+304	Så er det på kortet! Ringene bliver.
+305	Du klarede det: {co}! Næsten det hele passer.
+306	Så er det på kortet!
+307	Prøv en gang til langs linjen.
+308	Prøv først at følge linjen.
+309	Den del er klaret.
+310	Det passer!
+311	Det bliver på dit kort.
+312	Prøv uden linjen
+313	Videre til kortet
+314	Jeg kan det udenad
+315	Følg linjen
+316	Tilbage til kortet
+317	øverst til venstre
+318	øverst
+319	øverst til højre
+320	til venstre
+321	i midten
+322	til højre
+323	nederst til venstre
+324	nederst
+325	nederst til højre
+326	Begynd her
+327	Vælg det næste land.
+328	En anden verdensdel
+329	Et andet land
+330	Kort, tegnet: {co}.

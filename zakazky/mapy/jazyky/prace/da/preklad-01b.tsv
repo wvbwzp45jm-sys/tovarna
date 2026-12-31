@@ -1,0 +1,303 @@
+331	Færdig for i dag
+332	Et land i dag. Det bliver ved med at være dit.
+333	{n} lande i dag. De bliver ved med at være dine.
+334	Ikke nu
+335	Mind mig om det i morgen
+336	Læsning og bevægelse
+337	Spil
+338	App
+339	Tegn det så stort, du kan.
+340	Tegn den så stor, du kan.
+341	prøv igen
+342	Seneste forsøg: {a}. Prøv en gang til.
+343	Flyt til en anden telefon
+344	Dine fremskridt flyttes som en tekstkode. Det kræver hverken konto eller netforbindelse.
+345	Fra denne telefon
+346	Opret en kode, og send den til din anden telefon. Den indeholder ingen køb, beskeder eller statistik.
+347	Opret kode
+348	Din kode
+349	Kopiér
+350	Send
+351	Koden er kopieret.
+352	Kopiering virker ikke her. Koden er markeret, kopiér den selv.
+353	Til denne telefon
+354	Indsæt koden fra din anden telefon
+355	Indlæs kode
+356	Lande
+357	Byer
+358	Samlekort
+359	I koden: {a}. På denne telefon nu: {b}.
+360	Fremskridtene på denne telefon bliver erstattet med fremskridtene fra koden.
+361	Erstat fremskridt
+362	Dine fremskridt er erstattet. Du kan fortryde det, indtil du begynder at tegne.
+363	Fortryd
+364	Dine fremskridt kunne ikke gemmes. Intet er ændret.
+365	Indsæt en kode først.
+366	Det er ikke en Mapemo-kode. Intet er ændret.
+367	Koden er ufuldstændig eller har en fejl. Kopiér hele koden igen.
+368	Det er for langt til at være en kode. Intet er ændret.
+369	Koden er fra en nyere version af spillet. Opdater først Mapemo på denne telefon.
+370	Denne telefon kan ikke pakke koden ud. Opdater dens system.
+371	Del billede
+372	Billede
+373	Del
+374	Luk
+375	Billedet er downloadet.
+376	Billedet kunne ikke deles.
+377	,
+378	: {co}
+379	Du kan nok lande til din første flod.
+380	Tegn kun den orange del, der er vist på det lille kort.
+381	Husk formen.
+382	Jeg har den, lad mig tegne
+383	Kun den orange del.
+384	Længst ved siden af er en del {kde}, cirka {km}.
+385	Næsten. Længst ved siden af er en del {kde}, cirka {km}.
+386	Den sidder. Længst ved siden af er en del {kde}, cirka {km}.
+387	Du har {n} land indtil nu
+388	Du har {n} lande indtil nu
+389	Næste land: {co}
+390	Godt gået
+391	Tilføj {co} i dag
+392	Tilføj {co}
+393	Find byerne: {co}
+394	Din verden
+395	Tegnede grænser
+396	Uden prikker
+397	{n} land
+398	{n} lande
+399	cirka {co}
+400	Hvor skal du hen nu?
+401	Vælg det næste land
+402	nabo: {co}
+403	Tegn {co}
+404	Hvad bliver det?
+405	Ikke {co}. Prøv et andet.
+406	Ja, det er {co}.
+407	Din tid: {cas}.
+408	Bedste tid: {cas}.
+409	Ny bedste tid: {cas}.
+410	Føj til atlasset
+411	Placering: {kde}. Naboer: {co}.
+412	Placering: {kde}. Nærmeste lande i spillet: {co}.
+413	Vi begynder hjemme hos dig: {co}.
+414	Dit hjemland er ikke med i spillet. Det nærmeste er {co}.
+415	De andre former er låst indtil videre.
+416	Start
+417	Mit land
+418	Vælg dit land. Kortet vokser derfra.
+419	Er det dit land: {co}?
+420	Kortet vokser herfra. Du beholder alt, hvad du har tegnet.
+421	Ja
+422	Nej, behold det
+423	Kortet vokser fra dette land ud til naboerne.
+424	{k} af {n}
+425	{k} af {n}
+426	Denne ø passer ikke endnu. Prøv igen, eller gør den færdig senere.
+427	Næste: {co}
+428	Gør færdig senere
+429	Saml det hele
+430	Lille kort: {co}
+431	Tegnes ø for ø: {co}.
+432	Øerne er på deres pladser.
+433	De små kom på plads af sig selv.
+434	Tilføj øerne
+435	Gør {co} færdig, {kolik}
+436	Svagest: {co}, {p}.
+437	fastlandet
+438	Ret {co}
+439	Andre lande, du ikke er færdig med
+440	{kde} · {n} af {z} lande og territorier
+441	Verden · {n} af {z} lande og territorier
+442	{kde}, {n} af {z} lande og territorier tegnet. Alle står på listen under kortet.
+443	{n} territorium
+444	{n} lande og territorier
+445	Du har {co} indtil nu
+446	I dag: {co}. De bliver ved med at være dine.
+447	Træk på kortet, prikken sidder over fingeren.
+448	Den lilla prik er det rigtige sted.
+449	Længst ved siden af: {kus}.
+450	Næsten. Længst ved siden af: {kus}.
+451	Den sidder. Længst ved siden af: {kus}.
+452	Længst ved siden af er en del {kde}.
+453	Næsten. Længst ved siden af er en del {kde}.
+454	Den sidder. Længst ved siden af er en del {kde}.
+455	USA's delstater
+456	delstat i USA
+457	Vælg den næste delstat
+458	Vælg den næste delstat.
+459	En anden delstat
+460	Tysklands delstater
+461	tysk delstat
+462	Vælg den næste delstat
+463	Vælg den næste delstat.
+464	En anden delstat
+465	Ud over grænsen
+466	langt fra de andre
+467	Kortet blev ikke indlæst. Prøv igen.
+468	Tilbage: {co}
+469	følger med {co}
+470	Delene er på deres pladser.
+471	Denne del passer ikke endnu. Prøv igen, eller gør den færdig senere.
+472	Tegnes del for del: {co}.
+473	{co}:
+474	Samlekort låst op: {co}
+475	Din rekord
+476	Tegn {co}
+477	Vis i atlasset
+478	Din tegning: {co}
+479	Hjælpepunkter: {co}
+480	{co} på kortet
+481	Sådan kender du formen
+482	Sådan ser der ud
+483	Historie
+484	To stjerner låser samlekortet op.
+485	Tegn {co} til mindst to stjerner for at låse op for historien, billedet og fakta.
+486	Tegn {co} til mindst to stjerner for at låse op for historien og fakta.
+487	Første gang du rammer byen på kortet, låser du samlekortet op.
+488	Luk
+489	Kilder
+490	Fakta
+491	Historie
+492	Grænser
+493	Foto
+494	offentligt eje
+495	ændret størrelse
+496	beskåret
+497	farver justeret
+498	retoucheret
+499	Den redigerede version har samme licens, {licence}.
+500	Hovedstad
+501	Største by
+502	Areal
+503	Naboer
+504	Længde
+505	Løber gennem
+506	Udmunder i
+507	Hav
+508	Indbyggere
+509	Placering
+510	samlekort låst op
+511	intet samlekort endnu
+512	to stjerner for at få det
+513	Samlekort låst op
+514	Samlekort
+515	{n} af {z}
+516	Type samlekort
+517	Alle
+518	Lande
+519	Floder og øer
+520	Byer
+521	Søg
+522	Låst op
+523	To stjerner for at få dem
+524	Samlekort for byer: find byen på kortet
+525	Intet fundet.
+526	Nyt: samlekort for lande og byer. Du har allerede {n} samlekort.
+527	Nyt: samlekort for lande og byer. Du har allerede {n} samlekort.
+528	Tag et kig
+529	Hele hjørnet
+530	Tegn efter hukommelsen: {co}. Hvor som helst, den falder selv på plads.
+531	Nu ved siden af: {co}. Få dem til at passe sammen.
+532	Tegn det større.
+533	Alle tre passer sammen.
+534	{co}: hører til {km} længere mod {smer}.
+535	{co}: mindre i virkeligheden.
+536	{co}: større i virkeligheden.
+537	{co}: formen er længst ved siden af.
+538	{co}: mod {smer} fra det første land.
+539	{co}: i hvilken retning fra det første land ({k})?
+540	Fortsæt fra enden af stregen.
+541	Prøv igen
+542	Lær at tegne {zeme} og {cela} efter hukommelsen
+543	Lær at tegne {cela} efter hukommelsen
+544	{n} flod
+545	{n} floder
+546	{n} ø
+547	{n} øer
+548	{n} by
+549	{n} byer
+550	Det har du allerede gratis: {co}
+551	Gratis lige nu: {co}
+552	Betal én gang. Intet abonnement.
+553	Verdensdele, du har købt tidligere, bliver ikke trukket fra prisen på atlasset.
+554	Køb {co}
+555	Køb {co} for {cena}
+556	Gendan køb
+557	Du beholder dine køb. Få dem tilbage med Gendan køb.
+558	Gendannet: {co}
+559	Ingen tidligere køb fundet.
+560	Købet venter på godkendelse.
+561	Det lykkedes ikke. Prøv igen.
+562	Prisen kan ikke hentes lige nu.
+563	Købt, men kortet blev ikke indlæst. Genstart spillet.
+564	Prøv igen
+565	Testkøb, der trækkes ingen penge.
+566	Lås op
+567	Luk
+568	Et ekstra ark for en reklame
+569	Ingen reklame lige nu. Prøv igen senere.
+570	Europa
+571	Afrika
+572	Asien
+573	Nordamerika
+574	Sydamerika
+575	flere lande i Europa
+576	flere lande i Afrika
+577	flere lande i Asien
+578	flere lande i Nordamerika
+579	flere lande i Sydamerika
+580	hele atlasset
+581	flere lande
+582	Du får: {co}
+583	Hele atlasset giver dig også: {co}
+584	Din egen verdensdel er gratis: {kde}
+585	Nogle små lande er ikke med i spillet (for eksempel {co}).
+586	{kde} er dit
+587	Hele atlasset er dit
+588	Hele atlasset
+589	Låst op: {co}
+590	Tegn {zeme}
+591	Vis på kortet
+592	Køb
+593	købt
+594	hjemme, gratis
+595	{kde} er komplet
+596	{kde} er komplette
+597	{kde}: hele kortet med stempel, {n} af {n}
+598	land
+599	lande
+600	territorium
+601	lande og territorier
+602	gennemsnitlig præcision
+603	din bedste, {p}
+604	dag siden din første tegning
+605	dage siden din første tegning
+606	Afspil fejringen igen
+607	Rejse
+608	Mine ruter
+609	{od} → {kam}
+610	Rute: {od}, mål {kam}
+611	Lande på ruten
+612	båd højst {n}×
+613	Tegn en rute fra den orange prik til målet, gennem landene under kortet.
+614	Ingen grænser denne gang. Hvor går de?
+615	Målet er ikke på kortet. Før ruten derhen, hvor du tror, det ligger.
+616	Det er her
+617	Begynd ved den orange prik, {co}.
+618	Fortsæt fra enden af stregen.
+619	Prøv igen
+620	Præcis som planlagt.
+621	Lige i øjet. {co}: {km} fra enden af stregen.
+622	{co}: {km} fra din streg, mod {smer}.
+623	{co}: {km} fra enden af stregen, mod {smer}.
+624	Målet ligger et andet sted. {co}: {km} fra enden af stregen, mod {smer}.
+625	Ikke i planen: {co}.
+626	Lande, der ikke er i planen: {n}.
+627	Et stykke af ruten gik over havet.
+628	Bådture: {n}. Du behøver kun {z}.
+629	krydset
+630	sprunget over
+631	Du er her: {co}. Hvorhen nu?
+632	{co}, med båd
+633	et andet land

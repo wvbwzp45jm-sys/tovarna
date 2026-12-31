@@ -38,10 +38,6 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/mohylev": [
-"Магілёў",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/bosna/brcko": [
 "Brčko",
 "Wikidata, společné jméno (mul)"
@@ -132,10 +128,6 @@
 ],
 "mesta/kolumbie/cucuta": [
 "Cúcuta",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kypr/kyrenia": [
@@ -296,10 +288,6 @@
 ],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovinsko/kamnik": [
@@ -1000,10 +988,6 @@
 "Cúcuta",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kuba/ciegodeavila": [
 "Ciego de Ávila",
 "Wikidata, společné jméno (mul)"
@@ -1046,10 +1030,6 @@
 ],
 "mesta/rakousko/salcburk": [
 "Salzburg",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/spojenekralovstvi/cardiff": [
@@ -1236,10 +1216,6 @@
 "Cúcuta",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/madagaskar/antanifotsy": [
 "Antanifotsy",
 "Wikidata, společné jméno (mul)"
@@ -1270,10 +1246,6 @@
 ],
 "mesta/rakousko/salcburk": [
 "Salzburg",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/spojenekralovstvi/cardiff": [
@@ -1308,10 +1280,6 @@
 ],
 "mesta/australie/townsville": [
 "Townsville",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/lida": [
@@ -1390,14 +1358,6 @@
 "Newcastle",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kolumbie/cucuta": [
 "Cúcuta",
 "Wikidata, společné jméno (mul)"
@@ -1408,10 +1368,6 @@
 ],
 "mesta/kolumbie/santamarta": [
 "Santa Marta",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -1530,16 +1486,8 @@
 "Oslo",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/xanthi": [
-"Ξάνθη",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/srbsko/krusevac": [
@@ -1710,14 +1658,6 @@
 ],
 "mesta/jihoafricka/newcastle": [
 "Newcastle",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/kojang": [
@@ -2050,10 +1990,6 @@
 "Villavicencio",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kuba/bayamo": [
 "Bayamo",
 "Wikidata, společné jméno (mul)"
@@ -2336,6 +2272,10 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
+"mesta/belgie/mons": [
+"Mons",
+"název článku"
+],
 "mesta/bosna/bugojno": [
 "Bugojno",
 "Wikidata, společné jméno (mul)"
@@ -2368,12 +2308,20 @@
 "Most",
 "Wikidata, společné jméno (mul)"
 ],
+"mesta/chorvatsko/karlovac": [
+"Karlovac",
+"Wikidata, společné jméno (mul)"
+],
 "mesta/chorvatsko/samobor": [
 "Samobor",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/chorvatsko/sisak": [
 "Sisak",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/chorvatsko/slavonskibrod": [
+"Slavonski Brod",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/dansko/herning": [
@@ -2403,6 +2351,22 @@
 "mesta/dansko/viborg": [
 "Viborg",
 "Wikidata, společné jméno (mul)"
+],
+"mesta/estonsko/haapsalu": [
+"Haapsalu",
+"název článku"
+],
+"mesta/estonsko/keila": [
+"Keila",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/estonsko/kuressaare": [
+"Kuressaare",
+"název článku"
+],
+"mesta/estonsko/sillamae": [
+"Sillamyae",
+"název článku"
 ],
 "mesta/finsko/joensuu": [
 "Joensuu",
@@ -2444,6 +2408,14 @@
 "Jambi",
 "Wikidata, společné jméno (mul)"
 ],
+"mesta/indonesie/padang": [
+"Padang",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/indonesie/pekanbaru": [
+"Pekanbaru",
+"Wikidata, společné jméno (mul)"
+],
 "mesta/indonesie/pontianak": [
 "Pontianak",
 "Wikidata, společné jméno (mul)"
@@ -2480,10 +2452,6 @@
 "Pietermaritzburg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
 "Wikidata, společné jméno (mul)"
@@ -2494,10 +2462,6 @@
 ],
 "mesta/kanadastat/windsor": [
 "Windsor",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kuba/bayamo": [
@@ -2522,6 +2486,10 @@
 ],
 "mesta/kuba/moa": [
 "Moa",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/litva/alytus": [
+"Alytus",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/litva/kedainiai": [
@@ -2554,6 +2522,10 @@
 ],
 "mesta/lotyssko/tukums": [
 "Tukums",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/lotyssko/ventspils": [
+"Ventspils",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/lucembursko/bettembourg": [
@@ -2756,9 +2728,9 @@
 "Wels",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
+"mesta/recko/katerini": [
+"Katerini",
+"název článku"
 ],
 "mesta/recko/trikala": [
 "Tríkala",
@@ -2766,10 +2738,6 @@
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/pitesti": [
@@ -2780,9 +2748,25 @@
 "Khamis Mushayt",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
+"mesta/slovensko/martin": [
+"Martin",
 "Wikidata, společné jméno (mul)"
+],
+"mesta/slovensko/nitra": [
+"Nitra",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/slovensko/poprad": [
+"Poprad",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/slovensko/prievidza": [
+"Prievidza",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/slovensko/zilina": [
+"Jilina",
+"název článku"
 ],
 "mesta/slovinsko/kamnik": [
 "Kamnik",
@@ -2914,16 +2898,8 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -2936,10 +2912,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -3086,10 +3058,6 @@
 "Viborg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/egypt/asuan": [
-"أسوان",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/estonsko/keila": [
 "Keila",
 "Wikidata, společné jméno (mul)"
@@ -3190,20 +3158,8 @@
 "Pietermaritzburg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/kwangdzu": [
-"광주광역시",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/suwon": [
@@ -3602,10 +3558,6 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/rumunsko/plojest": [
 "Ploiești",
 "Wikidata, společné jméno (mul)"
@@ -3664,18 +3616,6 @@
 ],
 "mesta/spojenekralovstvi/sheffield": [
 "Sheffield",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/zaporozi": [
-"Запоріжжя",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/jacksonville": [
@@ -3756,16 +3696,8 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -3778,10 +3710,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -3818,14 +3746,6 @@
 ],
 "mesta/bulharsko/plovdiv": [
 "Plovdiv",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/varna": [
-"Варна",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -4100,16 +4020,8 @@
 "Pietermaritzburg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/kwangdzu": [
-"광주광역시",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/suwon": [
@@ -4640,16 +4552,8 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/patra": [
 "Patra",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/serres": [
-"Σέρρες",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/trikala": [
@@ -4658,10 +4562,6 @@
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -4812,14 +4712,6 @@
 "Eskişehir",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/usa/jacksonville": [
 "Jacksonville",
 "Wikidata, společné jméno (mul)"
@@ -4899,8 +4791,8 @@
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/kosovopolje": [
-"Косово Поље",
-"Wikidata, společné jméno (mul)"
+"Kosova Poļe",
+"název článku"
 ],
 "mesta/kypr/kyrenia": [
 "Girne",
@@ -5280,14 +5172,6 @@
 "Salzburg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/slovensko/kosice": [
 "Košice",
 "Wikidata, společné jméno (mul)"
@@ -5382,14 +5266,6 @@
 "La Louvière",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
 "Wikidata, společné jméno (mul)"
@@ -5404,10 +5280,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -5468,10 +5340,6 @@
 ],
 "mesta/bulharsko/pernik": [
 "Pernik",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -5540,10 +5408,6 @@
 ],
 "mesta/chorvatsko/vinkovci": [
 "Vinkovci",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/egypt/asuan": [
-"أسوان",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/estonsko/keila": [
@@ -5634,20 +5498,8 @@
 "Newcastle",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/kwangdzu": [
-"광주광역시",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/suwon": [
@@ -5688,10 +5540,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -6054,24 +5902,12 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -6116,10 +5952,6 @@
 ],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/banskabystrica": [
@@ -6336,16 +6168,16 @@
 "Bugojno",
 "Wikidata, společné jméno (mul)"
 ],
+"mesta/bosna/doboj": [
+"Doboj",
+"Wikidata, společné jméno (mul)"
+],
 "mesta/bosna/travnik": [
 "Travnik",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/bosna/zenica": [
 "Zenica",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -6474,14 +6306,6 @@
 ],
 "mesta/jihoafricka/newcastle": [
 "Newcastle",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/kojang": [
@@ -6708,24 +6532,12 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -6754,10 +6566,6 @@
 ],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/kosice": [
@@ -6862,10 +6670,6 @@
 ],
 "mesta/turecko/mersin": [
 "Mersin",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/jacksonville": [
@@ -7188,20 +6992,8 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -7302,14 +7094,6 @@
 ],
 "mesta/bulharsko/pernik": [
 "Pernik",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/varna": [
-"Варна",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -7466,10 +7250,6 @@
 ],
 "mesta/dansko/viborg": [
 "Viborg",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/egypt/asuan": [
-"أسوان",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/estonsko/keila": [
@@ -7658,10 +7438,6 @@
 ],
 "mesta/kolumbie/ibague": [
 "Ibagué",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -8172,20 +7948,8 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/patra": [
 "Patra",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/serres": [
-"Σέρρες",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/trikala": [
@@ -8194,10 +7958,6 @@
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -8250,10 +8010,6 @@
 ],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/banskabystrica": [
@@ -8508,18 +8264,6 @@
 "Şanlıurfa",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/zaporozi": [
-"Запоріжжя",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/usa/jacksonville": [
 "Jacksonville",
 "Wikidata, společné jméno (mul)"
@@ -8574,20 +8318,8 @@
 "Aalst",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -8604,10 +8336,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -8672,14 +8400,6 @@
 ],
 "mesta/bulharsko/plovdiv": [
 "Plovdiv",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/varna": [
-"Варна",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -8830,14 +8550,6 @@
 "Kitakyūshū-shi",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
 "Wikidata, společné jméno (mul)"
@@ -8880,10 +8592,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -9119,8 +8827,8 @@
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
+"Chalcis",
+"název článku"
 ],
 "mesta/recko/heraklion": [
 "Heraklion",
@@ -9131,8 +8839,8 @@
 "název článku"
 ],
 "mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
+"Kalamata",
+"název článku"
 ],
 "mesta/recko/larisa": [
 "Lárisa",
@@ -9146,10 +8854,6 @@
 "Rhodes",
 "název článku"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
@@ -9159,8 +8863,8 @@
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/xanthi": [
-"Ξάνθη",
-"Wikidata, společné jméno (mul)"
+"Xanthi",
+"název článku"
 ],
 "mesta/rumunsko/arad": [
 "Arad",
@@ -9220,10 +8924,6 @@
 ],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/banskabystrica": [
@@ -9520,10 +9220,6 @@
 "Pernik",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/cernahora/bar": [
 "Bar",
 "Wikidata, společné jméno (mul)"
@@ -9740,10 +9436,6 @@
 "Pietermaritzburg",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kanadastat/windsor": [
 "Windsor",
 "Wikidata, společné jméno (mul)"
@@ -9766,10 +9458,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -9890,6 +9578,10 @@
 ],
 "mesta/madagaskar/antanifotsy": [
 "Antanifotsy",
+"Wikidata, společné jméno (mul)"
+],
+"mesta/madagaskar/antsirabe": [
+"Antsirabe",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/madagaskar/antsiranana": [
@@ -10132,28 +9824,12 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/larisa": [
 "Lárisa",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/craiova": [
@@ -10178,10 +9854,6 @@
 ],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/michalovce": [
@@ -10486,20 +10158,8 @@
 "Rockhampton",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -10512,10 +10172,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -10576,10 +10232,6 @@
 ],
 "mesta/bulharsko/plovdiv": [
 "Plovdiv",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -10774,14 +10426,6 @@
 "Catania",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kanadastat/london": [
 "London",
 "Wikidata, společné jméno (mul)"
@@ -10792,10 +10436,6 @@
 ],
 "mesta/kolumbie/ibague": [
 "Ibagué",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -11130,10 +10770,6 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/larisa": [
 "Lárisa",
 "Wikidata, společné jméno (mul)"
@@ -11142,20 +10778,12 @@
 "Patra",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -11212,10 +10840,6 @@
 ],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/kosice": [
@@ -11376,14 +11000,6 @@
 ],
 "mesta/turecko/sanliurfa": [
 "Şanlıurfa",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/zaporozi": [
-"Запоріжжя",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/jacksonville": [
@@ -11556,20 +11172,8 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -11586,10 +11190,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -11694,14 +11294,6 @@
 ],
 "mesta/bulharsko/plovdiv": [
 "Plovdiv",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/varna": [
-"Варна",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -12088,20 +11680,8 @@
 "Ōsaka-shi",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/kwangdzu": [
-"광주광역시",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/suwon": [
@@ -12190,10 +11770,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -12728,14 +12304,6 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/larisa": [
 "Lárisa",
 "Wikidata, společné jméno (mul)"
@@ -12744,24 +12312,12 @@
 "Patra",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/solun": [
-"Θεσσαλονίκη",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -12820,28 +12376,12 @@
 "Timișoara",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/rusko/celjabinsk": [
-"Челябинск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/rusko/petrohrad": [
-"Санкт-Петербург",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/saudskaarabie/medina": [
-"المدينة المنورة",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/banskabystrica": [
@@ -13172,32 +12712,8 @@
 "Şanlıurfa",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/ukrajina/charkov": [
-"Харків",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/lvov": [
-"Львів",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/ukrajina/odesa": [
 "Odesa",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/sevastopol": [
-"Севастополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/zaporozi": [
-"Запоріжжя",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/charlotte": [
@@ -13338,14 +12854,6 @@
 "Newcastle",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
 "Wikidata, společné jméno (mul)"
@@ -13360,10 +12868,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -13492,10 +12996,6 @@
 ],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/kosice": [
@@ -13696,20 +13196,8 @@
 "Mechelen",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/belorusko/babrujsk": [
-"Бабруйск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/baranavicy": [
-"Баранавічы",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/belorusko/barysav": [
 "Barysaŭ",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/brest": [
-"Брэст",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/grodno": [
@@ -13726,10 +13214,6 @@
 ],
 "mesta/belorusko/mazyr": [
 "Mazyr",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/belorusko/mohylev": [
-"Магілёў",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/belorusko/navapolack": [
@@ -13826,14 +13310,6 @@
 ],
 "mesta/bulharsko/plovdiv": [
 "Plovdiv",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/ruse": [
-"Русе",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/bulharsko/varna": [
-"Варна",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/cernahora/bar": [
@@ -13998,10 +13474,6 @@
 ],
 "mesta/dansko/viborg": [
 "Viborg",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/egypt/asuan": [
-"أسوان",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/estonsko/keila": [
@@ -14248,20 +13720,8 @@
 "Newcastle",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/condzu": [
-"전주",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/jiznikorea/kojang": [
 "Goyang-si",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/jiznikorea/kwangdzu": [
-"광주광역시",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/jiznikorea/suwon": [
@@ -14342,10 +13802,6 @@
 ],
 "mesta/kolumbie/villavicencio": [
 "Villavicencio",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kosovo/pec": [
@@ -14944,14 +14400,6 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/larisa": [
 "Lárisa",
 "Wikidata, společné jméno (mul)"
@@ -14960,24 +14408,12 @@
 "Patra",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/solun": [
-"Θεσσαλονίκη",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/rumunsko/arad": [
@@ -15036,28 +14472,12 @@
 "Timișoara",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/rusko/celjabinsk": [
-"Челябинск",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/rusko/petrohrad": [
-"Санкт-Петербург",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/saudskaarabie/chamismusajt": [
 "Khamis Mushayt",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/saudskaarabie/medina": [
-"المدينة المنورة",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/severnimakedonie/bitola": [
 "Bitola",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/banskabystrica": [
@@ -15352,36 +14772,8 @@
 "Şanlıurfa",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/ukrajina/charkov": [
-"Харків",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/dnipro": [
-"Дніпро",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/lvov": [
-"Львів",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/mykolajiv": [
-"Миколаїв",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/ukrajina/odesa": [
 "Odesa",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/sevastopol": [
-"Севастополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/zaporozi": [
-"Запоріжжя",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/charlotte": [
@@ -15538,16 +14930,8 @@
 "Newcastle",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/jiznikorea/cchonan": [
-"천안",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/kolumbie/cucuta": [
 "Cúcuta",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/kosovo/kosovopolje": [
-"Косово Поље",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/kuba/ciegodeavila": [
@@ -15746,32 +15130,12 @@
 "Alexandroúpoli",
 "Wikidata, společné jméno (mul)"
 ],
-"mesta/recko/chalkis": [
-"Χαλκίδα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/kalamata": [
-"Καλαμάτα",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/serres": [
-"Σέρρες",
-"Wikidata, společné jméno (mul)"
-],
 "mesta/recko/trikala": [
 "Tríkala",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/recko/volos": [
 "Volos",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/recko/xanthi": [
-"Ξάνθη",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/severnimakedonie/kocani": [
-"Кочани",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/slovensko/kosice": [
@@ -15828,10 +15192,6 @@
 ],
 "mesta/srbsko/zrenjanin": [
 "Zrenjanin",
-"Wikidata, společné jméno (mul)"
-],
-"mesta/ukrajina/simferopol": [
-"Сімферополь",
 "Wikidata, společné jméno (mul)"
 ],
 "mesta/usa/jacksonville": [
