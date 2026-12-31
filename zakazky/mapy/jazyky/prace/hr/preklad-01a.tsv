@@ -1,0 +1,316 @@
+1	Natrag
+2	{n}%
+3	{n} km
+4	{n} mi
+5	{n} mi
+6	danas
+7	sutra
+8	za {n} dan
+9	za {n} dana
+10	Danas
+11	Ponovi
+12	Nastavi crtati
+13	Imaš nedovršen crtež: {co}. Tvoja crta je još tu.
+14	Počni s prvim oblikom. Prati crtu, a zatim pokušaj samo s točkama.
+15	Novi oblik: {co}
+16	Za danas je dosta. Ništa se ne gubi.
+17	Danas te više ništa ne čeka.
+18	prošli put nije pristajalo
+19	danas bez crte
+20	vrijeme je za ponavljanje
+21	Za danas je to već puno. Možeš dodati novi oblik, samo će sutra biti više ponavljanja.
+22	Najprije nacrtaj svoja tri nova oblika napamet. Možeš dodati još, ali tada će te čekati više oblika.
+23	Svi su oblici nacrtani.
+24	Svi otključani oblici su nacrtani.
+25	Za danas je to već puno. Slobodno crtaj dalje, samo će sutra biti više ponavljanja.
+26	Tri oblika čekaju prvo crtanje napamet. Možeš nacrtati još jedan, ali tada će te čekati više oblika.
+27	Srednja Europa
+28	Europa
+29	Svijet
+30	još nije nacrtano
+31	Napredak se trenutačno ne sprema. Izgubit će se kad zatvoriš igru.
+32	Zadnje spremanje bilo je oštećeno. Nastavljaš iz sigurnosne kopije.
+33	Prati crtu
+34	S točkama
+35	Manje točaka
+36	Dvije točke
+37	Bez točaka
+38	Vidi se cijela crta.
+39	Točke duž svakog dijela.
+40	Točke samo ondje gdje se dijelovi spajaju.
+41	Slijepa karta sa samo dvije točke.
+42	Samo početak, bez drugih točaka.
+43	Nacrtaj prvi put
+44	Crtaj
+45	Razine
+46	najbolje {p}
+47	Pogledaj oblik. Nestat će, a ti ćeš ga nacrtati.
+48	Nastavi od kraja svoje crte do drugog prstena.
+49	Nastavi od prstena na kraju svoje crte ili je obriši.
+50	Dopuni dio: {kus}. {pomucka}
+51	Prati crtu između prstenova: {kus}. {pomucka}
+52	Prati crtu ukrug sve do početka. Počni od punog prstena.
+53	Prati crtu od punog prstena do drugog kraja i ondje podigni prst.
+54	Nacrtaj obris kroz sve prstenove i vrati se na početak.
+55	Nacrtaj rijeku kroz sve prstenove, od punog do drugog kraja.
+56	Nacrtaj kroz oba prstena i natrag do početka: {co}.
+57	Nacrtaj cijelu rijeku od jednog prstena do drugog.
+58	Nacrtaj cijeli obris napamet. Počinje kod prstena.
+59	Nacrtaj cijelu rijeku napamet. Počinje kod prstena.
+60	Papir za crtanje: {co}
+61	Poništi
+62	Obriši
+63	Zaviri: nakratko pokaži oblik
+64	Tvoja crta je obrisana.
+65	Vrati je
+66	Zvjezdice: {n} od 3
+67	tvoja crta
+68	prava crta
+69	Iscrtkani dio se ne boduje.
+70	Crta je prekratka, pokušaj ponovno.
+71	Obris ne završava ondje gdje je počeo. Sljedeći put povuci ga sve do početka.
+72	Nedostaju zavoji. Prati gdje crta skreće.
+73	Oblik je dobar, ali je cijeli pomaknut oko {km} previše na {smer}.
+74	Oblik je dobar, samo je prevelik.
+75	Oblik je dobar, samo je premalen.
+76	Sve pristaje.
+77	Najviše odstupa: {kus}, za oko {km}.
+78	Zamalo. Najviše odstupa: {kus}, za oko {km}.
+79	To je to. Najviše odstupa: {kus}, za oko {km}.
+80	Taj dio pristaje.
+81	Odstupa za oko {km}.
+82	Prije je bilo {km}.
+83	Prije: {a}.
+84	Tvoj najbolji rezultat, prije {a}.
+85	Tvoj najbolji rezultat na ovoj razini: {a}.
+86	sjever
+87	sjeveroistok
+88	istok
+89	jugoistok
+90	jug
+91	jugozapad
+92	zapad
+93	sjeverozapad
+94	Nacrtaj sve ponovno
+95	Vježbaj taj dio
+96	Ponovno taj dio
+97	Još jednom
+98	Ponovno, uz predložak
+99	Sad bez predloška
+100	Dalje
+101	Sad samo s točkama
+102	Teža razina
+103	Natrag u atlas
+104	Natrag u atlas
+105	Gotovo za danas
+106	Idi u atlas
+107	Gradovi
+108	Smjesti gradove
+109	{n} od {z}: gdje je {mesto}?
+110	{mesto}: pogođeno, samo {km} od cilja.
+111	{mesto}: {km} od cilja.
+112	Postavke
+113	Zvuk i vibracija
+114	Zvukovi
+115	Glazba
+116	Vibracija
+117	Glasnoća zvukova
+118	Glasnoća glazbe
+119	Tiho
+120	Srednje
+121	Glasno
+122	Jezik
+123	O podacima
+124	Oblici karata potječu iz Natural Eartha (public domain) i pojednostavljeni su da ih možeš nacrtati prstom. Nisu prikladni za mjerenje ni navigaciju.
+125	Briše crteže, rezultate, plan ponavljanja, postavke, poruke i statistiku.
+126	Izbriši napredak
+127	Izbrisati sav napredak?
+128	Briše crteže, rezultate, plan ponavljanja, postavke, poruke i statistiku. To se ne može poništiti.
+129	Zadrži
+130	Izbriši sve
+131	Boja je malo izblijedjela. Jedan crtež vraća je.
+132	Boje su malo izblijedjele. Svaku vraća jedan crtež.
+133	danas bez crte
+134	prošli put pristajalo je tek uz pomoć
+135	Još {n} čeka do sutra.
+136	Još {n} čeka do sutra.
+137	Ponovi i ostatak
+138	Ipak novi oblik
+139	Nacrtaj napamet: {co}
+140	vrijedi pokušati još jednom
+141	rijeka
+142	otok
+143	država
+144	područje
+145	Zaviri
+146	Ovo je bilo uz zavirivanje. Sutra pokušaj bez njega.
+147	Previše je crta jedna preko druge. Nacrtaj oblik jednom crtom.
+148	Kontinent
+149	Što prikazati
+150	Nacrtano: {n} od {z}
+151	Ovdje još nema ničega.
+152	zaključano
+153	Drugi kontinent. Zasad je zaključan.
+154	Cijeli svijet
+155	Europa
+156	Afrika
+157	Azija
+158	Sjeverna Amerika
+159	Južna Amerika
+160	Australija i Oceanija
+161	Sve
+162	Države
+163	Rijeke
+164	Otoci
+165	Ovaj je oblik zasad zaključan.
+166	Oblik ima dva dijela, počni od bilo kojeg.
+167	Sad drugi dio. Počni od njegova punog prstena.
+168	Britanija
+169	Nedostaje cijeli dio: {cast}.
+170	Oblik ima dva dijela, počni od bilo kojeg i vrati se na njegov početak. Svaki dio vodi kroz njegove prstenove.
+171	{cast}: na pogrešnom mjestu, previše na {smer}.
+172	{cast}: preveliko.
+173	{cast}: premalo.
+174	{cast}: oblik nije dobar. Prati gdje crta zavija.
+175	Ostatak je dovršen umjesto tebe. Sad pokušaj s prstenovima.
+176	Ostatak je dovršen umjesto tebe.
+177	Traži po imenu
+178	Ovdje nema takvog oblika.
+179	Ovu državu još nemamo.
+180	Veličina teksta
+181	Kao na telefonu
+182	Smanji kretanje
+183	Samo brojevi na ovom uređaju. Ništa se ne šalje samo od sebe.
+184	Otvaranja igre: {spusteni}. Crteži: {kresby}. Dani s crtanjem: {dny}.
+185	Vodi statistiku
+186	Izbriši statistiku
+187	Piši razvojnom timu
+188	Otvorit će se tvoja aplikacija za e-poštu s gotovom porukom. Šalješ je ti.
+189	Vrsta poruke
+190	Problem
+191	Ideja
+192	Sviđa mi se
+193	Poruka
+194	Otvori e-poštu
+195	Poruka je spremljena.
+196	Kopiraj adresu
+197	Adresa je kopirana.
+198	Spremljene poruke
+199	Izbriši poruku
+200	Kopiraj
+201	Kopirano. Možeš zalijepiti u poruku ili e-poruku.
+202	Kopiranje ovdje ne radi. Tekst je označen, kopiraj ga ručno.
+203	Pravila privatnosti
+204	Zasluge i licencije
+205	Karte
+206	Fontovi
+207	Biblioteke
+208	Oblici karata, public domain. Pojednostavljeni i prilagođeni crtanju prstom.
+209	Izvor: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Cijeli tekst licencije
+214	Tekst licencije nije se učitao.
+215	Provjeri ovako
+216	Spojeno, sad se provjerava.
+217	Provjera za {n} s. Dodirni papir ako želiš crtati dalje.
+218	Tvoja crta još nije stigla do cilja. Nastavi ili je provjeri ovako.
+219	Tvoja crta još ne prolazi kroz sve krugove. Nastavi ili je provjeri ovako.
+220	Spoji umjesto mene
+221	Tvoja crta još se nije vratila na početak. Nastavi ili dodirni Spoji umjesto mene.
+222	dio za vježbanje
+223	Tvoj atlas
+224	Približi
+225	Udalji
+226	Cijela Europa
+227	Cijelo područje: {kde}
+228	{kde}, nacrtane države: {n} od {z}. Popis svih država je ispod karte.
+229	Karta Europe, nacrtane države: {n} od {z}. Popis svih država je ispod karte.
+230	{kde} · države: {n} od {z}
+231	Europa · države: {n} od {z}
+232	Svijet · države: {n} od {z}
+233	{n} od {z}
+234	Svi oblici i pretraživanje
+235	Po regijama
+236	Oko svijeta
+237	Države: {n} od {z}
+238	Slijedi: {co}
+239	Zvjezdice koje nedostaju
+240	{n} država već ima tri zvjezdice
+241	{n} država već ima tri zvjezdice
+242	u tvom atlasu
+243	blijedi
+244	Srednja Europa
+245	Zapadna Europa
+246	Sjeverna Europa
+247	Južna Europa
+248	Jugoistočna Europa
+249	Istočna Europa
+250	Sjeverna Afrika
+251	Zapadna Afrika
+252	Srednja Afrika
+253	Istočna Afrika
+254	Južna Afrika
+255	Zapadna Azija
+256	Srednja Azija
+257	Južna Azija
+258	Istočna Azija
+259	Jugoistočna Azija
+260	Ponavljanje: {co}, {kdy}
+261	Druga razina
+262	Vježbaj dio
+263	stvarni obris
+264	Nastavi od kraja svoje crte natrag do početka.
+265	Nastavi od kraja svoje crte do drugog kraja rijeke.
+266	Otvori kartu gradova
+267	Države
+268	Što prikazati na karti
+269	{co}: gradovi
+270	Karta gradova: {co}. Popis svih gradova je ispod karte.
+271	Znaš {n} od {z}
+272	znaš
+273	{n} od {z}
+274	Koliko gradova vježbati
+275	Svi ({n})
+276	Svi gradovi
+277	Ova država još nije nacrtana. Karta gradova pokazat će njezin obris.
+278	Karta: {co}. Tipke sa strelicama pomiču točku, Enter je postavlja.
+279	Točno: {n} od {z}.
+280	Sve je na svom mjestu.
+281	Nema veze, pokušaj ponovno.
+282	tvoja točka
+283	pravo mjesto
+284	Pokušaj ponovno: {mesto}
+285	Sljedeći krug
+286	Na kartu gradova
+287	Ponovi gradove: {co}
+288	Karta Europe s glavnim gradovima. Popis svih država je ispod karte.
+289	Europa · znaš gradove: {n} od {z}
+290	Gradovi se nisu učitali. Pokušaj ponovno.
+291	grad {mesto}
+292	Gradovi: Wikidata (CC0) i nacionalni statistički uredi. Granice: Natural Earth.
+293	Prvih {n}
+294	Ponovno na vježbanje: {co}.
+295	Gdje ime nije stalo, uz točku je njezin broj s popisa.
+296	Grad znaš kad ga pogodiš u dva različita kruga. Ako ga poslije promašiš, vraća se na vježbanje.
+297	Promašeno: {co}.
+298	{mesto} ({km})
+299	Prati crtu prstom: {co}.
+300	Podigni prst kad god želiš i nastavi ondje gdje crta završava.
+301	Crtaj kroz krugove. Dovoljno je otprilike.
+302	Nacrtaj napamet: {co}.
+303	Samo ovaj dio {kde}, izbliza i s crtom. Samo jedan dio i gotovo.
+304	Na karti je! Krugovi ostaju.
+305	Uspjelo je: {co}! Gotovo sve se podudara.
+306	Na karti je!
+307	Pokušaj još jednom po crti.
+308	Pokušaj najprije pratiti crtu.
+309	Taj dio je gotov.
+310	Podudara se!
+311	Ostaje na tvojoj karti.
+312	Pokušaj bez crte
+313	Dalje na kartu
+314	Znam napamet
+315	Prati crtu
+316	Natrag na kartu

@@ -1,0 +1,329 @@
+1	Nazaj
+2	{n}%
+3	{n} km
+4	{n} mi
+5	{n} mi
+6	danes
+7	jutri
+8	čez {n} dan
+9	čez {n} dni
+10	Danes
+11	Ponovi
+12	Riši naprej
+13	Nedokončana risba: {co}. Tvoja črta je še vedno tam.
+14	Začni s prvo obliko. Najprej sledi črti, potem poskusi samo s pikami.
+15	Nova oblika: {co}
+16	Za danes je dovolj. Nič se ne izgubi.
+17	Danes te ne čaka nič drugega.
+18	zadnjič se ni ujemalo
+19	danes brez črte
+20	čas za osvežitev
+21	Danes je narejenega že veliko. Novo obliko lahko še dodaš, le jutri bo več ponavljanja.
+22	Najprej na pamet nariši svoje tri nove oblike. Dodaš lahko še druge, vendar te bo potem čakalo več oblik.
+23	Vse oblike so narisane.
+24	Vse odklenjene oblike so narisane.
+25	Danes je narejenega že veliko. Če želiš, riši naprej, le jutri bo več ponavljanja.
+26	Tri oblike čakajo na prvo risanje na pamet. Lahko narišeš še eno, vendar te bo potem čakalo več oblik.
+27	Srednja Evropa
+28	Evropa
+29	Svet
+30	še ni narisano
+31	Tvoj napredek se trenutno ne shranjuje. Ko zapreš igro, se bo izgubil.
+32	Zadnji shranjeni napredek je bil poškodovan. Nadaljuješ iz varnostne kopije.
+33	Sledi črti
+34	S pikami
+35	Manj pik
+36	Dve piki
+37	Brez pik
+38	Vidna je cela črta.
+39	Pike vzdolž vsakega kosa.
+40	Pike samo tam, kjer se kosi stikajo.
+41	Prazen zemljevid s samo dvema pikama.
+42	Samo začetek, brez drugih pik.
+43	Nariši prvič
+44	Nariši
+45	Stopnje
+46	najboljše {p}
+47	Oglej si obliko. Izginila bo in narišeš jo ti.
+48	Nadaljuj od konca svoje črte do drugega obroča.
+49	Nadaljuj pri obroču na koncu svoje črte ali pa jo počisti.
+50	Dopolni kos: {kus}. {pomucka}
+51	Sledi črti med obročema: {kus}. {pomucka}
+52	Sledi črti vse naokrog do začetka. Začni pri polnem obroču.
+53	Sledi črti od polnega obroča do drugega konca in tam dvigni prst.
+54	Nariši obris skozi vse obroče in se vrni na začetek.
+55	Nariši reko skozi vse obroče, od polnega do drugega konca.
+56	Nariši: {co}. Pojdi skozi oba obroča in nazaj na začetek.
+57	Nariši celo reko od enega obroča do drugega.
+58	Nariši cel obris na pamet. Začne se pri obroču.
+59	Nariši celo reko na pamet. Začne se pri obroču.
+60	Risalni papir: {co}
+61	Razveljavi
+62	Počisti
+63	Pokukaj: za trenutek pokaži obliko
+64	Tvoja črta je počiščena.
+65	Vrni jo
+66	Zvezdice: {n} od 3
+67	tvoja črta
+68	prava črta
+69	Črtkani del se ne ocenjuje.
+70	Črta je prekratka, poskusi znova.
+71	Obris se ne konča tam, kjer se je začel. Naslednjič ga potegni vse do začetka.
+72	Manjkajo zavoji. Pazi, kje se črta obrne.
+73	Oblika je prava, le vsa leži približno {km} preveč {smer}.
+74	Oblika je prava, le prevelika je.
+75	Oblika je prava, le premajhna je.
+76	Vse se ujema.
+77	Najdlje stran: {kus}, približno {km}.
+78	Skoraj. Najdlje stran: {kus}, približno {km}.
+79	Uspelo ti je. Najdlje stran: {kus}, približno {km}.
+80	Ta kos se ujema.
+81	Približno {km} stran.
+82	Prej je bilo {km}.
+83	Prej: {a}.
+84	Tvoj najboljši rezultat, prej {a}.
+85	Tvoj najboljši rezultat na tej stopnji: {a}.
+86	severno
+87	severovzhodno
+88	vzhodno
+89	jugovzhodno
+90	južno
+91	jugozahodno
+92	zahodno
+93	severozahodno
+94	Nariši vse znova
+95	Vadi ta kos
+96	Ta kos znova
+97	Še enkrat
+98	Znova s predlogo
+99	Zdaj brez predloge
+100	Naprej
+101	Zdaj samo s pikami
+102	Težja stopnja
+103	Nazaj v atlas
+104	Nazaj v atlas
+105	Za danes končano
+106	V atlas
+107	Mesta
+108	Postavi mesta
+109	{n} od {z}: kje je {mesto}?
+110	{mesto}: zadeto, samo {km} stran.
+111	{mesto}: {km} stran.
+112	Nastavitve
+113	Zvok in vibriranje
+114	Zvoki
+115	Glasba
+116	Vibriranje
+117	Glasnost zvokov
+118	Glasnost glasbe
+119	Tiho
+120	Srednje
+121	Glasno
+122	Jezik
+123	O podatkih
+124	Oblike na zemljevidih so iz zbirke Natural Earth (public domain) in so poenostavljene, da jih lahko narišeš s prstom. Niso primerne za merjenje ali navigacijo.
+125	Izbriše risbe, rezultate, načrt ponavljanja, nastavitve, sporočila in statistiko.
+126	Izbriši napredek
+127	Želiš izbrisati ves napredek?
+128	Izbriše risbe, rezultate, načrt ponavljanja, nastavitve, sporočila in statistiko. Tega ni mogoče razveljaviti.
+129	Obdrži
+130	Izbriši vse
+131	Barva je malo zbledela. Ena risba jo vrne.
+132	Barve so malo zbledele. Vsako vrne ena risba.
+133	danes brez črte
+134	zadnjič se je ujemalo šele s pomočjo
+135	Še {n} počaka do jutri.
+136	Še {n} počaka do jutri.
+137	Ponovi še ostalo
+138	Vseeno nova oblika
+139	Nariši na pamet: {co}
+140	vredno še enega poskusa
+141	reka
+142	otok
+143	država
+144	ozemlje
+145	Pokukaj
+146	Tokrat s kukanjem. Jutri poskusi brez.
+147	Preveč črt je ena čez drugo. Nariši obliko z eno črto.
+148	Celina
+149	Kaj prikazati
+150	Narisano: {n} od {z}
+151	Tukaj še ni ničesar.
+152	zaklenjeno
+153	Druga celina. Za zdaj zaklenjena.
+154	Ves svet
+155	Evropa
+156	Afrika
+157	Azija
+158	Severna Amerika
+159	Južna Amerika
+160	Avstralija in Oceanija
+161	Vse
+162	Države
+163	Reke
+164	Otoki
+165	Ta oblika je za zdaj zaklenjena.
+166	Oblika ima dva dela, začni s katerim koli.
+167	Zdaj še drugi del. Začni pri njegovem polnem obroču.
+168	Velika Britanija
+169	Manjka cel del: {cast}.
+170	Oblika ima dva dela. Začni s katerim koli in se vrni na njegov začetek. Vsak del potegni skozi njegove obroče.
+171	{cast}: ta del je na napačnem mestu, preveč {smer}.
+172	{cast}: ta del je prevelik.
+173	{cast}: ta del je premajhen.
+174	{cast}: ta del ima napačno obliko. Pazi, kje črta zavije.
+175	Preostanek je narisan namesto tebe. Zdaj poskusi z obroči.
+176	Preostanek je narisan namesto tebe.
+177	Išči po imenu
+178	Takšne oblike tukaj ni.
+179	Te države še nimamo.
+180	Velikost besedila
+181	Kot v telefonu
+182	Zmanjšaj gibanje
+183	Šteje samo v tej napravi. Nič se ne pošilja samo od sebe.
+184	Odpiranja igre: {spusteni}. Risbe: {kresby}. Dnevi z risanjem: {dny}.
+185	Beleži statistiko
+186	Izbriši statistiko
+187	Piši razvijalcem
+188	Odpre se tvoja aplikacija za e-pošto s pripravljenim sporočilom. Pošlješ ga ti.
+189	Vrsta sporočila
+190	Težava
+191	Zamisel
+192	Všeč mi je
+193	Sporočilo
+194	Odpri e-pošto
+195	Sporočilo je shranjeno.
+196	Kopiraj naslov
+197	Naslov je kopiran.
+198	Shranjena sporočila
+199	Izbriši sporočilo
+200	Kopiraj
+201	Kopirano. Zdaj lahko prilepiš v sporočilo ali e-pošto.
+202	Kopiranje tukaj ne deluje. Besedilo je označeno, kopiraj ga ročno.
+203	Pravilnik o zasebnosti
+204	Zasluge in licence
+205	Zemljevidi
+206	Pisave
+207	Knjižnice
+208	Oblike na zemljevidih, public domain. Poenostavljene in prilagojene za risanje s prstom.
+209	Vir: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Celotno besedilo licence
+214	Besedilo licence se ni naložilo.
+215	Preveri takšno
+216	Povezano, zdaj preverjam.
+217	Preverjanje čez {n} s. Če želiš risati naprej, se dotakni papirja.
+218	Tvoja črta še ni na cilju. Nadaljuj ali pa jo preveri takšno.
+219	Tvoja črta še ne gre skozi vse kroge. Nadaljuj ali pa jo preveri takšno.
+220	Poveži namesto mene
+221	Tvoja črta še ni nazaj na začetku. Nadaljuj ali pa tapni Poveži namesto mene.
+222	kos za vajo
+223	Tvoj atlas
+224	Približaj
+225	Oddalji
+226	Vsa Evropa
+227	V celoti: {kde}
+228	{kde}, narisane države: {n} od {z}. Vse države so na seznamu pod zemljevidom.
+229	Zemljevid Evrope, narisane države: {n} od {z}. Vse države so na seznamu pod zemljevidom.
+230	{kde} · {n} od {z} držav
+231	Evropa · {n} od {z} držav
+232	Svet · {n} od {z} držav
+233	{n} od {z}
+234	Vse oblike in iskanje
+235	Po regijah
+236	Okoli sveta
+237	{n} od {z} držav
+238	Naslednje: {co}
+239	Manjkajoče zvezdice
+240	{n} država že ima tri zvezdice
+241	{n} držav že ima tri zvezdice
+242	v tvojem atlasu
+243	bledi
+244	Srednja Evropa
+245	Zahodna Evropa
+246	Severna Evropa
+247	Južna Evropa
+248	Jugovzhodna Evropa
+249	Vzhodna Evropa
+250	Severna Afrika
+251	Zahodna Afrika
+252	Srednja Afrika
+253	Vzhodna Afrika
+254	Južna Afrika
+255	Zahodna Azija
+256	Srednja Azija
+257	Južna Azija
+258	Vzhodna Azija
+259	Jugovzhodna Azija
+260	Ponovitev {kdy}: {co}
+261	Druga stopnja
+262	Vadi kos
+263	pravi obris
+264	Nadaljuj od konca svoje črte nazaj do začetka.
+265	Nadaljuj od konca svoje črte do drugega konca reke.
+266	Odpri zemljevid mest
+267	Države
+268	Kaj prikazati na zemljevidu
+269	{co}: mesta
+270	Zemljevid mest: {co}. Vsa mesta so na seznamu pod zemljevidom.
+271	Znaš {n} od {z}
+272	znano
+273	{n} od {z}
+274	Koliko mest želiš vaditi
+275	Vsa ({n})
+276	Vsa mesta
+277	Ta država še ni narisana. Zemljevid mest bo pokazal njen obris.
+278	Zemljevid: {co}. Puščične tipke premikajo točko, Enter jo postavi.
+279	Pravilno: {n} od {z}.
+280	Vse je na svojem mestu.
+281	Nič hudega, poskusi znova.
+282	tvoja točka
+283	pravo mesto
+284	Poskusi znova: {mesto}
+285	Naslednji krog
+286	Na zemljevid mest
+287	Ponovi mesta: {co}
+288	Zemljevid Evrope z glavnimi mesti. Vse države so na seznamu pod zemljevidom.
+289	Evropa · znaš {n} od {z} mest
+290	Mesta se niso naložila. Poskusi znova.
+291	mesto {mesto}
+292	Mesta: Wikidata (CC0) in nacionalni statistični uradi. Meje: Natural Earth.
+293	Prvih {n}
+294	Nazaj v vajo: {co}.
+295	Kjer ni bilo prostora za ime, ima pika številko s seznama.
+296	Mesto znaš, ko ga zadeneš v dveh različnih krogih. Če ga pozneje zgrešiš, se vrne v vajo.
+297	Zgrešeno: {co}.
+298	{mesto} ({km})
+299	S prstom sledi črti: {co}.
+300	Prst lahko kadar koli dvigneš in nadaljuješ tam, kjer se črta konča.
+301	Riši skozi kroge. Približno je dovolj.
+302	Nariši na pamet: {co}.
+303	Samo ta kos {kde}, od blizu in s črto. En sam kos, potem je končano.
+304	Na zemljevidu je! Krogi ostanejo.
+305	Uspelo ti je: {co}! Skoraj vse se ujema.
+306	Na zemljevidu je!
+307	Poskusi še enkrat po črti.
+308	Najprej poskusi slediti črti.
+309	Ta kos je končan.
+310	Ujema se!
+311	Ostane na tvojem zemljevidu.
+312	Poskusi brez črte
+313	Naprej na zemljevid
+314	Znam na pamet
+315	Sledi črti
+316	Nazaj na zemljevid
+317	zgoraj levo
+318	zgoraj
+319	zgoraj desno
+320	na levi
+321	na sredini
+322	na desni
+323	spodaj levo
+324	spodaj
+325	spodaj desno
+326	Začni tukaj
+327	Izberi naslednjo državo.
+328	Druga celina
+329	Druga država

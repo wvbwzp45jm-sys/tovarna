@@ -87,6 +87,502 @@
   "tvary/ryn": [
    "Rhine",
    "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/albanie/peshkopi": [
+   "Peshkopi",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/albanie/pogradec": [
+   "Pogradec",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/belgie/sintniklaas": [
+   "Sint-Niklaas",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/belorusko/mohylev": [
+   "Mogilev",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/bosna/gradiska": [
+   "Gradiška",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/bosna/prijedor": [
+   "Prijedor",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/cernahora/berane": [
+   "Berane",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/cernahora/budva": [
+   "Budva",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/cernahora/hercegnovi": [
+   "Herceg Novi",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/cernahora/pljevlja": [
+   "Pljevlja",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/chorvatsko/sibenik": [
+   "Šibenik",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/chorvatsko/varazdin": [
+   "Varaždin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/estonsko/sillamae": [
+   "Sillamäe",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/carlow": [
+   "Carlow",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/kilkenny": [
+   "Kilkenny",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/navan": [
+   "Navan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/swords": [
+   "Swords",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/egilsstadir": [
+   "Egilsstaðir",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/husavik": [
+   "Húsavík",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/keflavik": [
+   "Keflavík",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/saudarkrokur": [
+   "Sauðárkrókur",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kypr/larnaka": [
+   "Larnaka",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/litva/mazeikiai": [
+   "Mažeikiai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/madagaskar/ambilobe": [
+   "Ambilobe",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/dubasari": [
+   "Dubăsari",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/ialoveni": [
+   "Ialoveni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/ribnita": [
+   "Rîbnița",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/slobozia": [
+   "Slobozia",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/arvajcher": [
+   "Arvaikheer",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/moron": [
+   "Mörön",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Sükhbaatar",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/rakousko/baden": [
+   "Baden bei Wien",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Al-Kharj",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Batin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/severnimakedonie/kicevo": [
+   "Kičevo",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/severnimakedonie/kocani": [
+   "Kočani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/severnimakedonie/stip": [
+   "Štip",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/severnimakedonie/struga": [
+   "Struga",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovinsko/celje": [
+   "Celje",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovinsko/jesenice": [
+   "Jesenice",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovinsko/murskasobota": [
+   "Murska Sobota",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovinsko/novomesto": [
+   "Novo mesto",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/huahin": [
+   "Hua Hin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/ubonratchathani": [
+   "Ubon Ratchathani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/albanie/korce": [
+   "Korçë",
+   "štítek bez místních znaků"
+  ],
+  "mesta/albanie/kukes": [
+   "Kukës",
+   "štítek bez místních znaků"
+  ],
+  "mesta/albanie/lushnje": [
+   "Lushnjë",
+   "štítek bez místních znaků"
+  ],
+  "mesta/bosna/bihac": [
+   "Bihać",
+   "štítek bez místních znaků"
+  ],
+  "mesta/brazilie/belem": [
+   "Belém",
+   "štítek bez místních znaků"
+  ],
+  "mesta/brazilie/maceio": [
+   "Maceió",
+   "štítek bez místních znaků"
+  ],
+  "mesta/brazilie/saoluis": [
+   "São Luís",
+   "štítek bez místních znaků"
+  ],
+  "mesta/cernahora/rozaje": [
+   "Rožaje",
+   "štítek bez místních znaků"
+  ],
+  "mesta/finsko/seinajoki": [
+   "Seinäjoki",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/japonsko/kitakjusu": [
+   "Kitakyushu",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kanadastat/montreal": [
+   "Montréal",
+   "štítek bez místních znaků"
+  ],
+  "mesta/kuba/camaguey": [
+   "Camagüey",
+   "štítek bez místních znaků"
+  ],
+  "mesta/kuba/ciegodeavila": [
+   "Ciego de Ávila",
+   "štítek bez místních znaků"
+  ],
+  "mesta/kuba/holguin": [
+   "Holguín",
+   "štítek bez místních znaků"
+  ],
+  "mesta/kuba/pinardelrio": [
+   "Pinar del Río",
+   "štítek bez místních znaků"
+  ],
+  "mesta/kuba/sanctispiritus": [
+   "Sancti Spíritus",
+   "štítek bez místních znaků"
+  ],
+  "mesta/litva/panevezys": [
+   "Panevėžys",
+   "štítek bez místních znaků"
+  ],
+  "mesta/litva/siauliai": [
+   "Šiauliai",
+   "štítek bez místních znaků"
+  ],
+  "mesta/lotyssko/jekabpils": [
+   "Jēkabpils",
+   "štítek bez místních znaků"
+  ],
+  "mesta/lotyssko/jurmala": [
+   "Jūrmala",
+   "štítek bez místních znaků"
+  ],
+  "mesta/lotyssko/rezekne": [
+   "Rēzekne",
+   "štítek bez místních znaků"
+  ],
+  "mesta/madagaskar/tolanaro": [
+   "Tôlanaro",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mexiko/cancun": [
+   "Cancún",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mexiko/ciudadjuarez": [
+   "Ciudad Juárez",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mexiko/culiacan": [
+   "Culiacán",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mexiko/leon": [
+   "León",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mexiko/sanluispotosi": [
+   "San Luis Potosí",
+   "štítek bez místních znaků"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgii",
+   "štítek bez místních znaků"
+  ],
+  "mesta/norsko/tromso": [
+   "Tromsø",
+   "štítek bez místních znaků"
+  ],
+  "mesta/polsko/censtochova": [
+   "Częstochowa",
+   "štítek bez místních znaků"
+  ],
+  "mesta/polsko/torun": [
+   "Toruń",
+   "štítek bez místních znaků"
+  ],
+  "mesta/slovensko/kosice": [
+   "Košice",
+   "štítek bez místních znaků"
+  ],
+  "mesta/slovinsko/domzale": [
+   "Domžale",
+   "štítek bez místních znaků"
+  ],
+  "mesta/srbsko/pancevo": [
+   "Pančevo",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/boras": [
+   "Borås",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/jonkoping": [
+   "Jönköping",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/malmo": [
+   "Malmö",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/norrkoping": [
+   "Norrköping",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/orebro": [
+   "Örebro",
+   "štítek bez místních znaků"
+  ],
+  "mesta/svedsko/vasteras": [
+   "Västerås",
+   "štítek bez místních znaků"
+  ],
+  "mesta/turecko/izmir": [
+   "Izmir",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "tvary/bioko": [
+   "Bioko",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/fidzi": [
+   "Viti Levu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/negros": [
+   "Negros",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/novabritanie": [
+   "New Britain",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/samar": [
+   "Samar",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/vanualevu": [
+   "Vanua Levu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/korsika": [
+   "Corsica",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/hokkaido": [
+   "Hokkaido",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/honsu": [
+   "Honshu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/kjusu": [
+   "Kyushu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/pobrezislonoviny": [
+   "Côte d’Ivoire",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/dominikanskarepublika": [
+   "Republik Dominican",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/turecko": [
+   "Türkiye",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/labe": [
+   "Elbe",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "tvary/loira": [
+   "Loire",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "tvary/mississippi": [
+   "Mississippi",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "tvary/nil": [
+   "Nil",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "tvary/odra": [
+   "Oder",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "tvary/visla": [
+   "Vistula",
+   "řeka bez slova Sungai, jako v ostatních jazycích"
+  ],
+  "mesta/usa/newyork": [
+   "New York",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/mexiko/puebla": [
+   "Puebla",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/mexiko/mexiko": [
+   "Mexico City",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/dansko/herning": [
+   "Herning",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kypr/kyrenia": [
+   "Kyrenia",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/jihoafricka/portelizabeth": [
+   "Gqeberha",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madagaskar/ambovombe": [
+   "Ambovombe",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/spanelsko/palma": [
+   "Palma",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/lucembursko/lucemburk": [
+   "Luxembourg",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/ukrajina/odesa": [
+   "Odesa",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/ukrajina/zaporozi": [
+   "Zaporizhzhia",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/saudskaarabie/chamismusajt": [
+   "Khamis Mushait",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/saudskaarabie/medina": [
+   "Madinah",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/rusko/petrohrad": [
+   "Saint Petersburg",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/belorusko/baranavicy": [
+   "Baranavichy",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/belorusko/vitebsk": [
+   "Vitebsk",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/finsko/hameenlinna": [
+   "Hämeenlinna",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kanadastat/quebec": [
+   "Quebec",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
   ]
  },
  "ro": {
@@ -1839,8 +2335,472 @@
    "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
   ],
   "mesta/belorusko/barysav": [
-   "Barysaŭ",
-   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+   "Barisav",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/albanie/lushnje": [
+   "Lushnjë",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/albanie/peshkopi": [
+   "Peshkopi",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/albanie/pogradec": [
+   "Pogradec",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/australie/bunbury": [
+   "Bunbury",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/australie/cairns": [
+   "Cairns",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/australie/launceston": [
+   "Launceston",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/belgie/sintniklaas": [
+   "Sint-Niklaas",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/dansko/kolding": [
+   "Kolding",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/damanhur": [
+   "Damanhur",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/dumjat": [
+   "Damietta",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/mansura": [
+   "Mansoura",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/minja": [
+   "Minya",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/tanta": [
+   "Tanta",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/finsko/hameenlinna": [
+   "Hämeenlinna",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/carlow": [
+   "Carlow",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/dundalk": [
+   "Dundalk",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/kilkenny": [
+   "Kilkenny",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/navan": [
+   "Navan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/irsko/swords": [
+   "Swords",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/akranes": [
+   "Akranes",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/egilsstadir": [
+   "Egilsstaðir",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/saudarkrokur": [
+   "Sauðárkrókur",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/japonsko/hamamacu": [
+   "Hamamatsu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/japonsko/sizuoka": [
+   "Shizuoka",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/welkom": [
+   "Welkom",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/cchangwon": [
+   "Changwon",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/cchonan": [
+   "Cheonan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/cchongdzu": [
+   "Cheongju",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/condzu": [
+   "Jeonju",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/kimhe": [
+   "Gimhae",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/pchohang": [
+   "Pohang",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kanadastat/kelowna": [
+   "Kelowna",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kolumbie/bucaramanga": [
+   "Bucaramanga",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kolumbie/cali": [
+   "Cali",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kolumbie/monteria": [
+   "Montería",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kuba/lastunas": [
+   "Las Tunas",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kuba/pinardelrio": [
+   "Pinar del Río",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kuba/sanctispiritus": [
+   "Sancti Spíritus",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/lucembursko/eschsuralzette": [
+   "Esch-sur-Alzette",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mexiko/aguascalientes": [
+   "Aguascalientes",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mexiko/culiacan": [
+   "Culiacán",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mexiko/mexicali": [
+   "Mexicali",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/dubasari": [
+   "Dubăsari",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/ialoveni": [
+   "Ialoveni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/slobozia": [
+   "Slobozia",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/arvajcher": [
+   "Arvajher",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/bajanchongor": [
+   "Bajanhongor",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/cecerleg": [
+   "Cecerleg",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/chovd": [
+   "Hovd",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/cingis": [
+   "Činggis",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/cojbalsan": [
+   "Čojbalsan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/dalanzadgad": [
+   "Dalanzadgad",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/darchan": [
+   "Darhan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/erdenet": [
+   "Erdenet",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/moron": [
+   "Mörön",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgij",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/sajnsand": [
+   "Sajnšand",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Sühbaatar",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/ulangom": [
+   "Ulangom",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/nigerie/ogbomosho": [
+   "Ogbomosho",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Al-Kharj",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/dzubajl": [
+   "Jubail",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Batin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hail": [
+   "Hail",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hufuf": [
+   "Hofuf",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/nadzran": [
+   "Nadžran",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/ciangmai": [
+   "Chiang Mai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/ciangrai": [
+   "Chiang Rai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/hatyai": [
+   "Hat Yai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/huahin": [
+   "Hua Hin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/khonkaen": [
+   "Khon Kaen",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/nakhonratchasima": [
+   "Nakhon Ratchasima",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/nakhonsawan": [
+   "Nakhon Sawan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/nakhonsithammarat": [
+   "Nakhon Si Thammarat",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/pattaja": [
+   "Pattaya",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/pchuket": [
+   "Phuket",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/suratthani": [
+   "Surat Thani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/ubonratchathani": [
+   "Ubon Ratchathani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/udonthani": [
+   "Udon Thani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/turecko/denizli": [
+   "Denizli",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/borneomalajsie": [
+   "Istočna Malezija",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/malajskypoloostrov": [
+   "Zapadna Malezija",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/fidzi": [
+   "Viti Levu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/vanualevu": [
+   "Vanua Levu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/novabritanie": [
+   "Nova Britanija",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/zapadnipapua": [
+   "Zapadna Nova Gvineja",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/honsu": [
+   "Honshu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/loira": [
+   "Loire",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/madarsko/gyor": [
+   "Győr",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madarsko/kaposvar": [
+   "Kaposvár",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madarsko/kecskemet": [
+   "Kecskemét",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madarsko/miskolc": [
+   "Miskolc",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madarsko/veszprem": [
+   "Veszprém",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/jihoafricka/kapskemesto": [
+   "Cape Town",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/jihoafricka/portelizabeth": [
+   "Gqeberha",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/cesko/most": [
+   "Most",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/usa/newyork": [
+   "New York",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/turecko/izmir": [
+   "Izmir",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/recko/serres": [
+   "Serres",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/recko/ioannina": [
+   "Ioannina",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/recko/xanthi": [
+   "Xanthi",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/egypt/fajjum": [
+   "Fajum",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/belgie/brusel": [
+   "Bruxelles",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/belorusko/mohylev": [
+   "Mogilev",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/belorusko/salihorsk": [
+   "Salihorsk",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kolumbie/cartagena": [
+   "Cartagena",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/spanelsko/palma": [
+   "Palma",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/jiznikorea/kojang": [
+   "Goyang",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/saudskaarabie/burajda": [
+   "Burajda",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/albanie/korce": [
+   "Korča",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/albanie/saranda": [
+   "Saranda",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/rakousko/kremze": [
+   "Krems",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/recko/alexandrupoli": [
+   "Aleksandrupoli",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/spanelsko/vitoriagasteiz": [
+   "Vitoria-Gasteiz",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
   ]
  },
  "sl": {
@@ -1915,6 +2875,250 @@
   "mesta/recko/ioannina": [
    "Ioannina",
    "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+  ],
+  "mesta/australie/bunbury": [
+   "Bunbury",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/brazilie/goiania": [
+   "Goiânia",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/egypt/tanta": [
+   "Tanta",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/estonsko/sillamae": [
+   "Sillamäe",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/akranes": [
+   "Akranes",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/egilsstadir": [
+   "Egilsstaðir",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/husavik": [
+   "Húsavík",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/island/saudarkrokur": [
+   "Sauðárkrókur",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/mbombela": [
+   "Mbombela",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jihoafricka/welkom": [
+   "Welkom",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/jiznikorea/pchohang": [
+   "Pohang",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kolumbie/bucaramanga": [
+   "Bucaramanga",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/kuba/lastunas": [
+   "Las Tunas",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/madagaskar/ambilobe": [
+   "Ambilobe",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mexiko/aguascalientes": [
+   "Aguascalientes",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/ialoveni": [
+   "Ialoveni",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/ribnita": [
+   "Rîbnița",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/moldavsko/slobozia": [
+   "Slobozia",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/arvajcher": [
+   "Arvajher",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/bajanchongor": [
+   "Bajanhongor",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/cecerleg": [
+   "Cecerleg",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/darchan": [
+   "Darhan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/erdenet": [
+   "Erdenet",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgij",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/sajnsand": [
+   "Sajnšand",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Sühbatar",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/mongolsko/ulangom": [
+   "Ulangom",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/nigerie/ogbomosho": [
+   "Ogbomosho",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/recko/katerini": [
+   "Katerini",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Al-Kharj",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/dzubajl": [
+   "Jubail",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Batin",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/saudskaarabie/hufuf": [
+   "Hofuf",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovensko/novezamky": [
+   "Nové Zámky",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/slovensko/povazskabystrica": [
+   "Považská Bystrica",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/hatyai": [
+   "Hat Yai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/nakhonsawan": [
+   "Nakhon Sawan",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/nakhonsithammarat": [
+   "Nakhon Si Thammarat",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/suratthani": [
+   "Surat Thani",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/vanualevu": [
+   "Vanua Levu",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "tvary/srilanka": [
+   "Šri Lanka",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/thajsko/ciangmai": [
+   "Chiang Mai",
+   "z vlastní znalosti: zavedené jméno nebo přepis"
+  ],
+  "mesta/brazilie/fortaleza": [
+   "Fortaleza",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madarsko/veszprem": [
+   "Veszprém",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/turecko/istanbul": [
+   "Istanbul",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/lotyssko/rezekne": [
+   "Rēzekne",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kypr/kyrenia": [
+   "Kyrenia",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kypr/larnaka": [
+   "Larnaka",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/kypr/pafos": [
+   "Pafos",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/moldavsko/dubasari": [
+   "Dubăsari",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/lucembursko/dudelange": [
+   "Dudelange",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/usa/sanjose": [
+   "San Jose",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/japonsko/niigata": [
+   "Niigata",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/japonsko/sapporo": [
+   "Sapporo",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/madagaskar/ambovombe": [
+   "Ambovombe",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/saudskaarabie/hail": [
+   "Hail",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/turecko/izmir": [
+   "Izmir",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/recko/alexandrupoli": [
+   "Aleksandrupoli",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/albanie/kavaja": [
+   "Kavaja",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
+  ],
+  "mesta/spanelsko/vitoriagasteiz": [
+   "Vitoria-Gasteiz",
+   "štítek má slovo navíc, chybu nebo zastaralý tvar"
   ]
  },
  "uk": {

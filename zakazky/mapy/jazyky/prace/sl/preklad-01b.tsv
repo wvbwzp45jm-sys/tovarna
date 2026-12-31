@@ -1,0 +1,304 @@
+330	Zemljevid, narisano: {co}.
+331	Za danes končano
+332	Danes ena država. Ostane tvoja.
+333	Danes {n} držav. Ostanejo tvoje.
+334	Ne zdaj
+335	Opomni me jutri
+336	Branje in gibanje
+337	Igra
+338	Aplikacija
+339	Nariši čim večje.
+340	Nariši čim večje.
+341	poskusi znova
+342	Zadnji poskus: {a}. Poskusi še enkrat.
+343	Prenos na drug telefon
+344	Tvoj napredek se prenese kot besedilna koda. Ne potrebuješ računa ne omrežja.
+345	S tega telefona
+346	Ustvari kodo in jo pošlji na svoj drugi telefon. V njej ni nakupov, sporočil ali statistike.
+347	Ustvari kodo
+348	Tvoja koda
+349	Kopiraj
+350	Pošlji
+351	Koda je kopirana.
+352	Kopiranje tukaj ne deluje. Koda je označena, kopiraj jo ročno.
+353	Na ta telefon
+354	Prilepi kodo z drugega telefona
+355	Preberi kodo
+356	Države
+357	Mesta
+358	Kartice
+359	V kodi: {a}. Zdaj na tem telefonu: {b}.
+360	Napredek na tem telefonu bo zamenjan z napredkom iz kode.
+361	Zamenjaj napredek
+362	Tvoj napredek je zamenjan. Dokler ne začneš risati, lahko to razveljaviš.
+363	Razveljavi
+364	Napredka ni bilo mogoče shraniti. Nič se ni spremenilo.
+365	Najprej prilepi kodo.
+366	To ni koda za Mapemo. Nič se ni spremenilo.
+367	Koda ni popolna ali pa vsebuje napako. Znova kopiraj celo kodo.
+368	To je predolgo za kodo. Nič se ni spremenilo.
+369	Koda je iz novejše različice igre. Najprej posodobi Mapemo na tem telefonu.
+370	Ta telefon ne more razpakirati kode. Posodobi njegov sistem.
+371	Deli sliko
+372	Slika
+373	Deli
+374	Zapri
+375	Slika je prenesena.
+376	Slike ni bilo mogoče deliti.
+377	,
+378	: {co}
+379	Poznaš že dovolj držav za svojo prvo reko.
+380	Nariši samo oranžni kos, ki ga kaže mali zemljevid.
+381	Zapomni si obliko.
+382	Imam, zdaj rišem
+383	Samo oranžni kos.
+384	Najdlje stran je kos {kde}, približno {km}.
+385	Skoraj. Najdlje stran je kos {kde}, približno {km}.
+386	Uspelo ti je. Najdlje stran je kos {kde}, približno {km}.
+387	Za zdaj imaš {n} državo
+388	Za zdaj imaš {n} držav
+389	Naslednja država: {co}
+390	Lepo opravljeno
+391	Dodaj že danes: {co}
+392	Dodaj: {co}
+393	Poišči mesta: {co}
+394	Tvoj svet
+395	Narisane meje
+396	Brez pik
+397	{n} država
+398	{n} držav
+399	približno {co}
+400	Kam zdaj?
+401	Izberi naslednjo državo
+402	soseda: {co}
+403	Nariši: {co}
+404	Kaj bo to?
+405	To ni {co}. Poskusi z drugo.
+406	Da, to je {co}.
+407	Tvoj čas: {cas}.
+408	Najboljši čas: {cas}.
+409	Nov najboljši čas: {cas}.
+410	Dodaj v atlas
+411	Lega: {kde}. Sosede: {co}.
+412	Lega: {kde}. Najbližje države v igri: {co}.
+413	Začnimo doma: {co}.
+414	Tvojega doma ni v igri. Najbližje je {co}.
+415	Druge oblike so za zdaj zaklenjene.
+416	Začni
+417	Moja država
+418	Izberi svojo državo. Zemljevid raste od tam.
+419	Je to tvoja država: {co}?
+420	Zemljevid bo rasel od tukaj. Vse, kar je narisano, ti ostane.
+421	Da
+422	Ne, obdrži
+423	Zemljevid raste od te države k njenim sosedam.
+424	{k} od {n}
+425	{k} od {n}
+426	Ta otok se še ne ujema. Poskusi znova ali pa ga dokončaj pozneje.
+427	Naslednje: {co}
+428	Dokončaj pozneje
+429	Sestavi skupaj
+430	Mali zemljevid: {co}
+431	Riše se otok za otokom: {co}.
+432	Otoki so na svojih mestih.
+433	Majhni so se dopolnili sami.
+434	Dodaj otoke
+435	Dokončaj: {co}, {kolik}
+436	Najšibkejše: {co}, {p}.
+437	celinski del
+438	Popravi: {co}
+439	Druge nedokončane države
+440	{kde} · {n} od {z} držav in ozemelj
+441	Svet · {n} od {z} držav in ozemelj
+442	{kde}, narisane države in ozemlja: {n} od {z}. Vse so na seznamu pod zemljevidom.
+443	{n} ozemlje
+444	{n} držav in ozemelj
+445	Za zdaj imaš: {co}
+446	Danes: {co}. Vse ostane tvoje.
+447	Vleci po zemljevidu, pika je nad tvojim prstom.
+448	Vijolična pika je pravo mesto.
+449	Najdlje stran: {kus}.
+450	Skoraj. Najdlje stran: {kus}.
+451	Uspelo ti je. Najdlje stran: {kus}.
+452	Najdlje stran je kos {kde}.
+453	Skoraj. Najdlje stran je kos {kde}.
+454	Uspelo ti je. Najdlje stran je kos {kde}.
+455	Zvezne države ZDA
+456	zvezna država ZDA
+457	Izberi naslednjo zvezno državo
+458	Izberi naslednjo zvezno državo.
+459	Druga zvezna država
+460	Nemške zvezne dežele
+461	nemška zvezna dežela
+462	Izberi naslednjo zvezno deželo
+463	Izberi naslednjo zvezno deželo.
+464	Druga zvezna dežela
+465	Čez mejo
+466	daleč od drugih
+467	Zemljevid se ni naložil. Poskusi znova.
+468	Nazaj: {co}
+469	doda se samo, dovolj je {co}
+470	Kosi so na svojih mestih.
+471	Ta kos se še ne ujema. Poskusi znova ali pa ga dokončaj pozneje.
+472	Riše se kos za kosom: {co}.
+473	{co}:
+474	Kartica odklenjena: {co}
+475	Tvoj rekord
+476	Nariši: {co}
+477	Pokaži v atlasu
+478	Tvoja risba: {co}
+479	Vodilne točke: {co}
+480	{co} na zemljevidu
+481	Kako prepoznaš obliko
+482	Kako je videti
+483	Zgodba
+484	Dve zvezdici odkleneta kartico.
+485	Nariši vsaj za dve zvezdici in odkleni zgodbo, fotografijo in podatke: {co}.
+486	Nariši vsaj za dve zvezdici in odkleni zgodbo in podatke: {co}.
+487	Kartico odkleneš, ko to mesto prvič zadeneš na zemljevidu.
+488	Zapri
+489	Viri
+490	Podatki
+491	Zgodba
+492	Meje
+493	Fotografija
+494	public domain
+495	pomanjšano
+496	obrezano
+497	prilagojene barve
+498	retuširano
+499	Prirejena različica ima enako licenco, {licence}.
+500	Glavno mesto
+501	Največje mesto
+502	Površina
+503	Sosede
+504	Dolžina
+505	Teče skozi
+506	Izliva se v
+507	Morje
+508	Prebivalci
+509	Lega
+510	kartica odklenjena
+511	še brez kartice
+512	dobiš jo za dve zvezdici
+513	Odklenjene kartice
+514	Kartice
+515	{n} od {z}
+516	Vrsta kartic
+517	Vse
+518	Države
+519	Reke in otoki
+520	Mesta
+521	Išči
+522	Odklenjene
+523	Dobiš jih za dve zvezdici
+524	Kartice mest: poišči mesto na zemljevidu
+525	Ni zadetkov.
+526	Novo: kartice držav in mest. Že imaš {n} kartico.
+527	Novo: kartice držav in mest. Že imaš {n} kartic.
+528	Oglej si
+529	Cel kotiček
+530	Nariši na pamet: {co}. Kjer koli, oblika se bo sama postavila na svoje mesto.
+531	Zdaj zraven: {co}. Naj se ujemata.
+532	Nariši večje.
+533	Vse tri se ujemajo.
+534	{co}: spada še {km} bolj {smer}.
+535	{co}: v resnici meri manj.
+536	{co}: v resnici meri več.
+537	{co}: najbolj odstopa oblika.
+538	{co}: leži {smer} od prve države.
+539	{co}: v kateri smeri od prve države ({k})?
+540	Nadaljuj od konca črte.
+541	Poskusi znova
+542	Nauči se na pamet narisati: {zeme} in {cela}
+543	Nauči se na pamet narisati {cela}
+544	{n} reka
+545	{n} rek
+546	{n} otok
+547	{n} otokov
+548	{n} mesto
+549	{n} mest
+550	Brezplačno že imaš: {co}
+551	Takoj brezplačno: {co}
+552	Plačaš enkrat. Brez naročnine.
+553	Prej kupljene celine se ne odštejejo od cene atlasa.
+554	Kupi: {co}
+555	Kupi: {co} za {cena}
+556	Obnovi nakupe
+557	Nakupi ti ostanejo. Vrneš jih z možnostjo Obnovi nakupe.
+558	Obnovljeno: {co}
+559	Prejšnjih nakupov ni.
+560	Nakup čaka na odobritev.
+561	Ni uspelo. Poskusi znova.
+562	Cene trenutno ni mogoče naložiti.
+563	Kupljeno, vendar se zemljevid ni naložil. Znova zaženi igro.
+564	Poskusi znova
+565	Preizkusni nakup, nič se ne zaračuna.
+566	Odkleni
+567	Zapri
+568	Dodaten list za oglas
+569	Trenutno ni oglasa. Poskusi pozneje.
+570	Evropa
+571	Afrika
+572	Azija
+573	Severna Amerika
+574	Južna Amerika
+575	druge države Evrope
+576	druge države Afrike
+577	druge države Azije
+578	druge države Severne Amerike
+579	druge države Južne Amerike
+580	celoten atlas
+581	druge države
+582	Dobiš: {co}
+583	Celoten atlas doda: {co}
+584	Domača celina je brezplačna: {kde}
+585	Nekaterih majhnih držav ni v igri (na primer {co}).
+586	Tvoje: {kde}
+587	Celoten atlas je tvoj
+588	Celoten atlas
+589	Odklenjeno: {co}
+590	Nariši: {zeme}
+591	Pokaži na zemljevidu
+592	Nakupi
+593	kupljeno
+594	domača, brezplačno
+595	{kde}: vse je narisano
+596	{kde}: vse je narisano
+597	{kde}: cel zemljevid z žigom, {n} od {n}
+598	država
+599	držav
+600	ozemlje
+601	držav in ozemelj
+602	povprečna natančnost
+603	tvoje najboljše, {p}
+604	dan od tvoje prve risbe
+605	dni od tvoje prve risbe
+606	Ponovi praznovanje
+607	Potovanje
+608	Moje poti
+609	{od} → {kam}
+610	Pot: {od}, cilj {kam}
+611	Države na poti
+612	ladja največ {n}×
+613	Nariši pot od oranžne pike do cilja, skozi države pod zemljevidom.
+614	Tokrat brez meja. Kje potekajo?
+615	Cilja ni na zemljevidu. Potegni pot tja, kjer misliš, da je.
+616	Tukaj je
+617	Začni pri oranžni piki, {co}.
+618	Nadaljuj od konca črte.
+619	Poskusi znova
+620	Točno po načrtu.
+621	Zadeto. {co}: {km} od konca črte.
+622	{co}: {km} od tvoje črte, {smer}.
+623	{co}: {km} od konca črte, {smer}.
+624	Cilj je drugje. {co}: {km} od konca črte, {smer}.
+625	Ni v načrtu: {co}.
+626	Države zunaj načrta: {n}.
+627	Del poti je šel čez morje.
+628	Vožnje z ladjo: {n}. Zadošča: {z}.
+629	prečkano
+630	izpuščeno
+631	Tukaj si: {co}. Kam zdaj?
+632	{co}, z ladjo
+633	druga država

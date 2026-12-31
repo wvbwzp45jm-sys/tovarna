@@ -1,0 +1,825 @@
+# Ovládání: app/texty
+1	ui zpet	Back	Zpět
+2	ui procent	{n}%	{n} %
+3	ui km	{n} km	{n} km
+4	ui mi.one	{n} mile	{n} mi
+5	ui mi.other	{n} miles	{n} mi
+6	ui dny.dnes	today	dnes
+7	ui dny.zitra	tomorrow	zítra
+8	ui dny.za.one	in {n} day	za {n} den
+9	ui dny.za.other	in {n} days	za {n} dní
+10	ui dnes.nadpis	Today	Dnes
+11	ui dnes.zopakovat	Review	Zopakovat
+12	ui dnes.dokreslit	Keep drawing	Dokreslit
+13	ui dnes.rozdelana	You have an unfinished drawing: {co}. Your line is still there.	Máš rozkreslený tvar: {co}. Čára zůstala, kde byla.
+14	ui dnes.novyPrvni	Start with your first shape. Trace it, then try it with dots only.	Vyber si první tvar. Nejdřív ho obkreslíš, pak ho zkusíš jen s body.
+15	ui dnes.novy	New shape: {co}	Nový tvar: {co}
+16	ui dnes.dost	That is enough for today. Nothing gets lost.	Pro dnešek dost, nic se neztratí.
+17	ui dnes.nic	Nothing else is waiting today.	Dnes už nic nečeká.
+18	ui duvod.chyba	it was off last time	minule to nesedělo
+19	ui duvod.nove	today without the line	dnes bez čáry
+20	ui duvod.termin	time to refresh it	čas na zopakování
+21	ui proc.davka	You have done plenty today. You can still add a new shape, there will just be more to review tomorrow.	Na dnešek toho máš dost. Nový tvar přidat můžeš, jen bude zítra víc opakování.
+22	ui proc.zpameti	Draw your three new shapes from memory first. You can add more now, but then more shapes will be waiting for you.	Tři nové tvary nejdřív nakresli zpaměti. Další můžeš přidat, jen jich bude čekat víc najednou.
+23	ui proc.vse	You have drawn every shape.	Máš nakreslené všechny tvary.
+24	ui proc.odemcene	You have drawn every unlocked shape.	Máš nakreslené všechny odemčené tvary.
+25	ui tvar.rada.davka	You have done plenty today. Draw on if you like, there will just be more to review tomorrow.	Dnes už toho máš dost. Klidně kresli dál, jen bude zítra víc opakování.
+26	ui tvar.rada.zpameti	Three shapes are waiting for their first drawing from memory. You can draw another one, but then more shapes will be waiting for you.	Tři tvary čekají na první kreslení zpaměti. Klidně kresli dál, jen jich bude víc najednou.
+27	ui oblast.stred	Central Europe	Střední Evropa
+28	ui oblast.evropa	Europe	Evropa
+29	ui oblast.svet	World	Svět
+30	ui atlas.nenakresleno	not drawn yet	ještě nenakreslené
+31	ui atlas.neuklada	Your progress is not being saved right now. It will be lost when you close the game.	Postup se teď neukládá. Po zavření se ztratí, co nakreslíš.
+32	ui atlas.zeZalohy	The last save was damaged. You're continuing from a backup.	Poslední uložení bylo poškozené. Pokračuješ ze zálohy.
+33	ui stupen.1	Trace	Obkreslit
+34	ui stupen.2	With dots	S body
+35	ui stupen.3	Fewer dots	S méně body
+36	ui stupen.4	Two dots	Dva body
+37	ui stupen.5	No dots	Bez bodů
+38	ui stupenPopis.1	The whole line is visible.	Celá čára je vidět.
+39	ui stupenPopis.2	Dots along every piece.	Body podél každého kusu.
+40	ui stupenPopis.3	Dots only where pieces meet.	Body jen tam, kde se potkávají kusy.
+41	ui stupenPopis.4	A blank map with just two dots.	Slepá mapa jen se dvěma body.
+42	ui stupenPopis.5	The start and no other dots.	Jen začátek, žádné další body.
+43	ui tvar.poprve	Draw it for the first time	Nakreslit poprvé
+44	ui tvar.kreslit	Draw	Kreslit
+45	ui tvar.stupne	Levels	Stupně
+46	ui tvar.nejlepsi	best {p}	nejlíp {p}
+47	ui pokyn.ukazka	Take a look. The shape will disappear and you will draw it.	Prohlédni si tvar. Za chvíli zmizí a nakreslíš ho.
+48	ui pokyn.pokracuj	Continue from the end of your line to the other ring.	Pokračuj od konce čáry až k druhému kroužku.
+49	ui pokyn.daleko	Continue at the ring at the end of your line, or clear it.	Navaž u kroužku na konci čáry, nebo ji smaž.
+50	ui pokyn.kus	Fill in the piece: {kus}. {pomucka}	Doplň kus: {kus}. {pomucka}
+51	ui pokyn.kusPredloha	Trace the line between the rings: {kus}. {pomucka}	Obtáhni čáru mezi kroužky: {kus}. {pomucka}
+52	ui pokyn.1uz	Trace the line all the way round to the start. Begin at the filled ring.	Obtáhni čáru dokola až k začátku. Začni u plného kroužku.
+53	ui pokyn.1	Trace the line from the filled ring to the other end and lift your finger there.	Obtáhni čáru od plného kroužku na druhý konec a tam zvedni prst.
+54	ui pokyn.bodyuz	Draw the outline through all the rings and return to the start.	Nakresli obrys přes všechny kroužky a vrať se na začátek.
+55	ui pokyn.body	Draw the river through all the rings, from the filled one to the other end.	Nakresli řeku přes všechny kroužky, od plného na druhý konec.
+56	ui pokyn.4uz	Draw {co} through both rings and back to the start.	Nakresli {co} přes oba kroužky a zpátky na začátek.
+57	ui pokyn.4	Draw the whole river from one ring to the other.	Nakresli celou řeku od jednoho kroužku k druhému.
+58	ui pokyn.5uz	Draw the whole outline from memory. It starts at the ring.	Nakresli celý obrys zpaměti. Začíná v kroužku.
+59	ui pokyn.5	Draw the whole river from memory. It starts at the ring.	Nakresli celou řeku zpaměti. Začíná v kroužku.
+60	ui kresba.papir	Drawing paper: {co}	Papír na kreslení: {co}
+61	ui kresba.tah	Undo	Vrátit tah
+62	ui kresba.smazat	Clear	Smazat
+63	ui kresba.ukazat	Peek: show the shape for a moment	Ukázat tvar na chvíli
+64	ui kresba.smazano	Your line is cleared.	Čára je pryč.
+65	ui kresba.vratit	Bring it back	Vrátit
+66	ui vysledek.hvezdy	{n} of 3 stars	{n} ze 3 hvězdiček
+67	ui vysledek.tvoje	your line	tvoje čára
+68	ui vysledek.skutecne	the real one	skutečnost
+69	ui vysledek.carky	The dashed stretch is not scored.	Čárkovaný úsek se nehodnotí.
+70	ui rada.prazdne	The line is too short, try again.	Čára je moc krátká, zkus to znovu.
+71	ui rada.nedokonceny	The outline does not end where it began. Next time, take it all the way back to the start.	Obrys nekončí tam, kde začal. Příště ho dotáhni až na začátek.
+72	ui rada.ohyby	The bends are missing. Watch where the line turns.	Chybí ohyby. Sleduj, kde se čára láme.
+73	ui rada.posun	You have the shape, but all of it sits about {km} too far {smer}.	Tvar máš, jen celý leží asi o {km} moc na {smer}.
+74	ui rada.velky	You have the shape, it is just too big.	Tvar máš, jen je moc velký.
+75	ui rada.maly	You have the shape, it is just too small.	Tvar máš, jen je moc malý.
+76	ui rada.sedi	All of it fits.	Sedí celý.
+77	ui rada.kus	Furthest off: {kus}, by about {km}.	Nejvíc uhýbá: {kus}, asi o {km}.
+78	ui rada.kusSkoro	Almost. Furthest off: {kus}, by about {km}.	Skoro. Nejvíc uhýbá: {kus}, asi o {km}.
+79	ui rada.kusHvezdy	Got it. Furthest off: {kus}, by about {km}.	Sedí. Nejvíc uhýbá: {kus}, asi o {km}.
+80	ui rada.kusSedi	That piece fits.	Ten kus sedí.
+81	ui rada.kusVedle	Off by about {km}.	Vedle asi o {km}.
+82	ui srovnani.km	It was {km} before.	Předtím o {km}.
+83	ui srovnani.minule	Before: {a}.	Předtím {a}.
+84	ui srovnani.rekord	Your best, up from {a}.	Nejlepší výsledek, předtím {a}.
+85	ui srovnani.nejlepsi	Your best at this level: {a}.	Nejlíp v tomhle stupni: {a}.
+86	ui smer.s	north	sever
+87	ui smer.sv	north-east	severovýchod
+88	ui smer.v	east	východ
+89	ui smer.jv	south-east	jihovýchod
+90	ui smer.j	south	jih
+91	ui smer.jz	south-west	jihozápad
+92	ui smer.z	west	západ
+93	ui smer.sz	north-west	severozápad
+94	ui akce.cele	Draw it all again	Celé znovu
+95	ui akce.kus	Practice that piece	Procvičit ten kus
+96	ui akce.kusZnovu	That piece again	Ten kus znovu
+97	ui akce.jesteKus	Once more	Ještě ten kus
+98	ui akce.predloha	Again, with a guide	Znovu s předlohou
+99	ui akce.bezPredlohy	Now without the guide	Teď bez předlohy
+100	ui akce.dal	Next	Další
+101	ui akce.sBody	Now with dots only	Teď jen s body
+102	ui akce.stupen	Harder level	Těžší stupeň
+103	ui akce.karta	Back to the atlas	Do atlasu
+104	ui akce.hotovo	Back to the atlas	Do atlasu
+105	ui konec.nadpis	Done for today	Na dnešek hotovo
+106	ui konec.atlas	Go to the atlas	Do atlasu
+107	ui mesta.nadpis	Cities	Města
+108	ui mesta.hrat	Place cities	Pokládat města
+109	ui mesta.kde	{n} of {z}: where is {mesto}?	{n} z {z}: kde leží {mesto}?
+110	ui mesta.trefa	{mesto}: a hit, only {km} off.	{mesto}: trefa, vedle jen o {km}.
+111	ui mesta.vedle	{mesto}: off by {km}.	{mesto}: vedle o {km}.
+112	ui nastaveni.nadpis	Settings	Nastavení
+113	ui nastaveni.zvuk	Sound and vibration	Zvuk a vibrace
+114	ui nastaveni.efekty	Sounds	Zvuky
+115	ui nastaveni.hudba	Music	Hudba
+116	ui nastaveni.vibrace	Vibration	Vibrace
+117	ui nastaveni.hlEfekty	Sound volume	Hlasitost zvuků
+118	ui nastaveni.hlHudba	Music volume	Hlasitost hudby
+119	ui hlasitost.0	Quiet	Tiše
+120	ui hlasitost.1	Medium	Středně
+121	ui hlasitost.2	Loud	Nahlas
+122	ui nastaveni.jazyk	Language	Jazyk
+123	ui nastaveni.data	About the data	O datech
+124	ui nastaveni.oDatech	Map shapes come from Natural Earth (public domain) and are simplified so you can draw them with a finger. They are not fit for measuring or navigation.	Tvary map jsou z Natural Earth (volné dílo) a zjednodušené, aby šly nakreslit prstem. Na měření ani navigaci se nehodí.
+125	ui nastaveni.postupPopis	Deletes drawings, results, the review plan, settings, messages and statistics.	Smaže kresby, výsledky, plán opakování, nastavení, zprávy i statistiky.
+126	ui nastaveni.smazat	Delete progress	Smazat postup
+127	ui nastaveni.smazatOtazka	Delete all progress?	Smazat celý postup?
+128	ui nastaveni.smazatVeta	Deletes drawings, results, the review plan, settings, messages and statistics. This cannot be undone.	Smaže kresby, výsledky, plán opakování, nastavení, zprávy i statistiky. Vrátit to nejde.
+129	ui nastaveni.nechat	Keep it	Nechat
+130	ui nastaveni.smazatAno	Delete everything	Smazat všechno
+131	ui dnes.blednou.one	The color has faded a little. One drawing brings it back.	Barva trochu vybledla. Jedním nakreslením ji obnovíš.
+132	ui dnes.blednou.other	The colors have faded a little. One drawing brings each one back.	Barvy trochu vybledly. Každou obnovíš jedním nakreslením.
+133	ui dnes.nove	today without the line	dnes bez čáry
+134	ui duvod.oprava	last time it only fit with some help	minule to sedlo až s pomocí
+135	ui dnes.zbytek.one	{n} more will wait until tomorrow.	Ještě {n} počká na zítřek.
+136	ui dnes.zbytek.other	{n} more will wait until tomorrow.	Dalších {n} počká na zítřek.
+137	ui dnes.iZbytek	Review the rest too	Zopakovat i zbytek
+138	ui dnes.presto	New shape anyway	Přesto nový tvar
+139	ui dnes.zpameti	Draw from memory: {co}	Nakreslit zpaměti: {co}
+140	ui duvod.stoji	worth another go	stojí za zopakování
+141	ui druh.reka	river	řeka
+142	ui druh.ostrov	island	ostrov
+143	ui druh.stat	country	stát
+144	ui druh.uzemi	territory	území
+145	ui kresba.ukazatKratce	Peek	Ukázat
+146	ui rada.napoveda	You had a peek. Try it without one tomorrow.	S nápovědou. Zítra to zkus bez ní.
+147	ui rada.cmaranice	There are too many lines on top of each other. Draw the shape in one line.	Je tu moc čar přes sebe. Nakresli tvar jednou čarou.
+148	ui atlas.svetadil	Continent	Světadíl
+149	ui atlas.vrstva	What to show	Co ukázat
+150	ui atlas.pocet	{n} of {z} drawn	Nakresleno {n} z {z}
+151	ui atlas.prazdny	Nothing here yet.	V téhle volbě zatím nic není.
+152	ui atlas.zamceno	locked	zamčené
+153	ui atlas.dalsiSvetadil	Another continent. Locked for now.	Další světadíl. Zatím zamčený.
+154	ui svetadil.vse	Whole world	Celý svět
+155	ui svetadil.evropa	Europe	Evropa
+156	ui svetadil.afrika	Africa	Afrika
+157	ui svetadil.asie	Asia	Asie
+158	ui svetadil.severni-amerika	North America	Severní Amerika
+159	ui svetadil.jizni-amerika	South America	Jižní Amerika
+160	ui svetadil.australie	Australia and Oceania	Austrálie a Oceánie
+161	ui vrstva.vse	All	Vše
+162	ui vrstva.zeme	Countries	Země
+163	ui vrstva.reky	Rivers	Řeky
+164	ui vrstva.ostrovy	Islands	Ostrovy
+165	ui tvar.zamceno	This shape is locked for now.	Tenhle tvar je teď zamčený.
+166	ui pokyn.dve	The shape has two parts, start with either one.	Tvar má dvě části, začni kteroukoli.
+167	ui pokyn.druha	Now the other part. Start at its filled ring.	Teď druhou část. Začni u jejího plného kroužku.
+168	ui cast.hlavni	Britain	Británie
+169	ui rada.cast	A whole part is missing: {cast}.	Chybí celá část: {cast}.
+170	ui pokyn.castiKrouzky	The shape has two parts, start with either and return to its start. Take each part through its own rings.	Tvar má dvě části, začni kteroukoli a vrať se na její začátek. Každou část veď přes její kroužky.
+171	ui rada.castJinde	{cast} is in the wrong place, too far {smer}.	{cast} máš jinde, moc na {smer}.
+172	ui rada.castVelka	{cast} is too big.	{cast} máš moc velké.
+173	ui rada.castMala	{cast} is too small.	{cast} máš moc malé.
+174	ui rada.castTvar	{cast} has the wrong shape. Watch where the line bends.	{cast} má jiný tvar. Sleduj, kde se čára láme.
+175	ui rada.pomoc	The rest is done for you. Now try it with the rings.	Zbytek je dotažený. Teď to zkus s kroužky.
+176	ui rada.pomocDal	The rest is done for you.	Zbytek je dotažený.
+177	ui atlas.hledat	Search by name	Hledat podle jména
+178	ui atlas.nenalezeno	There is no such shape here.	Takový tvar tu není.
+179	ui atlas.nemame	We do not have this country yet.	Tuhle zemi zatím nemáme.
+180	ui nastaveni.pismo	Text size	Velikost písma
+181	ui nastaveni.pismoTelefon	Like the phone	Podle telefonu
+182	ui nastaveni.pohyb	Reduce motion	Omezit pohyb
+183	ui nastaveni.statPopis	Only counts on this device. Nothing is sent on its own.	Jen počty v tomhle zařízení. Nikam se samy neposílají.
+184	ui nastaveni.statSouhrn	Game opened: {spusteni}. Drawings: {kresby}. Days with drawing: {dny}.	Otevření hry: {spusteni}. Kresby: {kresby}. Dny s kreslením: {dny}.
+185	ui nastaveni.statPocitat	Count statistics	Počítat statistiky
+186	ui nastaveni.statSmazat	Delete statistics	Smazat statistiky
+187	ui vzkazy.nadpis	Write to the developers	Napsat vývojářům
+188	ui vzkazy.popis	Your email app opens with the message ready. You send it yourself.	Otevře se tvoje pošta s hotovou zprávou. Odešleš ji ty.
+189	ui vzkazy.druh	Kind of message	Druh zprávy
+190	ui vzkazy.chyba	Problem	Chyba
+191	ui vzkazy.napad	Idea	Nápad
+192	ui vzkazy.libi	I like it	Líbí se mi
+193	ui vzkazy.text	Message	Zpráva
+194	ui vzkazy.ulozit	Open email	Otevřít poštu
+195	ui vzkazy.ulozeno	The message is saved.	Zpráva je uložená.
+196	ui vzkazy.adresa	Copy address	Kopírovat adresu
+197	ui vzkazy.adresaOk	Address copied.	Adresa je ve schránce.
+198	ui vzkazy.moje	Saved messages	Uložené zprávy
+199	ui vzkazy.smazat	Delete the message	Smazat zprávu
+200	ui vzkazy.kopirovat	Copy	Zkopírovat
+201	ui vzkazy.zkopirovano	Copied. You can paste it into a message or an email.	Zkopírováno. Teď to můžeš vložit do zprávy nebo e-mailu.
+202	ui vzkazy.rucne	Copying does not work here. The text is selected, copy it by hand.	Kopírování tady nejde. Text je označený, zkopíruj ho ručně.
+203	ui zasady.nadpis	Privacy policy	Zásady soukromí
+204	ui licence.nadpis	Credits and licenses	Titulky a licence
+205	ui licence.mapy	Maps	Mapy
+206	ui licence.pisma	Fonts	Písma
+207	ui licence.knihovny	Libraries	Knihovny
+208	ui licence.naturalEarth	Map shapes, public domain. Simplified and adjusted for drawing with a finger.	Tvary map, volné dílo (public domain). Zjednodušené a upravené pro kreslení prstem.
+209	ui licence.swisstopo	Source: ©swisstopo	Zdroj: ©swisstopo
+210	ui licence.ofl	SIL Open Font License 1.1	SIL Open Font License 1.1
+211	ui licence.mit	MIT License	MIT License
+212	ui licence.apache	Apache License 2.0	Apache License 2.0
+213	ui licence.text	Full license text	Celý text licence
+214	ui licence.nenacteno	The license text did not load.	Text licence se nenačetl.
+215	ui kresba.takhle	Check it as it is	Vyhodnotit takhle
+216	ui pokyn.spojeno	Joined, checking it now.	Spojeno, hned to vyhodnotím.
+217	ui pokyn.odpocet	Checking in {n} s. Touch the paper to keep drawing.	Vyhodnotím za {n} s. Dotkni se papíru, když chceš ještě kreslit.
+218	ui pokyn.nabidka	Your line is not there yet. Keep going, or check it as it is.	Čára ještě není u cíle. Pokračuj, nebo ji vyhodnoť takhle.
+219	ui pokyn.nabidkaKrouzky	Your line does not pass through all the circles yet. Keep going, or check it as it is.	Čára ještě nevede přes všechny kroužky. Pokračuj, nebo ji vyhodnoť takhle.
+220	ui kresba.spojit	Join it for me	Spojit za mě
+221	ui pokyn.nabidkaSpojit	Your line is not back at the start yet. Keep going, or tap Join it for me.	Čára ještě není u začátku. Pokračuj, nebo klepni na Spojit za mě.
+222	ui vysledek.procvicit	piece to practice	kus k procvičení
+223	ui atlas.tvuj	Your atlas	Tvůj atlas
+224	ui atlas.priblizit	Zoom in	Přiblížit
+225	ui atlas.oddalit	Zoom out	Oddálit
+226	ui atlas.cela	All of Europe	Celá Evropa
+227	ui atlas.domovCela	All of {kde}	Celá {kde}
+228	ui atlas.domovMapa	{kde}, {n} of {z} countries drawn. All countries are listed below the map.	{kde}, nakresleno {n} z {z} zemí. Všechny země jsou v seznamu pod mapou.
+229	ui atlas.mapa	Map of Europe, {n} of {z} countries drawn. All countries are listed below the map.	Mapa Evropy, nakresleno {n} ze {z} zemí. Všechny země jsou v seznamu pod mapou.
+230	ui atlas.domovZemi	{kde} · {n} of {z} countries	{kde} · {n} z {z} zemí
+231	ui atlas.zemi	Europe · {n} of {z} countries	Evropa · {n} ze {z} zemí
+232	ui atlas.svetZemi	World · {n} of {z} countries	Celý svět · {n} z {z} zemí
+233	ui atlas.zOblasti	{n} of {z}	{n} z {z}
+234	ui atlas.vsechny	All shapes and search	Všechny tvary a hledání
+235	ui atlas.podleSveta	By region	Podle světa
+236	ui kolem.nadpis	Around the world	Kolem světa
+237	ui kolem.pocet	{n} of {z} countries	{n} z {z} zemí
+238	ui kolem.dal	Next: {co}	Dál: {co}
+239	ui atlas.chybiHvezda	Missing stars	Kde chybí hvězda
+240	ui atlas.majiTri.one	{n} country already has three stars	{n} země už má tři hvězdy
+241	ui atlas.majiTri.other	{n} countries already have three stars	{n} zemí už má tři hvězdy
+242	ui atlas.mas	in your atlas	v atlasu
+243	ui atlas.bledne	fading	bledne
+244	ui oblast.evStred	Central Europe	Střední Evropa
+245	ui oblast.evZapad	Western Europe	Západní Evropa
+246	ui oblast.evSever	Northern Europe	Severní Evropa
+247	ui oblast.evJih	Southern Europe	Jižní Evropa
+248	ui oblast.evJihovychod	Southeast Europe	Jihovýchodní Evropa
+249	ui oblast.evVychod	Eastern Europe	Východní Evropa
+250	ui oblast.m015	North Africa	Severní Afrika
+251	ui oblast.m011	West Africa	Západní Afrika
+252	ui oblast.m017	Central Africa	Střední Afrika
+253	ui oblast.m014	East Africa	Východní Afrika
+254	ui oblast.m018	Southern Africa	Jižní Afrika
+255	ui oblast.m145	Western Asia	Západní Asie
+256	ui oblast.m143	Central Asia	Střední Asie
+257	ui oblast.m034	South Asia	Jižní Asie
+258	ui oblast.m030	East Asia	Východní Asie
+259	ui oblast.m035	Southeast Asia	Jihovýchodní Asie
+260	ui tvar.vratiSe	You’ll review {co} {kdy}	{co} si zopakuješ {kdy}
+261	ui tvar.jinyStupen	Another level	Jiný stupeň
+262	ui tvar.procvicit	Practice a piece	Procvičit kus
+263	ui vysledek.hranice	real outline	skutečný obrys
+264	ui pokyn.pokracujUz	Continue from the end of your line back to the start.	Pokračuj od konce čáry zpátky k začátku.
+265	ui pokyn.pokracujKonec	Continue from the end of your line to the other end of the river.	Pokračuj od konce čáry až na druhý konec řeky.
+266	ui mesta.otevrit	Open the city map	Otevřít mapu měst
+267	ui mesta.zeme	Countries	Země
+268	ui mesta.vrstvy	What to show on the map	Co ukázat na mapě
+269	ui mesta.mapaNadpis	{co}: cities	{co}: města
+270	ui mesta.mapaPopis	City map: {co}. All cities are listed below the map.	Mapa měst: {co}. Všechna města jsou v seznamu pod mapou.
+271	ui mesta.umis	You know {n} of {z}	Umíš {n} z {z}
+272	ui mesta.umi	known	umíš
+273	ui mesta.zCelku	{n} of {z}	{n} z {z}
+274	ui mesta.krok	How many cities to practice	Kolik měst procvičit
+275	ui mesta.vsechna	All {n}	Všech {n}
+276	ui mesta.seznam	All cities	Všechna města
+277	ui mesta.nejdrivObrys	You haven't drawn this country yet. The city map will show its outline.	Tuhle zemi ještě nemáš nakreslenou. Na mapě měst uvidíš její obrys.
+278	ui mesta.platno	Map: {co}. Arrow keys move the point, Enter places it.	Mapa: {co}. Šipkami posuneš bod, Enter ho položí.
+279	ui mesta.vysledek	{n} of {z} are right.	Sedí {n} z {z}.
+280	ui mesta.vsechno	Everything is in place.	Všechno je na místě.
+281	ui mesta.nevadi	No worries, try again.	Nevadí, zkus to znovu.
+282	ui mesta.tvujBod	your point	tvůj bod
+283	ui mesta.skutecne	right place	skutečné místo
+284	ui mesta.zkusit	Try again: {mesto}	Zkusit znovu: {mesto}
+285	ui mesta.dalsiKolo	Next round	Další kolo
+286	ui mesta.naMapu	To the city map	Na mapu měst
+287	ui mesta.dnesTl	Review cities: {co}	Zopakovat města: {co}
+288	ui mesta.atlasMapa	Map of Europe with capitals. All countries are listed below the map.	Mapa Evropy s hlavními městy. Všechny země jsou v seznamu pod mapou.
+289	ui mesta.atlasUmis	Europe · you know {n} of {z} cities	Evropa · umíš {n} z {z} měst
+290	ui mesta.neslo	The cities did not load. Please try again.	Města se nenačetla. Zkus to znovu.
+291	ui mesta.jakoStat	the city of {mesto}	město {mesto}
+292	ui licence.mesta	Cities: Wikidata (CC0) and national statistical offices. Borders: Natural Earth.	Města: Wikidata (CC0) a národní statistické úřady. Hranice: Natural Earth.
+293	ui mesta.prvnich	First {n}	Prvních {n}
+294	ui mesta.znovu	Back to practice: {co}.	Znovu k procvičení: {co}.
+295	ui mesta.cisla	Where a name did not fit, the dot has its number from the list.	Kde se jméno nevešlo, je u bodu číslo ze seznamu.
+296	ui mesta.kdyUmis	You know a city once you hit it in two different rounds. If you miss it later, it goes back to practice.	Město umíš, až ho trefíš ve dvou různých kolech. Když ho potom mineš, vrátí se k procvičení.
+297	ui mesta.minute	Missed: {co}.	Vedle: {co}.
+298	ui mesta.minuteJedno	{mesto} ({km})	{mesto} ({km})
+299	ui pokyn.navObtahni	Trace {co} with your finger.	Obtáhni {co} prstem.
+300	ui pokyn.navZvedni	Lift your finger whenever you like and continue where the line ends.	Klidně zvedni prst a pokračuj, kde čára končí.
+301	ui pokyn.navKrouzky	Draw through the circles. Roughly is fine.	Veď čáru přes kroužky. Stačí zhruba.
+302	ui pokyn.navZpameti	Draw {co} from memory.	Nakresli {co} zpaměti.
+303	ui pokyn.navKus	Just this piece {kde}, up close and with the line. One piece only, then you are done.	Vezmeme jen tenhle kousek {kde}, zblízka a s čárou. Jediný kousek, pak máš hotovo.
+304	ui rada.navZkus	It is on the map! The circles stay.	A je na mapě! Kroužky ti zůstanou.
+305	ui rada.navUmis	You did it: {co}! Nearly everything matches.	{co} máš v ruce! Skoro všude sedí.
+306	ui rada.navNaMape	It is on the map!	A je na mapě!
+307	ui rada.navPoCare	Try once more along the line.	Zkus to ještě jednou po čáře.
+308	ui rada.navObtahni	Try tracing it along the line first.	Zkus to nejdřív obtáhnout po čáře.
+309	ui rada.navKus	That piece is done.	A ten kousek máš za sebou.
+310	ui rada.navSedi	It matches!	Sedí to!
+311	ui rada.navZustava	It stays on your map.	Na mapě už zůstane.
+312	ui akce.navBezCary	Try without the line	Zkusit bez čáry
+313	ui akce.navMapa	On to the map	Dál na mapu
+314	ui akce.navZpameti	I know it by heart	Umím to zpaměti
+315	ui akce.navObtahnout	Trace it	Obtáhnout
+316	ui akce.navZpatky	Back to the map	Zpátky na mapu
+317	ui smer.kde.lh	at the top left	vlevo nahoře
+318	ui smer.kde.h	at the top	nahoře
+319	ui smer.kde.ph	at the top right	vpravo nahoře
+320	ui smer.kde.l	on the left	vlevo
+321	ui smer.kde.s	in the middle	uprostřed
+322	ui smer.kde.p	on the right	vpravo
+323	ui smer.kde.ld	at the bottom left	vlevo dole
+324	ui smer.kde.d	at the bottom	dole
+325	ui smer.kde.pd	at the bottom right	vpravo dole
+326	ui navsteva.zacni	Start here	Začni tady
+327	ui navsteva.vyber	Pick the next country.	Vyber další zemi.
+328	ui navsteva.jinySvetadil	Another continent	Jiný světadíl
+329	ui navsteva.jinaZeme	Another country	Jiná země
+330	ui navsteva.mapa	Map, drawn: {co}.	Mapa, nakresleno: {co}.
+331	ui navsteva.hotovo	Done for today	Pro dnešek hotovo
+332	ui navsteva.dnes.one	One country today. It stays yours.	Dnes jedna země. Zůstane ti.
+333	ui navsteva.dnes.other	{n} countries today. They stay yours.	Dnes {n} zemí. Zůstanou ti.
+334	ui navsteva.tedNe	Not now	Teď ne
+335	ui navsteva.pripomenout	Remind me tomorrow	Připomenout zítra
+336	ui nastaveni.cteni	Reading and motion	Čtení a pohyb
+337	ui nastaveni.hra	Game	Hra
+338	ui nastaveni.aplikace	App	Aplikace
+339	ui pokyn.nejvetsiuz	Draw it as large as you can.	Kresli ho co největší.
+340	ui pokyn.nejvetsi	Draw it as large as you can.	Kresli ji co největší.
+341	ui atlas.zkusZnovu	try again	zkus znovu
+342	ui tvar.posledni	Last try: {a}. Have another go.	Poslední pokus: {a}. Zkus to znovu.
+343	ui prenos.nadpis	Move to another phone	Přenést na jiný telefon
+344	ui prenos.co	Your progress moves as a text code. No account and no network needed.	Postup se přenese textovým kódem. Nepotřebuješ účet ani síť.
+345	ui prenos.odsud	From this phone	Z tohoto telefonu
+346	ui prenos.odsudPopis	Create a code and send it to your other phone. It has no purchases, messages or statistics.	Vytvoř kód a pošli ho na druhý telefon. Nejsou v něm nákupy, zprávy ani statistiky.
+347	ui prenos.vytvorit	Create code	Vytvořit kód
+348	ui prenos.kod	Your code	Tvůj kód
+349	ui prenos.kopirovat	Copy	Zkopírovat
+350	ui prenos.poslat	Send	Poslat
+351	ui prenos.zkopirovano	The code is copied.	Kód je zkopírovaný.
+352	ui prenos.rucne	Copying doesn't work here. The code is selected, copy it by hand.	Kopírování tady nejde. Kód je označený, zkopíruj ho ručně.
+353	ui prenos.sem	To this phone	Do tohoto telefonu
+354	ui prenos.vstup	Paste the code from your other phone	Vlož kód z druhého telefonu
+355	ui prenos.nacist	Read code	Načíst kód
+356	ui prenos.zeme	Countries	Země
+357	ui prenos.mesta	Cities	Města
+358	ui prenos.karty	Cards	Karty
+359	ui prenos.porovnani	In the code: {a}. On this phone now: {b}.	V kódu: {a}. Teď v telefonu: {b}.
+360	ui prenos.nahradVeta	Progress on this phone will be replaced with progress from the code.	Postup v tomhle telefonu se nahradí postupem z kódu.
+361	ui prenos.nahradit	Replace progress	Nahradit postup
+362	ui prenos.hotovo	Your progress has been replaced. You can undo it until you start drawing.	Postup je nahrazený. Dokud nezačneš kreslit, můžeš ho vrátit.
+363	ui prenos.vratit	Undo	Vrátit zpátky
+364	ui prenos.neulozilo	Your progress couldn't be saved. Nothing changed.	Postup se nepodařilo uložit. Nic se nezměnilo.
+365	ui prenos.prazdny	Paste a code first.	Nejdřív vlož kód.
+366	ui prenos.cizi	This isn't a Mapemo code. Nothing changed.	Tohle není kód z Mapema. Nic se nezměnilo.
+367	ui prenos.poskozeny	The code is incomplete or has an error. Copy the whole code again.	Kód není celý nebo je v něm chyba. Zkopíruj ho znovu celý.
+368	ui prenos.velky	This is too long to be a code. Nothing changed.	Tohle je na kód moc dlouhé. Nic se nezměnilo.
+369	ui prenos.novejsi	The code is from a newer version of the game. Update Mapemo on this phone first.	Kód je z novější verze hry. Nejdřív tady aktualizuj Mapemo.
+370	ui prenos.nejde	This phone can't unpack the code. Update its system.	Tenhle telefon kód neumí rozbalit. Aktualizuj jeho systém.
+371	ui sdileni.tlacitko	Share picture	Sdílet obrázek
+372	ui sdileni.nadpis	Picture	Obrázek
+373	ui sdileni.sdilet	Share	Sdílet
+374	ui sdileni.zavrit	Close	Zavřít
+375	ui sdileni.stazeno	The picture has been downloaded.	Obrázek je stažený.
+376	ui sdileni.neslo	The picture couldn't be shared.	Obrázek se nepovedlo sdílet.
+377	ui seznam.carka	, 	, 
+378	ui dnes.kusy	: {co}	: {co}
+379	ui dnes.reka	You know enough countries for your first river.	Zemí už máš dost na první řeku.
+380	ui pokyn.jenKus	Draw only the orange piece shown on the small map.	Kresli jen oranžový kus z malé mapky.
+381	ui pokyn.ukazkaDrzi	Remember the shape.	Zapamatuj si tvar.
+382	ui kresba.mamTo	Got it, let me draw	Mám to, kreslím
+383	ui rada.jenKus	Just the orange piece.	Stačí jen oranžový kus.
+384	ui rada.kdeKus	Furthest off is a piece {kde}, by about {km}.	Nejvíc uhýbá kousek {kde}, asi o {km}.
+385	ui rada.kdeKusSkoro	Almost. Furthest off is a piece {kde}, by about {km}.	Skoro. Nejvíc uhýbá kousek {kde}, asi o {km}.
+386	ui rada.kdeKusHvezdy	Got it. Furthest off is a piece {kde}, by about {km}.	Sedí. Nejvíc uhýbá kousek {kde}, asi o {km}.
+387	ui navsteva.zatim.one	You have {n} country so far	Zatím máš {n} zemi
+388	ui navsteva.zatim.other	You have {n} countries so far	Zatím máš {n} zemí
+389	ui navsteva.dalsi	Next country: {co}	Další země: {co}
+390	ui konec.dal	Nice work	Pěkná práce
+391	ui konec.uzDnes	Add {co} today	Přidat {co} už dnes
+392	ui konec.pridat	Add {co}	Přidat {co}
+393	ui konec.mesta	Find the cities: {co}	Najít města: {co}
+394	ui denik.svet	Your world	Tvůj svět
+395	ui denik.hranice	Borders drawn	Nakreslené hranice
+396	ui denik.bezBodu	Without dots	Umíš bez bodů
+397	ui denik.zemi.one	{n} country	{n} země
+398	ui denik.zemi.other	{n} countries	{n} zemí
+399	ui denik.asi	about {co}	asi {co}
+400	ui kam.nadpis	Where to next?	Kam se vydáš?
+401	ui kam.vybrat	Choose the next country	Vybrat další zemi
+402	ui kam.soused	neighbor: {co}	soused: {co}
+403	ui kam.kreslit	Draw {co}	Kreslit {co}
+404	ui co.nadpis	What will it be?	Co to bude?
+405	ui co.ne	Not {co}. Try another.	{co} to není. Zkus jinou.
+406	ui co.ano	Yes, it is {co}.	Ano, je to {co}.
+407	ui co.cas	Your time: {cas}.	Tvůj čas: {cas}.
+408	ui co.nej	Best time: {cas}.	Nejlepší čas: {cas}.
+409	ui co.rekord	New best time: {cas}.	Nový nejlepší čas: {cas}.
+410	ui co.pridat	Add to the atlas	Přidat do atlasu
+411	ui co.sousede	Location: {kde}. Neighbors: {co}.	Poloha: {kde}. Sousedé: {co}.
+412	ui co.nejbliz	Location: {kde}. Nearest countries in the game: {co}.	Poloha: {kde}. Nejbližší země ve hře: {co}.
+413	ui okoli.doma	Let's start at home: {co}.	Začneme u tebe doma: {co}.
+414	ui okoli.nejbliz	Your home is not in the game. The closest is {co}.	Tvůj domov ve hře není, nejblíž je {co}.
+415	ui atlas.ostatniZamcene	The other shapes are locked for now.	Ostatní tvary jsou zatím zamčené.
+416	ui okoli.zacit	Start	Začít
+417	ui okoli.nadpis	My country	Moje země
+418	ui okoli.vyber	Choose your country. The map grows from there.	Vyber svou zemi, od ní se mapa rozroste.
+419	ui okoli.otazka	Is this your country: {co}?	Kreslíš {co}?
+420	ui okoli.otazkaPopis	The map will grow from here. You keep everything you have drawn.	Mapa pak poroste odsud. Co máš nakreslené, ti zůstane.
+421	ui okoli.ano	Yes	Ano
+422	ui okoli.nechat	No, keep it	Ne, nechat
+423	ui okoli.popis	The map grows from this country to its neighbors.	Od téhle země se mapa rozrůstá k sousedům.
+424	ui stat.postup.one	{k} of {n}	{k} z {n}
+425	ui stat.postup.other	{k} of {n}	{k} z {n}
+426	ui stat.znovu	This island doesn't fit yet. Try it again, or finish it later.	Tenhle ostrov ještě nesedí. Zkus ho znovu, nebo ho dokonči později.
+427	ui stat.dalsi	Next: {co}	Další: {co}
+428	ui stat.pozdeji	Finish later	Dokončit později
+429	ui stat.slozit	Put it together	Složit dohromady
+430	ui stat.mapa	Small map: {co}	Malá mapa: {co}
+431	ui stat.skladba	Drawn island by island: {co}.	Kreslí se po ostrovech: {co}.
+432	ui stat.slozeno	The islands are in their places.	Ostrovy jsou na svých místech.
+433	ui stat.male	The small ones filled in by themselves.	Ty malé se doplnily samy.
+434	ui stat.doplnit	Add the islands	Doplnit ostrovy
+435	ui stat.dokoncit	Finish {co}, {kolik}	Dokončit {co}, {kolik}
+436	ui stat.nejslabsi	Weakest: {co}, {p}.	Nejslabší: {co}, {p}.
+437	ui stat.pevnina	the mainland	pevnina
+438	ui stat.opravit	Fix {co}	Opravit {co}
+439	ui stat.jine	Other unfinished countries	Další rozdělané země
+440	ui atlas.domovZemiU	{kde} · {n} of {z} countries and territories	{kde} · {n} z {z} zemí a území
+441	ui atlas.svetZemiU	World · {n} of {z} countries and territories	Celý svět · {n} z {z} zemí a území
+442	ui atlas.domovMapaU	{kde}, {n} of {z} countries and territories drawn. All are listed below the map.	{kde}, nakresleno {n} z {z} zemí a území. Všechny jsou v seznamu pod mapou.
+443	ui denik.zemiU.one	{n} territory	{n} území
+444	ui denik.zemiU.other	{n} countries and territories	{n} zemí a území
+445	ui navsteva.zatimU	You have {co} so far	Zatím máš {co}
+446	ui navsteva.dnesU	Today: {co}. They stay yours.	Dnes {co}. Zůstanou ti.
+447	ui mesta.kdeNavod	Drag on the map, the dot sits above your finger.	Táhni po mapě, bod je nad prstem.
+448	ui mesta.tecka	The purple dot is the right place.	Skutečné místo je fialová tečka.
+449	ui rada.kusBezKm	Furthest off: {kus}.	Nejvíc uhýbá: {kus}.
+450	ui rada.kusSkoroBezKm	Almost. Furthest off: {kus}.	Skoro. Nejvíc uhýbá: {kus}.
+451	ui rada.kusHvezdyBezKm	Got it. Furthest off: {kus}.	Sedí. Nejvíc uhýbá: {kus}.
+452	ui rada.kdeKusBezKm	Furthest off is a piece {kde}.	Nejvíc uhýbá kousek {kde}.
+453	ui rada.kdeKusSkoroBezKm	Almost. Furthest off is a piece {kde}.	Skoro. Nejvíc uhýbá kousek {kde}.
+454	ui rada.kdeKusHvezdyBezKm	Got it. Furthest off is a piece {kde}.	Sedí. Nejvíc uhýbá kousek {kde}.
+455	ui kraj.usa.nazvy	US states	Státy USA
+456	ui kraj.usa.druh	US state	stát USA
+457	ui kraj.usa.vybrat	Choose the next state	Vybrat další stát
+458	ui kraj.usa.vyber	Pick the next state.	Vyber další stát.
+459	ui kraj.usa.jiny	Another state	Jiný stát
+460	ui kraj.nemecko.nazvy	German states	Spolkové země
+461	ui kraj.nemecko.druh	German state	spolková země
+462	ui kraj.nemecko.vybrat	Choose the next state	Vybrat další spolkovou zemi
+463	ui kraj.nemecko.vyber	Pick the next state.	Vyber další spolkovou zemi.
+464	ui kraj.nemecko.jiny	Another state	Jiná spolková země
+465	ui kraj.ven	Beyond the border	Ven za hranice
+466	ui kraj.daleko	far from the others	daleko od ostatních
+467	ui kraj.neslo	The map did not load. Please try again.	Mapa se nenačetla. Zkus to znovu.
+468	ui kraj.zpet	Back: {co}	Zpět: {co}
+469	ui kraj.doplni	comes with {co}	doplní se samo, stačí {co}
+470	ui kraj.slozeno	The pieces are in their places.	Díly sedí na svých místech.
+471	ui kraj.znovu	This piece doesn't fit yet. Try it again, or finish it later.	Tenhle díl ještě nesedí. Zkus ho znovu, nebo ho dokonči později.
+472	ui kraj.skladba	Drawn piece by piece: {co}.	Kreslí se po dílech: {co}.
+# Ovládání: app/karty-texty
+473	ui popisek	{co}: 	{co}: 
+474	ui nova	Card unlocked: {co}	Karta je odemčená: {co}
+475	ui rekord	Your best	Tvůj rekord
+476	ui nakreslit_co	Draw {co}	Nakreslit {co}
+477	ui v_atlase	Show in atlas	Ukázat v atlasu
+478	ui kresba	Your drawing: {co}	Tvoje kresba: {co}
+479	ui body	Guide points: {co}	Opěrné body: {co}
+480	ui poloha	{co} on the map	{co} na mapě
+481	ui poznas	How to spot the shape	Jak tvar poznáš
+482	ui vypada	What it looks like	Jak to tam vypadá
+483	ui pribeh	Story	Příběh
+484	ui ceka	Two stars unlock the card.	Karta čeká od dvou hvězdiček.
+485	ui zamcena_s_fotkou	Draw {co} for at least two stars to unlock the story, photo and facts.	Příběh, fotku a údaje odemkneš, když nakreslíš {co} aspoň na dvě hvězdičky.
+486	ui zamcena_bez_fotky	Draw {co} for at least two stars to unlock the story and facts.	Příběh a údaje odemkneš, když nakreslíš {co} aspoň na dvě hvězdičky.
+487	ui zamcena_mesto	Your first hit of this city on the map unlocks the card.	Kartu odemkne první trefa města na mapě.
+488	ui zavrit	Close	Zavřít
+489	ui zdroje	Sources	Zdroje
+490	ui zdroj_udaje	Facts	Údaje
+491	ui zdroj_pribeh	Story	Příběh
+492	ui zdroj_hranice	Borders	Hranice
+493	ui foto	Photo	Foto
+494	ui volne_dilo	public domain	volné dílo
+495	ui uprava_zmenseno	resized	zmenšeno
+496	ui uprava_oriznuto	cropped	oříznuto
+497	ui uprava_barvy	colors adjusted	upravené barvy
+498	ui uprava_retus	retouched	retušováno
+499	ui stejne	The edited version carries the same license, {licence}.	Upravená verze má stejnou licenci {licence}.
+500	ui udaj_hlavni_mesto	Capital	Hlavní město
+501	ui udaj_nejvetsi_mesto	Largest city	Největší město
+502	ui udaj_rozloha	Area	Rozloha
+503	ui udaj_sousede	Neighbors	Sousedé
+504	ui udaj_delka	Length	Délka
+505	ui udaj_kudy	Flows through	Teče přes
+506	ui udaj_usti	Flows into	Ústí
+507	ui udaj_more	Sea	Moře
+508	ui udaj_obyvatel	Population	Obyvatel
+509	ui udaj_lezi	Location	Leží
+510	ui karta_odemcena	card unlocked	karta odemčená
+511	ui karta_zamcena	no card yet	zatím bez karty
+512	ui karta_zamcena_tvar	two stars to get it	získáš od dvou hvězdiček
+513	ui z_kola	Unlocked cards	Odemčené karty
+514	ui karty	Cards	Karty
+515	ui pocet	{n} of {z}	{n} z {z}
+516	ui filtr	Card type	Druh karet
+517	ui f_vse	All	Všechny
+518	ui f_zeme	Countries	Země
+519	ui f_vody	Rivers and islands	Řeky a ostrovy
+520	ui f_mesta	Cities	Města
+521	ui hledat	Search	Hledat
+522	ui odemcene	Unlocked	Odemčené
+523	ui zamcene	Two stars to get these	Získáš od dvou hvězdiček
+524	ui zamcena_mesta	City cards: find the city on the map	Karty měst získáš trefou na mapě
+525	ui nenalezeno	Nothing found.	Nic takového tu není.
+526	ui zminka.one	New: cards for countries and cities. You already have {n} card.	Přibyly karty zemí a měst. Už máš {n} kartu.
+527	ui zminka.other	New: cards for countries and cities. You already have {n} cards.	Přibyly karty zemí a měst. Už máš {n} karet.
+528	ui prohlednout	Take a look	Prohlédnout
+# Ovládání: app/kout-texty
+529	ui nadpis	Whole corner	Celý kout
+530	ui prvni	Draw from memory: {co}. Anywhere, it will settle into place.	Nakresli zpaměti: {co}. Kamkoli, hra obrys posune na místo.
+531	ui dalsi	Now next to it: {co}. Make them fit together.	Teď vedle: {co}. Ať k sobě pasují.
+532	ui vetsi	Draw it bigger.	Nakresli ji větší.
+533	ui sedi	All three fit together.	Všechny tři k sobě sedí.
+534	ui posun	{co}: belongs {km} further to the {smer}.	{co}: patří o {km} dál, směr {smer}.
+535	ui velka	{co}: smaller in reality.	{co}: ve skutečnosti je menší.
+536	ui mala	{co}: larger in reality.	{co}: ve skutečnosti je větší.
+537	ui tvar	{co}: the shape is the furthest off.	{co}: nejvíc se liší tvar.
+538	ui smer	{co}: to the {smer} of the first country.	{co}: od první země směr {smer}.
+539	ui kde	{co}: which way from the first country ({k})?	{co}: kterým směrem od první země ({k})?
+540	ui odKonce	Keep going from the end of the line.	Táhni dál od konce čáry.
+541	ui znovu	Try again	Zkusit znovu
+# Ovládání: app/nabidka-texty
+542	ui proc	Learn to draw {zeme} and {cela} from memory	Nauč se nakreslit {zeme} i {cela} zpaměti
+543	ui procCely	Learn to draw {cela} from memory	Nauč se nakreslit {cela} zpaměti
+544	ui reky.one	{n} river	{n} řeka
+545	ui reky.other	{n} rivers	{n} řek
+546	ui ostrovy.one	{n} island	{n} ostrov
+547	ui ostrovy.other	{n} islands	{n} ostrovů
+548	ui mesta.one	{n} city	{n} město
+549	ui mesta.other	{n} cities	{n} měst
+550	ui zdarma	You already have for free: {co}	Zdarma už máš: {co}
+551	ui zdarmaHned	Free right now: {co}	Zdarma hned: {co}
+552	ui jednou	Pay once. No subscription.	Zaplatíš jednou. Žádné předplatné.
+553	ui neodecita	Continents you bought earlier are not deducted from the atlas price.	Dřív koupené světadíly se z ceny atlasu neodečítají.
+554	ui koupitBez	Buy {co}	Koupit {co}
+555	ui koupit	Buy {co} for {cena}	Koupit {co} za {cena}
+556	ui obnovit	Restore purchases	Obnovit nákupy
+557	ui smazani	You keep your purchases. Get them back with Restore purchases.	Nákupy ti zůstanou, vrátíš je přes Obnovit nákupy.
+558	ui obnoveno	Restored: {co}	Obnoveno: {co}
+559	ui zadny	No earlier purchase found.	Žádný dřívější nákup tu není.
+560	ui ceka	The purchase is waiting for approval.	Nákup čeká na schválení.
+561	ui chyba	That didn't work. Please try again.	Nepovedlo se to. Zkus to znovu.
+562	ui cenaNejde	The price can't be loaded right now.	Cenu teď nejde načíst.
+563	ui nenacteno	Purchased, but the map did not load. Please restart the game.	Koupeno, ale mapa se nenačetla. Spusť hru znovu.
+564	ui znovu	Try again	Zkusit znovu
+565	ui zkusebni	Test purchase, nothing is charged.	Zkušební nákup, nic se neplatí.
+566	ui odemknout	Unlock	Odemknout
+567	ui zavrit	Close	Zavřít
+568	ui listNavic	Extra sheet for an ad	List navíc za reklamu
+569	ui bezReklamy	No ad right now. Try again later.	Reklama teď není. Zkus to později.
+570	ui co.evropa	Europe	Evropu
+571	ui co.afrika	Africa	Afriku
+572	ui co.asie	Asia	Asii
+573	ui co.severni-amerika	North America	Severní Ameriku
+574	ui co.jizni-amerika	South America	Jižní Ameriku
+575	ui cela.evropa	more of Europe	další země Evropy
+576	ui cela.afrika	more of Africa	další země Afriky
+577	ui cela.asie	more of Asia	další země Asie
+578	ui cela.severni-amerika	more of North America	další země Severní Ameriky
+579	ui cela.jizni-amerika	more of South America	další země Jižní Ameriky
+580	ui co.atlas	the whole atlas	celý atlas
+581	ui cela.atlas	more countries	další země
+582	ui pribude	You get: {co}	Přibude: {co}
+583	ui atlasPrida	The whole atlas adds: {co}	Celý atlas přidá: {co}
+584	ui doma	Your home continent is free: {kde}	Domácí světadíl máš zdarma: {kde}
+585	ui chybi	Some small countries are not in the game (for example {co}).	Některé malé státy ve hře nejsou (například {co}).
+586	ui tvoje	{kde} is yours	{kde} je tvoje
+587	ui tvojeAtlas	The whole atlas is yours	Celý atlas je tvůj
+588	ui celyAtlas	Whole atlas	Celý atlas
+589	ui odemceno	Unlocked: {co}	Odemčeno: {co}
+590	ui kreslit	Draw {zeme}	Nakreslit {zeme}
+591	ui naMape	Show on the map	Ukázat na mapě
+592	ui nakupy	Purchases	Nákupy
+593	ui koupeno	purchased	koupeno
+594	ui domaStitek	home, free	domácí, zdarma
+# Ovládání: app/oslava-texty
+595	ui cela	{kde} is complete	{kde} je celá
+596	ui celaMnozne	{kde} is complete	{kde} jsou celé
+597	ui mapa	{kde}: the whole map with a stamp, {n} of {n}	{kde}: celá mapa a razítko {n} z {n}
+598	ui zemi.one	country	země
+599	ui zemi.other	countries	zemí
+600	ui zemiU.one	territory	území
+601	ui zemiU.other	countries and territories	zemí a území
+602	ui presnost	average accuracy	průměrná přesnost
+603	ui nejlepsi	your best, {p}	nejpovedenější, {p}
+604	ui dni.one	day since your first drawing	den od první kresby
+605	ui dni.other	days since your first drawing	dní od první kresby
+606	ui znovu	Replay the celebration	Přehrát oslavu
+# Ovládání: app/vyprava-texty
+607	ui nadpis	Journey	Výprava
+608	ui cesty	My routes	Moje cesty
+609	ui cesta	{od} → {kam}	{od} → {kam}
+610	ui cestaCtecka	Route: {od}, destination {kam}	Cesta: {od}, cíl {kam}
+611	ui zeme	Countries to cross	Země k projetí
+612	ui lod	boat max {n}×	loď nejvýš {n}×
+613	ui stupen.1	Draw a route from the orange dot to the destination, through the countries below the map.	Veď prstem cestu z oranžového bodu do cíle, přes země pod mapou.
+614	ui stupen.2	No borders this time. Where do they run?	Teď bez hranic. Kudy asi vedou?
+615	ui stupen.3	The destination is not on the map. Take the route to where you think it is.	Cíl na mapě není. Doveď cestu tam, kde podle tebe leží.
+616	ui tady	It is here	Je to tady
+617	ui odZacatku	Start at the orange dot, {co}.	Začni u oranžového bodu, {co}.
+618	ui odKonce	Keep going from the end of the line.	Táhni dál od konce čáry.
+619	ui znovu	Try again	Zkusit znovu
+620	ui presne	Exactly as planned.	Přesně podle plánu.
+621	ui trefa	Spot on. {co}: {km} from the end of the line.	Trefa. {co}: {km} od konce čáry.
+622	ui chybi	{co}: {km} from your line, to the {smer}.	{co}: {km} od tvé čáry, směr {smer}.
+623	ui cil	{co}: {km} from the end of the line, to the {smer}.	{co}: {km} od konce čáry, směr {smer}.
+624	ui jinde	The destination is elsewhere. {co}: {km} from the end of the line, to the {smer}.	Cíl je jinde. {co}: {km} od konce čáry, směr {smer}.
+625	ui navic	Not in the plan: {co}.	Mimo plán: {co}.
+626	ui navicPocet	Countries not in the plan: {n}.	Zemí mimo plán: {n}.
+627	ui more	Part of it went over the sea.	Kousek vedl po moři.
+628	ui lodi	Boat trips: {n}. You only need {z}.	Lodí {n}×, stačí {z}×.
+629	ui ano	crossed	projeto
+630	ui ne	missed	vynecháno
+631	ui kudy	You are here: {co}. Where next?	Jsi tady: {co}. Kam dál?
+632	ui poMori	{co}, by boat	{co}, lodí
+633	ui jina	another country	jiná země
+# Ovládání: app/zasady
+634	ui 0.0	h2	h2
+635	ui 0.1	In short	Ve zkratce
+636	ui 1.0	li	li
+637	ui 1.1	The game has no account and no server of its own. Your drawings, progress and settings stay on your device.	Hra nemá účet ani vlastní server. Kresby, postup a nastavení zůstávají v tvém zařízení.
+638	ui 2.0	li	li
+639	ui 2.1	It has no ads and no analytics that would send anything.	Nejsou v ní reklamy ani měření, které by něco posílalo.
+640	ui 3.0	li	li
+641	ui 3.1	Apple handles payments, or Google Play on Android. We never see your card.	Platby vyřizuje Apple, na Androidu Google Play. Tvoji kartu nevidíme.
+642	ui 4.0	li	li
+643	ui 4.1	We learn something about you only if you write to us.	O tobě se něco dozvíme jen tehdy, když nám napíšeš.
+644	ui 5.0	h2	h2
+645	ui 5.1	Who is responsible	Kdo za hru odpovídá
+646	ui 6.0	p	p
+647	ui 6.1	We have no data protection officer. You can write to {adresa}.	Pověřence pro ochranu údajů nemáme. Napsat můžeš na {adresa}.
+648	ui 7.0	h2	h2
+649	ui 7.1	What stays on your device	Co zůstává v zařízení
+650	ui 8.0	p	p
+651	ui 8.1	The game does not send us any of this:	Tyhle údaje nám hra neposílá:
+652	ui 9.0	li	li
+653	ui 9.1	your drawings, results, atlas and review schedule,	kresby, výsledky, atlas a plán opakování,
+654	ui 10.0	li	li
+655	ui 10.1	your settings,	nastavení,
+656	ui 11.0	li	li
+657	ui 11.1	your country, based on your phone settings, SIM card or app store, so the game can pick a good first country and the continent you get for free; it does not check your location,	země podle nastavení telefonu, SIM karty nebo obchodu s aplikacemi, aby hra vybrala vhodnou první zemi a světadíl, který máš zdarma; polohu nezjišťuje,
+658	ui 12.0	li	li
+659	ui 12.1	what you have bought and whether a purchase is waiting for approval,	co máš koupené a jestli nějaký nákup čeká na schválení,
+660	ui 13.0	li	li
+661	ui 13.1	statistics: how many times you opened the game, the number of drawings and the days you drew; you can turn counting off in Settings,	statistiky: počet otevření hry, kreseb a dní s kreslením; počítání jde v Nastavení vypnout,
+662	ui 14.0	li	li
+663	ui 14.1	messages to the developers that you wrote in the game.	zprávy vývojářům, které napíšeš ve hře.
+664	ui 15.0	p	p
+665	ui 15.1	If you back up your device, the saved game may also be in that backup, which is managed by Apple, Google or you.	Pokud si zařízení zálohuješ, může být uložená hra i v záloze, kterou spravuje Apple, Google nebo ty.
+666	ui 16.0	h2	h2
+667	ui 16.1	Purchases	Nákupy
+668	ui 17.0	p	p
+669	ui 17.1	Other continents or the whole atlas are bought through the App Store, or Google Play on Android. The store handles the payment. The game asks the store for the prices and receives confirmation of what you have bought. It keeps that on your device and does not send it to us.	Další světadíly nebo celý atlas se kupují přes App Store, na Androidu přes Google Play. Platbu vyřizuje obchod. Hra se ho zeptá na ceny a dostane od něj potvrzení, co máš koupené. To si uloží v zařízení a nám ho neposílá.
+670	ui 18.0	p	p
+671	ui 18.1	From Apple we see only summary sales reports, such as how many purchases were made in which country. Google may also show us individual orders, for example their number, time and country. Neither shows us your card details. Their privacy policies explain how they handle data: Apple, Google.	Od Applu vidíme jen souhrnné přehledy prodejů, třeba kolik nákupů proběhlo v které zemi. Google nám může ukázat i jednotlivé objednávky, například jejich číslo, čas a zemi. Údaje o tvojí kartě nám neukáže ani jeden. Jak s údaji zachází, píšou v zásadách Apple a Google.
+672	ui 19.0	h2	h2
+673	ui 19.1	When something is sent	Kdy něco odejde
+674	ui 20.0	li	li
+675	ui 20.1	Write to the developers: the game sends nothing by itself. It opens your email app with the message ready: the kind of message, your text, the game version and the language. You read it, can change it, and send it yourself.	Napsat vývojářům: hra sama nic neodešle. Otevře tvoji poštu s hotovou zprávou, v ní je druh zprávy, tvůj text, verze hry a jazyk. Přečteš si ji, můžeš ji upravit a odešleš ji ty.
+676	ui 21.0	li	li
+677	ui 21.1	E-mail to support: we use your address and message to reply and delete them no later than 12 months after the last message. Our mailbox is run by Google (Gmail), so your message is stored there.	E-mail na podporu: tvoji adresu a zprávu použijeme k odpovědi a smažeme nejpozději 12 měsíců od poslední zprávy. Schránku nám provozuje Google (Gmail), zpráva je tedy uložená u něj.
+678	ui 22.0	li	li
+679	ui 22.1	Sharing a picture: the picture of your drawing or atlas is made on your device and goes only where you send it. It does not contain your name, the date or your location.	Sdílení obrázku: obrázek kresby nebo atlasu vznikne v zařízení a odejde jen tam, kam ho pošleš. Tvoje jméno, datum ani poloha v něm nejsou.
+680	ui 23.0	li	li
+681	ui 23.1	Links to sources: cards link to other websites. If you tap a link, it opens in your browser and that website will see your IP address.	Odkazy na zdroje: na kartách jsou odkazy na cizí stránky. Když na některý klepneš, otevře se v prohlížeči a ta stránka uvidí tvoji IP adresu.
+682	ui 24.0	li	li
+683	ui 24.1	Data from the store: if you share analytics with developers in your device settings, Apple or Google may show us crash reports and summary figures.	Údaje od obchodu: když v nastavení zařízení sdílíš analýzy s vývojáři, může nám Apple nebo Google ukázat hlášení o pádech a souhrnná čísla.
+684	ui 25.0	h2	h2
+685	ui 25.1	Why we may use the data	Proč smíme údaje použít
+686	ui 26.0	p	p
+687	ui 26.1	We use e-mails because we have a legitimate interest in answering you. If you write about a purchase, also to handle your rights related to it. You do not have to give us any data; without an e-mail address we just cannot reply. We make no automated decisions about you and build no profile of you.	E-maily používáme, protože máme oprávněný zájem ti odpovědět. Když řešíš nákup, i kvůli vyřízení tvých práv z něj. Žádný údaj nám dávat nemusíš, bez e-mailové adresy ti jen nemůžeme odpovědět. Sami o tobě automaticky nerozhodujeme ani si nevytváříme tvůj profil.
+688	ui 27.0	p	p
+689	ui 27.1	Google may process e-mails outside the European Union, mainly in the USA. It relies on the EU–U.S. Data Privacy Framework and on standard contractual clauses. Apple and Google may also process purchase data outside the European Union.	Google může e-maily zpracovávat i mimo Evropskou unii, hlavně v USA. Opírá se přitom o rámec EU–USA pro ochranu údajů a o standardní smluvní doložky. Apple a Google můžou mimo Evropskou unii zpracovávat i údaje o nákupu.
+690	ui 28.0	h2	h2
+691	ui 28.1	How to delete data	Jak údaje smazat
+692	ui 29.0	li	li
+693	ui 29.1	Everything in the game: Settings → Delete progress. This also deletes statistics and messages. What you have bought stays yours, and the game loads it from the store again.	Všechno ve hře: Nastavení → Smazat postup. Smaže i statistiky a zprávy. Co máš koupené, zůstává tvoje a hra si to znovu načte z obchodu.
+694	ui 30.0	li	li
+695	ui 30.1	Statistics only: Settings → Delete statistics.	Jen statistiky: Nastavení → Smazat statistiky.
+696	ui 31.0	li	li
+697	ui 31.1	Deleting the app removes the saved game from your phone. After reinstalling, Restore purchases brings back the continents you bought, but not your progress.	Smazáním appky zmizí z telefonu i uložená hra. Po nové instalaci vrátí Obnovit nákupy koupené světadíly, postup ne.
+698	ui 32.0	li	li
+699	ui 32.1	Apple or Google holds the data about your purchase; ask them directly to delete it.	Údaje o nákupu má Apple nebo Google, o jejich smazání požádej přímo je.
+700	ui 33.0	li	li
+701	ui 33.1	An e-mail you sent us: write to us and we will delete it.	E-mail, který jsi nám poslal: napiš nám a smažeme ho.
+702	ui 34.0	h2	h2
+703	ui 34.1	Your rights	Tvoje práva
+704	ui 35.0	p	p
+705	ui 35.1	You can ask to see, correct, delete or transfer the data we hold about you, to restrict its use, or object to it. Just write to us; we reply within one month at the latest. We hold none from the game itself, so this mainly concerns e-mails. You can complain to the authority in your country; in Czechia it is the Office for Personal Data Protection.	Můžeš chtít údaje, které o tobě máme, vidět, opravit, smazat, přenést jinam, omezit jejich použití nebo proti němu vznést námitku. Stačí nám napsat, odpovíme nejpozději do měsíce. Z hry samotné žádné nemáme, půjde tedy hlavně o e-maily. Stěžovat si můžeš u úřadu ve své zemi, v Česku je to Úřad pro ochranu osobních údajů.
+706	ui 36.0	h2	h2
+707	ui 36.1	Children	Děti
+708	ui 37.0	p	p
+709	ui 37.1	The game does not collect any data from children or ask them for it. If a child wants to write to us, please do it together. Parents can approve a child's purchases through Family Sharing at Apple, or a Google Play family group on Android.	Hra od dětí žádné údaje nesbírá a nežádá je. Když nám chce napsat dítě, ať to udělá s rodičem. Nákupy dítěte může rodič schvalovat, u Applu přes Rodinné sdílení, na Androidu přes rodinnou skupinu Google Play.
+710	ui 38.0	h2	h2
+711	ui 38.1	Changes	Změny
+712	ui 39.0	p	p
+713	ui 39.1	If a change adds data collection, we will also tell you in the game.	O změně, která přidá sběr údajů, dáme vědět i ve hře.
+# Poznámky ke sporným hranicím
+714	poznámka	The status of Western Sahara is open.	Status Západní Sahary je otevřený.
+715	poznámka	This border has not been agreed.	Hranice není dohodnutá.
+716	poznámka	The final border has not been determined.	Konečná hranice není určená.
+717	poznámka	The border on the lake has not been agreed.	Hranice na jezeře není dohodnutá.
+718	poznámka	Approximate Line of Control. The final status of Jammu and Kashmir has not been agreed.	Přibližná linie kontroly. Konečný status Džammú a Kašmíru není dohodnutý.
+719	poznámka	The border between Afghanistan and Pakistan has not been agreed.	Hranice Afghánistánu a Pákistánu není dohodnutá.
+720	poznámka	This border is still being marked out.	Hranice se teprve vytyčuje.
+721	poznámka	The International Court of Justice is deciding on this territory.	O území rozhoduje Mezinárodní soudní dvůr.
+722	poznámka	This stretch has not been marked out.	Úsek není vytyčený.
+# Části zemí
+723	část	Northern Ireland	Severní Irsko
+# Danube = Donava
+724	věta	A staircase to the east: a deep step down at Budapest and a short jump up before the sea.	Schodiště na východ: u Budapešti hluboký schod dolů, před mořem krátký skok nahoru.
+725	název kusu	From the source to Regensburg	Od pramenů k Řeznu
+726	nápověda	From the Black Forest go up to the right to Regensburg, the northernmost point.	Od Schwarzwaldu šikmo doprava nahoru k Řeznu, k nejsevernějšímu bodu.
+727	název kusu	Passau and Linz	Pasov a Linec
+728	nápověda	Head down to the right past Passau and Linz, levelling out at the end.	Doprava dolů přes Pasov a Linec, na konci se srovná.
+729	název kusu	Vienna and Bratislava	Vídeň a Bratislava
+730	nápověda	Head down to the right past Vienna and Bratislava, then level to the east.	Šikmo doprava dolů přes Vídeň a Bratislavu, na konci rovně na východ.
+731	název kusu	Budapest	Budapešť
+732	nápověda	Above Budapest turn almost at a right angle and drop due south.	Nad Budapeští se zlomí skoro v pravém úhlu a padá rovně na jih.
+733	název kusu	Belgrade and the Iron Gates	Bělehrad a Železná vrata
+734	nápověda	Go down to the right to Belgrade, make a small bump at the Iron Gates, then step down.	Doprava dolů k Bělehradu, u Železných vrat malý hrb a pak schod dolů.
+735	název kusu	Svishtov and Ruse	Svištov a Ruse
+736	nápověda	Draw a shallow arc to the right: level for a long way, then gently up from Ruse.	Mělký oblouk doprava: dlouho vodorovně, od Ruse mírně nahoru.
+737	název kusu	Galați and the delta	Galați a delta
+738	nápověda	Turn due north to Galați, then go sharply right into the delta.	Zlom rovně na sever ke Galați a pak ostře doprava do delty.
+# Cuba = Kuba
+# Jména: Havana = Havana; Santiago de Cuba = Santiago de Cuba; Camagüey = Camagüey; Holguín = Holguín; Guantánamo = Guantánamo; Santa Clara = Santa Clara; Las Tunas = Las Tunas; Bayamo = Bayamo; Cienfuegos = Cienfuegos; Pinar del Río = Pinar del Río; Matanzas = Matanzas; Ciego de Ávila = Ciego de Ávila; Sancti Spíritus = Sancti Spíritus; Manzanillo = Manzanillo; Moa = Moa
+739	věta	A crocodile bent into an arc: tail on the left, head at the bottom right.	Krokodýl prohnutý do oblouku: ocas vlevo, hlava vpravo dole.
+740	název kusu	Havana and Varadero	Havana a Varadero
+741	nápověda	From Havana go right, almost level at first and then down.	Od Havany doprava, nejdřív skoro rovně a pak dolů.
+742	název kusu	Caibarién to Banes	Od Caibariénu k Banes
+743	nápověda	Slant down to the right in a long, almost straight line.	Šikmo doprava dolů, dlouhá skoro rovná čára.
+744	název kusu	Maisí and Santiago de Cuba	Maisí a Santiago de Cuba
+745	nápověda	Go right to Maisí, the easternmost tip, then straight back to the left.	Doprava na nejvýchodnější špičku Maisí, pak rovně zpátky doleva.
+746	název kusu	Gulf of Guacanayabo	Záliv Guacanayabo
+747	nápověda	Go a little to the right around the bay, then up to the left.	Kousek doprava kolem zálivu, pak doleva nahoru.
+748	název kusu	Trinidad and Cienfuegos	Trinidad a Cienfuegos
+749	nápověda	Go a long way left and only slowly up, in an almost straight line.	Dlouho doleva a jen zvolna nahoru, skoro rovná čára.
+750	název kusu	Gulf of Batabanó	Záliv Batabanó
+751	nápověda	Draw an arc to the left: briefly up, then down to the tail.	Oblouk doleva: krátce nahoru a pak dolů k ocasu.
+752	název kusu	Pinar del Río	Pinar del Río
+753	nápověda	From the westernmost tip slant up to the right to Havana.	Od nejzápadnější špičky šikmo doprava nahoru k Havaně.
+# Spain = Španija
+# Jména: Madrid = Madrid; Barcelona = Barcelona; Valencia = Valencia; Zaragoza = Zaragoza; Seville = Sevilla; Málaga = Málaga; Murcia = Murcia; Palma = Palma; Alicante = Alicante; Bilbao = Bilbao; Córdoba = Córdoba; Valladolid = Valladolid; Vigo = Vigo; Gijón = Gijón; Vitoria-Gasteiz = Vitoria-Gasteiz
+754	věta	A big pentagon with the strip of Portugal missing on the left. Without islands.	Velký pětiúhelník, kterému vlevo chybí pruh Portugalska. Bez ostrovů.
+755	název kusu	Bay of Biscay and the Pyrenees	Biskajský záliv a Pyreneje
+756	nápověda	Draw a long, almost straight line to the right, dipping slightly down in the Pyrenees.	Dlouhá skoro rovná čára doprava, v Pyrenejích mírně dolů.
+757	název kusu	Barcelona and Valencia	Barcelona a Valencie
+758	nápověda	Head down to the left, with a bay at Valencia and the nose of Cape Nao below it.	Doleva dolů, u Valencie záliv a pod ním nos u mysu Nao.
+759	název kusu	Almería and Málaga	Almería a Málaga
+760	nápověda	Step down to the left, go almost level, and step down again at the end.	Schod doleva dolů, pak skoro vodorovně a na konci zase dolů.
+761	název kusu	Cádiz and Extremadura	Cádiz a Extremadura
+762	nápověda	Slant up to the left, then go straight north in small waves.	Šikmo doleva nahoru, pak v drobných vlnách rovně na sever.
+763	název kusu	Galicia	Galicie
+764	nápověda	Go up, take a big step to the left, and go up again around Galicia.	Nahoru, pak velký krok doleva a kolem Galicie zase nahoru.
+# Czechia = Češka
+# Jména: Prague = Praga; Brno = Brno; Ostrava = Ostrava; Plzeň = Plzeň; Liberec = Liberec; Olomouc = Olomouc; České Budějovice = Češke Budjejovice; Hradec Králové = Kraljevi Gradec; Pardubice = Pardubice; Ústí nad Labem = Ústí nad Labem; Zlín = Zlín; Kladno = Kladno; Most = Most; Opava = Opava; Jihlava = Jihlava
+765	věta	A leaf lying on its side: a point at Aš on the left, Šluknov on top, rounded Moravia on the right.	Ležatý lístek: vlevo špička u Aše, nahoře Šluknov, vpravo zaoblená Morava.
+766	název kusu	Giant Mountains and Kłodzko	Krkonoše a Kladsko
+767	nápověda	Run down to the right, drop around Kłodzko, then jump back up at the end.	Jde doprava dolů, za Krkonošemi spadne kolem Kladska a na konci skočí nahoru.
+768	název kusu	Jeseníky and Ostrava	Jeseníky a Ostrava
+769	nápověda	Step down to the right across the Jeseníky mountains, all the way to the easternmost tip.	Ve schodech doprava dolů přes Jeseníky až na nejvýchodnější špičku.
+770	název kusu	Beskydy and Slovácko (south-east Moravia)	Beskydy a Slovácko
+771	nápověda	From the Beskydy slant down to the left, to where the Morava meets the Dyje.	Od Beskyd šikmo doleva dolů až k soutoku Moravy s Dyjí.
+772	název kusu	Mikulov to Vyšší Brod	Od Mikulova k Vyššímu Brodu
+773	nápověda	Go left, up a little past Znojmo, then step down to the southernmost point.	Doleva, za Znojmem mírně nahoru, pak schod dolů k nejjižnějšímu bodu.
+774	název kusu	Šumava and Český les	Šumava a Český les
+775	nápověda	Draw a long slanted line up to the left, along the Šumava all the way to Aš.	Dlouhá šikmá čára doleva nahoru přes Šumavu až k Aši.
+776	název kusu	Ore Mountains	Krušné hory
+777	nápověda	From Aš go up to the right along the mountains, then sharply up to Šluknov.	Od Aše doprava nahoru podél hor, na konci prudce nahoru ke Šluknovu.
+# Vltava = Vltava
+778	věta	A deep hook at Vyšší Brod at the bottom, then up all the way through Prague to Mělník.	Dole hluboký háček u Vyššího Brodu, od něj už pořád nahoru přes Prahu k Mělníku.
+779	název kusu	From the source to Lipno	Od pramene k Lipnu
+780	nápověda	From the hills head down to the right, south-east to Lipno.	Z hor šikmo doprava dolů, tedy na jihovýchod, až k Lipnu.
+781	název kusu	Lipno and Vyšší Brod	Lipno a Vyšší Brod
+782	nápověda	Go a short way right, then turn sharply up at Vyšší Brod.	Kousek doprava a u Vyššího Brodu ostrá otočka nahoru.
+783	název kusu	České Budějovice	České Budějovice
+784	nápověda	From Krumlov go up to the right to Budějovice, then almost straight north.	Od Krumlova doprava nahoru k Budějovicím, pak skoro rovně na sever.
+785	název kusu	Týn to Zvíkov	Od Týna ke Zvíkovu
+786	nápověda	Veer left and slant up, heading north-west to Zvíkov.	Uhne doleva a šikmo nahoru míří na severozápad ke Zvíkovu.
+787	název kusu	Orlík and Slapy	Orlík a Slapy
+788	nápověda	Go straight north past Orlík, then bend up to the right toward Slapy.	Kolem Orlíku rovně na sever, pak se stočí doprava nahoru ke Slapům.
+789	název kusu	Prague	Praha
+790	nápověda	Go almost straight up with just a slight wiggle, ending in Prague.	Skoro rovně nahoru, jen se lehce zavlní, a skončí v Praze.
+791	název kusu	Kralupy and Mělník	Kralupy a Mělník
+792	nápověda	Go up and left to Kralupy, then sharply right to Mělník at the end.	Nahoru a doleva ke Kralupům, na konci ostře doprava k Mělníku.
+# Elbe = Laba
+793	věta	A big hook around Pardubice first, then a long slanted run up and left to Hamburg.	Na začátku velký háček kolem Pardubic, pak dlouhá šikmá cesta doleva nahoru k Hamburku.
+794	název kusu	Giant Mountains to Poděbrady	Od Krkonoš k Poděbradům
+795	nápověda	Go down past Hradec, sharply left at Pardubice, then slightly up after Kolín.	Dolů kolem Hradce, u Pardubic prudce doleva a za Kolínem lehce nahoru.
+796	název kusu	Mělník and Litoměřice	Mělník a Litoměřice
+797	nápověda	Go a short way straight left, then slant up to the left past Mělník.	Kousek rovně doleva, pak přes Mělník šikmo doleva nahoru.
+798	název kusu	Děčín and Dresden	Děčín a Drážďany
+799	nápověda	Bulge right at Děčín, then head up to the left through Dresden.	U Děčína se vyklene doprava, pak zamíří doleva nahoru přes Drážďany.
+800	název kusu	Meissen to Wittenberg	Od Míšně k Wittenbergu
+801	nápověda	Draw an almost straight slanted line up to the left, heading north-west.	Skoro rovná šikmá čára doleva nahoru, tedy na severozápad.
+802	název kusu	Dessau and Magdeburg	Dessau a Magdeburg
+803	nápověda	Go almost level to the left past Dessau, then turn up before Magdeburg.	Skoro vodorovně doleva kolem Dessau, před Magdeburgem zahne nahoru.
+804	název kusu	Magdeburg to Havelberg	Od Magdeburgu k Havelbergu
+805	nápověda	Turn north: go up and a little to the right, then straight up at the end.	Zlom na sever: nahoru a trochu doprava, na konci rovně vzhůru.
+806	název kusu	Hamburg	Hamburk
+807	nápověda	Draw a long slanted line up to the left, north-west to Hamburg.	Dlouhá šikmá čára doleva nahoru, na severozápad k Hamburku.

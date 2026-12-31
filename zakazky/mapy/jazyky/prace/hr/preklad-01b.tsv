@@ -1,0 +1,317 @@
+317	gore lijevo
+318	gore
+319	gore desno
+320	lijevo
+321	u sredini
+322	desno
+323	dolje lijevo
+324	dolje
+325	dolje desno
+326	Počni ovdje
+327	Odaberi sljedeću državu.
+328	Drugi kontinent
+329	Druga država
+330	Karta, nacrtano: {co}.
+331	Gotovo za danas
+332	Danas jedna država. Ostaje tvoja.
+333	Danas {n} država. Ostaju tvoje.
+334	Ne sada
+335	Podsjeti me sutra
+336	Čitanje i kretanje
+337	Igra
+338	Aplikacija
+339	Crtaj što veće.
+340	Crtaj što veće.
+341	pokušaj ponovno
+342	Zadnji pokušaj: {a}. Pokušaj još jednom.
+343	Prijenos na drugi telefon
+344	Napredak se prenosi kao tekstni kod. Ne trebaju ni račun ni mreža.
+345	S ovog telefona
+346	Izradi kod i pošalji ga na drugi telefon. Ne sadrži kupnje, poruke ni statistiku.
+347	Izradi kod
+348	Tvoj kod
+349	Kopiraj
+350	Pošalji
+351	Kod je kopiran.
+352	Kopiranje ovdje ne radi. Kod je označen, kopiraj ga ručno.
+353	Na ovaj telefon
+354	Zalijepi kod s drugog telefona
+355	Učitaj kod
+356	Države
+357	Gradovi
+358	Kartice
+359	U kodu: {a}. Sad na ovom telefonu: {b}.
+360	Napredak na ovom telefonu zamijenit će se napretkom iz koda.
+361	Zamijeni napredak
+362	Napredak je zamijenjen. To možeš poništiti dok ne počneš crtati.
+363	Poništi
+364	Napredak se nije mogao spremiti. Ništa se nije promijenilo.
+365	Najprije zalijepi kod.
+366	Ovo nije kod igre Mapemo. Ništa se nije promijenilo.
+367	Kod je nepotpun ili sadrži pogrešku. Ponovno kopiraj cijeli kod.
+368	Ovo je predugo za kod. Ništa se nije promijenilo.
+369	Kod je iz novije verzije igre. Najprije ažuriraj Mapemo na ovom telefonu.
+370	Ovaj telefon ne može raspakirati kod. Ažuriraj njegov sustav.
+371	Podijeli sliku
+372	Slika
+373	Podijeli
+374	Zatvori
+375	Slika je preuzeta.
+376	Slika se nije mogla podijeliti.
+377	,
+378	: {co}
+379	Znaš dovoljno država za svoju prvu rijeku.
+380	Nacrtaj samo narančasti dio prikazan na maloj karti.
+381	Zapamti oblik.
+382	Imam ga, crtam
+383	Samo narančasti dio.
+384	Najviše odstupa dio {kde}, za oko {km}.
+385	Zamalo. Najviše odstupa dio {kde}, za oko {km}.
+386	To je to. Najviše odstupa dio {kde}, za oko {km}.
+387	Dosad imaš {n} državu
+388	Dosad imaš {n} država
+389	Sljedeća država: {co}
+390	Bravo
+391	Dodaj danas: {co}
+392	Dodaj: {co}
+393	Pronađi gradove: {co}
+394	Tvoj svijet
+395	Nacrtane granice
+396	Bez točaka
+397	{n} država
+398	{n} država
+399	oko {co}
+400	Kamo sada?
+401	Odaberi sljedeću državu
+402	susjed: {co}
+403	Nacrtaj: {co}
+404	Što će to biti?
+405	Nije {co}. Pokušaj s drugom.
+406	Da, to je {co}.
+407	Tvoje vrijeme: {cas}.
+408	Najbolje vrijeme: {cas}.
+409	Novo najbolje vrijeme: {cas}.
+410	Dodaj u atlas
+411	Položaj: {kde}. Susjedi: {co}.
+412	Položaj: {kde}. Najbliže države u igri: {co}.
+413	Počnimo od kuće: {co}.
+414	Tvoje države nema u igri. Najbliža je {co}.
+415	Ostali su oblici zasad zaključani.
+416	Počni
+417	Moja država
+418	Odaberi svoju državu. Karta raste odatle.
+419	Je li ovo tvoja država: {co}?
+420	Karta će rasti odavde. Sve što je nacrtano ostaje ti.
+421	Da
+422	Ne, zadrži
+423	Karta raste od ove države prema njezinim susjedima.
+424	{k} od {n}
+425	{k} od {n}
+426	Ovaj otok još ne pristaje. Pokušaj ponovno ili ga dovrši poslije.
+427	Slijedi: {co}
+428	Dovrši poslije
+429	Složi sve zajedno
+430	Mala karta: {co}
+431	Crta se otok po otok: {co}.
+432	Otoci su na svojim mjestima.
+433	Mali su se popunili sami.
+434	Dodaj otoke
+435	Dovrši: {co}, {kolik}
+436	Najslabije: {co}, {p}.
+437	kopno
+438	Popravi: {co}
+439	Ostale nedovršene države
+440	{kde} · države i područja: {n} od {z}
+441	Svijet · države i područja: {n} od {z}
+442	{kde}, nacrtane države i područja: {n} od {z}. Popis je ispod karte.
+443	{n} područje
+444	{n} država i područja
+445	Dosad imaš: {co}
+446	Danas: {co}. Ostaju tvoje.
+447	Povlači po karti, točka je iznad prsta.
+448	Ljubičasta točka je pravo mjesto.
+449	Najviše odstupa: {kus}.
+450	Zamalo. Najviše odstupa: {kus}.
+451	To je to. Najviše odstupa: {kus}.
+452	Najviše odstupa dio {kde}.
+453	Zamalo. Najviše odstupa dio {kde}.
+454	To je to. Najviše odstupa dio {kde}.
+455	Savezne države SAD-a
+456	savezna država SAD-a
+457	Odaberi sljedeću saveznu državu
+458	Odaberi sljedeću saveznu državu.
+459	Druga savezna država
+460	Njemačke savezne zemlje
+461	njemačka savezna zemlja
+462	Odaberi sljedeću saveznu zemlju
+463	Odaberi sljedeću saveznu zemlju.
+464	Druga savezna zemlja
+465	Preko granice
+466	daleko od ostalih
+467	Karta se nije učitala. Pokušaj ponovno.
+468	Natrag: {co}
+469	dolazi uz: {co}
+470	Dijelovi su na svojim mjestima.
+471	Ovaj dio još ne pristaje. Pokušaj ponovno ili ga dovrši poslije.
+472	Crta se dio po dio: {co}.
+473	{co}:
+474	Kartica otključana: {co}
+475	Tvoj rekord
+476	Nacrtaj: {co}
+477	Prikaži u atlasu
+478	Tvoj crtež: {co}
+479	Pomoćne točke: {co}
+480	{co} na karti
+481	Kako prepoznati oblik
+482	Kako to izgleda
+483	Priča
+484	Karticu otključavaju dvije zvjezdice.
+485	Za priču, fotografiju i podatke osvoji barem dvije zvjezdice. Nacrtaj: {co}.
+486	Za priču i podatke osvoji barem dvije zvjezdice. Nacrtaj: {co}.
+487	Karticu otključava prvi pogodak ovog grada na karti.
+488	Zatvori
+489	Izvori
+490	Podaci
+491	Priča
+492	Granice
+493	Fotografija
+494	public domain
+495	smanjeno
+496	obrezano
+497	prilagođene boje
+498	retuširano
+499	Uređena verzija ima istu licenciju, {licence}.
+500	Glavni grad
+501	Najveći grad
+502	Površina
+503	Susjedi
+504	Duljina
+505	Teče kroz
+506	Ulijeva se u
+507	More
+508	Broj stanovnika
+509	Položaj
+510	kartica otključana
+511	još nema kartice
+512	dvije zvjezdice za karticu
+513	Otključane kartice
+514	Kartice
+515	{n} od {z}
+516	Vrsta kartica
+517	Sve
+518	Države
+519	Rijeke i otoci
+520	Gradovi
+521	Traži
+522	Otključano
+523	Za ove trebaju dvije zvjezdice
+524	Kartice gradova: pronađi grad na karti
+525	Ništa nije pronađeno.
+526	Novo: kartice država i gradova. Već imaš {n} karticu.
+527	Novo: kartice država i gradova. Već imaš {n} kartica.
+528	Pogledaj
+529	Cijeli kutak
+530	Nacrtaj napamet: {co}. Bilo gdje, samo će sjesti na svoje mjesto.
+531	Sad pokraj toga: {co}. Neka se uklope.
+532	Nacrtaj veće.
+533	Sve tri se uklapaju.
+534	{co}: treba biti {km} dalje na {smer}.
+535	{co}: u stvarnosti je to manje.
+536	{co}: u stvarnosti je to veće.
+537	{co}: najviše odstupa oblik.
+538	{co}: na {smer} od prve države.
+539	{co}: u kojem smjeru od prve države ({k})?
+540	Nastavi od kraja crte.
+541	Pokušaj ponovno
+542	Nauči napamet nacrtati: {zeme} i {cela}
+543	Nauči napamet nacrtati: {cela}
+544	{n} rijeka
+545	{n} rijeka
+546	{n} otok
+547	{n} otoka
+548	{n} grad
+549	{n} gradova
+550	Već imaš besplatno: {co}
+551	Besplatno odmah: {co}
+552	Plaćaš jednom. Bez pretplate.
+553	Prije kupljeni kontinenti ne odbijaju se od cijene atlasa.
+554	Kupi: {co}
+555	Kupi: {co}, {cena}
+556	Vrati kupnje
+557	Kupnje ti ostaju. Vraćaš ih pomoću Vrati kupnje.
+558	Vraćeno: {co}
+559	Nije pronađena nijedna ranija kupnja.
+560	Kupnja čeka odobrenje.
+561	Nije uspjelo. Pokušaj ponovno.
+562	Cijena se trenutačno ne može učitati.
+563	Kupljeno, ali karta se nije učitala. Ponovno pokreni igru.
+564	Pokušaj ponovno
+565	Probna kupnja, ništa se ne naplaćuje.
+566	Otključaj
+567	Zatvori
+568	Dodatni list za oglas
+569	Trenutačno nema oglasa. Pokušaj poslije.
+570	Europa
+571	Afrika
+572	Azija
+573	Sjeverna Amerika
+574	Južna Amerika
+575	druge države Europe
+576	druge države Afrike
+577	druge države Azije
+578	druge države Sjeverne Amerike
+579	druge države Južne Amerike
+580	cijeli atlas
+581	druge države
+582	Dobivaš: {co}
+583	Cijeli atlas dodaje: {co}
+584	Tvoj matični kontinent je besplatan: {kde}
+585	Nekih malih država nema u igri (na primjer {co}).
+586	Tvoje je: {kde}
+587	Cijeli atlas je tvoj
+588	Cijeli atlas
+589	Otključano: {co}
+590	Nacrtaj: {zeme}
+591	Prikaži na karti
+592	Kupnje
+593	kupljeno
+594	matični, besplatno
+595	Dovršeno: {kde}
+596	Dovršeno: {kde}
+597	{kde}: cijela karta s pečatom, {n} od {n}
+598	država
+599	država
+600	područje
+601	država i područja
+602	prosječna točnost
+603	tvoj najbolji crtež, {p}
+604	dan od tvog prvog crteža
+605	dana od tvog prvog crteža
+606	Ponovi slavlje
+607	Putovanje
+608	Moje rute
+609	{od} → {kam}
+610	Ruta: {od}, odredište {kam}
+611	Države na putu
+612	brod najviše {n}×
+613	Nacrtaj rutu od narančaste točke do odredišta, kroz države navedene ispod karte.
+614	Ovaj put bez granica. Kuda idu?
+615	Odredište nije na karti. Dovedi rutu onamo gdje misliš da jest.
+616	Ovdje je
+617	Počni od narančaste točke, {co}.
+618	Nastavi od kraja crte.
+619	Pokušaj ponovno
+620	Točno prema planu.
+621	U sridu. {co}: {km} od kraja crte.
+622	{co}: {km} od tvoje crte, na {smer}.
+623	{co}: {km} od kraja crte, na {smer}.
+624	Odredište je drugdje. {co}: {km} od kraja crte, na {smer}.
+625	Nije u planu: {co}.
+626	Države izvan plana: {n}.
+627	Dio puta vodio je preko mora.
+628	Vožnje brodom: {n}. Dovoljno je {z}.
+629	prijeđeno
+630	propušteno
+631	Ovdje si: {co}. Kamo dalje?
+632	{co}, brodom
+633	druga država

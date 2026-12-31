@@ -114,15 +114,24 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 - **Rumunština:** od dvaceti s „de“ (25 de țări), 2 až 19 bez; `preklad.py` tvar `few` skládá sám. Písmena ș a ț v našem písmu chybí, v prohlížeči se vykreslí čitelně, na telefonu ověřit.
 - **Portugalština:** telefon z Portugalska a portugalské Afriky dostane pt-PT, dokud není zapnutá, brazilskou.
 
+**Změřeno na chorvatštině, slovinštině a malajštině 31. 12.** (stejný postup):
+- **Čas:** 4:07 až 4:32, tedy 25 minut i s přípravou jmen. Limit 45 → 67 % okna a 77 → 80 % týdne, tedy 7 % okna a 1 % týdne na jazyk (v tom i sedm slovinských překladatelů, které jsem omylem spustila před odpovědí brány a hned zastavila).
+- **Oprav:** hr 82 (15 význam, 6 jméno, 58 jazyk, 3 délka), sl 70 (14 význam, 6 jméno, 50 jazyk), ms 179 (17 význam, 16 jméno, 146 jazyk). Směr obrácený nikde. Rodilý mluvčí nečetl.
+- **Velikost v appce:** texty karet sl 688 kB, ms 718 kB, hr nezměřeno zvlášť (podobně), zbytek pod stropem 400 kB.
+- **Jména ručně** (`rucne.json`): hr 134, sl 79, ms 146, z toho bez zdroje z vlastní znalosti 94, 48 a 60.
+- **Množná čísla:** hr (1, 2 až 4, ostatní) a sl (i dvojné) jsou celá v `mnozna.json`, `preklad.py` je vloží místo řádků .one/.other. Pro slovenštinu, ukrajinštinu a hebrejštinu stačí přidat další záznam.
+- **Pro rodilého:** zásady soukromí ve všech třech; hr „Züriško jezero“, řeka Sveti Lovro; sl „po spominu“ a „kotiček“; ms „ibu kota“ obrazně, slova nechaná anglicky (beaver).
+- **Vnitřní státy** bere `zapis.py` ze švédštiny a přepíše je podle `zapis.json`: u každého dalšího jazyka vypsat rozdíly proti `sv.json`, ať nezůstane „Tasmanien“ nebo „Wien“.
+
 | Dávka | Zbývá jazyků | Čas AI, odhad | Týdenní limit, odhad |
 |---|---|---|---|
-| 1 | 9 (z toho 2 jen karty) | 1,5 až 2,5 h | 9 až 13 % |
+| 1 | 6 (z toho 2 jen karty) | 1 až 1,5 h | 6 až 9 % |
 | 2 | 15 (1 jen karty) | 3 až 4 h | 16 až 22 % |
 | 3 | 7 (1 jen karty) | 2 až 3 h | 9 až 13 % |
 | 4 | 8 | 2 až 3 h | 11 až 16 % |
 | 5 | 5 | 1 h | 5 až 7 % |
 
-Odhad je ze sedmi jazyků latinkou, jazykům mimo latinku jsem přidala polovinu, u nich změřeno není nic. Dohromady 50 až 71 % jednoho týdne. Brzdí limit, ne čas. Do jednoho pětihodinového okna se vejde 8 až 11 jazyků. Limit 8 % v zastřešující položce nestačí.
+Odhad je z deseti jazyků latinkou, jazykům mimo latinku jsem přidala polovinu, u nich změřeno není nic. Dohromady 47 až 67 % jednoho týdne. Brzdí limit, ne čas. Do jednoho pětihodinového okna se vejde 8 až 11 jazyků. Limit 8 % v zastřešující položce nestačí.
 
 ## Jak se jazyk dělá
 Nástroj `preklad.py` (podklad, kontrola, vloz), zadání `ZADANI-JAZYK.md` a `ZADANI-DRUHE-CTENI.md`, slovníček `SLOVNICEK-<jazyk>.md`, texty `prace/<jazyk>/`. Do seznamů hry ho zapíše `zapis.py <jazyk>` podle `zapis.json` (nezapíná). Hledání v hotovém překladu: `zbytek.py`. Kde se jazyk zapisuje: `nastaveni.js`, `karty.py`, `nastaveni-obrazovka.js`, `staty.js` (KRATCE), `pojistka.js`, `zasady.js`, jména vnitřních států, `jazyky_test.mjs`; `prepinace.js` (JAZYKY) až s celou dávkou a kódem schvalovače; k tomu seznamy v `native_test.py` a počty jazyků ve `federace_test.mjs` a `jen_nezbytne_test.mjs`.

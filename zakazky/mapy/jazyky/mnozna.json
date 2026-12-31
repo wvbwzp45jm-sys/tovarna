@@ -1,0 +1,193 @@
+{
+ "hr": {
+  "mi": {
+   "one": "{n} mi",
+   "few": "{n} mi",
+   "other": "{n} mi"
+  },
+  "dny.za": {
+   "one": "za {n} dan",
+   "few": "za {n} dana",
+   "other": "za {n} dana"
+  },
+  "dnes.blednou": {
+   "one": "Boja je malo izblijedjela. Vraća je jedan crtež.",
+   "few": "Boje su malo izblijedjele. Svaku vraća jedan crtež.",
+   "other": "Boje su malo izblijedjele. Svaku vraća jedan crtež."
+  },
+  "dnes.zbytek": {
+   "one": "Još {n} čeka do sutra.",
+   "few": "Još {n} čekaju do sutra.",
+   "other": "Još {n} čeka do sutra."
+  },
+  "atlas.majiTri": {
+   "one": "{n} država već ima tri zvjezdice",
+   "few": "{n} države već imaju tri zvjezdice",
+   "other": "{n} država već ima tri zvjezdice"
+  },
+  "navsteva.dnes": {
+   "one": "Danas {n} država. Ostaje tvoja.",
+   "few": "Danas {n} države. Ostaju tvoje.",
+   "other": "Danas {n} država. Ostaju tvoje."
+  },
+  "navsteva.zatim": {
+   "one": "Dosad imaš {n} državu",
+   "few": "Dosad imaš {n} države",
+   "other": "Dosad imaš {n} država"
+  },
+  "denik.zemi": {
+   "one": "{n} država",
+   "few": "{n} države",
+   "other": "{n} država"
+  },
+  "stat.postup": {
+   "one": "{k} od {n}",
+   "few": "{k} od {n}",
+   "other": "{k} od {n}"
+  },
+  "denik.zemiU": {
+   "one": "{n} područje",
+   "few": "{n} države i područja",
+   "other": "{n} država i područja"
+  },
+  "zminka": {
+   "one": "Novo: kartice država i gradova. Već imaš {n} karticu.",
+   "few": "Novo: kartice država i gradova. Već imaš {n} kartice.",
+   "other": "Novo: kartice država i gradova. Već imaš {n} kartica."
+  },
+  "reky": {
+   "one": "{n} rijeka",
+   "few": "{n} rijeke",
+   "other": "{n} rijeka"
+  },
+  "ostrovy": {
+   "one": "{n} otok",
+   "few": "{n} otoka",
+   "other": "{n} otoka"
+  },
+  "mesta": {
+   "one": "{n} grad",
+   "few": "{n} grada",
+   "other": "{n} gradova"
+  },
+  "zemi": {
+   "one": "država",
+   "few": "države",
+   "other": "država"
+  },
+  "zemiU": {
+   "one": "područje",
+   "few": "države i područja",
+   "other": "država i područja"
+  },
+  "dni": {
+   "one": "dan od tvog prvog crteža",
+   "few": "dana od tvog prvog crteža",
+   "other": "dana od tvog prvog crteža"
+  }
+ },
+ "sl": {
+  "mi": {
+   "one": "{n} mi",
+   "two": "{n} mi",
+   "few": "{n} mi",
+   "other": "{n} mi"
+  },
+  "dny.za": {
+   "one": "čez {n} dan",
+   "two": "čez {n} dneva",
+   "few": "čez {n} dni",
+   "other": "čez {n} dni"
+  },
+  "dnes.blednou": {
+   "one": "Barva je malo zbledela. Ena risba jo vrne.",
+   "two": "Barvi sta malo zbledeli. Vsako vrne ena risba.",
+   "few": "Barve so malo zbledele. Vsako vrne ena risba.",
+   "other": "Barve so malo zbledele. Vsako vrne ena risba."
+  },
+  "dnes.zbytek": {
+   "one": "Še {n} počaka do jutri.",
+   "two": "Še {n} počakata do jutri.",
+   "few": "Še {n} počakajo do jutri.",
+   "other": "Še {n} počaka do jutri."
+  },
+  "atlas.majiTri": {
+   "one": "{n} država že ima tri zvezdice",
+   "two": "{n} državi že imata tri zvezdice",
+   "few": "{n} države že imajo tri zvezdice",
+   "other": "{n} držav že ima tri zvezdice"
+  },
+  "navsteva.dnes": {
+   "one": "Danes {n} država. Ostane tvoja.",
+   "two": "Danes {n} državi. Ostaneta tvoji.",
+   "few": "Danes {n} države. Ostanejo tvoje.",
+   "other": "Danes {n} držav. Ostanejo tvoje."
+  },
+  "navsteva.zatim": {
+   "one": "Za zdaj imaš {n} državo",
+   "two": "Za zdaj imaš {n} državi",
+   "few": "Za zdaj imaš {n} države",
+   "other": "Za zdaj imaš {n} držav"
+  },
+  "denik.zemi": {
+   "one": "{n} država",
+   "two": "{n} državi",
+   "few": "{n} države",
+   "other": "{n} držav"
+  },
+  "stat.postup": {
+   "one": "{k} od {n}",
+   "two": "{k} od {n}",
+   "few": "{k} od {n}",
+   "other": "{k} od {n}"
+  },
+  "denik.zemiU": {
+   "one": "{n} ozemlje",
+   "two": "{n} državi in ozemlji",
+   "few": "{n} države in ozemlja",
+   "other": "{n} držav in ozemelj"
+  },
+  "zminka": {
+   "one": "Novo: kartice držav in mest. Že imaš {n} kartico.",
+   "two": "Novo: kartice držav in mest. Že imaš {n} kartici.",
+   "few": "Novo: kartice držav in mest. Že imaš {n} kartice.",
+   "other": "Novo: kartice držav in mest. Že imaš {n} kartic."
+  },
+  "reky": {
+   "one": "{n} reka",
+   "two": "{n} reki",
+   "few": "{n} reke",
+   "other": "{n} rek"
+  },
+  "ostrovy": {
+   "one": "{n} otok",
+   "two": "{n} otoka",
+   "few": "{n} otoki",
+   "other": "{n} otokov"
+  },
+  "mesta": {
+   "one": "{n} mesto",
+   "two": "{n} mesti",
+   "few": "{n} mesta",
+   "other": "{n} mest"
+  },
+  "zemi": {
+   "one": "država",
+   "two": "državi",
+   "few": "države",
+   "other": "držav"
+  },
+  "zemiU": {
+   "one": "ozemlje",
+   "two": "državi in ozemlji",
+   "few": "države in ozemlja",
+   "other": "držav in ozemelj"
+  },
+  "dni": {
+   "one": "dan od tvoje prve risbe",
+   "two": "dneva od tvoje prve risbe",
+   "few": "dnevi od tvoje prve risbe",
+   "other": "dni od tvoje prve risbe"
+  }
+ }
+}

@@ -1,0 +1,300 @@
+1	Kembali
+2	{n}%
+3	{n} km
+4	{n} batu
+5	{n} batu
+6	hari ini
+7	esok
+8	{n} hari lagi
+9	{n} hari lagi
+10	Hari ini
+11	Ulang kaji
+12	Sambung melukis
+13	Ada lukisan yang belum siap: {co}. Garisan awak masih ada di situ.
+14	Mulakan dengan bentuk pertama. Ikut garisannya, kemudian cuba dengan titik sahaja.
+15	Bentuk baharu: {co}
+16	Cukup untuk hari ini. Tiada apa-apa yang hilang.
+17	Tiada lagi yang menunggu hari ini.
+18	tersasar kali lepas
+19	hari ini tanpa garisan
+20	masa untuk ulang kaji
+21	Sudah banyak yang awak buat hari ini. Bentuk baharu masih boleh ditambah, cuma esok ada lebih banyak ulang kaji.
+22	Lukis dahulu tiga bentuk baharu awak dari ingatan. Awak boleh tambah lagi sekarang, tetapi lebih banyak bentuk akan menunggu.
+23	Semua bentuk telah dilukis.
+24	Semua bentuk yang tidak berkunci telah dilukis.
+25	Sudah banyak yang awak buat hari ini. Teruskan melukis kalau mahu, cuma esok ada lebih banyak ulang kaji.
+26	Tiga bentuk menunggu untuk dilukis dari ingatan buat kali pertama. Awak boleh lukis satu lagi, tetapi lebih banyak bentuk akan menunggu.
+27	Eropah Tengah
+28	Eropah
+29	Dunia
+30	belum dilukis
+31	Kemajuan awak tidak disimpan buat masa ini. Semuanya akan hilang apabila permainan ditutup.
+32	Simpanan terakhir rosak. Awak menyambung daripada sandaran.
+33	Ikut garisan
+34	Dengan titik
+35	Kurang titik
+36	Dua titik
+37	Tanpa titik
+38	Seluruh garisan kelihatan.
+39	Titik di sepanjang setiap bahagian.
+40	Titik hanya di tempat bahagian bertemu.
+41	Peta kosong dengan dua titik sahaja.
+42	Titik mula sahaja, tiada titik lain.
+43	Lukis buat kali pertama
+44	Lukis
+45	Tahap
+46	terbaik {p}
+47	Lihat dahulu. Bentuk ini akan hilang dan awak akan melukisnya.
+48	Sambung dari hujung garisan awak ke bulatan yang satu lagi.
+49	Sambung di bulatan pada hujung garisan awak, atau padamkan garisan itu.
+50	Lengkapkan bahagian ini: {kus}. {pomucka}
+51	Ikut garisan antara dua bulatan: {kus}. {pomucka}
+52	Ikut garisan sekeliling hingga kembali ke titik mula. Mulakan di bulatan berisi.
+53	Ikut garisan dari bulatan berisi ke hujung satu lagi, kemudian angkat jari di situ.
+54	Lukis garis bentuk melalui semua bulatan dan kembali ke titik mula.
+55	Lukis sungai melalui semua bulatan, dari bulatan berisi ke hujung satu lagi.
+56	Lukis {co} melalui kedua-dua bulatan dan kembali ke titik mula.
+57	Lukis seluruh sungai dari satu bulatan ke bulatan yang satu lagi.
+58	Lukis seluruh garis bentuk dari ingatan. Mulanya di bulatan.
+59	Lukis seluruh sungai dari ingatan. Mulanya di bulatan.
+60	Kertas lukisan: {co}
+61	Buat asal
+62	Padam
+63	Intai: tunjukkan bentuk seketika
+64	Garisan awak telah dipadam.
+65	Pulihkan
+66	{n} daripada 3 bintang
+67	garisan awak
+68	yang sebenar
+69	Bahagian garis putus-putus tidak dinilai.
+70	Garisan terlalu pendek, cuba lagi.
+71	Garis bentuk tidak berakhir di tempat ia bermula. Lain kali, teruskan hingga kembali ke titik mula.
+72	Lengkoknya tiada. Perhatikan tempat garisan membelok.
+73	Bentuknya betul, tetapi semuanya terletak kira-kira {km} terlalu jauh ke {smer}.
+74	Bentuknya betul, cuma terlalu besar.
+75	Bentuknya betul, cuma terlalu kecil.
+76	Semuanya padan.
+77	Paling tersasar: {kus}, kira-kira {km}.
+78	Hampir. Paling tersasar: {kus}, kira-kira {km}.
+79	Berjaya. Paling tersasar: {kus}, kira-kira {km}.
+80	Bahagian itu padan.
+81	Tersasar kira-kira {km}.
+82	Sebelum ini {km}.
+83	Sebelum ini: {a}.
+84	Keputusan terbaik awak, naik daripada {a}.
+85	Terbaik awak pada tahap ini: {a}.
+86	utara
+87	timur laut
+88	timur
+89	tenggara
+90	selatan
+91	barat daya
+92	barat
+93	barat laut
+94	Lukis semula semua
+95	Latih bahagian itu
+96	Bahagian itu lagi
+97	Sekali lagi
+98	Lagi, dengan panduan
+99	Kini tanpa panduan
+100	Seterusnya
+101	Kini dengan titik sahaja
+102	Tahap lebih sukar
+103	Kembali ke atlas
+104	Kembali ke atlas
+105	Selesai untuk hari ini
+106	Pergi ke atlas
+107	Bandar
+108	Letakkan bandar
+109	{n} daripada {z}: di manakah {mesto}?
+110	{mesto}: tepat, tersasar {km} sahaja.
+111	{mesto}: tersasar {km}.
+112	Tetapan
+113	Bunyi dan getaran
+114	Bunyi
+115	Muzik
+116	Getaran
+117	Kelantangan bunyi
+118	Kelantangan muzik
+119	Perlahan
+120	Sederhana
+121	Kuat
+122	Bahasa
+123	Tentang data
+124	Bentuk peta diambil daripada Natural Earth (domain awam) dan dipermudah supaya boleh dilukis dengan jari. Bentuk ini tidak sesuai untuk pengukuran atau navigasi.
+125	Memadamkan lukisan, keputusan, rancangan ulang kaji, tetapan, mesej dan statistik.
+126	Padam kemajuan
+127	Padam semua kemajuan?
+128	Memadamkan lukisan, keputusan, rancangan ulang kaji, tetapan, mesej dan statistik. Tindakan ini tidak boleh dibuat asal.
+129	Kekalkan
+130	Padam semuanya
+131	Warnanya pudar sedikit. Satu lukisan akan memulihkannya.
+132	Warna-warnanya pudar sedikit. Satu lukisan memulihkan setiap satunya.
+133	hari ini tanpa garisan
+134	kali lepas hanya padan dengan sedikit bantuan
+135	{n} lagi akan menunggu hingga esok.
+136	{n} lagi akan menunggu hingga esok.
+137	Ulang kaji bakinya juga
+138	Tetap mahu bentuk baharu
+139	Lukis dari ingatan: {co}
+140	elok dicuba sekali lagi
+141	sungai
+142	pulau
+143	negara
+144	wilayah
+145	Intai
+146	Awak sudah mengintai. Esok, cuba tanpa mengintai.
+147	Terlalu banyak garisan bertindih. Lukis bentuk ini dengan satu garisan.
+148	Benua
+149	Apa yang dipaparkan
+150	{n} daripada {z} telah dilukis
+151	Belum ada apa-apa di sini.
+152	berkunci
+153	Benua lain. Berkunci buat masa ini.
+154	Seluruh dunia
+155	Eropah
+156	Afrika
+157	Asia
+158	Amerika Utara
+159	Amerika Selatan
+160	Australia dan Oceania
+161	Semua
+162	Negara
+163	Sungai
+164	Pulau
+165	Bentuk ini berkunci buat masa ini.
+166	Bentuk ini ada dua bahagian, mulakan dengan mana-mana satu.
+167	Sekarang bahagian yang satu lagi. Mulakan di bulatan berisinya.
+168	Britain
+169	Satu bahagian penuh tiada: {cast}.
+170	Bentuk ini ada dua bahagian, mulakan dengan mana-mana satu dan kembali ke titik mulanya. Lukis setiap bahagian melalui bulatannya sendiri.
+171	{cast} berada di tempat yang salah, terlalu jauh ke {smer}.
+172	{cast} terlalu besar.
+173	{cast} terlalu kecil.
+174	Bentuk {cast} tidak betul. Perhatikan tempat garisan membelok.
+175	Selebihnya telah disiapkan untuk awak. Sekarang cuba dengan bulatan.
+176	Selebihnya telah disiapkan untuk awak.
+177	Cari mengikut nama
+178	Tiada bentuk sebegitu di sini.
+179	Negara ini belum ada dalam permainan.
+180	Saiz teks
+181	Ikut telefon
+182	Kurangkan gerakan
+183	Kiraan pada peranti ini sahaja. Tiada apa-apa yang dihantar dengan sendirinya.
+184	Permainan dibuka: {spusteni}. Lukisan: {kresby}. Hari melukis: {dny}.
+185	Kira statistik
+186	Padam statistik
+187	Tulis kepada pembangun
+188	Aplikasi e-mel awak akan dibuka dengan mesej yang sudah siap. Awak sendiri yang menghantarnya.
+189	Jenis mesej
+190	Masalah
+191	Idea
+192	Saya suka
+193	Mesej
+194	Buka e-mel
+195	Mesej telah disimpan.
+196	Salin alamat
+197	Alamat disalin.
+198	Mesej tersimpan
+199	Padam mesej
+200	Salin
+201	Disalin. Awak boleh menampalnya ke dalam mesej atau e-mel.
+202	Penyalinan tidak berfungsi di sini. Teks telah dipilih, salin secara manual.
+203	Dasar privasi
+204	Penghargaan dan lesen
+205	Peta
+206	Fon
+207	Pustaka
+208	Bentuk peta, domain awam. Dipermudah dan disesuaikan untuk dilukis dengan jari.
+209	Sumber: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Teks penuh lesen
+214	Teks lesen tidak dapat dimuatkan.
+215	Semak begini sahaja
+216	Sudah bersambung, sedang disemak.
+217	Disemak dalam {n} s. Sentuh kertas untuk terus melukis.
+218	Garisan awak belum sampai. Teruskan, atau semak begini sahaja.
+219	Garisan awak belum melalui semua bulatan. Teruskan, atau semak begini sahaja.
+220	Sambungkan untuk saya
+221	Garisan awak belum kembali ke titik mula. Teruskan, atau ketik Sambungkan untuk saya.
+222	bahagian untuk dilatih
+223	Atlas awak
+224	Zum masuk
+225	Zum keluar
+226	Seluruh Eropah
+227	Seluruh {kde}
+228	{kde}, {n} daripada {z} negara telah dilukis. Semua negara disenaraikan di bawah peta.
+229	Peta Eropah, {n} daripada {z} negara telah dilukis. Semua negara disenaraikan di bawah peta.
+230	{kde} · {n} daripada {z} negara
+231	Eropah · {n} daripada {z} negara
+232	Dunia · {n} daripada {z} negara
+233	{n} daripada {z}
+234	Semua bentuk dan carian
+235	Mengikut kawasan
+236	Keliling dunia
+237	{n} daripada {z} negara
+238	Seterusnya: {co}
+239	Bintang yang belum ada
+240	{n} negara sudah ada tiga bintang
+241	{n} negara sudah ada tiga bintang
+242	dalam atlas awak
+243	semakin pudar
+244	Eropah Tengah
+245	Eropah Barat
+246	Eropah Utara
+247	Eropah Selatan
+248	Eropah Tenggara
+249	Eropah Timur
+250	Afrika Utara
+251	Afrika Barat
+252	Afrika Tengah
+253	Afrika Timur
+254	Selatan Afrika
+255	Asia Barat
+256	Asia Tengah
+257	Asia Selatan
+258	Asia Timur
+259	Asia Tenggara
+260	Awak akan ulang kaji {co} {kdy}
+261	Tahap lain
+262	Latih satu bahagian
+263	garis bentuk sebenar
+264	Sambung dari hujung garisan awak kembali ke titik mula.
+265	Sambung dari hujung garisan awak ke hujung sungai yang satu lagi.
+266	Buka peta bandar
+267	Negara
+268	Apa yang dipaparkan pada peta
+269	{co}: bandar
+270	Peta bandar: {co}. Semua bandar disenaraikan di bawah peta.
+271	Awak tahu {n} daripada {z}
+272	sudah tahu
+273	{n} daripada {z}
+274	Berapa bandar untuk dilatih
+275	Semua {n}
+276	Semua bandar
+277	Awak belum melukis negara ini. Peta bandar akan menunjukkan garis bentuknya.
+278	Peta: {co}. Kekunci anak panah menggerakkan titik, Enter meletakkannya.
+279	{n} daripada {z} betul.
+280	Semuanya di tempat yang betul.
+281	Tak mengapa, cuba lagi.
+282	titik awak
+283	tempat sebenar
+284	Cuba lagi: {mesto}
+285	Pusingan seterusnya
+286	Ke peta bandar
+287	Ulang kaji bandar: {co}
+288	Peta Eropah dengan ibu negara. Semua negara disenaraikan di bawah peta.
+289	Eropah · awak tahu {n} daripada {z} bandar
+290	Bandar tidak dapat dimuatkan. Sila cuba lagi.
+291	bandar {mesto}
+292	Bandar: Wikidata (CC0) dan pejabat statistik negara. Sempadan: Natural Earth.
+293	{n} pertama
+294	Kembali berlatih: {co}.
+295	Jika nama tidak muat, titik itu diberi nombor daripada senarai.
+296	Awak dikira tahu sesebuah bandar apabila mengenainya dengan tepat dalam dua pusingan berbeza. Jika kemudian tersasar, bandar itu kembali untuk dilatih.
+297	Tersasar: {co}.
+298	{mesto} ({km})
+299	Ikut garisan {co} dengan jari.
+300	Angkat jari bila-bila masa dan sambung di hujung garisan.
