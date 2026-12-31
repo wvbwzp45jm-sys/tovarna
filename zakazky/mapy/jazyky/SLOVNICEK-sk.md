@@ -35,3 +35,7 @@ Pravopis: rytmický zákon (krásny, ale biely → vyšší), ľ, ĺ, ŕ, ä, ô
 - UNESCO: Zoznam svetového dedičstva UNESCO. Osmani, Osmanská ríša, Habsburgovci, Rimania.
 - Kosovská města albánsky, jak je dává hra. Palestína jen jménem. Okupovaný = okupovaný.
 - Zásady soukromí: osobné údaje, prevádzkovateľ, zodpovedná osoba, oprávnený záujem, GDPR, dozorný úrad.
+
+## Sjednocená jména po překladu
+Budín, Starý Budín (Óbuda), Pešť; Skadar, Drač, Skadarské jazero; Prokletije; Šar planina; Stara planina; Rodopy; Sedmohradsko; Mureș; Žmuď, Kurónsko, Latgalsko, Vidzeme; Nemunas; Daugava (jen u Vitebska Západná Dvina, věta je o Dvině); Máza, Vezera, Spréva, Mura, Enns, Aare, Tejo, Biely Elster, Dyja; Čao Praja; Túl (Tuul); Malorka; Štajersko, Korutánsko; Skalnaté vrchy, Dračie vrchy, Železné vráta; Veľké jazerá; Baffinov záliv; Afarská priehlbina; Kempen, Limbursko; Regensburg, Passau, Mainz, Trier, Aachen, Sandomierz, Schwarzwald, Ratibor, Ostrihom, Moháč; Zürišské, Luzernské, Bielske, Ženevské, Bodamské jazero; Neziderské jazero; Osmani; Podnestersko; Svalbard.
+Popisek řeky je „Ústi“ a hodnota začíná „do …“. Uhorsko = stát do roku 1918, Maďarsko = dnešek. Česká jména míst česky (České Budějovice, Mělník), známé hory slovensky (Krkonoše, Šumava).

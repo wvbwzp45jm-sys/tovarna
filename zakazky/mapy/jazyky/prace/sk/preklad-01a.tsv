@@ -1,0 +1,333 @@
+1	Späť
+2	{n} %
+3	{n} km
+4	{n} mi
+5	{n} mi
+6	dnes
+7	zajtra
+8	o {n} deň
+9	o {n} dní
+10	Dnes
+11	Opakovať
+12	Dokresliť
+13	Máš rozkreslený tvar: {co}. Čiara zostala tam, kde bola.
+14	Začni prvým tvarom. Obtiahni ho a potom ho skús len s bodmi.
+15	Nový tvar: {co}
+16	Na dnes stačí. Nič sa nestratí.
+17	Dnes už nič ďalšie nečaká.
+18	naposledy to nesedelo
+19	dnes bez čiary
+20	čas na zopakovanie
+21	Dnes toho máš za sebou dosť. Nový tvar môžeš pridať, len bude zajtra viac opakovania.
+22	Najprv nakresli spamäti svoje tri nové tvary. Ďalšie môžeš pridať aj teraz, no potom ich bude čakať viac naraz.
+23	Máš nakreslené všetky tvary.
+24	Máš nakreslené všetky odomknuté tvary.
+25	Dnes toho máš za sebou dosť. Pokojne kresli ďalej, len bude zajtra viac opakovania.
+26	Tri tvary čakajú na prvé kreslenie spamäti. Môžeš nakresliť ďalší, no potom ich bude čakať viac naraz.
+27	Stredná Európa
+28	Európa
+29	Svet
+30	ešte nenakreslené
+31	Tvoj postup sa teraz neukladá. Keď hru zavrieš, stratí sa.
+32	Posledné uloženie bolo poškodené. Pokračuješ zo zálohy.
+33	Obtiahnuť
+34	S bodmi
+35	Menej bodov
+36	Dva body
+37	Bez bodov
+38	Vidno celú čiaru.
+39	Body pozdĺž každého dielu.
+40	Body len tam, kde sa diely stretávajú.
+41	Slepá mapa iba s dvoma bodmi.
+42	Iba začiatok, žiadne ďalšie body.
+43	Nakresliť prvýkrát
+44	Kresliť
+45	Stupne
+46	najlepšie {p}
+47	Pozri si tvar. O chvíľu zmizne a nakreslíš ho.
+48	Pokračuj od konca čiary k druhému krúžku.
+49	Pokračuj od krúžku na konci čiary alebo čiaru zmaž.
+50	Doplň diel: {kus}. {pomucka}
+51	Obtiahni čiaru medzi krúžkami: {kus}. {pomucka}
+52	Obtiahni čiaru dookola až na začiatok. Začni pri plnom krúžku.
+53	Obtiahni čiaru od plného krúžku na druhý koniec a tam zdvihni prst.
+54	Nakresli obrys cez všetky krúžky a vráť sa na začiatok.
+55	Nakresli rieku cez všetky krúžky, od plného až na druhý koniec.
+56	Nakresli cez oba krúžky a späť na začiatok: {co}.
+57	Nakresli celú rieku od jedného krúžku k druhému.
+58	Nakresli celý obrys spamäti. Začína sa pri krúžku.
+59	Nakresli celú rieku spamäti. Začína sa pri krúžku.
+60	Papier na kreslenie: {co}
+61	Vrátiť ťah
+62	Zmazať
+63	Nakuknúť: na chvíľu ukázať tvar
+64	Čiara je zmazaná.
+65	Vrátiť späť
+66	{n} z 3 hviezdičiek
+67	tvoja čiara
+68	skutočnosť
+69	Prerušovaný úsek sa nehodnotí.
+70	Čiara je príliš krátka, skús to znova.
+71	Obrys sa nekončí tam, kde sa začal. Nabudúce ho dotiahni až na začiatok.
+72	Chýbajú ohyby. Sleduj, kde sa čiara láme.
+73	Tvar máš, len celý leží asi o {km} ďalej na {smer}, než má.
+74	Tvar máš, len je príliš veľký.
+75	Tvar máš, len je príliš malý.
+76	Všetko sedí.
+77	Najviac uhýba: {kus}, asi o {km}.
+78	Takmer. Najviac uhýba: {kus}, asi o {km}.
+79	Sedí. Najviac uhýba: {kus}, asi o {km}.
+80	Tento diel sedí.
+81	Asi o {km} vedľa.
+82	Predtým to bolo {km}.
+83	Predtým: {a}.
+84	Tvoj najlepší výsledok, predtým {a}.
+85	Tvoj najlepší výsledok v tomto stupni: {a}.
+86	sever
+87	severovýchod
+88	východ
+89	juhovýchod
+90	juh
+91	juhozápad
+92	západ
+93	severozápad
+94	Nakresliť celé znova
+95	Precvičiť tento diel
+96	Tento diel znova
+97	Ešte raz
+98	Znova s predlohou
+99	Teraz bez predlohy
+100	Ďalej
+101	Teraz len s bodmi
+102	Ťažší stupeň
+103	Späť do atlasu
+104	Späť do atlasu
+105	Na dnes hotovo
+106	Do atlasu
+107	Mestá
+108	Umiestňovať mestá
+109	{n} z {z}: kde leží {mesto}?
+110	{mesto}: trafené, len o {km} vedľa.
+111	{mesto}: o {km} vedľa.
+112	Nastavenia
+113	Zvuk a vibrácie
+114	Zvuky
+115	Hudba
+116	Vibrácie
+117	Hlasitosť zvukov
+118	Hlasitosť hudby
+119	Potichu
+120	Stredne
+121	Nahlas
+122	Jazyk
+123	O údajoch
+124	Tvary máp pochádzajú z Natural Earth (voľné dielo) a sú zjednodušené, aby sa dali nakresliť prstom. Na meranie ani navigáciu sa nehodia.
+125	Zmaže kresby, výsledky, plán opakovania, nastavenia, správy aj štatistiky.
+126	Zmazať postup
+127	Zmazať celý postup?
+128	Zmaže kresby, výsledky, plán opakovania, nastavenia, správy aj štatistiky. Nedá sa to vrátiť.
+129	Ponechať
+130	Zmazať všetko
+131	Farba trochu vybledla. Vráti ju jedna kresba.
+132	Farby trochu vybledli. Každú vráti jedna kresba.
+133	dnes bez čiary
+134	naposledy to sedelo až s pomocou
+135	Ešte {n} počká do zajtra.
+136	Ešte {n} počká do zajtra.
+137	Zopakovať aj zvyšok
+138	Aj tak nový tvar
+139	Nakresliť spamäti: {co}
+140	oplatí sa zopakovať
+141	rieka
+142	ostrov
+143	krajina
+144	územie
+145	Nakuknúť
+146	Bolo to s nakuknutím. Zajtra to skús bez neho.
+147	Je tu priveľa čiar cez seba. Nakresli tvar jednou čiarou.
+148	Svetadiel
+149	Čo zobraziť
+150	Nakreslené: {n} z {z}
+151	Zatiaľ tu nič nie je.
+152	zamknuté
+153	Ďalší svetadiel. Zatiaľ zamknutý.
+154	Celý svet
+155	Európa
+156	Afrika
+157	Ázia
+158	Severná Amerika
+159	Južná Amerika
+160	Austrália a Oceánia
+161	Všetko
+162	Krajiny
+163	Rieky
+164	Ostrovy
+165	Tento tvar je zatiaľ zamknutý.
+166	Tvar má dve časti, začni ktoroukoľvek.
+167	Teraz druhá časť. Začni pri jej plnom krúžku.
+168	Británia
+169	Chýba celá časť: {cast}.
+170	Tvar má dve časti, začni ktoroukoľvek a vráť sa na jej začiatok. Každú časť veď cez jej vlastné krúžky.
+171	{cast}: táto časť je inde, príliš na {smer}.
+172	{cast}: táto časť je príliš veľká.
+173	{cast}: táto časť je príliš malá.
+174	{cast}: táto časť má iný tvar. Sleduj, kde sa čiara láme.
+175	Zvyšok je dokreslený. Teraz to skús s krúžkami.
+176	Zvyšok je dokreslený.
+177	Hľadať podľa názvu
+178	Taký tvar tu nie je.
+179	Túto krajinu zatiaľ nemáme.
+180	Veľkosť písma
+181	Podľa telefónu
+182	Obmedziť pohyb
+183	Iba počty v tomto zariadení. Nič sa neodosiela samo.
+184	Otvorenia hry: {spusteni}. Kresby: {kresby}. Dni s kreslením: {dny}.
+185	Počítať štatistiky
+186	Zmazať štatistiky
+187	Napísať vývojárom
+188	Otvorí sa tvoja e-mailová aplikácia s pripravenou správou. Odošleš ju ty.
+189	Druh správy
+190	Problém
+191	Nápad
+192	Páči sa mi to
+193	Správa
+194	Otvoriť e-mail
+195	Správa je uložená.
+196	Kopírovať adresu
+197	Adresa je skopírovaná.
+198	Uložené správy
+199	Zmazať správu
+200	Kopírovať
+201	Skopírované. Môžeš to vložiť do správy alebo e-mailu.
+202	Kopírovanie tu nefunguje. Text je označený, skopíruj ho ručne.
+203	Zásady ochrany súkromia
+204	Autori a licencie
+205	Mapy
+206	Písma
+207	Knižnice
+208	Tvary máp, voľné dielo (public domain). Zjednodušené a upravené na kreslenie prstom.
+209	Zdroj: ©swisstopo
+210	SIL Open Font License 1.1
+211	MIT License
+212	Apache License 2.0
+213	Celý text licencie
+214	Text licencie sa nenačítal.
+215	Vyhodnotiť takto
+216	Spojené, hneď to vyhodnotím.
+217	Vyhodnotím o {n} s. Ak chceš kresliť ďalej, dotkni sa papiera.
+218	Čiara ešte nie je v cieli. Pokračuj alebo ju vyhodnoť takto.
+219	Čiara ešte neprechádza všetkými krúžkami. Pokračuj alebo ju vyhodnoť takto.
+220	Spojiť za mňa
+221	Čiara ešte nie je späť na začiatku. Pokračuj alebo ťukni na Spojiť za mňa.
+222	diel na precvičenie
+223	Tvoj atlas
+224	Priblížiť
+225	Oddialiť
+226	Celá Európa
+227	Celá {kde}
+228	{kde}, nakreslené krajiny: {n} z {z}. Všetky krajiny sú v zozname pod mapou.
+229	Mapa Európy, nakreslené krajiny: {n} z {z}. Všetky krajiny sú v zozname pod mapou.
+230	{kde} · {n} z {z} krajín
+231	Európa · {n} z {z} krajín
+232	Svet · {n} z {z} krajín
+233	{n} z {z}
+234	Všetky tvary a hľadanie
+235	Podľa oblastí
+236	Okolo sveta
+237	{n} z {z} krajín
+238	Ďalej: {co}
+239	Chýbajúce hviezdičky
+240	{n} krajina už má tri hviezdičky
+241	{n} krajín už má tri hviezdičky
+242	v tvojom atlase
+243	bledne
+244	Stredná Európa
+245	Západná Európa
+246	Severná Európa
+247	Južná Európa
+248	Juhovýchodná Európa
+249	Východná Európa
+250	Severná Afrika
+251	Západná Afrika
+252	Stredná Afrika
+253	Východná Afrika
+254	Južná Afrika
+255	Západná Ázia
+256	Stredná Ázia
+257	Južná Ázia
+258	Východná Ázia
+259	Juhovýchodná Ázia
+260	{co}: zopakuješ si {kdy}
+261	Iný stupeň
+262	Precvičiť diel
+263	skutočný obrys
+264	Pokračuj od konca čiary späť na začiatok.
+265	Pokračuj od konca čiary až na druhý koniec rieky.
+266	Otvoriť mapu miest
+267	Krajiny
+268	Čo zobraziť na mape
+269	{co}: mestá
+270	Mapa miest: {co}. Všetky mestá sú v zozname pod mapou.
+271	Poznáš {n} z {z}
+272	poznáš
+273	{n} z {z}
+274	Koľko miest precvičiť
+275	Všetky ({n})
+276	Všetky mestá
+277	Túto krajinu ešte nemáš nakreslenú. Mapa miest ukáže jej obrys.
+278	Mapa: {co}. Šípkami posunieš bod, klávesom Enter ho umiestniš.
+279	Správne: {n} z {z}.
+280	Všetko je na svojom mieste.
+281	Nevadí, skús to znova.
+282	tvoj bod
+283	správne miesto
+284	Skúsiť znova: {mesto}
+285	Ďalšie kolo
+286	Na mapu miest
+287	Zopakovať mestá: {co}
+288	Mapa Európy s hlavnými mestami. Všetky krajiny sú v zozname pod mapou.
+289	Európa · poznáš {n} z {z} miest
+290	Mestá sa nenačítali. Skús to znova.
+291	mesto {mesto}
+292	Mestá: Wikidata (CC0) a národné štatistické úrady. Hranice: Natural Earth.
+293	Prvých {n}
+294	Znova na precvičenie: {co}.
+295	Kde sa názov nezmestil, má bod číslo zo zoznamu.
+296	Mesto poznáš, keď ho trafíš v dvoch rôznych kolách. Ak ho neskôr netrafíš, vráti sa na precvičenie.
+297	Netrafené: {co}.
+298	{mesto} ({km})
+299	Obtiahni prstom: {co}.
+300	Pokojne kedykoľvek zdvihni prst a pokračuj tam, kde sa čiara končí.
+301	Kresli cez krúžky. Stačí približne.
+302	Nakresli spamäti: {co}.
+303	Už len tento diel {kde}, zblízka a s čiarou. Jediný diel a máš hotovo.
+304	Je to na mape! Krúžky zostanú.
+305	Podarilo sa: {co}! Takmer všetko sedí.
+306	Je to na mape!
+307	Skús to ešte raz po čiare.
+308	Skús to najprv obtiahnuť po čiare.
+309	Tento diel je hotový.
+310	Sedí to!
+311	Na tvojej mape to zostane.
+312	Skúsiť bez čiary
+313	Ďalej na mapu
+314	Viem to spamäti
+315	Obtiahnuť
+316	Späť na mapu
+317	vľavo hore
+318	hore
+319	vpravo hore
+320	vľavo
+321	v strede
+322	vpravo
+323	vľavo dole
+324	dole
+325	vpravo dole
+326	Začni tu
+327	Vyber ďalšiu krajinu.
+328	Iný svetadiel
+329	Iná krajina
+330	Mapa, nakreslené: {co}.
+331	Na dnes hotovo
+332	Dnes jedna krajina. Zostáva tvoja.
+333	Dnes {n} krajín. Zostávajú tvoje.

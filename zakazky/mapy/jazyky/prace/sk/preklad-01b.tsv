@@ -1,0 +1,300 @@
+334	Teraz nie
+335	Pripomenúť zajtra
+336	Čítanie a pohyb
+337	Hra
+338	Aplikácia
+339	Kresli čo najväčší tvar.
+340	Kresli čo najväčší tvar.
+341	skús znova
+342	Posledný pokus: {a}. Skús to znova.
+343	Preniesť do iného telefónu
+344	Postup sa prenesie ako textový kód. Netreba účet ani sieť.
+345	Z tohto telefónu
+346	Vytvor kód a pošli ho do druhého telefónu. Nie sú v ňom nákupy, správy ani štatistiky.
+347	Vytvoriť kód
+348	Tvoj kód
+349	Kopírovať
+350	Poslať
+351	Kód je skopírovaný.
+352	Kopírovanie tu nefunguje. Kód je označený, skopíruj ho ručne.
+353	Do tohto telefónu
+354	Vlož kód z druhého telefónu
+355	Načítať kód
+356	Krajiny
+357	Mestá
+358	Karty
+359	V kóde: {a}. Teraz v tomto telefóne: {b}.
+360	Postup v tomto telefóne sa nahradí postupom z kódu.
+361	Nahradiť postup
+362	Tvoj postup je nahradený. Kým nezačneš kresliť, môžeš to vrátiť.
+363	Vrátiť späť
+364	Postup sa nepodarilo uložiť. Nič sa nezmenilo.
+365	Najprv vlož kód.
+366	Toto nie je kód z Mapema. Nič sa nezmenilo.
+367	Kód nie je celý alebo je v ňom chyba. Skopíruj znova celý kód.
+368	Na kód je to príliš dlhé. Nič sa nezmenilo.
+369	Kód je z novšej verzie hry. Najprv v tomto telefóne aktualizuj Mapemo.
+370	Tento telefón nedokáže kód rozbaliť. Aktualizuj jeho systém.
+371	Zdieľať obrázok
+372	Obrázok
+373	Zdieľať
+374	Zavrieť
+375	Obrázok je stiahnutý.
+376	Obrázok sa nepodarilo zdieľať.
+377	,
+378	: {co}
+379	Poznáš už dosť krajín na prvú rieku.
+380	Nakresli len oranžový diel z malej mapky.
+381	Zapamätaj si tvar.
+382	Mám to, idem kresliť
+383	Stačí len oranžový diel.
+384	Najviac uhýba diel {kde}, asi o {km}.
+385	Takmer. Najviac uhýba diel {kde}, asi o {km}.
+386	Sedí. Najviac uhýba diel {kde}, asi o {km}.
+387	Zatiaľ máš {n} krajinu
+388	Zatiaľ máš {n} krajín
+389	Ďalšia krajina: {co}
+390	Pekná práca
+391	Pridať ešte dnes: {co}
+392	Pridať: {co}
+393	Nájsť mestá: {co}
+394	Tvoj svet
+395	Nakreslené hranice
+396	Bez bodov
+397	{n} krajina
+398	{n} krajín
+399	asi {co}
+400	Kam ďalej?
+401	Vybrať ďalšiu krajinu
+402	sused: {co}
+403	Kresliť: {co}
+404	Čo to bude?
+405	{co} to nie je. Skús inú.
+406	Áno, je to {co}.
+407	Tvoj čas: {cas}.
+408	Najlepší čas: {cas}.
+409	Nový najlepší čas: {cas}.
+410	Pridať do atlasu
+411	Poloha: {kde}. Susedia: {co}.
+412	Poloha: {kde}. Najbližšie krajiny v hre: {co}.
+413	Začnime doma: {co}.
+414	Tvoj domov v hre nie je. Najbližšie je {co}.
+415	Ostatné tvary sú zatiaľ zamknuté.
+416	Začať
+417	Moja krajina
+418	Vyber si svoju krajinu. Mapa sa bude rozrastať od nej.
+419	Je toto tvoja krajina: {co}?
+420	Mapa sa bude rozrastať odtiaľto. Všetko, čo máš nakreslené, ti zostane.
+421	Áno
+422	Nie, ponechať
+423	Mapa sa rozrastá od tejto krajiny k jej susedom.
+424	{k} z {n}
+425	{k} z {n}
+426	Tento ostrov ešte nesedí. Skús ho znova alebo ho dokonči neskôr.
+427	Ďalej: {co}
+428	Dokončiť neskôr
+429	Zložiť dokopy
+430	Malá mapa: {co}
+431	Kreslí sa po ostrovoch: {co}.
+432	Ostrovy sú na svojich miestach.
+433	Tie malé sa doplnili samy.
+434	Doplniť ostrovy
+435	Dokončiť: {co}, {kolik}
+436	Najslabšie: {co}, {p}.
+437	pevnina
+438	Opraviť: {co}
+439	Ďalšie nedokončené krajiny
+440	{kde} · {n} z {z} krajín a území
+441	Svet · {n} z {z} krajín a území
+442	{kde}, nakreslené krajiny a územia: {n} z {z}. Všetky sú v zozname pod mapou.
+443	{n} územie
+444	{n} krajín a území
+445	Zatiaľ máš {co}
+446	Dnes: {co}. Zostávajú tvoje.
+447	Ťahaj po mape, bod je nad prstom.
+448	Správne miesto je fialový bod.
+449	Najviac uhýba: {kus}.
+450	Takmer. Najviac uhýba: {kus}.
+451	Sedí. Najviac uhýba: {kus}.
+452	Najviac uhýba diel {kde}.
+453	Takmer. Najviac uhýba diel {kde}.
+454	Sedí. Najviac uhýba diel {kde}.
+455	Štáty USA
+456	štát USA
+457	Vybrať ďalší štát
+458	Vyber ďalší štát.
+459	Iný štát
+460	Nemecké spolkové krajiny
+461	nemecká spolková krajina
+462	Vybrať ďalšiu spolkovú krajinu
+463	Vyber ďalšiu spolkovú krajinu.
+464	Iná spolková krajina
+465	Za hranice
+466	ďaleko od ostatných
+467	Mapa sa nenačítala. Skús to znova.
+468	Späť: {co}
+469	doplní sa samo, stačí {co}
+470	Diely sú na svojich miestach.
+471	Tento diel ešte nesedí. Skús ho znova alebo ho dokonči neskôr.
+472	Kreslí sa po dieloch: {co}.
+473	{co}:
+474	Odomknutá karta: {co}
+475	Tvoj rekord
+476	Nakresliť: {co}
+477	Ukázať v atlase
+478	Tvoja kresba: {co}
+479	Pomocné body: {co}
+480	{co} na mape
+481	Ako spoznáš tvar
+482	Ako to tam vyzerá
+483	Príbeh
+484	Kartu odomknú dve hviezdičky.
+485	Príbeh, fotku a údaje odomkneš aspoň dvoma hviezdičkami za kresbu: {co}.
+486	Príbeh a údaje odomkneš aspoň dvoma hviezdičkami za kresbu: {co}.
+487	Kartu odomkneš, keď toto mesto prvýkrát trafíš na mape.
+488	Zavrieť
+489	Zdroje
+490	Údaje
+491	Príbeh
+492	Hranice
+493	Foto
+494	voľné dielo
+495	zmenšené
+496	orezané
+497	upravené farby
+498	retušované
+499	Upravená verzia má rovnakú licenciu, {licence}.
+500	Hlavné mesto
+501	Najväčšie mesto
+502	Rozloha
+503	Susedia
+504	Dĺžka
+505	Preteká cez
+506	Ústi
+507	More
+508	Počet obyvateľov
+509	Poloha
+510	karta odomknutá
+511	zatiaľ bez karty
+512	získaš ju za dve hviezdičky
+513	Odomknuté karty
+514	Karty
+515	{n} z {z}
+516	Druh kariet
+517	Všetky
+518	Krajiny
+519	Rieky a ostrovy
+520	Mestá
+521	Hľadať
+522	Odomknuté
+523	Tieto získaš za dve hviezdičky
+524	Karty miest: nájdi mesto na mape
+525	Nič sa nenašlo.
+526	Nové: karty krajín a miest. Už máš {n} kartu.
+527	Nové: karty krajín a miest. Už máš {n} kariet.
+528	Pozrieť si
+529	Celý kút
+530	Nakresli spamäti: {co}. Kdekoľvek, na miesto sa to posunie samo.
+531	Teraz vedľa: {co}. Nech k sebe pasujú.
+532	Nakresli to väčšie.
+533	Všetky tri k sebe pasujú.
+534	{co}: patrí o {km} ďalej na {smer}.
+535	{co}: v skutočnosti menší tvar.
+536	{co}: v skutočnosti väčší tvar.
+537	{co}: najviac sa líši tvar.
+538	{co}: od prvej krajiny smerom na {smer}.
+539	{co}: ktorým smerom od prvej krajiny ({k})?
+540	Pokračuj od konca čiary.
+541	Skúsiť znova
+542	Nauč sa kresliť spamäti: {zeme} a {cela}
+543	Nauč sa kresliť spamäti {cela}
+544	{n} rieka
+545	{n} riek
+546	{n} ostrov
+547	{n} ostrovov
+548	{n} mesto
+549	{n} miest
+550	Zadarmo už máš: {co}
+551	Zadarmo hneď teraz: {co}
+552	Zaplatíš raz. Žiadne predplatné.
+553	Skôr kúpené svetadiely sa z ceny atlasu neodpočítavajú.
+554	Kúpiť {co}
+555	Kúpiť {co} za {cena}
+556	Obnoviť nákupy
+557	Nákupy ti zostanú. Vrátiš si ich cez Obnoviť nákupy.
+558	Obnovené: {co}
+559	Nenašiel sa žiadny skorší nákup.
+560	Nákup čaká na schválenie.
+561	Nepodarilo sa to. Skús to znova.
+562	Cena sa teraz nedá načítať.
+563	Kúpené, ale mapa sa nenačítala. Spusti hru znova.
+564	Skúsiť znova
+565	Skúšobný nákup, nič sa neplatí.
+566	Odomknúť
+567	Zavrieť
+568	List navyše za reklamu
+569	Reklama teraz nie je. Skús to neskôr.
+570	Európu
+571	Afriku
+572	Áziu
+573	Severnú Ameriku
+574	Južnú Ameriku
+575	ďalšie krajiny Európy
+576	ďalšie krajiny Afriky
+577	ďalšie krajiny Ázie
+578	ďalšie krajiny Severnej Ameriky
+579	ďalšie krajiny Južnej Ameriky
+580	celý atlas
+581	ďalšie krajiny
+582	Získaš: {co}
+583	Celý atlas pridá: {co}
+584	Domovský svetadiel máš zadarmo: {kde}
+585	Niektoré malé krajiny v hre nie sú (napríklad {co}).
+586	{kde} je tvoja
+587	Celý atlas je tvoj
+588	Celý atlas
+589	Odomknuté: {co}
+590	Nakresliť: {zeme}
+591	Ukázať na mape
+592	Nákupy
+593	kúpené
+594	domovský, zadarmo
+595	{kde}: mapa je kompletná
+596	{kde}: mapa je kompletná
+597	{kde}: celá mapa s pečiatkou, {n} z {n}
+598	krajina
+599	krajín
+600	územie
+601	krajín a území
+602	priemerná presnosť
+603	tvoj najlepší tvar, {p}
+604	deň od prvej kresby
+605	dní od prvej kresby
+606	Prehrať oslavu znova
+607	Výprava
+608	Moje trasy
+609	{od} → {kam}
+610	Trasa: {od}, cieľ {kam}
+611	Krajiny na trase
+612	loď najviac {n}×
+613	Nakresli trasu z oranžového bodu do cieľa cez krajiny uvedené pod mapou.
+614	Tentoraz bez hraníc. Kade asi vedú?
+615	Cieľ na mape nie je. Doveď trasu tam, kde podľa teba leží.
+616	Je to tu
+617	Začni pri oranžovom bode, {co}.
+618	Pokračuj od konca čiary.
+619	Skúsiť znova
+620	Presne podľa plánu.
+621	Trafené. {co}: {km} od konca čiary.
+622	{co}: {km} od tvojej čiary, smerom na {smer}.
+623	{co}: {km} od konca čiary, smerom na {smer}.
+624	Cieľ je inde. {co}: {km} od konca čiary, smerom na {smer}.
+625	Mimo plánu: {co}.
+626	Krajiny mimo plánu: {n}.
+627	Časť trasy viedla cez more.
+628	Plavby loďou: {n}. Stačí {z}.
+629	prejdené
+630	vynechané
+631	Si tu: {co}. Kam ďalej?
+632	{co}, loďou
+633	iná krajina
