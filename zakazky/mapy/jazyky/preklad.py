@@ -156,7 +156,7 @@ def kontrola():
         if len(p) > 1.6 * len(e) + 12: var.append(f"{n} dlouhé ({len(e)}→{len(p)}): {p[:70]}")
         if p == e and len(e) > 25: var.append(f"{n} stejné jako anglicky: {p[:60]}")
         if J in SEVER or J in TIS: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|км²|км|м|тис|млн|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
-        if d == "udaje.obyvatel" and J in TIS: p = re.sub("[\u00a0.,]000\\b(?!\u00a0)", "\u00a0" + TIS[J][0].replace("[ae]", "a"), p); p = tisuce(p) if J == "hr" else p; p = re.sub(r"\b(\d*?(?:0?[1-9]|1\d))\u00a0de mii", lambda m: m[1] + ("\u00a0mii" if 0 < int(m[1]) % 100 < 20 else "\u00a0de mii"), p)   # karty.py chce počet lidí zaokrouhleně slovem
+        if d == "udaje.obyvatel" and J in TIS: p = re.sub("(?<=\\d)[\u00a0.,]?000\\b(?!\u00a0)", "\u00a0" + TIS[J][0].replace("[ae]", "a"), p); p = tisuce(p) if J == "hr" else p; p = re.sub(r"\b(\d*?(?:0?[1-9]|1\d))\u00a0de mii", lambda m: m[1] + ("\u00a0mii" if 0 < int(m[1]) % 100 < 20 else "\u00a0de mii"), p)   # karty.py chce počet lidí zaokrouhleně slovem
         o[k] = e[:len(e) - len(e.lstrip())] + p.strip() + e[len(e.rstrip()):]   # mezery na kraji (oddělovač ve výčtu) drží podle angličtiny
     for n in pr: zle.append(f"{n} navíc")
     s = {}

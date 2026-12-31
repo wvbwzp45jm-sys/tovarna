@@ -1,0 +1,16 @@
+# číslo	nové znění	druh	proč
+21	На сьогодні вже чимало. Можеш додати нову форму, але завтра буде більше повторень.	jazyk	„більше повторення“ v jednotném čísle zní cize
+25	На сьогодні вже чимало. Малюй далі, якщо хочеш, але завтра буде більше повторень.	jazyk	„більше повторення“ v jednotném čísle zní cize
+79	Вийшло. Найбільше відхилення: {kus}, приблизно {km}.	jazyk	samotné „Є.“ nedává smysl, jinde „Вийшло“
+386	Вийшло. Найбільше відхиляється частина {kde}, приблизно на {km}.	jazyk	samotné „Є.“ nedává smysl
+447	Веди пальцем по карті, точка тримається над ним.	jazyk	„Тягни по карті“ bez předmětu je kalk
+451	Вийшло. Найбільше відхилення: {kus}.	jazyk	samotné „Є.“ nedává smysl
+454	Вийшло. Найбільше відхиляється частина {kde}.	jazyk	samotné „Є.“ nedává smysl
+465	За кордон	jazyk	„За межі кордону“ je pleonasmus
+482	Як це виглядає	jazyk	kostrbatý slovosled „Який це має вигляд“
+532	Намалюй її більшою.	jazyk	„більше за розміром“ je kalk; její = země, jako v češtině
+639	У ній немає ні реклами, ні аналітики, яка щось надсилала б.	vyznam	zápor se musí jasně vztahovat na obojí
+645	Хто несе відповідальність	vyznam	„за дані“ v originále není
+701	Надісланий нам електронний лист: напиши нам, і ми його видалимо.	vyznam	e-mail už je odeslaný, ne „надсилаєш“; bez rodu
+714	Статус Західної Сахари не вирішений.	jazyk	sjednoceno se slovníčkem (its status is open)
+771	Від Бескидів навскоси ліворуч униз, туди, де Морава зустрічається з Диєю.	jmeno	Dyje je ukrajinsky Дия a skloňuje se
