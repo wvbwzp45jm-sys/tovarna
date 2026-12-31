@@ -1,0 +1,300 @@
+334	Agora não
+335	Lembrar-me amanhã
+336	Leitura e movimento
+337	Jogo
+338	Aplicação
+339	Desenha no maior tamanho que conseguires.
+340	Desenha no maior tamanho que conseguires.
+341	tenta outra vez
+342	Última tentativa: {a}. Tenta outra vez.
+343	Passar para outro telemóvel
+344	O teu progresso passa num código de texto. Não precisas de conta nem de rede.
+345	Deste telemóvel
+346	Cria um código e envia-o para o teu outro telemóvel. Não inclui compras, mensagens nem estatísticas.
+347	Criar código
+348	O teu código
+349	Copiar
+350	Enviar
+351	O código foi copiado.
+352	Aqui não é possível copiar automaticamente. O código está selecionado, copia-o à mão.
+353	Para este telemóvel
+354	Cola o código do teu outro telemóvel
+355	Ler código
+356	Países
+357	Cidades
+358	Cartas
+359	No código: {a}. Agora neste telemóvel: {b}.
+360	O progresso neste telemóvel será substituído pelo progresso do código.
+361	Substituir progresso
+362	O teu progresso foi substituído. Podes anular até começares a desenhar.
+363	Anular
+364	Não foi possível guardar o teu progresso. Nada mudou.
+365	Primeiro cola um código.
+366	Isto não é um código do Mapemo. Nada mudou.
+367	O código está incompleto ou tem um erro. Copia outra vez o código inteiro.
+368	Isto é demasiado longo para ser um código. Nada mudou.
+369	O código é de uma versão mais recente do jogo. Primeiro atualiza o Mapemo neste telemóvel.
+370	Este telemóvel não consegue descompactar o código. Atualiza o sistema.
+371	Partilhar imagem
+372	Imagem
+373	Partilhar
+374	Fechar
+375	A imagem foi descarregada.
+376	Não foi possível partilhar a imagem.
+377	,
+378	: {co}
+379	Já sabes países suficientes para o teu primeiro rio.
+380	Desenha só o pedaço laranja que se vê no mapa pequeno.
+381	Memoriza a forma.
+382	Já sei, quero desenhar
+383	Só o pedaço laranja.
+384	O maior desvio está num pedaço {kde}, cerca de {km}.
+385	Quase. O maior desvio está num pedaço {kde}, cerca de {km}.
+386	Está certo. O maior desvio está num pedaço {kde}, cerca de {km}.
+387	Até agora tens {n} país
+388	Até agora tens {n} países
+389	Próximo país: {co}
+390	Bom trabalho
+391	Juntar {co} hoje
+392	Juntar {co}
+393	Encontrar as cidades: {co}
+394	O teu mundo
+395	Fronteiras desenhadas
+396	Sem pontos
+397	{n} país
+398	{n} países
+399	cerca de {co}
+400	E agora, para onde?
+401	Escolher o próximo país
+402	vizinho: {co}
+403	Desenhar {co}
+404	O que será?
+405	Não é {co}. Tenta outra resposta.
+406	Sim, é {co}.
+407	O teu tempo: {cas}.
+408	Melhor tempo: {cas}.
+409	Novo melhor tempo: {cas}.
+410	Juntar ao atlas
+411	Localização: {kde}. Vizinhos: {co}.
+412	Localização: {kde}. Países mais próximos no jogo: {co}.
+413	Vamos começar por casa: {co}.
+414	A tua terra não está no jogo. O mais próximo é {co}.
+415	Por agora, as outras formas estão bloqueadas.
+416	Começar
+417	O meu país
+418	Escolhe o teu país. O mapa cresce a partir daí.
+419	O teu país é este: {co}?
+420	O mapa vai crescer a partir daqui. Ficas com tudo o que já desenhaste.
+421	Sim
+422	Não, manter
+423	O mapa cresce deste país para os vizinhos.
+424	{k} de {n}
+425	{k} de {n}
+426	Esta ilha ainda não está certa. Tenta outra vez, ou acaba-a mais tarde.
+427	A seguir: {co}
+428	Acabar mais tarde
+429	Juntar tudo
+430	Mapa pequeno: {co}
+431	Desenha-se ilha a ilha: {co}.
+432	As ilhas estão no seu lugar.
+433	As pequenas apareceram sozinhas.
+434	Juntar as ilhas
+435	Acabar {co}, {kolik}
+436	Menos conseguido: {co}, {p}.
+437	o continente
+438	Corrigir {co}
+439	Outros países por acabar
+440	{kde} · {n} de {z} países e territórios
+441	Mundo · {n} de {z} países e territórios
+442	{kde}, {n} de {z} países e territórios desenhados. Estão todos na lista por baixo do mapa.
+443	{n} território
+444	{n} países e territórios
+445	Até agora tens {co}
+446	Hoje: {co}. Continuam a ser teus.
+447	Arrasta no mapa, o ponto fica acima do teu dedo.
+448	O ponto roxo é o lugar certo.
+449	Maior desvio: {kus}.
+450	Quase. Maior desvio: {kus}.
+451	Está certo. Maior desvio: {kus}.
+452	O maior desvio está num pedaço {kde}.
+453	Quase. O maior desvio está num pedaço {kde}.
+454	Está certo. O maior desvio está num pedaço {kde}.
+455	Estados dos EUA
+456	estado dos EUA
+457	Escolher o próximo estado
+458	Escolhe o próximo estado.
+459	Outro estado
+460	Estados alemães
+461	estado alemão
+462	Escolher o próximo estado
+463	Escolhe o próximo estado.
+464	Outro estado
+465	Para lá da fronteira
+466	longe dos outros
+467	Não foi possível carregar o mapa. Tenta outra vez.
+468	Voltar: {co}
+469	vem com {co}
+470	Os pedaços estão no seu lugar.
+471	Este pedaço ainda não está certo. Tenta outra vez, ou acaba-o mais tarde.
+472	Desenha-se pedaço a pedaço: {co}.
+473	{co}:
+474	Carta desbloqueada: {co}
+475	O teu melhor
+476	Desenhar {co}
+477	Mostrar no atlas
+478	O teu desenho: {co}
+479	Pontos de apoio: {co}
+480	{co} no mapa
+481	Como reconhecer a forma
+482	Como é por lá
+483	História
+484	Duas estrelas desbloqueiam a carta.
+485	Desenha {co} com pelo menos duas estrelas para desbloqueares a história, a foto e os factos.
+486	Desenha {co} com pelo menos duas estrelas para desbloqueares a história e os factos.
+487	Quando acertares nesta cidade no mapa pela primeira vez, desbloqueias a carta.
+488	Fechar
+489	Fontes
+490	Factos
+491	História
+492	Fronteiras
+493	Foto
+494	domínio público
+495	redimensionada
+496	recortada
+497	cores ajustadas
+498	retocada
+499	A versão editada tem a mesma licença, {licence}.
+500	Capital
+501	Maior cidade
+502	Área
+503	Vizinhos
+504	Comprimento
+505	Passa por
+506	Desagua em
+507	Mar
+508	População
+509	Localização
+510	carta desbloqueada
+511	ainda sem carta
+512	duas estrelas para a ganhar
+513	Cartas desbloqueadas
+514	Cartas
+515	{n} de {z}
+516	Tipo de carta
+517	Todas
+518	Países
+519	Rios e ilhas
+520	Cidades
+521	Procurar
+522	Desbloqueadas
+523	Duas estrelas para as ganhar
+524	Cartas de cidades: encontra a cidade no mapa
+525	Nada encontrado.
+526	Novidade: cartas de países e cidades. Já tens {n} carta.
+527	Novidade: cartas de países e cidades. Já tens {n} cartas.
+528	Ver
+529	Canto inteiro
+530	Desenha de memória: {co}. Em qualquer sítio, depois vai para o lugar certo.
+531	Agora ao lado: {co}. Faz com que encaixem.
+532	Desenha em tamanho maior.
+533	Os três encaixam.
+534	{co}: devia ficar {km} mais para {smer}.
+535	{co}: na realidade, o tamanho é menor.
+536	{co}: na realidade, o tamanho é maior.
+537	{co}: o maior desvio está na forma.
+538	{co}: a {smer} do primeiro país.
+539	{co}: em que direção a partir do primeiro país ({k})?
+540	Continua a partir do fim da linha.
+541	Tentar outra vez
+542	Aprende a desenhar de memória {zeme} e {cela}
+543	Aprende a desenhar de memória {cela}
+544	{n} rio
+545	{n} rios
+546	{n} ilha
+547	{n} ilhas
+548	{n} cidade
+549	{n} cidades
+550	Já tens grátis: {co}
+551	Grátis agora mesmo: {co}
+552	Pagas uma vez. Sem subscrição.
+553	Os continentes que já compraste não são descontados do preço do atlas.
+554	Comprar {co}
+555	Comprar {co} por {cena}
+556	Restaurar compras
+557	As compras continuam a ser tuas. Recupera-as com Restaurar compras.
+558	Restaurado: {co}
+559	Não foi encontrada nenhuma compra anterior.
+560	A compra está à espera de aprovação.
+561	Não resultou. Tenta outra vez.
+562	De momento, não é possível carregar o preço.
+563	Compra feita, mas não foi possível carregar o mapa. Reinicia o jogo.
+564	Tentar outra vez
+565	Compra de teste, não é cobrado nada.
+566	Desbloquear
+567	Fechar
+568	Folha extra em troca de um anúncio
+569	De momento não há anúncios. Tenta mais tarde.
+570	Europa
+571	África
+572	Ásia
+573	América do Norte
+574	América do Sul
+575	mais países da Europa
+576	mais países de África
+577	mais países da Ásia
+578	mais países da América do Norte
+579	mais países da América do Sul
+580	o atlas completo
+581	mais países
+582	Recebes: {co}
+583	O atlas completo acrescenta: {co}
+584	O continente onde vives é grátis: {kde}
+585	Alguns países pequenos não estão no jogo (por exemplo, {co}).
+586	Já tens {kde}
+587	Já tens o atlas completo
+588	Atlas completo
+589	Desbloqueado: {co}
+590	Desenhar {zeme}
+591	Mostrar no mapa
+592	Compras
+593	comprado
+594	de casa, grátis
+595	{kde}: mapa completo
+596	{kde}: mapa completo
+597	{kde}: o mapa inteiro com um carimbo, {n} de {n}
+598	país
+599	países
+600	território
+601	países e territórios
+602	precisão média
+603	o teu melhor, {p}
+604	dia desde o teu primeiro desenho
+605	dias desde o teu primeiro desenho
+606	Rever a celebração
+607	Viagem
+608	As minhas rotas
+609	{od} → {kam}
+610	Rota: {od}, destino {kam}
+611	Países a atravessar
+612	barco máx. {n}×
+613	Desenha uma rota do ponto laranja até ao destino, através dos países indicados por baixo do mapa.
+614	Desta vez, sem fronteiras. Por onde passam?
+615	O destino não está no mapa. Leva a rota até onde achas que fica.
+616	Fica aqui
+617	Começa no ponto laranja, {co}.
+618	Continua a partir do fim da linha.
+619	Tentar outra vez
+620	Tal como planeado.
+621	Em cheio. {co}: a {km} do fim da linha.
+622	{co}: a {km} da tua linha, para {smer}.
+623	{co}: a {km} do fim da linha, para {smer}.
+624	O destino fica noutro sítio. {co}: a {km} do fim da linha, para {smer}.
+625	Fora do plano: {co}.
+626	Países fora do plano: {n}.
+627	Uma parte foi pelo mar.
+628	Viagens de barco: {n}. Só precisas de {z}.
+629	atravessado
+630	falhado
+631	Estás aqui: {co}. E agora, para onde?
+632	{co}, de barco
+633	outro país

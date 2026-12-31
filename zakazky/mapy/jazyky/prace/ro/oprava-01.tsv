@@ -1,0 +1,15 @@
+# číslo	nové znění	druh	proč
+100	Mai departe	jazyk	„Înainte“ na stejné obrazovce znamená „předtím“ (82, 83)
+154	Lumea întreagă	vyznam	„Toată lumea“ znamená „všichni“
+485	Desenează: {co}. Cu cel puțin două stele deblochezi povestea, fotografia și datele.	jazyk	„desenează X de două stele“ je kalk
+486	Desenează: {co}. Cu cel puțin două stele deblochezi povestea și datele.	jazyk	„desenează X de două stele“ je kalk
+606	Reia sărbătorirea	jazyk	„sărbătoarea“ je svátek, ne oslava výsledku
+612	barca: max. {n}×	jazyk	„barca de max. 2×“ nedává smysl
+665	Dacă faci o copie de rezervă a dispozitivului, jocul salvat se poate afla și în acea copie, administrată de Apple, de Google sau de tine.	jazyk	množné „copii“ a pak „acea copie“ nesedí
+705	Poți cere acces la datele pe care le avem despre tine, corectarea, ștergerea sau transferul lor ori restricționarea utilizării lor și te poți opune acestei utilizări. E suficient să ne scrii; răspundem în cel mult o lună. Din jocul în sine nu avem niciun fel de date, așa că este vorba mai ales despre e-mailuri. Poți depune o plângere la autoritatea din țara ta; în Cehia, aceasta este Oficiul pentru Protecția Datelor cu Caracter Personal.	vyznam	„să ștergi“ znělo, že maže hráč; střídal se podmět
+728	Coboară spre dreapta pe la Passau și Linz, iar la final mergi orizontal.	vyznam	level = vodorovně; „drept“ je jen rovně
+730	Coboară spre dreapta pe la Viena și Bratislava, apoi mergi orizontal spre est.	vyznam	level = vodorovně
+734	Coboară spre dreapta la Belgrad, o cocoașă mică la Porțile de Fier, apoi o treaptă în jos.	vyznam	chyběl směr schodu dolů
+736	Desenează un arc larg spre dreapta: mult timp orizontal, apoi ușor în sus de la Ruse.	vyznam	level = vodorovně
+741	De la Havana mergi la dreapta, întâi aproape orizontal, apoi în jos.	vyznam	level = vodorovně
+760	Fă o treaptă în jos spre stânga, mergi aproape orizontal, apoi mai coboară o treaptă.	vyznam	level = vodorovně

@@ -104,9 +104,9 @@ def kontrola():
         if re.search("[–—]", p) and not re.search("[–—]", e): zle.append(f"{n} pomlčka: {p[:80]}")
         if "\u00a0" in e and k[0] == "ui" and "\u00a0" not in p: var.append(f"{n} pevná mezera: {p[:60]}")
         if J in TIS:   # jednotně: cirka 41 000
-            t, od = TIS[J]; p = re.sub(rf"\b(\d+)[ \u00a0]{t}\b", lambda m: m[1] + od + "000", p)
+            t, od = TIS[J]; p = re.sub(rf"\b(\d+)[ \u00a0]{t.replace('de ', '(?:de )?')}\b", lambda m: m[1] + od + "000", p)
             if J in ("da", "ro") and k[0] != "ui": p = re.sub(r"(?<![\d,.])(\d{1,3})[ \u00a0](?=\d{3}(?!\d))", "\\1.", p)
-        if J in RIMSKE and k[0] != "ui": q0, p = p, re.sub(r"\b(?:X{0,2}(?:IX|IV|V?I{0,3}))\b(?=-lea|$|[ ,.;-])", lambda m: str(sum({"I": 1, "V": 5, "X": 10}[c] * (-1 if m[0][i + 1:i + 2] and {"I": 1, "V": 5, "X": 10}[m[0][i + 1]] > {"I": 1, "V": 5, "X": 10}[c] else 1) for i, c in enumerate(m[0]))) if m[0] and J != "hu" and "entur" in e else m[0], p)
+        if J in RIMSKE and k[0] != "ui": q0, p = p, re.sub(r"(?<!^)\b(?:X{0,2}(?:IX|IV|V?I{0,3}))\b(?=-lea|$|[ ,.;-])", lambda m: str(sum({"I": 1, "V": 5, "X": 10}[c] * (-1 if m[0][i + 1:i + 2] and {"I": 1, "V": 5, "X": 10}[m[0][i + 1]] > {"I": 1, "V": 5, "X": 10}[c] else 1) for i, c in enumerate(m[0]))) if m[0] and J != "hu" and "entur" in e else m[0], p)
         else: q0 = p
         e0, e = e, re.sub(r"(\d+)(?:st|nd|rd|th)[ -]centur(?:y|ies)", lambda m: f"{int(m[1]) - 1}00", e) if J in SEVER else e; e = re.sub(r"([\d.,]+) thousand", lambda m: m[1] + "000" if "." not in m[1] else m[0], e)
         ce = lambda s: sorted(re.sub(r"\D", "", x) for x in re.findall(r"\d[\d.,\u00a0\u202f ]*", s))
@@ -117,7 +117,7 @@ def kontrola():
         if len(p) > 1.6 * len(e) + 12: var.append(f"{n} dlouhé ({len(e)}→{len(p)}): {p[:70]}")
         if p == e and len(e) > 25: var.append(f"{n} stejné jako anglicky: {p[:60]}")
         if J in SEVER or J in TIS: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
-        if d == "udaje.obyvatel" and J in TIS: p = re.sub("[\u00a0.]000\\b(?!\u00a0)", "\u00a0" + TIS[J][0], p)   # karty.py chce počet lidí zaokrouhleně slovem
+        if d == "udaje.obyvatel" and J in TIS: p = re.sub("[\u00a0.]000\\b(?!\u00a0)", "\u00a0" + TIS[J][0], p); p = re.sub(r"\b(\d*?(?:0?[1-9]|1\d))\u00a0de mii", lambda m: m[1] + ("\u00a0mii" if 0 < int(m[1]) % 100 < 20 else "\u00a0de mii"), p)   # karty.py chce počet lidí zaokrouhleně slovem
         o[k] = e[:len(e) - len(e.lstrip())] + p.strip() + e[len(e.rstrip()):]   # mezery na kraji (oddělovač ve výčtu) drží podle angličtiny
     for n in pr: zle.append(f"{n} navíc")
     s = {}
@@ -131,7 +131,7 @@ def mnozne(o):   # ro: tvar few je other bez „de“ (2 țări × 20 de țări)
     if isinstance(o, list): return [mnozne(v) for v in o]
     if not isinstance(o, dict): return o
     o = {k: mnozne(v) for k, v in o.items()}
-    return {"one": o["one"], "few": re.sub(r"(\{\w+\})([ \u00a0])de ", r"\1\2", o["other"]), **{k: v for k, v in o.items() if k != "one"}} if set(o) == {"one", "other"} else o
+    return {"one": o["one"], "few": re.sub(r"^de ", "", re.sub(r"(\{\w+\})([ \u00a0])de ", r"\1\2", o["other"])), **{k: v for k, v in o.items() if k != "one"}} if set(o) == {"one", "other"} else o
 def pis(p, x): p.write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 def vloz(o):
     for u in UI: x = dosad(cti(K / f"app/{u}/en.json"), ("ui", u), o); pis(K / f"app/{u}/{J}.json", mnozne(x) if J == "ro" else x)

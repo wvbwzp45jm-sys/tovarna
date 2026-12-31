@@ -184,8 +184,8 @@
 482	Cum arată locul
 483	Poveste
 484	Două stele deblochează fișa.
-485	Desenează de cel puțin două stele: {co}. Deblochezi povestea, fotografia și datele.
-486	Desenează de cel puțin două stele: {co}. Deblochezi povestea și datele.
+485	Desenează {co} de cel puțin două stele ca să deblochezi povestea, fotografia și datele.
+486	Desenează {co} de cel puțin două stele ca să deblochezi povestea și datele.
 487	Fișa se deblochează când nimerești prima dată orașul pe hartă.
 488	Închide
 489	Surse
@@ -237,7 +237,7 @@
 535	{co}: în realitate, suprafața e mai mică.
 536	{co}: în realitate, suprafața e mai mare.
 537	{co}: forma diferă cel mai mult.
-538	{co}: spre {smer} de prima țară.
+538	{co}: spre {smer} față de prima țară.
 539	{co}: în ce direcție față de prima țară ({k})?
 540	Continuă de la capătul liniei.
 541	Mai încearcă
@@ -327,7 +327,7 @@
 625	În afara planului: {co}.
 626	Țări în afara planului: {n}.
 627	O parte a trecut peste mare.
-628	Drumuri cu barca: {n}. Ajung {z}.
+628	Drumuri cu barca: {n}. Necesare: {z}.
 629	traversată
 630	ratată
 631	Ești aici: {co}. Încotro mai departe?

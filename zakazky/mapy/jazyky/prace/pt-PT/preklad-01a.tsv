@@ -1,0 +1,333 @@
+1	Voltar
+2	{n}%
+3	{n} km
+4	{n} milha
+5	{n} milhas
+6	hoje
+7	amanhã
+8	daqui a {n} dia
+9	daqui a {n} dias
+10	Hoje
+11	Rever
+12	Continuar a desenhar
+13	Tens um desenho por acabar: {co}. A tua linha continua lá.
+14	Começa pela tua primeira forma. Segue a linha e depois tenta só com pontos.
+15	Nova forma: {co}
+16	Por hoje chega. Não se perde nada.
+17	Hoje não há mais nada à espera.
+18	da última vez não ficou certo
+19	hoje, sem a linha
+20	está na altura de rever
+21	Hoje já fizeste bastante. Podes juntar uma forma nova, mas amanhã terás mais para rever.
+22	Desenha primeiro de memória as tuas três formas novas. Podes juntar mais já, mas depois terás mais formas à espera.
+23	Já desenhaste todas as formas.
+24	Já desenhaste todas as formas desbloqueadas.
+25	Hoje já fizeste bastante. Continua a desenhar se quiseres, mas amanhã terás mais para rever.
+26	Há três formas à espera do primeiro desenho de memória. Podes desenhar outra, mas depois terás mais formas à espera.
+27	Europa Central
+28	Europa
+29	Mundo
+30	ainda por desenhar
+31	Neste momento, o teu progresso não está a ser guardado. Vai perder-se quando fechares o jogo.
+32	Os últimos dados guardados estavam danificados. Continuas a partir de uma cópia de segurança.
+33	Seguir
+34	Com pontos
+35	Menos pontos
+36	Só dois pontos
+37	Sem pontos
+38	Vê-se a linha toda.
+39	Pontos ao longo de cada pedaço.
+40	Pontos só onde os pedaços se juntam.
+41	Um mapa mudo só com dois pontos.
+42	O início e mais nenhum ponto.
+43	Desenhar pela primeira vez
+44	Desenhar
+45	Níveis
+46	melhor: {p}
+47	Observa bem. A forma vai desaparecer e és tu que a desenhas.
+48	Continua do fim da tua linha até ao outro anel.
+49	Continua no anel no fim da tua linha, ou limpa-a.
+50	Completa o pedaço: {kus}. {pomucka}
+51	Segue a linha entre os anéis: {kus}. {pomucka}
+52	Segue a linha a toda a volta até ao início. Começa no anel cheio.
+53	Segue a linha do anel cheio até à outra ponta e levanta aí o dedo.
+54	Desenha o contorno passando por todos os anéis e volta ao início.
+55	Desenha o rio passando por todos os anéis, do anel cheio até à outra ponta.
+56	Desenha {co} passando pelos dois anéis e volta ao início.
+57	Desenha o rio inteiro, de um anel ao outro.
+58	Desenha o contorno inteiro de memória. Começa no anel.
+59	Desenha o rio inteiro de memória. Começa no anel.
+60	Papel de desenho: {co}
+61	Anular
+62	Limpar
+63	Espreitar: mostrar a forma por um momento
+64	A tua linha foi apagada.
+65	Recuperar
+66	{n} de 3 estrelas
+67	a tua linha
+68	a verdadeira
+69	O troço tracejado não conta para a pontuação.
+70	A linha é demasiado curta, tenta outra vez.
+71	O contorno não acaba onde começou. Da próxima vez, leva-o até ao início.
+72	Faltam as curvas. Repara onde a linha muda de direção.
+73	A forma está certa, mas ficou toda cerca de {km} demasiado para {smer}.
+74	A forma está certa, só é demasiado grande.
+75	A forma está certa, só é demasiado pequena.
+76	Está tudo certo.
+77	Maior desvio: {kus}, cerca de {km}.
+78	Quase. Maior desvio: {kus}, cerca de {km}.
+79	Está certo. Maior desvio: {kus}, cerca de {km}.
+80	Esse pedaço está certo.
+81	Desvio de cerca de {km}.
+82	Antes era de {km}.
+83	Antes: {a}.
+84	O teu melhor resultado, antes era {a}.
+85	O teu melhor neste nível: {a}.
+86	norte
+87	nordeste
+88	este
+89	sudeste
+90	sul
+91	sudoeste
+92	oeste
+93	noroeste
+94	Desenhar tudo de novo
+95	Praticar esse pedaço
+96	Esse pedaço outra vez
+97	Mais uma vez
+98	Outra vez, com guia
+99	Agora sem guia
+100	Seguinte
+101	Agora só com pontos
+102	Nível mais difícil
+103	Voltar ao atlas
+104	Voltar ao atlas
+105	Por hoje está feito
+106	Ir para o atlas
+107	Cidades
+108	Colocar cidades
+109	{n} de {z}: onde fica {mesto}?
+110	{mesto}: certo, só a {km}.
+111	{mesto}: a {km}.
+112	Definições
+113	Som e vibração
+114	Sons
+115	Música
+116	Vibração
+117	Volume dos sons
+118	Volume da música
+119	Baixo
+120	Médio
+121	Alto
+122	Idioma
+123	Sobre os dados
+124	As formas dos mapas vêm do Natural Earth (domínio público) e estão simplificadas para as poderes desenhar com o dedo. Não servem para medições nem para navegação.
+125	Apaga os desenhos, os resultados, o plano de revisão, as definições, as mensagens e as estatísticas.
+126	Apagar progresso
+127	Apagar todo o progresso?
+128	Apaga os desenhos, os resultados, o plano de revisão, as definições, as mensagens e as estatísticas. Não é possível anular.
+129	Manter
+130	Apagar tudo
+131	A cor desbotou um pouco. Um desenho basta para a recuperar.
+132	As cores desbotaram um pouco. Um desenho basta para recuperar cada uma.
+133	hoje, sem a linha
+134	da última vez só ficou certo com ajuda
+135	Mais {n} fica para amanhã.
+136	Mais {n} ficam para amanhã.
+137	Rever também o resto
+138	Nova forma, mesmo assim
+139	Desenhar de memória: {co}
+140	vale a pena repetir
+141	rio
+142	ilha
+143	país
+144	território
+145	Espreitar
+146	Espreitaste. Amanhã tenta sem espreitar.
+147	Há demasiadas linhas umas por cima das outras. Desenha a forma com uma só linha.
+148	Continente
+149	O que mostrar
+150	{n} de {z} já desenhados
+151	Ainda não há nada aqui.
+152	bloqueado
+153	Outro continente. Por agora, bloqueado.
+154	Mundo inteiro
+155	Europa
+156	África
+157	Ásia
+158	América do Norte
+159	América do Sul
+160	Austrália e Oceânia
+161	Tudo
+162	Países
+163	Rios
+164	Ilhas
+165	Por agora, esta forma está bloqueada.
+166	A forma tem duas partes, começa por qualquer uma.
+167	Agora a outra parte. Começa no anel cheio dela.
+168	Grã-Bretanha
+169	Falta uma parte inteira: {cast}.
+170	A forma tem duas partes: começa por qualquer uma e volta ao início dela. Leva cada parte pelos seus próprios anéis.
+171	{cast} não está no sítio certo, ficou demasiado para {smer}.
+172	{cast} está grande demais.
+173	{cast} está pequena demais.
+174	{cast} não tem a forma certa. Repara onde a linha curva.
+175	O resto já está feito. Agora tenta com os anéis.
+176	O resto já está feito.
+177	Procurar por nome
+178	Essa forma não existe aqui.
+179	Ainda não temos este país.
+180	Tamanho do texto
+181	Como no telemóvel
+182	Reduzir movimento
+183	Só contagens neste dispositivo. Nada é enviado automaticamente.
+184	Vezes que o jogo foi aberto: {spusteni}. Desenhos: {kresby}. Dias com desenhos: {dny}.
+185	Contar estatísticas
+186	Apagar estatísticas
+187	Escrever aos programadores
+188	A tua aplicação de e-mail abre com a mensagem pronta. És tu que a envias.
+189	Tipo de mensagem
+190	Problema
+191	Ideia
+192	Gosto disto
+193	Mensagem
+194	Abrir e-mail
+195	A mensagem está guardada.
+196	Copiar endereço
+197	Endereço copiado.
+198	Mensagens guardadas
+199	Apagar a mensagem
+200	Copiar
+201	Copiado. Podes colar numa mensagem ou num e-mail.
+202	Aqui não é possível copiar automaticamente. O texto está selecionado, copia-o à mão.
+203	Política de privacidade
+204	Créditos e licenças
+205	Mapas
+206	Tipos de letra
+207	Bibliotecas
+208	Formas dos mapas, domínio público. Simplificadas e adaptadas para desenhar com o dedo.
+209	Fonte: ©swisstopo
+210	SIL Open Font License 1.1
+211	Licença MIT
+212	Licença Apache 2.0
+213	Texto completo da licença
+214	Não foi possível carregar o texto da licença.
+215	Avaliar assim
+216	Linha unida, a avaliar.
+217	Avaliação daqui a {n} s. Toca no papel para continuares a desenhar.
+218	A tua linha ainda não chegou ao fim. Continua, ou avalia-a assim.
+219	A tua linha ainda não passa por todos os anéis. Continua, ou avalia-a assim.
+220	Unir por mim
+221	A tua linha ainda não voltou ao início. Continua, ou toca em Unir por mim.
+222	pedaço a praticar
+223	O teu atlas
+224	Ampliar
+225	Reduzir
+226	Toda a Europa
+227	Ver tudo: {kde}
+228	{kde}, {n} de {z} países desenhados. Todos os países estão na lista por baixo do mapa.
+229	Mapa da Europa, {n} de {z} países desenhados. Todos os países estão na lista por baixo do mapa.
+230	{kde} · {n} de {z} países
+231	Europa · {n} de {z} países
+232	Mundo · {n} de {z} países
+233	{n} de {z}
+234	Todas as formas e pesquisa
+235	Por região
+236	À volta do mundo
+237	{n} de {z} países
+238	A seguir: {co}
+239	Estrelas em falta
+240	{n} país já tem três estrelas
+241	{n} países já têm três estrelas
+242	no teu atlas
+243	a desbotar
+244	Europa Central
+245	Europa Ocidental
+246	Europa do Norte
+247	Europa do Sul
+248	Sudeste da Europa
+249	Europa Oriental
+250	Norte de África
+251	África Ocidental
+252	África Central
+253	África Oriental
+254	África Austral
+255	Ásia Ocidental
+256	Ásia Central
+257	Ásia do Sul
+258	Ásia Oriental
+259	Sudeste Asiático
+260	Voltas a rever {co} {kdy}
+261	Outro nível
+262	Praticar um pedaço
+263	contorno verdadeiro
+264	Continua do fim da tua linha de volta ao início.
+265	Continua do fim da tua linha até à outra ponta do rio.
+266	Abrir o mapa das cidades
+267	Países
+268	O que mostrar no mapa
+269	{co}: cidades
+270	Mapa das cidades: {co}. Todas as cidades estão na lista por baixo do mapa.
+271	Sabes {n} de {z}
+272	sabes
+273	{n} de {z}
+274	Quantas cidades praticar
+275	Todas ({n})
+276	Todas as cidades
+277	Ainda não desenhaste este país. O mapa das cidades vai mostrar o contorno dele.
+278	Mapa: {co}. As setas movem o ponto, Enter coloca-o.
+279	{n} de {z} certas.
+280	Está tudo no lugar.
+281	Não faz mal, tenta outra vez.
+282	o teu ponto
+283	lugar certo
+284	Tentar outra vez: {mesto}
+285	Próxima ronda
+286	Para o mapa das cidades
+287	Rever cidades: {co}
+288	Mapa da Europa com as capitais. Todos os países estão na lista por baixo do mapa.
+289	Europa · sabes {n} de {z} cidades
+290	Não foi possível carregar as cidades. Tenta outra vez.
+291	a cidade de {mesto}
+292	Cidades: Wikidata (CC0) e institutos nacionais de estatística. Fronteiras: Natural Earth.
+293	Primeiras {n}
+294	De volta à prática: {co}.
+295	Onde um nome não coube, o ponto tem o número da lista.
+296	Sabes uma cidade quando a acertas em duas rondas diferentes. Se depois a falhares, volta à prática.
+297	Falhadas: {co}.
+298	{mesto} ({km})
+299	Segue {co} com o dedo.
+300	Levanta o dedo quando quiseres e continua onde a linha acaba.
+301	Desenha passando pelos anéis. Basta mais ou menos.
+302	Desenha {co} de memória.
+303	Só este pedaço {kde}, de perto e com a linha. É só um pedaço e está feito.
+304	Já está no mapa! Os anéis ficam.
+305	Conseguiste: {co}! Bate quase tudo certo.
+306	Já está no mapa!
+307	Tenta mais uma vez por cima da linha.
+308	Tenta primeiro seguir a linha.
+309	Esse pedaço está feito.
+310	Bate certo!
+311	Fica no teu mapa.
+312	Tentar sem a linha
+313	Ir para o mapa
+314	Já sei de memória
+315	Seguir a linha
+316	Voltar ao mapa
+317	em cima à esquerda
+318	em cima
+319	em cima à direita
+320	à esquerda
+321	no meio
+322	à direita
+323	em baixo à esquerda
+324	em baixo
+325	em baixo à direita
+326	Começa aqui
+327	Escolhe o próximo país.
+328	Outro continente
+329	Outro país
+330	Mapa, já desenhado: {co}.
+331	Por hoje está feito
+332	Um país hoje. Continua a ser teu.
+333	{n} países hoje. Continuam a ser teus.

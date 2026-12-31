@@ -1,8 +1,8 @@
 1	Înapoi
 2	{n}%
-3	{n} km
-4	{n} milă
-5	{n} de mile
+3	{n} km
+4	{n} milă
+5	{n} de mile
 6	azi
 7	mâine
 8	peste {n} zi
@@ -180,7 +180,7 @@
 180	Mărimea textului
 181	Ca pe telefon
 182	Redu mișcarea
-183	Doar numărători pe acest dispozitiv. Nimic nu se trimite de la sine.
+183	Doar contoare pe acest dispozitiv. Nimic nu se trimite de la sine.
 184	Deschideri ale jocului: {spusteni}. Desene: {kresby}. Zile cu desen: {dny}.
 185	Ține statistici
 186	Șterge statisticile
