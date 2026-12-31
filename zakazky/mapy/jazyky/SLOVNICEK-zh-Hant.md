@@ -26,3 +26,7 @@ Interpunkce čínská: ，。：；「」（）、 výčet zemí 、. Mezi čín
 - UNESCO: 聯合國教科文組織世界遺產名錄. 鄂圖曼帝國, 哈布斯堡, 羅馬人.
 - Sporná místa přesně: okupovaný 被占領 / 遭…占領; Tchaj-wan (台灣), Palestina (巴勒斯坦), Kosovo (科索沃) jen jménem, bez dovětku.
 - Nejkratší délky vět jsou pro čínštinu poloviční, věty zbytečně nenatahuj.
+
+## Sjednocená jména (platí pro druhé čtení, odchylky oprav)
+Města vždy podle jmena/jmena/zh-Hant.json (雪梨, 德勒斯登, 土魯斯, 琉森, 薩爾斯堡, 布里斯本, 里茲, 雪菲爾, 札波羅熱, 米科拉伊夫, 切爾尼希夫). Přejmenovaná města: 埃馬拉萊尼 (dřív 威特班克), 姆博貝拉, 成吉思汗市 (dřív 溫都爾汗).
+尼曼河; 內里斯河; 聶伯河; 聶斯特河, Podněstří 聶斯特河沿岸; 道加瓦河; 馬士河; 窩瓦河; 太加斯河; 斗羅河; 厄波羅河; 德拉瓦河; 薩瓦河; 蒂薩河; 普魯特河; 摩拉瓦河; 瓦爾達爾河; 普里皮亞季河; 詛咒山脈; 沙爾山脈; 舒馬瓦山; 羅多彼山脈; 汝拉山; 巴納特; 西利西亞; 波希米亞; 摩拉維亞; 外西凡尼亞; 達爾馬提亞; 伯羅奔尼撒; 漢志; 波登湖; 巴拉頓湖; 鄂圖曼; UNESCO seznam 聯合國教科文組織世界遺產名錄 (na kartě smí být zkráceně 世界遺產).
