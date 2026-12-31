@@ -1,0 +1,695 @@
+# Guyana = Гаяна
+2819	věta	A tall shape with a waist: a wide coast on top, a tip at the bottom right.	Vysoký tvar s pasem: nahoře široké pobřeží, vpravo dole špička.
+2820	název kusu	Georgetown and the coast	Georgetown a pobřeží
+2821	nápověda	Go down along the river, stepping left.	Dolů podle řeky, ve schodech doleva.
+2822	název kusu	The upper Corentyne	Horní Corentyne
+2823	nápověda	Slant down to the right into a tip.	Šikmo doprava dolů do špičky.
+2824	název kusu	The Acarai Mountains	Hory Acarai
+2825	nápověda	Go left and slowly down to the southernmost point.	Doleva a zvolna dolů k nejjižnějšímu místu.
+2826	název kusu	The Takutu River	Řeka Takutu
+2827	nápověda	Go up to the left, then almost straight up.	Doleva nahoru, pak skoro rovně nahoru.
+2828	název kusu	Lethem and the Pakaraima Mountains	Lethem a hory Pakaraima
+2829	nápověda	Go up in waves, then slant left at the end.	Nahoru ve vlnách, nakonec šikmo doleva.
+2830	název kusu	The border with Venezuela	Hranice s Venezuelou
+2831	nápověda	Go up and in steps to the right to the sea.	Nahoru a ve schodech doprava k moři.
+# Venezuela = Венесуела
+2832	věta	The Caribbean on top with the notch of Lake Maracaibo, a narrow point to the Amazon at the bottom.	Nahoře Karibik se zářezem jezera Maracaibo, dole úzký cíp k Amazonii.
+2833	název kusu	Caracas and Cumaná	Caracas a Cumaná
+2834	nápověda	Go right along the coast, dipping slightly down in the middle and back.	Doprava po pobřeží, uprostřed mělce dolů a zpátky.
+2835	název kusu	The Orinoco Delta	Delta Orinoka
+2836	nápověda	Go down across the delta, bulge right and then go down in waves.	Dolů přes deltu, výběžek doprava a pak ve vlnách dolů.
+2837	název kusu	Roraima and Parima	Roraima a Parima
+2838	nápověda	Go left along the mountains and then down.	Doleva podle hor a pak dolů.
+2839	název kusu	The upper Orinoco	Horní Orinoko
+2840	nápověda	From the southernmost point, go left and then up along the river.	Od nejjižnějšího místa doleva a pak nahoru podle řeky.
+2841	název kusu	The Meta and Arauca rivers	Řeky Meta a Arauca
+2842	nápověda	Go left, with a small step up in the middle.	Doleva, uprostřed kousek nahoru.
+2843	název kusu	Táchira and Maracaibo	Táchira a Maracaibo
+2844	nápověda	Go up almost to the sea, then right and down into the lake.	Nahoru skoro k moři, pak doprava a dolů do jezera.
+2845	název kusu	Coro and Paraguaná	Coro a Paraguaná
+2846	nápověda	Go up from the lake, add the small Paraguaná bump, then down to the right.	Z jezera nahoru, malý výběžek Paraguaná, pak doprava dolů.
+# Honshu = Хонсю
+2847	věta	Japan's largest island: a long curve with Tokyo at the bottom right.	Největší ostrov Japonska: dlouhý oblouk, vpravo dole Tokio.
+2848	název kusu	Hachinohe and Sendai	Hačinohe a Sendai
+2849	nápověda	Go down the coast, ending in the bay at Sendai.	Dolů po pobřeží, nakonec do zálivu u Sendaie.
+2850	název kusu	Tokyo and Hamamatsu	Tokio a Hamamacu
+2851	nápověda	Go down to Tokyo, then left past the bays.	Dolů k Tokiu a pak doleva přes zálivy.
+2852	název kusu	The Kii Peninsula and Osaka	Poloostrov Kii a Ósaka
+2853	nápověda	Go around the peninsula: down, left and back up.	Kolem poloostrova: dolů, doleva a zase nahoru.
+2854	název kusu	Okayama and Hiroshima	Okajama a Hirošima
+2855	nápověda	Go a long way left to the end of the island.	Dlouho doleva až na konec ostrova.
+2856	název kusu	Matsue and Tottori	Macue a Tottori
+2857	nápověda	Slant up and then go a long way right.	Šikmo nahoru a pak dlouho doprava.
+2858	název kusu	Kanazawa and the Noto Peninsula	Kanazawa a poloostrov Noto
+2859	nápověda	Slant up to the right, then go around a sharp spur.	Šikmo doprava nahoru, nakonec kolem ostrého výběžku.
+2860	název kusu	Niigata and Akita	Niigata a Akita
+2861	nápověda	Go a long way up, slanting right to Aomori.	Dlouho nahoru, šikmo doprava k Aomori.
+# Hokkaido = Хоккайдо
+2862	věta	Japan's northern island, like a ray: points on the right, a curled tail at the bottom left.	Severní ostrov Japonska jako rejnok: vpravo hroty, vlevo dole zahnutý ocas.
+2863	název kusu	The Sea of Okhotsk coast	Pobřeží Ochotského moře
+2864	název kusu	Shiretoko and Nemuro	Poloostrovy Širetoko a Nemuro
+2865	nápověda	Go right to a long point, then down to the next one.	Doprava na dlouhý hrot a pak dolů k druhému.
+2866	název kusu	Kushiro and Cape Erimo	Kuširo a mys Erimo
+2867	nápověda	Go left and down to a point, then back up.	Doleva dolů na špičku a pak zpátky nahoru.
+2868	název kusu	Muroran and Hakodate	Muroran a Hakodate
+2869	nápověda	Go left around a round bay and down to Hakodate.	Doleva kolem kulatého zálivu a dolů k Hakodate.
+2870	název kusu	The west coast and Otaru	Západní pobřeží a Otaru
+2871	nápověda	Go a long way up, then right into the bay.	Dlouho nahoru, nakonec doprava do zálivu.
+2872	název kusu	Rumoi and Cape Soya	Rumoi a mys Sója
+# Kyushu = Кюсю
+2873	věta	Japan's southwestern island: ragged Nagasaki on the left, Kagoshima Bay at the bottom.	Jihozápadní ostrov Japonska: vlevo členitý poloostrov Nagasaki, dole záliv Kagošima.
+2874	název kusu	Kitakyushu and Oita	Kitakjúšú a Óita
+2875	nápověda	Go down and right around a rounded peninsula.	Dolů a doprava kolem kulatého poloostrova.
+2876	název kusu	Miyazaki	Mijazaki
+2877	název kusu	Kagoshima Bay	Záliv Kagošima
+2878	nápověda	Go left, with a deep detour up into the bay and back.	Doleva, uprostřed hluboko nahoru do zálivu a zpět.
+2879	název kusu	Kumamoto	Kumamoto
+2880	nápověda	Go up the coast, slightly right.	Nahoru po pobřeží, mírně doprava.
+2881	název kusu	Nagasaki and Sasebo	Nagasaki a Sasebo
+2882	nápověda	Go around the bay and the peninsula: up, down and then left.	Kolem zálivu a poloostrova: nahoru, dolů a pak doleva.
+2883	název kusu	Fukuoka	Fukuoka
+# Shikoku = Сікоку
+2884	věta	The smallest of Japan's four big islands. Two capes at the bottom with a bay between them.	Nejmenší ze čtyř velkých ostrovů Japonska. Dole dva mysy a mezi nimi záliv.
+2885	název kusu	Takamatsu and Tokushima	Takamacu a Tokušima
+2886	nápověda	Go right and down around the corner.	Doprava a za rohem dolů.
+2887	název kusu	Cape Muroto	Mys Muroto
+2888	nápověda	Slant down to the left to a point and then up.	Šikmo doleva dolů na špičku a pak nahoru.
+2889	název kusu	Kochi and Tosa Bay	Kóči a záliv Tosa
+2890	nápověda	Curve down to the left along the bay.	Doleva dolů obloukem podél zálivu.
+2891	název kusu	Cape Ashizuri	Mys Ašizuri
+2892	nápověda	Go down around the southernmost tip and left.	Dolů kolem nejjižnější špičky a doleva.
+2893	název kusu	Uwajima	Uwadžima
+2894	nápověda	Go up the jagged coast, slightly left.	Nahoru po zubatém pobřeží, mírně doleva.
+2895	název kusu	Matsuyama	Macujama
+2896	název kusu	The Inland Sea coast	Pobřeží Vnitřního moře
+2897	nápověda	Go a long way right, with a small bay in the middle.	Dlouho doprava, uprostřed malý záliv.
+# Kalimantan, part of Borneo = Калімантан
+2898	věta	The Indonesian part of Borneo. The border with Malaysia is on top, the rest is coast.	Indonéská část Bornea. Nahoře hranice s Malajsií, zbytek je pobřeží.
+2899	název kusu	Tarakan	Tarakan
+2900	nápověda	Go right to the sea and then down.	Doprava k moři a pak dolů.
+2901	název kusu	Samarinda and Balikpapan	Samarinda a Balikpapan
+2902	nápověda	Go around the point and then down, slanting left.	Kolem hrotu a pak dolů, šikmo doleva.
+2903	název kusu	Banjarmasin	Bandžarmasin
+2904	nápověda	Go down to the southern corner and then left.	Dolů na jižní roh a pak doleva.
+2905	název kusu	The bays of the Java Sea	Zálivy Jávského moře
+2906	nápověda	Go left along a gently wavy coast.	Doleva po mírně zvlněném pobřeží.
+2907	název kusu	Pontianak	Pontianak
+2908	nápověda	Go up and around the north-western tip at the end.	Nahoru, na konci kolem severozápadní špičky.
+2909	název kusu	The border with Sarawak	Hranice se Sarawakem
+2910	nápověda	Go right along the border, slowly up.	Doprava po hranici, zvolna nahoru.
+2911	název kusu	The border with Sabah	Hranice se Sabahem
+2912	nápověda	Slant up and to the right.	Šikmo nahoru a doprava.
+# Sumatra = Суматра
+2913	věta	A long island slanting from the top left to the bottom right.	Dlouhý ostrov šikmo zleva nahoře doprava dolů.
+2914	název kusu	Medan	Medan
+2915	název kusu	Riau and Jambi	Riau a Jambi
+2916	nápověda	Keep going right and down past the river mouths.	Dál doprava dolů, přes ústí řek.
+2917	název kusu	Palembang and Lampung	Palembang a Lampung
+2918	nápověda	Go down around a rounded bulge to the southern end.	Dolů kolem oblého výběžku až na jižní konec.
+2919	název kusu	Bengkulu	Bengkulu
+2920	název kusu	Padang	Padang
+2921	nápověda	Go a long way up and left, almost straight.	Dlouho nahoru a doleva, skoro rovně.
+2922	název kusu	Sibolga and Meulaboh	Sibolga a Meulaboh
+2923	nápověda	Keep going left and up, to the north-west.	Dál doleva a nahoru, na severozápad.
+2924	název kusu	Banda Aceh	Banda Aceh
+2925	nápověda	Go around the tip and then right.	Kolem špičky a pak doprava.
+# Western New Guinea = Західна Папуа
+2926	věta	The Indonesian half of New Guinea. A bird's head on the left, a straight border on the right.	Indonéská půlka Nové Guineje. Vlevo ptačí hlava, vpravo rovná hranice.
+2927	název kusu	Manokwari and Cenderawasih Bay	Manokwari a záliv Cenderawasih
+2928	nápověda	Go down into a large bay, then slant up to the right.	Dolů do velkého zálivu a pak šikmo doprava nahoru.
+2929	název kusu	Jayapura	Jayapura
+2930	název kusu	The border with Papua New Guinea	Hranice s Papuou-Novou Guineou
+2931	název kusu	Merauke	Merauke
+2932	nápověda	Slant up to the left, with a bump in the middle.	Šikmo doleva nahoru, uprostřed výstupek.
+2933	název kusu	Timika	Timika
+2934	název kusu	The bays near Bintuni	Zálivy u Bintuni
+2935	nápověda	Go left around the peninsula and then up.	Doleva kolem poloostrova a pak nahoru.
+2936	název kusu	Sorong and the Bird's Head	Sorong a Ptačí hlava
+2937	nápověda	Curve right over the top of the head.	Obloukem doprava přes temeno hlavy.
+# Sulawesi = Сулавесі
+2938	věta	Four long peninsulas, a little like the letter K.	Čtyři dlouhé poloostrovy, trochu jako písmeno K.
+2939	název kusu	Poso and Luwuk	Poso a Luwuk
+2940	nápověda	Go down into the bay, then right to the end of the arm.	Dolů do zálivu a pak doprava na konec ramene.
+2941	název kusu	The Gulf of Tolo and Kendari	Záliv Tolo a Kendari
+2942	nápověda	Go left into the gulf, then down, slanting right.	Doleva do zálivu a pak dolů, šikmo doprava.
+2943	název kusu	Kolaka	Kolaka
+2944	nápověda	Go left and then up into the gulf.	Doleva a pak nahoru do zálivu.
+2945	název kusu	The Gulf of Bone	Záliv Bone
+2946	nápověda	Go down the narrow peninsula.	Dolů po úzkém poloostrově.
+2947	název kusu	Makassar and Palu	Makassar a Palu
+2948	nápověda	Go a long way up the whole west coast.	Dlouho nahoru po celém západním pobřeží.
+2949	název kusu	The northern arm	Severní rameno
+2950	nápověda	Go right along the top of the narrow arm.	Doprava po horní straně úzkého ramene.
+2951	název kusu	Manado and Gorontalo	Manado a Gorontalo
+2952	nápověda	Go around the tip at Manado, then a long way left.	Kolem špičky u Manada a pak dlouho doleva.
+# Java = Ява
+2953	věta	A narrow island on its side. Jakarta at the top left, Surabaya on the right.	Úzký ostrov na ležato. Vlevo nahoře Jakarta, vpravo Surabaya.
+2954	název kusu	Jakarta and Cirebon	Jakarta a Cirebon
+2955	název kusu	Semarang	Semarang
+2956	nápověda	Go right over the bump of the Muria Peninsula.	Doprava přes hrb poloostrova Muria.
+2957	název kusu	Surabaya and Banyuwangi	Surabaya a Banyuwangi
+2958	nápověda	Go right and then down to the end of the island.	Doprava a pak dolů na konec ostrova.
+2959	název kusu	Malang, Yogyakarta and Cilacap	Malang, Yogyakarta a Cilacap
+2960	název kusu	The Sunda Strait	Sundský průliv
+2961	nápověda	Go a short way left and up.	Krátce doleva a nahoru.
+# Luzon = Лусон
+2962	věta	Broad at the top with a narrow tail below. Manila Bay is halfway down on the left.	Nahoře široký, dole úzký ocas. Uprostřed vlevo záliv s Manilou.
+2963	název kusu	Aparri and the north-east corner	Aparri a severovýchodní roh
+2964	nápověda	Go right to the corner and then down.	Doprava na roh a pak dolů.
+2965	název kusu	Baler and Infanta	Baler a Infanta
+2966	název kusu	Daet and Caramoan	Daet a Caramoan
+2967	nápověda	Go right along the ragged peninsula.	Doprava po členitém poloostrově.
+2968	název kusu	Legazpi and Sorsogon	Legazpi a Sorsogon
+2969	nápověda	Go down to the end of the tail, then up and left.	Dolů na konec ocasu a pak nahoru, doleva.
+2970	název kusu	Bondoc and Batangas	Bondoc a Batangas
+2971	nápověda	Go down and up around a narrow tip, then left.	Kolem úzké špičky dolů a nahoru, pak doleva.
+2972	název kusu	Manila and Bataan	Manila a Bataan
+2973	nápověda	Go into Manila Bay, then a long way up.	Do Manilského zálivu a pak dlouho nahoru.
+2974	název kusu	Dagupan and Vigan	Dagupan a Vigan
+# Mindanao = Мінданао
+2975	věta	The second largest Philippine island. Zamboanga juts out on the left, Davao Gulf is below.	Druhý největší ostrov Filipín. Vlevo dlouhý poloostrov Zamboanga, dole záliv Davao.
+2976	název kusu	Mati and Davao Gulf	Mati a záliv Davao
+2977	nápověda	Go down to a point, then up into the gulf and left.	Dolů na špičku, pak nahoru do zálivu a doleva.
+2978	název kusu	General Santos	General Santos
+2979	nápověda	Go down to the southern tip and then left.	Dolů k jižní špičce a pak doleva.
+2980	název kusu	Cotabato	Cotabato
+2981	nápověda	Go up the coast, slanting left.	Nahoru po pobřeží, šikmo doleva.
+2982	název kusu	Pagadian	Pagadian
+2983	nápověda	Go left past the bays and down to Zamboanga.	Doleva přes zálivy a dolů k Zamboanze.
+2984	název kusu	Zamboanga and Dipolog	Zamboanga a Dipolog
+2985	nápověda	Go up and right around the peninsula.	Nahoru a doprava kolem poloostrova.
+2986	název kusu	Iligan and Cagayan de Oro	Iligan a Cagayan de Oro
+2987	nápověda	Go right and up past two bays.	Doprava nahoru přes dva zálivy.
+2988	název kusu	Butuan and Surigao	Butuan a Surigao
+2989	nápověda	Go up to Surigao, then a long way down.	Nahoru k Surigau a pak dlouho dolů.
+# Negros = Негрос
+2990	věta	An island in the middle of the Philippines, shaped like a boot or a sock.	Ostrov ve středu Filipín, vypadá jako bota nebo ponožka.
+2991	název kusu	San Carlos	San Carlos
+2992	název kusu	Bais	Bais
+2993	název kusu	Dumaguete and the southern tip	Dumaguete a jižní cíp
+2994	nápověda	Go around the bottom of the island: down, left and up.	Kolem spodku ostrova: dolů, doleva a nahoru.
+2995	název kusu	Sipalay	Sipalay
+2996	nápověda	Slant up to the left to the westernmost point.	Šikmo doleva nahoru k nejzápadnějšímu místu.
+2997	název kusu	Binalbagan	Binalbagan
+2998	nápověda	Go right and then up.	Doprava a pak nahoru.
+2999	název kusu	Bacolod and Cadiz	Bacolod a Cadiz
+3000	nápověda	Go up and curve right over the top.	Nahoru a obloukem doprava přes vršek.
+# Samar = Самар
+3001	věta	An island in the east of the Philippines, broad on top and narrow below.	Ostrov na východě Filipín, nahoře široký a dole zúžený.
+3002	název kusu	Catarman	Catarman
+3003	nápověda	Go right, almost level.	Doprava, skoro vodorovně.
+3004	název kusu	The east coast	Východní pobřeží
+3005	název kusu	Guiuan	Guiuan
+3006	nápověda	Go down to a narrow tip and then left.	Dolů na úzkou špičku a pak doleva.
+3007	název kusu	Basey	Basey
+3008	nápověda	Go left and up past a spur.	Doleva a nahoru přes výběžek.
+3009	název kusu	Catbalogan and Calbayog	Catbalogan a Calbayog
+# Malaysian Borneo = Східна Малайзія
+3010	věta	Sarawak and Sabah: a narrow strip along the sea, wider at the top right. Brunei is a notch.	Sarawak a Sabah: úzký pás podél moře, vpravo nahoře se rozšíří. Brunej je zářez nahoře.
+3011	název kusu	Sandakan and Lahad Datu	Sandakan a Lahad Datu
+3012	nápověda	Slant down to the right to a spur, then back left.	Šikmo doprava dolů na výběžek a pak zpátky doleva.
+3013	název kusu	Tawau and the Sabah border	Tawau a hranice Sabahu
+3014	nápověda	Go left, almost level.	Doleva, skoro vodorovně.
+3015	název kusu	The mountains on the Kalimantan border	Hory na hranici s Kalimantanem
+3016	nápověda	Go down, slanting left.	Dolů, šikmo doleva.
+3017	název kusu	The southern border of Sarawak	Jižní hranice Sarawaku
+3018	nápověda	Go left, slightly down at the end.	Doleva, na konci mírně dolů.
+3019	název kusu	Kuching	Kuching
+3020	nápověda	Go left and up to the sea, then right.	Doleva nahoru k moři a pak doprava.
+3021	název kusu	Bintulu and Miri	Bintulu a Miri
+3022	nápověda	Slant up to the right as far as Brunei.	Šikmo doprava nahoru až k Bruneji.
+3023	název kusu	Kota Kinabalu	Kota Kinabalu
+# Peninsular Malaysia = Західна Малайзія
+3024	věta	A drop pointing down. Thailand on top, Singapore at the bottom, Kuala Lumpur on the left.	Kapka špičkou dolů. Nahoře hranice s Thajskem, dole Singapur, vlevo Kuala Lumpur.
+3025	název kusu	The border with Thailand	Hranice s Thajskem
+3026	nápověda	Go right along the border, with a dip down in the middle.	Doprava po hranici, uprostřed zářez dolů.
+3027	název kusu	Kota Bharu and Kuala Terengganu	Kota Bharu a Kuala Terengganu
+3028	název kusu	Kuantan	Kuantan
+3029	název kusu	Mersing and Johor Bahru	Mersing a Johor Bahru
+3030	nápověda	Go down and right to the southern tip, then left.	Dolů a doprava k jižní špičce, pak doleva.
+3031	název kusu	Malacca	Malacca
+3032	název kusu	Klang and Kuala Lumpur	Klang a Kuala Lumpur
+3033	nápověda	Go up, slightly left.	Nahoru, mírně doleva.
+3034	název kusu	Penang and Alor Setar	Penang a Alor Setar
+3035	nápověda	Go up to the border.	Nahoru až k hranici.
+# Mauritius = Маврикій
+3036	věta	A small rounded island in the Indian Ocean, narrower on top than at the bottom.	Malý oblý ostrov v Indickém oceánu, nahoře užší než dole.
+3037	nápověda	Go down in a gentle curve to the right.	Dolů, mírný oblouk doprava.
+3038	název kusu	Mahébourg	Mahébourg
+3039	název kusu	Souillac	Souillac
+3040	nápověda	Go left along the south coast.	Doleva po jižním pobřeží.
+3041	název kusu	Le Morne	Le Morne
+3042	nápověda	Go up around the south-western corner.	Nahoru kolem jihozápadního rohu.
+3043	název kusu	Tamarin	Tamarin
+3044	název kusu	Port Louis	Port Louis
+3045	název kusu	Grand Baie	Grand Baie
+3046	nápověda	Curve right over the top of the island and down.	Obloukem doprava přes sever ostrova a dolů.
+# Zealand = Зеландія
+3047	věta	Denmark's largest island. Copenhagen lies on the right by the sea, with a fjord on top.	Největší dánský ostrov. Vpravo u moře leží Kodaň, nahoře fjord.
+3048	název kusu	Copenhagen and Køge	Kodaň a Køge
+3049	nápověda	Go down past Copenhagen and then left into the bay.	Dolů kolem Kodaně a pak doleva do zálivu.
+3050	název kusu	Stevns	Stevns
+3051	nápověda	Go right around a rounded bulge and down.	Doprava kolem oblého výběžku a dolů.
+3052	název kusu	Vordingborg and Næstved	Vordingborg a Næstved
+3053	nápověda	Go around the southern end and left.	Kolem jižního konce a doleva.
+3054	název kusu	Korsør and Kalundborg	Korsør a Kalundborg
+3055	název kusu	Odsherred	Odsherred
+3056	název kusu	Isefjord	Fjord Isefjord
+3057	nápověda	Go down into the fjord and back up.	Dolů do fjordu a zpátky nahoru.
+3058	název kusu	Gilleleje and Helsingør	Gilleleje a Helsingør
+3059	nápověda	Curve right over the top of the island.	Obloukem doprava přes sever ostrova.
+# Funen = Фюн
+3060	věta	A Danish island between Jutland and Zealand, rounded like a potato. A fjord at the top right.	Dánský ostrov mezi Jutskem a Sjællandem, oblý jako brambora. Vpravo nahoře fjord k Odense.
+3061	název kusu	Odense and its fjord	Odense a její fjord
+3062	nápověda	Go right, down into the fjord and back up.	Doprava, dolů do fjordu a zpátky nahoru.
+3063	název kusu	Kerteminde and Nyborg	Kerteminde a Nyborg
+3064	nápověda	Go down, slanting right.	Dolů, šikmo doprava.
+3065	název kusu	Svendborg	Svendborg
+3066	nápověda	Go down and then curve left.	Dolů a pak obloukem doleva.
+3067	název kusu	Faaborg	Faaborg
+3068	název kusu	Helnæs	Helnæs
+3069	nápověda	Go up around a small peninsula and left.	Nahoru kolem malého poloostrova a doleva.
+3070	název kusu	Assens	Assens
+3071	nápověda	Go up, slanting left.	Nahoru, šikmo doleva.
+3072	název kusu	Middelfart and Bogense	Middelfart a Bogense
+3073	nápověda	Go right across the north, slowly up.	Doprava přes sever, zvolna nahoru.
+# Saaremaa = Сааремаа
+3074	věta	Estonia's largest island, with the narrow Sõrve tail at the bottom left.	Největší estonský ostrov, dole vlevo úzký ocas Sõrve.
+3075	název kusu	Leisi and Orissaare	Leisi a Orissaare
+3076	název kusu	Pöide	Pöide
+3077	název kusu	Kuressaare	Kuressaare
+3078	nápověda	Go left and then down the tail.	Doleva a pak dolů po ocasu.
+3079	název kusu	Cape Sõrve	Mys Sõrve
+3080	nápověda	Go around the bottom tip and back up.	Kolem spodní špičky a zpátky nahoru.
+3081	název kusu	Lümanda	Lümanda
+3082	nápověda	Go left and up past the bays.	Doleva a nahoru přes zálivy.
+3083	název kusu	Vilsandi	Vilsandi
+3084	nápověda	Go up a short way and then right.	Krátce nahoru a pak doprava.
+3085	název kusu	Mustjala	Mustjala
+3086	nápověda	Go right and up along a bumpy coast.	Doprava nahoru přes hrbolaté pobřeží.
+# Vanua Levu = Вануа-Леву
+3087	věta	Fiji's second largest island, narrow and slanting. A long bay cuts into it on the right.	Druhý největší ostrov Fidži, úzký a šikmý. Vpravo ho rozřezává dlouhý záliv.
+3088	název kusu	Natewa Bay	Záliv Natewa
+3089	nápověda	Slant down to the left into a long bay.	Šikmo doleva dolů do dlouhého zálivu.
+3090	název kusu	The Natewa Peninsula	Poloostrov Natewa
+3091	nápověda	Go back right and up, then down at the end.	Zpátky doprava a nahoru, na konci dolů.
+3092	název kusu	The south of the Natewa Peninsula	Jih poloostrova Natewa
+3093	název kusu	Savusavu	Savusavu
+3094	nápověda	Go left along a wavy coast, slowly down.	Doleva po zvlněném pobřeží, zvolna dolů.
+3095	název kusu	Bua	Bua
+3096	nápověda	Go around the western end, up and right.	Kolem západního konce nahoru a doprava.
+3097	název kusu	Labasa	Labasa
+# New Britain = Нова Британія
+3098	věta	An island of Papua New Guinea like a bent roll, its raised end with Rabaul at the top right.	Ostrov Papuy-Nové Guineje jako prohnutý rohlík, vpravo nahoře zvednutý konec s Rabaulem.
+3099	název kusu	Jacquinot Bay	Záliv Jacquinot
+3100	název kusu	Kandrian	Kandrian
+3101	název kusu	Cape Gloucester	Mys Gloucester
+3102	název kusu	Kimbe and the Willaumez Peninsula	Kimbe a poloostrov Willaumez
+3103	nápověda	Go up and down around a narrow spur, then right.	Kolem úzkého výběžku nahoru a dolů, pak doprava.
+3104	název kusu	Open Bay	Záliv Open
+3105	název kusu	Rabaul	Rabaul
+3106	nápověda	Go around the northern end, right and down.	Kolem severního konce doprava a dolů.
+# Bioko = Біоко
+3107	věta	A volcanic island of Equatorial Guinea. The capital, Malabo, is at the top.	Sopečný ostrov Rovníkové Guineje. Nahoře leží hlavní město Malabo.
+3108	název kusu	Malabo	Malabo
+3109	název kusu	Riaba	Riaba
+3110	název kusu	The south-east coast	Jihovýchodní pobřeží
+3111	nápověda	Keep going down and left to the southern end.	Dál dolů, doleva k jižnímu konci.
+3112	název kusu	Ureka	Ureka
+3113	název kusu	Luba	Luba
+3114	nápověda	Go up and then right into the bay.	Nahoru a pak doprava do zálivu.
+3115	nápověda	Go a long way up, slanting right.	Dlouho nahoru, šikmo doprava.
+# Baffin Island = Баффінова Земля
+3116	věta	Canada's largest island, facing Greenland. Two bays cut into it at the bottom right.	Největší ostrov Kanady, leží naproti Grónsku. Vpravo dole ho rozřezávají dva zálivy.
+3117	název kusu	The Baffin Bay coast	Pobřeží Baffinova moře
+3118	název kusu	Pangnirtung and Cumberland Sound	Pangnirtung a záliv Cumberland
+3119	nápověda	Go down around the corner, then left and up into the sound.	Dolů kolem rohu a pak doleva nahoru do zálivu.
+3120	název kusu	The Hall Peninsula	Poloostrov Hall
+3121	nápověda	Go down, slanting right to the southern tip.	Dolů, šikmo doprava k jižnímu cípu.
+3122	název kusu	Kimmirut and Kinngait	Kimmirut a Kinngait
+3123	nápověda	Go a long way left and up along the southern coast.	Dlouho doleva nahoru po jižním pobřeží.
+3124	název kusu	The Foxe Peninsula	Poloostrov Foxe
+3125	nápověda	Go around the spur, then right and up.	Kolem výběžku a pak doprava nahoru.
+3126	název kusu	The Foxe Basin coast	Pobřeží zálivu Foxe
+3127	nápověda	Go a long way left and up.	Dlouho doleva nahoru.
+3128	název kusu	Arctic Bay and Pond Inlet	Arctic Bay a Pond Inlet
+3129	nápověda	Go up around the north of the island, then right and down.	Nahoru kolem severu ostrova a pak doprava dolů.
+# United States = Сполучені Штати
+# Jména: New York City = Нью-Йорк; Los Angeles = Лос-Анджелес; Chicago = Чикаго; Houston = Х’юстон; Washington, D.C. = Вашингтон; Phoenix = Фінікс; San Antonio = Сан-Антоніо; San Diego = Сан-Дієго; Dallas = Даллас; San Jose = Сан-Хосе; Jacksonville = Джексонвілл; Columbus = Колумбус; Indianapolis = Індіанаполіс; Charlotte = Шарлотт; Seattle = Сіетл
+3130	věta	A long straight border on top, Florida at the bottom right, the tip of Texas. No Alaska or Hawaii.	Nahoře dlouhá rovná hranice, vpravo dole Florida, dole cíp Texasu. Bez Aljašky a Havaje.
+3131	název kusu	The border with Canada	Hranice s Kanadou
+3132	nápověda	A long, almost straight line to the right, bowed slightly down.	Dlouhá, skoro rovná čára doprava, mírně prohnutá dolů.
+3133	název kusu	The Great Lakes and Maine	Velká jezera a Maine
+3134	nápověda	Go down around the lakes to Detroit, then in steps up to the right.	Dolů kolem jezer k Detroitu, pak ve schodech doprava nahoru.
+3135	název kusu	New York and the Carolinas	New York a Karolíny
+3136	název kusu	Florida	Florida
+3137	nápověda	Go down to the tip of Florida and back up.	Dolů k mysu Floridy a zase nahoru.
+3138	název kusu	New Orleans and Texas	New Orleans a Texas
+3139	nápověda	Go left along the gulf, down to the tip of Texas, then slant up.	Doleva po zálivu, cíp Texasu dolů a pak šikmo nahoru.
+3140	název kusu	California and Oregon	Kalifornie a Oregon
+3141	nápověda	Go left to San Diego, then curve up along the coast.	Doleva k San Diegu, pak obloukem nahoru po pobřeží.
+# Canada = Канада
+3142	věta	Deep Hudson Bay in the middle of the top, a straight border below. No Arctic islands.	Uprostřed nahoře hluboký Hudsonův záliv, dole rovná hranice. Bez arktických ostrovů.
+3143	název kusu	The Arctic coast	Arktické pobřeží
+3144	nápověda	Go right in waves, with one tooth pointing up.	Doprava ve vlnách, jeden zub nahoru.
+3145	název kusu	Hudson Bay, west side	Hudsonův záliv, západ
+3146	nápověda	Go down, then slant right to the bottom of the bay.	Dolů a pak šikmo doprava až na dno zálivu.
+3147	název kusu	Quebec and Labrador	Québec a Labrador
+3148	nápověda	Go up out of Hudson Bay, then down to the right to the Atlantic.	Nahoru z Hudsonova zálivu a pak doprava dolů k Atlantiku.
+3149	název kusu	Montreal and the Great Lakes	Montréal a Velká jezera
+3150	nápověda	Go down to the left to the southernmost tip, then back up around the lakes.	Doleva dolů k nejjižnějšímu cípu, pak zpátky nahoru kolem jezer.
+3151	název kusu	The border with the United States	Hranice s USA
+3152	nápověda	A long, almost straight line to the left.	Dlouhá, skoro rovná čára doleva.
+3153	název kusu	Vancouver and British Columbia	Vancouver a Britská Kolumbie
+3154	nápověda	Go up along the coast and around Alaska.	Nahoru po pobřeží a kolem Aljašky.
+3155	název kusu	Yukon and the Mackenzie Delta	Yukon a delta Mackenzie
+3156	nápověda	Slant up to the northernmost point, then down to the right.	Šikmo nahoru k nejsevernějšímu místu, pak doprava dolů.
+# Greenland = Гренландія
+3157	věta	Wide on top, pointed below, without the fjords. A self-governing part of the Danish Realm.	Nahoře široké, dole do špičky. Fjordy jsou vynechané. Samosprávná část Dánského království.
+3158	název kusu	The north-east corner	Severovýchodní cíp
+3159	nápověda	From the northernmost point, go right and down.	Od nejsevernějšího místa doprava a dolů.
+3160	název kusu	The eastern fjords	Fjordy na východě
+3161	nápověda	Go down and to the right, with a notch to the left in the middle.	Dolů a doprava, uprostřed zářez doleva.
+3162	název kusu	The coast facing Iceland	Pobřeží u Islandu
+3163	název kusu	Tasiilaq	Tasiilaq
+3164	nápověda	Go down to the southernmost point, moving left.	Dolů až k nejjižnějšímu místu, cestou doleva.
+3165	název kusu	Nuuk	Nuuk
+3166	nápověda	Go left and then up along the coast.	Doleva a pak nahoru po pobřeží.
+3167	název kusu	Ilulissat and Upernavik	Ilulissat a Upernavik
+3168	nápověda	Go a long way up, then left at the end.	Dlouho nahoru, na konci doleva.
+3169	název kusu	Qaanaaq and the north coast	Qaanaaq a severní pobřeží
+# Guatemala = Гватемала
+3170	věta	The boxy chimney of Petén on top, the Pacific curve below, a short stretch of Caribbean on the right.	Nahoře hranatý komín Petén, dole oblouk Tichého oceánu, vpravo malý kousek Karibiku.
+3171	název kusu	The top of Petén	Petén nahoře
+3172	název kusu	The border with Belize	Hranice s Belize
+3173	název kusu	Puerto Barrios	Puerto Barrios
+3174	nápověda	Go right to the sea, then slant down to the left.	Doprava k moři, pak šikmo doleva dolů.
+3175	název kusu	The Pacific coast	Tichý oceán
+3176	nápověda	Go down to the southernmost point, then curve up to the left.	Dolů k nejjižnějšímu místu, pak obloukem doleva nahoru.
+3177	název kusu	The border with Mexico	Hranice s Mexikem
+3178	nápověda	Go up, first straight and then slanting right.	Nahoru, nejdřív rovně a pak šikmo doprava.
+3179	název kusu	Huehuetenango	Huehuetenango
+3180	nápověda	Go straight right and a little up.	Rovně doprava a kousek nahoru.
+3181	název kusu	The Usumacinta River	Řeka Usumacinta
+3182	nápověda	Slant up to the left, make a tooth, then go straight up.	Šikmo doleva nahoru, zub a pak rovně nahoru.
+# Belize = Беліз
+3183	věta	A tall narrow strip: a straight line on the left, the sea on the right. No islands.	Vysoký úzký pruh: vlevo rovná čára, vpravo moře. Bez ostrovů.
+3184	název kusu	Corozal	Corozal
+3185	nápověda	Go right around the bay and then down the coast.	Doprava kolem zálivu a pak dolů po pobřeží.
+3186	název kusu	Belize City and Dangriga	Belize City a Dangriga
+3187	nápověda	Go down, with a small nose to the right at the start.	Dolů, na začátku malý nos doprava.
+3188	název kusu	Punta Gorda	Punta Gorda
+3189	název kusu	The border with Guatemala	Hranice s Guatemalou
+3190	nápověda	Go a long way straight up.	Dlouho rovně nahoru.
+3191	název kusu	The Hondo River	Řeka Hondo
+# El Salvador = Сальвадор
+3192	věta	A low flat shape with a long Pacific coast below and the Gulf of Fonseca at the bottom right.	Nízký ležatý tvar, dole dlouhé pobřeží Tichého oceánu, vpravo dole záliv Fonseca.
+3193	název kusu	Chalatenango	Chalatenango
+3194	název kusu	Morazán	Morazán
+3195	nápověda	Go up a little and then right in waves.	Kousek nahoru a pak ve vlnách doprava.
+3196	název kusu	La Unión and the Gulf of Fonseca	La Unión a záliv Fonseca
+3197	nápověda	Go down to the gulf and then left along the coast.	Dolů k zálivu a pak doleva po pobřeží.
+3198	název kusu	Usulután	Usulután
+3199	nápověda	Go slowly up to the left along the coast.	Zvolna doleva nahoru po pobřeží.
+3200	název kusu	La Libertad and Acajutla	La Libertad a Acajutla
+3201	název kusu	Ahuachapán	Ahuachapán
+3202	nápověda	Slant up to the right along Guatemala.	Šikmo doprava nahoru podle Guatemaly.
+3203	název kusu	Metapán	Metapán
+3204	nápověda	Go up to the northernmost point and right.	Nahoru k nejsevernějšímu místu a doprava.
+# Honduras = Гондурас
+3205	věta	A wide triangle with a long Caribbean coast on top and just a short stretch of Pacific below.	Široký trojúhelník: nahoře dlouhé karibské pobřeží, dole jen krátký kousek Tichého oceánu.
+3206	název kusu	Trujillo and La Mosquitia	Trujillo a Moskitia
+3207	nápověda	Go right along the coast and slant down to the cape.	Doprava po pobřeží a šikmo dolů k mysu.
+3208	název kusu	The Coco River	Řeka Coco
+3209	nápověda	Go left and slightly down along the river.	Doleva a mírně dolů podle řeky.
+3210	název kusu	Mountains by Nicaragua	Hory u Nikaraguy
+3211	název kusu	Choluteca and the Gulf of Fonseca	Choluteca a záliv Fonseca
+3212	nápověda	Go down to the southernmost point and then left to the sea.	Dolů k nejjižnějšímu místu a pak doleva k moři.
+3213	název kusu	The border with El Salvador	Hranice se Salvadorem
+3214	nápověda	Go up and to the left in waves.	Nahoru a ve vlnách doleva.
+3215	nápověda	Slant up to the right to the Caribbean.	Šikmo doprava nahoru až ke Karibiku.
+3216	název kusu	La Ceiba	La Ceiba
+3217	nápověda	Go almost straight right along the coast.	Skoro rovně doprava po pobřeží.
+# Nicaragua = Нікарагуа
+3218	věta	A triangle: a straight Caribbean coast on the right, the slanting Pacific at the bottom left.	Trojúhelník: vpravo rovné karibské pobřeží, vlevo dole šikmý Tichý oceán.
+3219	název kusu	Bilwi	Bilwi
+3220	nápověda	Go down the Caribbean coast.	Dolů po karibském pobřeží.
+3221	název kusu	Bluefields	Bluefields
+3222	nápověda	Go down the coast, slightly left halfway.	Dolů po pobřeží, v půlce mírně doleva.
+3223	název kusu	The San Juan River	Řeka San Juan
+3224	nápověda	Go left and slowly up.	Doleva a zvolna nahoru.
+3225	nápověda	A long slanting line up to the left.	Dlouhá šikmá čára doleva nahoru.
+3226	název kusu	The Gulf of Fonseca	Záliv Fonseca
+3227	nápověda	Go right and up in steps.	Doprava a ve schodech nahoru.
+3228	název kusu	Mountains by Honduras	Hory u Hondurasu
+3229	nápověda	Go up to the right in waves.	Ve vlnách doprava nahoru.
+3230	nápověda	Make a shallow dip down, then go slowly up to the right.	Mělký oblouk dolů, pak zvolna nahoru doprava.
+# Costa Rica = Коста-Рика
+3231	věta	A slanting strip with the Nicoya Peninsula on the left and the Osa Peninsula at the bottom.	Šikmý pruh: vlevo poloostrov Nicoya, dole poloostrov Osa.
+3232	název kusu	The border with Nicaragua	Hranice s Nikaraguou
+3233	nápověda	Go right in waves, then up a little to the sea.	Doprava ve vlnách, nakonec kousek nahoru k moři.
+3234	název kusu	Limón	Limón
+3235	nápověda	Slant down to the right along the Caribbean.	Šikmo doprava dolů po Karibiku.
+3236	název kusu	The border with Panama	Hranice s Panamou
+3237	nápověda	Go left, down in steps and then up to the left.	Doleva, dolů ve schodech a pak doleva nahoru.
+3238	název kusu	The Osa Peninsula	Poloostrov Osa
+3239	název kusu	Quepos and Jacó	Quepos a Jacó
+3240	název kusu	The Gulf of Nicoya	Záliv Nicoya
+3241	nápověda	Go up to the left into the gulf, turn down and head left past the cape.	Do zálivu doleva nahoru, otoč se dolů a za mysem doleva.
+3242	název kusu	Guanacaste	Guanacaste
+3243	nápověda	Go up the coast, with a tooth to the left at the end.	Nahoru po pobřeží, na konci zub doleva.
+# Panama = Панама
+3244	věta	An S lying on its side: the left part bends down, the right part up. The canal is in the middle.	Ležaté S: vlevo prohnuté dolů, vpravo nahoru. Uprostřed průplav.
+3245	název kusu	Guna Yala	Guna Yala
+3246	nápověda	Go right and slightly down along the coast.	Doprava a mírně dolů po pobřeží.
+3247	název kusu	The border with Colombia	Hranice s Kolumbií
+3248	nápověda	Curve down and then left.	Obloukem dolů a pak doleva.
+3249	název kusu	Darién and the Gulf of Panama	Darién a Panamský záliv
+3250	nápověda	Slant up to the left around the gulf.	Šikmo doleva nahoru kolem zálivu.
+3251	název kusu	Panama City and Azuero	Panama City a Azuero
+3252	nápověda	Go down to the left, then around the Azuero Peninsula.	Doleva dolů, pak kolem poloostrova Azuero.
+3253	název kusu	Santiago and David	Santiago a David
+3254	název kusu	Bocas del Toro	Bocas del Toro
+3255	nápověda	Go up along Costa Rica, then down to the right around the lagoon.	Nahoru podle Kostariky, pak doprava dolů kolem laguny.
+3256	název kusu	Colón	Colón
+3257	nápověda	Curve up to the right to the northernmost point.	Obloukem doprava nahoru až k nejsevernějšímu místu.
+# Haiti = Гаїті
+3258	věta	A mouth open to the left: a short peninsula on top, a long one below. No Gonâve Island.	Otevřená tlama doleva: nahoře krátký, dole dlouhý poloostrov. Bez ostrova Gonâve.
+3259	název kusu	The Dominican border	Hranice s Dominikánskou republikou
+3260	nápověda	Go down in waves, then left at the end.	Dolů ve vlnách, na konci doleva.
+3261	název kusu	Jacmel	Jacmel
+3262	nápověda	Go down to the sea and then a long way left.	Dolů k moři a pak dlouho doleva.
+3263	název kusu	Les Cayes	Les Cayes
+3264	nápověda	Go down around the cape, left and curve up.	Dolů kolem mysu, doleva a obloukem nahoru.
+3265	název kusu	Jérémie	Jérémie
+3266	název kusu	Port-au-Prince	Port-au-Prince
+3267	nápověda	Go right to the bottom of the bay, then up to the left.	Doprava na dno zálivu, pak doleva nahoru.
+3268	název kusu	Gonaïves	Gonaïves
+3269	nápověda	Go up and then left to the cape.	Nahoru a pak doleva k mysu.
+3270	název kusu	Cap-Haïtien	Cap-Haïtien
+3271	nápověda	Go up and to the right, then slightly down past the northernmost point.	Nahoru a doprava, za nejsevernějším místem mírně dolů.
+# Dominican Republic = Домініканська Республіка
+3272	věta	It narrows to the right, with the thumb of Samaná at the top right and a tip at the bottom left.	Vpravo se tvar zužuje, vpravo nahoře palec Samaná, vlevo dole špička.
+3273	název kusu	The Samaná Peninsula	Poloostrov Samaná
+3274	nápověda	Go down, make a thumb to the right and come back left.	Dolů, palec doprava a zpátky doleva.
+3275	název kusu	Punta Cana	Punta Cana
+3276	nápověda	Go down to the right to the easternmost point, then down past it.	Doprava dolů k nejvýchodnějšímu místu a za ním dolů.
+3277	název kusu	La Romana	La Romana
+3278	nápověda	Go left along the coast.	Doleva po pobřeží.
+3279	název kusu	Santo Domingo and Barahona	Santo Domingo a Barahona
+3280	nápověda	Go left and then slant down to the southernmost point.	Doleva a pak šikmo dolů k nejjižnějšímu místu.
+3281	název kusu	Pedernales	Pedernales
+3282	název kusu	The border with Haiti	Hranice s Haiti
+3283	název kusu	Puerto Plata	Puerto Plata
+3284	nápověda	Go right along the coast, highest in the middle.	Doprava po pobřeží, uprostřed nejvýš.
+# Jamaica = Ямайка
+3285	věta	An oval lying down, with a tip on the right and a bay at the bottom.	Ležatý ovál se špičkou vpravo a zálivem dole.
+3286	název kusu	Montego Bay and Ocho Rios	Montego Bay a Ocho Rios
+3287	nápověda	Go right and slowly down.	Doprava a zvolna dolů.
+3288	název kusu	Port Antonio	Port Antonio
+3289	název kusu	Morant Point	Morant Point
+3290	nápověda	Go down into the tip and back left.	Dolů do špičky a zpátky doleva.
+3291	název kusu	Kingston	Kingston
+3292	nápověda	Go left along the coast, with a small notch at the end.	Doleva po pobřeží, na konci malý zářez.
+3293	název kusu	Portland Point	Portland Point
+3294	nápověda	Go down briefly to the southernmost point and up to the left.	Krátce dolů k nejjižnějšímu místu a doleva nahoru.
+3295	název kusu	Black River	Black River
+3296	nápověda	Go left and then up in steps.	Doleva a pak ve schodech nahoru.
+3297	název kusu	Negril	Negril
+3298	nápověda	Go left to the westernmost point, then up and right.	Doleva k nejzápadnějšímu místu, pak nahoru a doprava.
+# Trinidad and Tobago = Тринідад і Тобаго
+3299	věta	Only Trinidad is drawn: almost a rectangle with two spurs to the left. No Tobago.	Kreslí se jen Trinidad: skoro obdélník se dvěma výběžky doleva. Bez Tobaga.
+3300	název kusu	Matura	Matura
+3301	nápověda	Slant down to the left, then go straight down.	Šikmo doleva dolů, pak rovně dolů.
+3302	název kusu	Mayaro	Mayaro
+3303	nápověda	Go down, then left at the end.	Dolů, na konci doleva.
+3304	název kusu	Moruga	Moruga
+3305	název kusu	Cedros	Cedros
+3306	nápověda	Go around the long spur: left and then up to the right.	Obejdi dlouhý výběžek: doleva a pak doprava nahoru.
+3307	název kusu	San Fernando	San Fernando
+3308	nápověda	Go right and then up along the gulf.	Doprava a pak nahoru po zálivu.
+3309	název kusu	Port of Spain	Port of Spain
+3310	nápověda	Go up to the left to the spur and then right.	Nahoru doleva k výběžku a pak doprava.
+3311	název kusu	The north coast	Severní pobřeží
+3312	nápověda	Go almost straight right, slightly up.	Skoro rovně doprava, mírně nahoru.
+# Tasmania = Тасманія
+3313	věta	A heart-shaped island south of the mainland.	Ostrov ve tvaru srdce pod Austrálií.
+3314	název kusu	The northwest coast	Severozápadní pobřeží
+3315	nápověda	Go right.	Doprava.
+3316	název kusu	Launceston	Launceston
+3317	nápověda	Go right, a medium stretch.	Doprava, středně dlouhý kus.
+3318	název kusu	Hobart	Hobart
+3319	nápověda	Wind down to the left.	Klikatě šikmo doleva dolů.
+3320	název kusu	The Southwest Wilderness	Jihozápadní divočina
+3321	název kusu	Macquarie Harbour	Přístav Macquarie
+3322	nápověda	Slant up to the left, then up.	Šikmo doleva nahoru, pak nahoru.
+# Karta stat albanie (Албанія)
+# Jména: Tirana = Тирана; Durrës = Дуррес; Elbasan = Ельбасан; Vlorë = Вльора; Shkodër = Шкодер; Fier = Фієрі; Korçë = Корча; Berat = Берат; Sarandë = Саранда; Lushnjë = Люшня; Pogradec = Поградец; Kavajë = Кавая; Gjirokastër = Гірокастра; Kukës = Кукес; Peshkopi = Пешкопія
+3323	udaje.hlavni_mesto	Tirana	Tirana
+3324	udaje.rozloha	about 28,700 km²	asi 28 700 km²
+3325	udaje.sousede	Montenegro, Kosovo, North Macedonia, Greece	Černá Hora, Kosovo, Severní Makedonie, Řecko
+3326	poznas	A narrow upright shape by the sea, across from the heel of the Italian boot.	Úzký svislý tvar u moře, naproti podpatku italské boty.
+3327	pribeh.0	There is a two-headed eagle on its flag. Albanians call their country Shqipëria and often explain it as the land of eagles.	Na vlajce má dvouhlavého orla. Albánci své zemi říkají Shqipëria a často to vykládají jako zemi orlů.
+3328	pribeh.1	You will come across small concrete bunkers everywhere. The communist government had at least 170,000 of them built between the 1960s and the 1980s.	Všude po zemi potkáš malé betonové bunkry. Komunistická vláda jich od 60. do 80. let nechala postavit nejmíň 170 000.
+3329	pribeh.2	Theth is a mountain village in the north. The mountains around it are called the Accursed Mountains.	Theth je horská vesnice na severu. Hory kolem ní se jmenují Prokleté.
+3330	popis fotky	Mountains near the village of Theth.	Hory u vesnice Theth.
+# Karta stat australie (Австралія)
+# Jména: Melbourne = Мельбурн; Sydney = Сідней; Brisbane = Брисбен; Perth = Перт; Canberra = Канберра; Adelaide = Аделаїда; Hobart = Гобарт; Townsville = Таунсвіль; Cairns = Кернс; Darwin = Дарвін; Albury = Олбері; Launceston = Лонсестон; Mackay = Маккай; Bunbury = Банбері; Rockhampton = Рокгемптон
+3331	udaje.hlavni_mesto	Canberra	Canberra
+3332	udaje.rozloha	about 7.7 million km²	asi 7,7 milionu km²
+3333	udaje.sousede	none, there is sea all around	žádné, všude kolem je moře
+3334	poznas	A wide country surrounded by sea, with a spike at the top right and a deep gulf beside it.	Široká země obklopená mořem. Nahoře vpravo trčí špička a vedle ní je hluboký záliv.
+3335	pribeh.0	Australia is a whole continent, and the smallest one. Its name simply means southern.	Austrálie je celý světadíl, a to ten nejmenší. Jméno znamená prostě jižní.
+3336	pribeh.1	The capital is neither Sydney nor Melbourne. Canberra was created as a compromise between them.	Hlavním městem není Sydney ani Melbourne. Canberra vznikla jako kompromis mezi nimi.
+3337	pribeh.2	In 2019 there were an estimated 42 million kangaroos or more. That is far more than the number of people.	Klokanů tu v roce 2019 žilo podle odhadu přes 42 milionů. To je mnohem víc než lidí.
+3338	popis fotky	Rocks in Purnululu National Park at sunset.	Skály v národním parku Purnululu při západu slunce.
+# Karta stat belgie (Бельгія)
+# Jména: Antwerp = Антверпен; Ghent = Гент; Charleroi = Шарлеруа; Brussels = Брюссель; Liège = Льєж; Bruges = Брюгге; Namur = Намюр; Leuven = Левен; Mons = Монс; Hasselt = Гасселт; Aalst = Алст; Mechelen = Мехелен; La Louvière = Ла-Лув’єр; Sint-Niklaas = Сінт-Ніклас; Kortrijk = Кортрейк
+3339	udaje.hlavni_mesto	Brussels	Brusel
+3340	udaje.rozloha	about 30,700 km²	asi 30 700 km²
+3341	udaje.sousede	Netherlands, Germany, Luxembourg, France	Nizozemsko, Německo, Lucembursko, Francie
+3342	poznas	A small slanted shape between France and the Netherlands, with a short coast at the top left.	Malý šikmý tvar mezi Francií a Nizozemskem, vlevo nahoře krátké pobřeží.
+3343	pribeh.0	People speak Dutch in the north, French in the south and German in a small part of the east.	Na severu se mluví nizozemsky, na jihu francouzsky a kousek na východě německy.
+3344	pribeh.1	Bits of Belgium lie inside the Netherlands. The municipality of Baarle-Hertog is made up of patches with a foreign country all around them.	Kousky Belgie leží uvnitř Nizozemska. Obec Baarle-Hertog se skládá z ostrůvků, které má cizí stát dokola kolem sebe.
+3345	pribeh.2	The highest point, Signal de Botrange, is 694 meters. It lies among the bogs of the High Fens in the east.	Nejvyšší místo Signal de Botrange má 694 metrů. Leží v rašeliništích Vysokých Fenů na východě.
+3346	popis fotky	Heathland in bloom in Belgium.	Kvetoucí vřesoviště v Belgii.
+# Karta stat belorusko (Білорусь)
+# Jména: Minsk = Мінськ; Gomel = Гомель; Grodno = Гродно; Vitebsk = Вітебськ; Mogilev = Могильов; Brest = Берестя; Babruysk = Бобруйськ; Baranavichy = Барановичі; Barysaw = Борисов; Pinsk = Пінськ; Mazyr = Мозир; Lida = Ліда; Orsha = Орша; Salihorsk = Солігорськ; Navapolatsk = Новополоцьк
+3347	udaje.hlavni_mesto	Minsk	Minsk
+3348	udaje.rozloha	about 207,600 km²	asi 207 600 km²
+3349	udaje.sousede	Russia, Ukraine, Poland, Lithuania, Latvia	Rusko, Ukrajina, Polsko, Litva, Lotyšsko
+3350	poznas	A compact country with no sea between Poland and Russia, right above Ukraine.	Kompaktní země bez moře mezi Polskem a Ruskem. Leží hned nad Ukrajinou.
+3351	pribeh.0	Belarus has no sea, but it has around 11,000 lakes. Glaciers carved them out long ago.	Bělorusko nemá moře, zato má kolem 11 000 jezer. Vyhloubily je kdysi ledovce.
+3352	pribeh.1	Białowieża Forest grows on the border with Poland. It is what remains of a forest that once covered the European Plain.	Na hranici s Polskem roste Bělověžský prales. Je to zbytek lesa, který kdysi pokrýval evropskou nížinu.
+3353	pribeh.2	The forest is home to European bison, the heaviest land animals in Europe.	V pralese žijí zubři, nejtěžší suchozemská zvířata Evropy.
+3354	popis fotky	A lake by the town of Ivye in western Belarus.	Jezero u města Iŭje na západě Běloruska.
+# Karta stat bosna (Боснія і Герцеговина)
+# Jména: Sarajevo = Сараєво; Banja Luka = Баня-Лука; Tuzla = Тузла; Zenica = Зениця; Mostar = Мостар; Bijeljina = Бієліна; Brčko = Брчко; Bihać = Бихач; Prijedor = Прієдор; Doboj = Добой; Trebinje = Требинє; Sanski Most = Санський Мост; Bugojno = Бугойно; Travnik = Травник; Gradiška = Градишка
+3355	udaje.hlavni_mesto	Sarajevo	Sarajevo
+3356	udaje.rozloha	about 51,200 km²	asi 51 200 km²
+3357	udaje.sousede	Croatia, Serbia, Montenegro	Chorvatsko, Srbsko, Černá Hora
+3358	poznas	A triangle with Croatia wrapped around two of its sides and only a narrow way through to the sea.	Trojúhelník, který ze dvou stran obepíná Chorvatsko. K moři má jen úzký průchod.
+3359	pribeh.0	Bosnia and Herzegovina has only a narrow way through to the sea. Its whole coast is about 20 kilometers long.	Bosna a Hercegovina má k moři jen úzký průchod. Celé její pobřeží měří asi 20 kilometrů.
+3360	pribeh.1	The Old Bridge in Mostar stood for more than four hundred years until war destroyed it in 1993. A new one, built like the original, opened in 2004.	Starý most v Mostaru stál přes čtyři sta let, než ho v roce 1993 zničila válka. Nový, postavený podle původního, se otevřel v roce 2004.
+3361	pribeh.2	Štrbački buk, a waterfall on the river Una, drops about 25 meters right on the border with Croatia.	Vodopád Štrbački buk na řece Uně padá z výšky asi 25 metrů, přímo na hranici s Chorvatskem.
+3362	popis fotky	The Štrbački buk waterfall on the river Una.	Vodopád Štrbački buk na řece Uně.
+# Karta stat brazilie (Бразилія)
+# Jména: São Paulo = Сан-Паулу; Rio de Janeiro = Ріо-де-Жанейро; Brasília = Бразилія; Fortaleza = Форталеза; Salvador = Салвадор; Belo Horizonte = Белу-Оризонті; Manaus = Манаус; Curitiba = Куритиба; Recife = Ресіфі; Goiânia = Гоянія; Belém = Белен; Porto Alegre = Порту-Алегрі; São Luís = Сан-Луїс; Maceió = Масейо; Campo Grande = Кампу-Гранді
+3363	udaje.hlavni_mesto	Brasília	Brasília
+3364	udaje.rozloha	about 8.5 million km²	asi 8,5 milionu km²
+3365	udaje.sousede	ten countries and territories of South America, all except Ecuador and Chile	deset zemí a území Jižní Ameriky, všechny kromě Ekvádoru a Chile
+3366	poznas	It fills almost half of South America, bulges into the Atlantic on the right and narrows downward.	Zabírá skoro polovinu Jižní Ameriky. Vpravo se vyboulí do Atlantiku a dolů se zužuje.
+3367	pribeh.0	It is probably named after a tree. In Portuguese it is called pau-brasil and its wood is as red as embers.	Jméno má nejspíš po stromu. Portugalsky se mu říká pau-brasil a má dřevo rudé jako uhlíky.
+3368	pribeh.1	Brasília took over from Rio de Janeiro as the capital in 1960. From above it looks like an airplane.	Hlavní město Brasília otevřeli v roce 1960 místo Ria de Janeira. Shora vypadá jako letadlo.
+3369	pribeh.2	The photo shows Iguaçu Falls on the border with Argentina. They are made up of about 275 drops.	Vodopády Iguaçu na fotce leží na hranici s Argentinou. Tvoří je asi 275 proudů.
+3370	popis fotky	Iguaçu Falls from the Brazilian side.	Vodopády Iguaçu z brazilské strany.
+# Karta stat bulharsko (Болгарія)
+# Jména: Sofia = Софія; Plovdiv = Пловдив; Varna = Варна; Burgas = Бургас; Stara Zagora = Стара Загора; Ruse = Русе; Pleven = Плевен; Sliven = Сливен; Dobrich = Добрич; Shumen = Шумен; Pernik = Перник; Blagoevgrad = Благоєвград; Haskovo = Хасково; Veliko Tarnovo = Велико-Тирново; Yambol = Ямбол
+3371	udaje.hlavni_mesto	Sofia	Sofie
+3372	udaje.rozloha	about 111,000 km²	asi 111 000 km²
+3373	udaje.sousede	Romania, Serbia, North Macedonia, Greece, Turkey	Rumunsko, Srbsko, Severní Makedonie, Řecko, Turecko
+3374	poznas	A rectangle lying by the Black Sea, with the Danube along most of its top edge.	Ležatý obdélník u Černého moře. Většinu horní hranice tvoří Dunaj.
+3375	pribeh.0	The Cyrillic script was created in the Bulgarian Empire more than a thousand years ago. Russian, Serbian and Mongolian are written in it today.	Písmo cyrilice vzniklo v Bulharské říši před víc než tisíci lety. Dnes se jím píše i rusky, srbsky nebo mongolsky.
+3376	pribeh.1	Musala is 2,925 meters tall. It is the highest mountain in Bulgaria and in all the Balkans.	Musala měří 2 925 metrů. Je to nejvyšší hora nejen Bulharska, ale celého Balkánu.
+3377	pribeh.2	The rocks in the photo are sandstone and conglomerate. They stand near the town of Belogradchik in the northwest.	Skály na fotce jsou z pískovce a slepence. Stojí u města Belogradčik na severozápadě.
+3378	popis fotky	The rocks near the town of Belogradchik.	Skály u města Belogradčik.
+# Karta stat cernahora (Чорногорія)
+# Jména: Podgorica = Подгориця; Nikšić = Никшич; Bar = Бар; Bijelo Polje = Бієло-Полє; Herceg Novi = Херцег-Новий; Budva = Будва; Berane = Беране; Pljevlja = Плєвля; Rožaje = Рожає; Kotor = Котор
+3379	udaje.hlavni_mesto	Podgorica	Podgorica
+3380	udaje.rozloha	about 13,900 km²	asi 13 900 km²
+3381	udaje.sousede	Croatia, Bosnia and Herzegovina, Serbia, Kosovo, Albania	Chorvatsko, Bosna a Hercegovina, Srbsko, Kosovo, Albánie
+3382	poznas	A small angular shape with one side on the Adriatic Sea.	Malý hranatý tvar, který jednou stranou stojí u Jaderského moře.
+3383	pribeh.0	The name is usually explained by the dark mountain Lovćen above the sea. Montenegro means black mountain too.	Jméno se obvykle vysvětluje podle tmavého pohoří Lovćen nad mořem. Italsky se země jmenuje Montenegro, tedy taky černá hora.
+3384	pribeh.1	It has been independent again since 2006. Before that it formed one country with Serbia.	Samostatný stát je znovu od roku 2006. Předtím tvořila jeden stát se Srbskem.
+3385	pribeh.2	The river Tara has carved a canyon up to 1,300 meters deep here, one of the deepest in Europe.	Řeka Tara tu vyhloubila kaňon hluboký až 1 300 metrů. Patří k nejhlubším v Evropě.
+3386	popis fotky	Mountains in the Durmitor range.	Hory v pohoří Durmitor.
+# Karta stat cesko (Чехія)
+# Jména: Prague = Прага; Brno = Брно; Ostrava = Острава; Plzeň = Пльзень; Liberec = Ліберець; Olomouc = Оломоуць; České Budějovice = Чеські Будейовиці; Hradec Králové = Градець-Кралове; Pardubice = Пардубиці; Ústí nad Labem = Усті-над-Лабем; Zlín = Злін; Kladno = Кладно; Most = Мост; Opava = Опава; Jihlava = Їглава
+3387	udaje.hlavni_mesto	Prague	Praha
+3388	udaje.rozloha	78,871 km²	78 871 km²
+3389	udaje.sousede	Germany, Poland, Slovakia, Austria	Německo, Polsko, Slovensko, Rakousko
+3390	poznas	Look for a tip on the left, two bumps side by side at the top and a shape that narrows to the right.	Vlevo je špička u Aše, nahoře dva výběžky vedle sebe a vpravo se tvar zužuje k Beskydům.
+3391	pribeh.0	Mountains drew this shape. The border runs through the Bohemian Forest in the southwest, along the Ore Mountains in the northwest and over the ridge of the Giant Mountains in the north.	Tvar mu nakreslily hory. Na jihozápadě vede hranice Šumavou, na severozápadě podél Krušných hor a na severu po hřebeni Krkonoš.
+3392	pribeh.1	Water from here flows to three seas: the North Sea, the Baltic and the Black Sea. All three routes part on a single hill called Klepáč.	Voda odtud teče do tří moří: Severního, Baltského a Černého. Všechny tři cesty se rozcházejí na jednom kopci, jmenuje se Klepáč.
+3393	pribeh.2	The country is named after the Czechs, a Slavic tribe. Nobody knows where the tribe got its name. Legend credits a leader called Čech.	Země má jméno po kmeni Čechů. Odkud ho vzal kmen, se neví. Pověst mluví o praotci Čechovi.
+3394	popis fotky	The ruins of Trosky Castle above the fields of Bohemian Paradise. Its towers stand on two volcanic rocks.	Zřícenina hradu Trosky nad poli Českého ráje. Věže stojí na dvou sopečných skalách.
+# Karta stat chorvatsko (Хорватія)
+# Jména: Zagreb = Загреб; Split = Спліт; Rijeka = Рієка; Osijek = Осієк; Zadar = Задар; Pula = Пула; Slavonski Brod = Славонський Брод; Karlovac = Карловаць; Varaždin = Вараждин; Šibenik = Шибеник; Dubrovnik = Дубровник; Sisak = Сисак; Samobor = Самобор; Bjelovar = Б’єловар; Vinkovci = Вінковці
+3395	udaje.hlavni_mesto	Zagreb	Záhřeb
+3396	udaje.rozloha	about 56,600 km²	asi 56 600 km²
+3397	udaje.sousede	Slovenia, Hungary, Serbia, Bosnia and Herzegovina, Montenegro	Slovinsko, Maďarsko, Srbsko, Bosna a Hercegovina, Černá Hora
+3398	poznas	Bent like a croissant around Bosnia. One arm points inland and the other runs along the sea.	Ohnutý jako rohlík kolem Bosny. Jedno rameno míří do vnitrozemí, druhé podél moře.
+3399	pribeh.0	More than a thousand islands and islets in the Adriatic belong to Croatia.	K Chorvatsku patří přes tisíc ostrovů a ostrůvků v Jaderském moři.
+3400	pribeh.1	The far south of the country is cut off on the mainland. At the town of Neum, Bosnia and Herzegovina reaches the sea and breaks the Croatian coast for a short stretch.	Úplný jih země je na pevnině odříznutý. U města Neum se k moři dostane Bosna a Hercegovina a chorvatské pobřeží na kousek přeruší.
+3401	pribeh.2	The word cravat goes back to the Croats. In the 17th century, Croatian soldiers in France wore a scarf tied around the neck and Parisians took a liking to it.	Kravata je po Chorvatech. V 17. století nosili chorvatští vojáci ve Francii uvázaný šátek kolem krku a Pařížanům se zalíbil.
+3402	popis fotky	The Plitvice Lakes and the Big Waterfall from the air.	Plitvická jezera a Velký vodopád ze vzduchu.
+# Karta stat dansko (Данія)
+# Jména: Copenhagen = Копенгаген; Aarhus = Орхус; Odense = Оденсе; Aalborg = Ольборг; Esbjerg = Есб’єрг; Randers = Раннерс; Horsens = Горсенс; Kolding = Коллінг; Vejle = Вайле; Roskilde = Роскілле; Herning = Гернінг; Silkeborg = Сількеборг; Helsingør = Гельсінгер; Næstved = Нествед; Viborg = Віборг
+3403	udaje.hlavni_mesto	Copenhagen	Kodaň
+3404	udaje.rozloha	about 42,900 km² without Greenland and the Faroe Islands	asi 42 900 km² bez Grónska a Faerských ostrovů
+3405	udaje.sousede	Germany	Německo
+3406	poznas	A peninsula sticking up from Germany, with a cluster of islands to its right.	Poloostrov, který trčí z Německa nahoru, a vpravo od něj hlouček ostrovů.
+3407	pribeh.0	Around four hundred islands belong to Denmark. Copenhagen lies on two of them. The sea is never more than 52 kilometers away.	K Dánsku patří kolem čtyř set ostrovů. Na dvou z nich leží i Kodaň. K moři je to odevšad nejvýš 52 kilometrů.
+3408	pribeh.1	The land is flat. Møllehøj, the highest natural point, is just under 171 meters.	Je to rovina. Nejvyšší přírodní místo Møllehøj má necelých 171 metrů.
+3409	pribeh.2	A bridge leads to Sweden and dives under the water on the way. The rest is a tunnel, so that it does not get in the way of planes.	Do Švédska vede most, který uprostřed cesty zmizí pod hladinou. Zbytek je tunel, aby stavba nepřekážela letadlům.
+3410	popis fotky	Chalk cliffs on the island of Møn.	Křídové útesy na ostrově Møn.
+# Karta stat egypt (Єгипет)
+# Jména: Cairo = Каїр; Alexandria = Александрія; Port Said = Порт-Саїд; Suez = Суец; Mansoura = Ель-Мансура; Tanta = Танта; Asyut = Асьют; Faiyum = Фаюм; Ismailia = Ісмаїлія; Zagazig = Заказік; Aswan = Асуан; Damanhur = Дамангур; Damietta = Дум’ят; Minya = Ель-Мінья; Luxor = Луксор
+3411	udaje.hlavni_mesto	Cairo	Káhira
+3412	udaje.rozloha	about 1,001,000 km²	asi 1 001 000 km²
+3413	udaje.sousede	Libya, Sudan, Israel, Palestine	Libye, Súdán, Izrael, Palestina
+3414	poznas	Almost a square. The borders on the left and at the bottom are as straight as a ruler, and the Sinai triangle sits at the top right.	Skoro čtverec. Vlevo a dole má hranice rovné jako podle pravítka, vpravo nahoře k němu patří trojúhelník Sinaje.
+3415	pribeh.0	The ancient Egyptians called their country the Black Land, probably after the fertile soil along the Nile. The desert around it was the Red Land.	Staří Egypťané říkali své zemi Černá, nejspíš podle úrodné půdy u Nilu. Poušť kolem byla Rudá země.
+3416	pribeh.1	Almost all Egyptians live on a small strip of land along the Nile and in its delta. Most of the rest of the country is the Sahara.	Skoro všichni Egypťané žijí na malém kousku země podél Nilu a v jeho deltě. Zbytek státu je z velké části Sahara.
+3417	pribeh.2	On the Monday after Easter, all of Egypt goes on a picnic to celebrate the start of spring. People color eggs, too. The holiday's roots are said to go back over 4,500 years.	Na Velikonoční pondělí jde celý Egypt na piknik a slaví začátek jara. Lidé při tom barví vajíčka. Kořeny svátku jsou prý staré přes 4 500 let.
+3418	popis fotky	A sailing boat on the Nile in Aswan.	Plachetnice na Nilu v Asuánu.
+# Karta stat estonsko (Естонія)
+# Jména: Tallinn = Таллінн; Tartu = Тарту; Narva = Нарва; Pärnu = Пярну; Kohtla-Järve = Кохтла-Ярве; Viljandi = Вільянді; Maardu = Маарду; Rakvere = Раквере; Kuressaare = Курессааре; Sillamäe = Сілламяе; Valga = Валга; Võru = Виру; Keila = Кейла; Haapsalu = Хаапсалу; Paide = Пайде
+3419	udaje.hlavni_mesto	Tallinn	Tallin
+3420	udaje.rozloha	about 45,300 km²	asi 45 300 km²
+3421	udaje.sousede	Latvia, Russia	Lotyšsko, Rusko
+3422	poznas	The northernmost of the three Baltic countries, with two large islands on its left.	Nejsevernější ze tří zemí Pobaltí. Vlevo u ní leží dva velké ostrovy.
+3423	pribeh.0	More than two thousand islands belong to Estonia. The largest are Saaremaa and Hiiumaa.	K Estonsku patří přes dva tisíce ostrovů. Největší jsou Saaremaa a Hiiumaa.
+3424	pribeh.1	In 2005 people here could vote in local elections over the internet. Two years later they were the first in the world to elect a parliament that way too.	V roce 2005 tu lidé mohli v místních volbách hlasovat přes internet. O dva roky později tak jako první na světě volili i parlament.
+3425	pribeh.2	Don't expect mountains. The highest hill, Suur Munamägi or Great Egg Hill, is about 318 meters.	Hory nečekej. Nejvyšší kopec Suur Munamägi, česky Velký vaječný vrch, má asi 318 metrů.
+3426	popis fotky	Viru bog in northern Estonia.	Rašeliniště Viru na severu Estonska.
+# Karta stat finsko (Фінляндія)
+# Jména: Helsinki = Гельсінкі; Tampere = Тампере; Oulu = Оулу; Turku = Турку; Jyväskylä = Ювяскюля; Kuopio = Куопіо; Lahti = Лахті; Pori = Порі; Joensuu = Йоенсуу; Kouvola = Коувола; Lappeenranta = Лаппеенранта; Vaasa = Вааса; Hämeenlinna = Х’яменлінна; Seinäjoki = Сейняйокі; Rovaniemi = Рованіємі
+3427	udaje.hlavni_mesto	Helsinki	Helsinky
+3428	udaje.rozloha	about 338,400 km²	asi 338 400 km²
+3429	udaje.sousede	Sweden, Norway, Russia	Švédsko, Norsko, Rusko
+3430	poznas	A tall shape with one arm raised at the top.	Vysoký tvar, nahoře má jednu ruku zvednutou.
+3431	pribeh.0	Finland has around 188,000 lakes. That is roughly one for every thirty people.	Ve Finsku je kolem 188 000 jezer. To je jedno zhruba na každých třicet obyvatel.
+3432	pribeh.1	The capital used to be Turku. In 1812 the Russian tsar Alexander I moved it to Helsinki, closer to Russia and farther from Sweden.	Hlavním městem bývalo Turku. Ruský car Alexandr I. ho v roce 1812 vyměnil za Helsinky, aby bylo blíž Rusku a dál od Švédska.
+3433	pribeh.2	Saunas are part of Finland too. There are an estimated three million of them, or one for about every two people.	K Finsku patří i sauna. Odhadem jich tu jsou tři miliony, takže na jednu připadají asi dva lidé.
+3434	popis fotky	A winter morning in Lapland in the north of Finland.	Zimní ráno v Laponsku na severu Finska.
+# Karta stat francie (Франція)
+# Jména: Paris = Париж; Marseille = Марсель; Toulouse = Тулуза; Lyon = Ліон; Nice = Ніцца; Nantes = Нант; Montpellier = Монпельє; Strasbourg = Страсбург; Bordeaux = Бордо; Lille = Лілль; Rennes = Ренн; Reims = Реймс; Toulon = Тулон; Saint-Étienne = Сент-Етьєн; Le Havre = Гавр
+3435	udaje.hlavni_mesto	Paris	Paříž
+3436	udaje.rozloha	about 638,500 km² with overseas parts	asi 638 500 km² i se zámořím
+3437	udaje.sousede	Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Spain, Andorra (in Europe only)	Belgie, Lucembursko, Německo, Švýcarsko, Itálie, Monako, Španělsko, Andorra (jen v Evropě)
+3438	poznas	A hexagon with three sides by the sea and Corsica lying off to the southeast.	Šestiúhelník. Tři strany má u moře a jihovýchodně od něj leží Korsika.
+3439	pribeh.0	The French simply call the mainland part of their country the Hexagon, after its shape on the map.	Francouzi své zemi na pevnině říkají prostě Šestiúhelník, podle tvaru na mapě.
+3440	pribeh.1	France also borders Brazil. French Guiana in South America is part of it, and the shared border is 730 kilometers long.	Francie sousedí i s Brazílií. V Jižní Americe k ní patří Francouzská Guyana a společná hranice měří 730 kilometrů.
+3441	pribeh.2	Mont Blanc, on the border with Italy, measured about 4,807 meters in September 2026. Its summit wears a cap of snow and ice, so its height keeps changing a little.	Mont Blanc na hranici s Itálií měřil v září 2026 asi 4 807 metrů. Na vrcholu má čepici ze sněhu a ledu, a tak se jeho výška pořád trochu mění.
+3442	popis fotky	The river Verdon in southeastern France.	Řeka Verdon na jihovýchodě Francie.
