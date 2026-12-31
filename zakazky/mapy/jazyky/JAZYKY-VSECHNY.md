@@ -30,7 +30,7 @@ Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí
 | dánština | 6* | A G | latinka | W |
 | finština | 5* | A G | latinka | W |
 | norština | 5* | A G | latinka | W |
-| slovenština | 4* | A G | latinka | W |
+| slovenština | 4* | A G | latinka | hotová i s kartami |
 | chorvatština | 4* | A G | latinka | W |
 | slovinština | 2* | A G | latinka | W |
 
@@ -124,6 +124,10 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 - **Množná čísla:** hr (1, 2 až 4, ostatní) a sl (i dvojné) jsou celá v `mnozna.json`, `preklad.py` je vloží místo řádků .one/.other. Pro slovenštinu, ukrajinštinu a hebrejštinu stačí přidat další záznam.
 - **Pro rodilého:** zásady soukromí ve všech třech; hr „Züriško jezero“, řeka Sveti Lovro; sl „po spominu“ a „kotiček“; ms „ibu kota“ obrazně, slova nechaná anglicky (beaver).
 - **Vnitřní státy** bere `zapis.py` ze švédštiny a přepíše je podle `zapis.json`: u každého dalšího jazyka vypsat rozdíly proti `sv.json`, ať nezůstane „Tasmanien“ nebo „Wien“.
+
+**Změřeno na slovenštině 31. 12.:** celý jazyk (7 312 řádků) sedm překladatelů a sedm čtenářů. Limit 0 → 9 % okna a 85 → 86 % týdne. Oprav 45 (z toho 12 moje sjednocení), směr obrácený nikde. Slovák má do zapnutí slovenštiny češtinu. Pro rodilého: zásady soukromí, skloňování „Labe“, přepisy malých míst v Asii. Rodilý mluvčí nečetl.
+
+**Ukrajinština, připraveno:** jména prošlá očima a sjednocená (`rucne.json`), všude apostrof ’. Zbývá TIS, `mnozna.json`, `zapis.json`, slovníček.
 
 **Změřeno na nizozemštině a tradiční čínštině 31. 12.** (část hry už přeložená, chybělo asi 5 800 řádků; šest překladatelů a šest čtenářů na jazyk):
 - **Čas:** oba od přípravy po vložení asi 25 minut. Limit 6 → 20 % okna a 83 → 85 % týdne (běží v něm i ostatní relace), tedy 7 % okna a 1 % týdne na jazyk. Čínština nestála víc než latinka.
