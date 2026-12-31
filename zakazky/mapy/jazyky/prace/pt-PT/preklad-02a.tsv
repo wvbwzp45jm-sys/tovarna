@@ -8,10 +8,10 @@
 815	Agrigento
 816	Desenha uma linha longa e quase reta para a esquerda, a subir devagar.
 817	Trapani e Palermo
-818	Sobe à volta do canto arredondado, depois vai para a direita por duas bossas junto a Palermo.
+818	Contorna o canto arredondado a subir, depois vai à direita por duas bossas em Palermo.
 819	Cefalù e Milazzo
 820	Segue uma costa longa para a direita que sobe devagar até Messina.
-821	Uma linha quase vertical: desde cima desvia um pouco para a direita, vira em Otrokovice e volta para a esquerda.
+821	Uma linha quase vertical: vem de cima a desviar para a direita, vira em Otrokovice e volta para a esquerda.
 822	Abaixo do Králický Sněžník
 823	Faz um gancho minúsculo no início, depois segue quase a direito para sul.
 824	Litovel e Olomouc
@@ -28,18 +28,18 @@
 835	Desce com um arco suave para a esquerda e, no fim, volta para a direita até ao Danúbio.
 836	Parece a letra S: Cracóvia em baixo, Varsóvia no meio, a baía de Gdansk em cima.
 837	Da nascente a Cracóvia
-838	Sobe um pouco, vira a fundo para a direita e segue numa onda suave até Cracóvia.
+838	Sobe um pouco, vira bruscamente para a direita e segue numa onda suave até Cracóvia.
 839	De Cracóvia a Tarnobrzeg
 840	Sobe na diagonal para a direita, numa linha quase reta.
 841	Sandomierz e Puławy
 842	Segue quase a direito para norte, só com uma onda suave.
 843	Varsóvia
-844	Sobe na diagonal para a esquerda por Varsóvia e, no fim, vai na horizontal para a esquerda.
+844	Sobe na diagonal para a esquerda por Varsóvia e, no fim, vai na horizontal à esquerda.
 845	Płock e Toruń
 846	Continua a subir para a esquerda por Toruń, onde logo a seguir vem uma curva apertada.
 847	Grudziądz e Gdansk
 848	Vira para cima e para a direita, depois segue quase a direito para norte até ao mar.
-849	Um grande arco: sobe desde baixo, tem o pico em Orleães e vai para a esquerda até ao Atlântico.
+849	Um grande arco: sobe a partir de baixo, tem o pico em Orleães e vai para a esquerda até ao Atlântico.
 850	Da nascente a Saint-Étienne
 851	Vai um pouco para a esquerda, depois curva para cima e de volta para a direita.
 852	Roanne
@@ -51,7 +51,7 @@
 858	Blois
 859	Depois de Orleães vira e desce na diagonal para a esquerda, quase a direito.
 860	Tours e Angers
-861	Desenha uma taça pouco funda: desce para a esquerda até Saumur, depois volta a subir um pouco.
+861	Desenha uma taça baixa: desce para a esquerda até Saumur, depois volta a subir um pouco.
 862	Nantes
 863	Primeiro vai na horizontal para a esquerda, depois desce na diagonal até Nantes.
 864	Um ziguezague de cima a baixo: em cima um ponto de interrogação, em baixo uma curva para a direita até ao delta.
@@ -92,7 +92,7 @@
 899	Cartum e Atbara
 900	Sobe quase a direito por Cartum e, no fim, desvia para a direita.
 901	A grande curva de Abu Hamad
-902	Desenha uma pequena colina: sobe um pouco e desce na diagonal para a esquerda, de volta a sul.
+902	Desenha uma colina pequena: sobe um pouco e desce na diagonal à esquerda, de volta a sul.
 903	Dongola e lago Nasser
 904	Primeiro sobe a direito, depois vai na diagonal para a direita até ao lago Nasser.
 905	Luxor, Cairo e o delta
@@ -114,7 +114,7 @@
 921	Desenha uma baía funda: desce, vai para a direita pelo fundo e sobe a pique.
 922	Um pé comprido inclinado para a direita: liso do lado direito, ondulado do lado esquerdo.
 923	Antsiranana e Masoala
-924	Da ponta mais a norte desce para a direita até Masoala, depois faz um gancho para a esquerda.
+924	Da ponta mais a norte desce à direita até Masoala, depois faz um gancho à esquerda.
 925	Toamasina e Manakara
 926	Desenha uma linha longa e lisa para baixo e um pouco para a esquerda, quase sem baías.
 927	Ponta sul
@@ -124,14 +124,14 @@
 931	Maintirano
 932	Sobe com uma longa saliência para a esquerda.
 933	Mahajanga
-934	Depois do canto vira a fundo para a direita e sobe na diagonal pelas baías.
+934	Depois do canto vira bruscamente para a direita e sobe na diagonal pelas baías.
 935	Ambanja
 936	Sobe em degraus para a direita, até à ponta mais a norte.
 937	Uma forma alongada: arredondada à esquerda, com a bossa de Orava em cima, cortada na diagonal à direita.
 938	Dos Tatras a Bardejov
 939	Dos Tatras vai para a direita em ondas suaves, sempre a subir um pouco.
 940	Canto oriental
-941	Desce para a direita até ao ponto mais a leste, depois desce a fundo para a esquerda.
+941	Desce para a direita até ao ponto mais a leste, depois desce bruscamente para a esquerda.
 942	A sul de Košice
 943	Vai quase a direito para a esquerda, sobe um pequeno degrau e continua a direito.
 944	Do Carso Eslovaco a Šahy
@@ -146,7 +146,7 @@
 953	Trieste, Veneza e o Pó
 954	Desce até Trieste, recorta à esquerda em Veneza e junta o pequeno nariz do delta do Pó.
 955	Ancona e Gargano
-956	Desenha a parte de trás da bota: desce para a direita, com a espora do Gargano após o meio.
+956	Desenha a parte de trás da bota: desce à direita, com a espora do Gargano após o meio.
 957	Salto e biqueira
 958	Depois do salto desenha uma baía funda, o arco do pé, e a seguir a biqueira redonda.
 959	Nápoles e Roma
@@ -170,7 +170,7 @@
 977	Sobe à volta da ponta oeste, depois faz sair o corno estreito de Rodopou.
 978	Uma frigideira de cabo comprido: o Tirol é o cabo, à esquerda, e a frigideira, à direita, fica à volta de Viena.
 979	Weinviertel e lago Neusiedl
-980	Vai para a direita e desce um pouco, depois curva a fundo e segue quase a direito para sul.
+980	Vai à direita e desce um pouco, curva bruscamente e segue quase a direito para sul.
 981	Burgenland e Estíria
 982	Desce em degraus para a esquerda até ao ponto mais a sul.
 983	Caríntia
@@ -178,14 +178,14 @@
 985	Brenner e Ötztal
 986	Salta para cima, segue a direito para a esquerda pelo Brenner e volta a descer.
 987	Vorarlberg
-988	Desenha a ponta do cabo: à esquerda até à ponta mais a oeste, para cima e de volta à direita.
+988	Desenha a ponta do cabo: à esquerda até à ponta mais a oeste, sobe e volta à direita.
 989	Norte do Tirol
 990	Desenha pequenas ondas para a direita, sem grandes saltos.
 991	Salzburgo e Mühlviertel
 992	Primeiro sobe por Salzburgo, depois em ondas para cima e para a direita.
 993	Uma folha deitada, inclinada para cima à direita, curva em baixo como uma taça.
 994	Zemplén e Nyírség
-995	Desce para a direita até à ponta mais a leste, depois volta a fundo para a esquerda.
+995	Desce para a direita até à ponta mais a leste, depois volta bruscamente para a esquerda.
 996	Debrecen e Szeged
 997	Desenha uma longa diagonal a descer para a esquerda, quase na horizontal no fim.
 998	Mohács e o Drava
@@ -193,7 +193,7 @@
 1000	O Drava e Őrség
 1001	Desenha uma diagonal quase reta a subir para a esquerda até ao ponto mais a oeste.
 1002	Sopron e Győr
-1003	Sobe, faz um pequeno dente em Sopron, depois uma bossa e à direita pelo Danúbio.
+1003	Sobe, faz um dente pequeno em Sopron, depois uma bossa e vai à direita pelo Danúbio.
 1004	De Esztergom a Aggtelek
 1005	Sobe em degraus para a direita até Aggtelek.
 1006	Uma longa escadaria a subir para a esquerda, com uma curva para a direita no início e no fim.
@@ -225,7 +225,7 @@
 1032	O Neisse da Lusácia e o Oder
 1033	Sobe quase a direito pelos rios, com uma saliência à esquerda na metade de cima.
 1034	Costa do Báltico
-1035	Sobe devagar para a direita, depois desce a fundo para a baía antes de Gdansk.
+1035	Sobe devagar para a direita, depois desce bruscamente para a baía antes de Gdansk.
 1036	Uma forma longa e estreita, inclinada para a direita, com o pequeno calcanhar da Escânia em baixo. Sem ilhas.
 1037	De Haparanda a Sundsvall
 1038	Desce na diagonal para a esquerda ao longo do golfo de Bótnia.
@@ -249,7 +249,7 @@
 1056	Oristano e Bosa
 1057	Sobe, faz um recorte para a direita em Oristano e continua a subir.
 1058	Alghero e Stintino
-1059	Sobe para a esquerda até ao corno de Stintino, depois vira a fundo para a direita.
+1059	Sobe para a esquerda até ao corno de Stintino, depois vira bruscamente para a direita.
 1060	Gallura
 1061	Sobe na diagonal para a direita até à ponta mais a norte, depois desce um pouco.
 1062	Uma larga curva de costa em baixo e o dente vertical de Kgalagadi em cima à esquerda.
@@ -262,7 +262,7 @@
 1069	Garden Route e cabo das Agulhas
 1070	Vai quase na horizontal para a esquerda pelo ponto mais a sul, o cabo das Agulhas.
 1071	Cidade do Cabo e Namaqualand
-1072	Sobe na diagonal para a esquerda pela costa e, no canto, vira a fundo para a direita.
+1072	Sobe na diagonal para a esquerda pela costa e, no canto, vira bruscamente para a direita.
 1073	Kgalagadi
 1074	Sobe a direito, como com uma régua, depois desce em ziguezague para a direita.
 1075	Mahikeng e o Limpopo

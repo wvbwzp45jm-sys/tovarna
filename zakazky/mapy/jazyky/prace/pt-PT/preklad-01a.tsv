@@ -1,8 +1,8 @@
 1	Voltar
 2	{n}%
-3	{n} km
-4	{n} milha
-5	{n} milhas
+3	{n} km
+4	{n} milha
+5	{n} milhas
 6	hoje
 7	amanhã
 8	daqui a {n} dia
@@ -85,7 +85,7 @@
 85	O teu melhor neste nível: {a}.
 86	norte
 87	nordeste
-88	este
+88	leste
 89	sudeste
 90	sul
 91	sudoeste
