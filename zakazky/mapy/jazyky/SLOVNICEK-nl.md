@@ -16,7 +16,7 @@ Hráči „je/jij“. Část hry už přeložená je (`prace/nl/hotovo.json`, dv
 | whole atlas (nákup) | podle nabidka-texty/nl.json |
 | left / right / up / down | links / rechts / omhoog / omlaag |
 | bay / gulf / cape / headland / peninsula | baai / golf / kaap / landtong / schiereiland |
-| bulge / notch / corner | bult / inham / hoek |
+| bulge / notch / corner | bult / inkeping (inham jen u pobřeží) / hoek |
 | low shape (nízký, ležatý tvar) | liggende vorm |
 | coast / border / capital | kust / grens / hoofdstad |
 
@@ -30,4 +30,4 @@ Hráči „je/jij“. Část hry už přeložená je (`prace/nl/hotovo.json`, dv
 - Zásady soukromí: persoonsgegevens, verwerkingsverantwoordelijke, functionaris voor gegevensbescherming, AVG, Autoriteit Persoonsgegevens jen když ji originál jmenuje.
 
 ## Sjednocená jména (platí pro druhé čtení, odchylky oprav)
-Bohemerwoud; de Šar-bergen; de Nemunas (město Klaipėda se německy jmenovalo Memel); de Daugava i v Bělorusku; de Tuul; de Banaat; de Tisza; de Drava; de Wisła; de Boeg a de Zuidelijke Boeg jsou dvě různé řeky; de Prokletije (jen u Thethu výklad „Vervloekte Bergen“); Bodenmeer; Lausitzer Neisse; Dobroedzja; Rhodopen; Peloponnesos; de Sont; Vierwoudstrekenmeer; Werelderfgoedlijst van UNESCO; století „16e eeuw“, desetiletí „jaren 70 van de 20e eeuw“.
+Bohemerwoud; de Šar-bergen; de Nemunas (město Klaipėda se německy jmenovalo Memel); de Daugava i v Bělorusku; de Tuul (Ulaanbaatar) a de Tujn (Bajanhongor) jsou dvě různé řeky; de Banaat; de Tisza; de Drava; de Wisła; de Boeg a de Zuidelijke Boeg jsou dvě různé řeky; de Prokletije (jen u Thethu výklad „Vervloekte Bergen“); Bodenmeer; Lausitzer Neisse; Dobroedzja; Rhodopen; Peloponnesos; de Sont; Vierwoudstrekenmeer; Werelderfgoedlijst van UNESCO; století „16e eeuw“, desetiletí „jaren 70 van de 20e eeuw“.
