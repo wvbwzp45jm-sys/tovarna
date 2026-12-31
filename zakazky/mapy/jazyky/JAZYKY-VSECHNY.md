@@ -128,7 +128,7 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 **Změřeno na nizozemštině a tradiční čínštině 31. 12.** (část hry už přeložená, chybělo asi 5 800 řádků; šest překladatelů a šest čtenářů na jazyk):
 - **Čas:** oba od přípravy po vložení asi 25 minut. Limit 6 → 20 % okna a 83 → 85 % týdne (běží v něm i ostatní relace), tedy 7 % okna a 1 % týdne na jazyk. Čínština nestála víc než latinka.
 - **Oprav:** nl 102 (20 význam, 4 jméno, 78 jazyk), zh-Hant 62 (17 význam, 8 jméno, 37 jazyk). Směr obrácený nikde. Rodilý mluvčí nečetl.
-- **Velikost před zabalením:** nl karty 267 kB a zbytek 252 kB, zh-Hant karty 236 kB a zbytek 234 kB.
+- **Velikost před zabalením** (texty karet bez popisů fotek a bez odsazení, takže s čísly výš se nesrovnává)**:** nl karty 267 kB a zbytek 252 kB, zh-Hant karty 236 kB a zbytek 234 kB.
 - **Postup:** `preklad.py hotovo <jazyk>` uloží, co hra přeložené má a angličtina se nezměnila; podklad vypíše jen zbytek. Hodí se i pro ruštinu a zjednodušenou čínštinu.
 - **Čínská jména:** starší převod písma zkazil 15 měst (採 místo 采, 捨 místo 舍, 佈 místo 布, 於 místo 于, 範 místo 范), 14 mělo pevninskou nebo ruskou podobu (悉尼, 德累斯頓) a 3 města staré jméno před přejmenováním. Opravuje je `oprav_zh.py`. Zjednodušenou čínštinu projít stejně.
 - **Pro rodilého:** zásady soukromí v obou jazycích; čínské přepisy malých míst v Africe, Střední Asii a na Filipínách.
