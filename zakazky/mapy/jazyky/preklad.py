@@ -138,7 +138,7 @@ def vloz(o):
     print("vloženo")
 if PRIKAZ == "podklad": podklad()
 else:
-    o, zle, var = kontrola(); print("\n".join(zle[:400])); print("-- upozornění"); print("\n".join(var[:400]))
+    o, zle, var = kontrola(); print("\n".join(zle)); print("-- upozornění"); print("\n".join(var))
     if PRIKAZ == "vloz":
         if zle: sys.exit(1)
         vloz(o)

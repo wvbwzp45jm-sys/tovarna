@@ -1,0 +1,21 @@
+# číslo	nové znění	druh	proč
+95	Harjoittele tätä palaa	vyznam	„that piece“ = tenhle kus, bez „tätä“ splývá s 262
+134	viimeksi se onnistui vain avun turvin	jazyk	„avun kanssa“ je kalk
+138	Uusi muoto silti	jazyk	přirozený slovosled
+215	Tarkista sellaisenaan	vyznam	„näin“ se čte „takovým způsobem“, ne „jak je“
+218	Viivasi ei ole vielä perillä. Jatka tai tarkista se sellaisenaan.	vyznam	jako 215
+219	Viivasi ei kulje vielä kaikkien renkaiden kautta. Jatka tai tarkista se sellaisenaan.	vyznam	jako 215
+261	Eri taso	vyznam	„Toinen taso“ se čte jako druhý stupeň
+266	Avaa kaupunkien kartta	vyznam	„kaupunkikartta“ je plán města, tady mapa měst
+270	Kaupunkien kartta: {co}. Kaikki kaupungit ovat luettelossa kartan alla.	vyznam	jako 266
+277	Et ole vielä piirtänyt tätä maata. Kaupunkien kartalla näkyy sen ääriviiva.	vyznam	jako 266
+286	Kaupunkien kartalle	vyznam	jako 266
+297	Ohi: {co}.	jazyk	množné „menivät“ nesedí pro jedno město
+313	Siirry kartalle	jazyk	„Eteenpäin kartalle“ je kalk
+405	Se ei ole {co}. Kokeile toista.	jazyk	chybí podmět „Se“
+469	tulee mukana, kun piirrät: {co}	vyznam	obrácený vztah: kus se doplní sám, stačí nakreslit {co}
+611	Läpi kuljettavat maat	jazyk	ylittää = překročit hranici, zemí se projíždí
+617	Aloita oranssista pisteestä: {co}.	jazyk	jméno v nominativu nesmí být přístavek k elativu
+629	kuljettu läpi	jazyk	jako 611
+689	Google voi käsitellä sähköposteja Euroopan unionin ulkopuolella, pääasiassa Yhdysvalloissa. Se tukeutuu EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (Data Privacy Framework) ja vakiosopimuslausekkeisiin. Apple ja Google voivat käsitellä myös ostotietoja Euroopan unionin ulkopuolella.	jazyk	ustálený název rámce: „välinen tietosuojakehys“
+705	Voit pyytää saada nähdä tiedot, joita meillä on sinusta, pyytää niiden oikaisemista, poistamista, siirtämistä tai käytön rajoittamista taikka vastustaa niiden käyttöä. Riittää, että kirjoitat meille. Vastaamme viimeistään kuukauden kuluttua. Itse pelistä meillä ei ole mitään tietoja, joten tämä koskee lähinnä sähköposteja. Voit tehdä valituksen oman maasi valvontaviranomaiselle; Tšekissä se on henkilötietojen suojaa valvova virasto (Úřad pro ochranu osobních údajů).	vyznam	valvontaviranomainen; „Kirjoita vain meille“ = piš jen nám; práva jasně jako žádost

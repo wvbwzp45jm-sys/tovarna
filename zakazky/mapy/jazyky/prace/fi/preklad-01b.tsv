@@ -1,0 +1,333 @@
+301	Piirrä renkaiden kautta. Suunnilleen riittää.
+302	Piirrä {co} muistista.
+303	Vain tämä pala {kde}, läheltä ja viivan kanssa. Yksi ainoa pala, sitten olet valmis.
+304	Se on kartalla! Renkaat jäävät näkyviin.
+305	Onnistuit: {co}! Lähes kaikki osuu kohdalleen.
+306	Se on kartalla!
+307	Kokeile vielä kerran viivaa pitkin.
+308	Kokeile ensin seurata viivaa.
+309	Tämä pala on valmis.
+310	Se osuu kohdalleen!
+311	Se pysyy kartallasi.
+312	Kokeile ilman viivaa
+313	Eteenpäin kartalle
+314	Osaan sen ulkoa
+315	Seuraa viivaa
+316	Takaisin kartalle
+317	ylhäällä vasemmalla
+318	ylhäällä
+319	ylhäällä oikealla
+320	vasemmalla
+321	keskellä
+322	oikealla
+323	alhaalla vasemmalla
+324	alhaalla
+325	alhaalla oikealla
+326	Aloita tästä
+327	Valitse seuraava maa.
+328	Toinen maanosa
+329	Toinen maa
+330	Kartta, piirretty: {co}.
+331	Tältä päivältä valmista
+332	Tänään yksi maa. Se jää sinulle.
+333	Tänään {n} maata. Ne jäävät sinulle.
+334	Ei nyt
+335	Muistuta huomenna
+336	Lukeminen ja liike
+337	Peli
+338	Sovellus
+339	Piirrä niin suurena kuin pystyt.
+340	Piirrä niin suurena kuin pystyt.
+341	yritä uudelleen
+342	Viime yritys: {a}. Kokeile uudelleen.
+343	Siirrä toiseen puhelimeen
+344	Edistymisesi siirtyy tekstikoodina. Et tarvitse tiliä etkä verkkoyhteyttä.
+345	Tästä puhelimesta
+346	Luo koodi ja lähetä se toiseen puhelimeesi. Siinä ei ole ostoja, viestejä eikä tilastoja.
+347	Luo koodi
+348	Koodisi
+349	Kopioi
+350	Lähetä
+351	Koodi on kopioitu.
+352	Kopiointi ei toimi täällä. Koodi on valittuna, kopioi se käsin.
+353	Tähän puhelimeen
+354	Liitä koodi toisesta puhelimestasi
+355	Lue koodi
+356	Maat
+357	Kaupungit
+358	Kortit
+359	Koodissa: {a}. Tässä puhelimessa nyt: {b}.
+360	Tämän puhelimen edistyminen korvataan koodin edistymisellä.
+361	Korvaa edistyminen
+362	Edistymisesi on korvattu. Voit kumota tämän, kunnes alat piirtää.
+363	Kumoa
+364	Edistymistäsi ei voitu tallentaa. Mikään ei muuttunut.
+365	Liitä ensin koodi.
+366	Tämä ei ole Mapemon koodi. Mikään ei muuttunut.
+367	Koodi on vajaa tai siinä on virhe. Kopioi koko koodi uudelleen.
+368	Tämä on liian pitkä koodiksi. Mikään ei muuttunut.
+369	Koodi on pelin uudemmasta versiosta. Päivitä ensin Mapemo tässä puhelimessa.
+370	Tämä puhelin ei pysty purkamaan koodia. Päivitä sen järjestelmä.
+371	Jaa kuva
+372	Kuva
+373	Jaa
+374	Sulje
+375	Kuva on ladattu.
+376	Kuvaa ei voitu jakaa.
+377	,
+378	: {co}
+379	Osaat jo tarpeeksi maita ensimmäistä jokeasi varten.
+380	Piirrä vain oranssi pala, joka näkyy pikkukartalla.
+381	Paina muoto mieleesi.
+382	Selvä, nyt piirrän
+383	Vain oranssi pala.
+384	Eniten ohi on pala {kde}, noin {km}.
+385	Melkein. Eniten ohi on pala {kde}, noin {km}.
+386	Onnistui. Eniten ohi on pala {kde}, noin {km}.
+387	Tähän mennessä {n} maa
+388	Tähän mennessä {n} maata
+389	Seuraava maa: {co}
+390	Hyvää työtä
+391	Lisää {co} jo tänään
+392	Lisää {co}
+393	Etsi kaupungit: {co}
+394	Sinun maailmasi
+395	Piirretyt rajat
+396	Ilman pisteitä
+397	{n} maa
+398	{n} maata
+399	noin {co}
+400	Minne seuraavaksi?
+401	Valitse seuraava maa
+402	naapuri: {co}
+403	Piirrä {co}
+404	Mikä siitä tulee?
+405	Ei ole {co}. Kokeile toista.
+406	Kyllä, se on {co}.
+407	Aikasi: {cas}.
+408	Paras aika: {cas}.
+409	Uusi paras aika: {cas}.
+410	Lisää atlakseen
+411	Sijainti: {kde}. Naapurit: {co}.
+412	Sijainti: {kde}. Lähimmät maat pelissä: {co}.
+413	Aloitetaan kotoa: {co}.
+414	Kotimaasi ei ole pelissä. Lähimpänä on {co}.
+415	Muut muodot ovat toistaiseksi lukittuja.
+416	Aloita
+417	Oma maani
+418	Valitse maasi. Kartta kasvaa siitä eteenpäin.
+419	Onko tämä sinun maasi: {co}?
+420	Kartta kasvaa tästä eteenpäin. Kaikki piirtämäsi säilyy.
+421	Kyllä
+422	Ei, säilytä nykyinen
+423	Kartta kasvaa tästä maasta naapurimaihin.
+424	{k}/{n}
+425	{k}/{n}
+426	Tämä saari ei vielä osu kohdalleen. Yritä uudelleen tai viimeistele se myöhemmin.
+427	Seuraava: {co}
+428	Viimeistele myöhemmin
+429	Kokoa yhteen
+430	Pikkukartta: {co}
+431	Piirretään saari kerrallaan: {co}.
+432	Saaret ovat paikoillaan.
+433	Pienet täydentyivät itsestään.
+434	Lisää saaret
+435	Viimeistele {co}, {kolik}
+436	Heikoin: {co}, {p}.
+437	manner
+438	Korjaa {co}
+439	Muut keskeneräiset maat
+440	{kde} · {n}/{z} maata ja aluetta
+441	Maailma · {n}/{z} maata ja aluetta
+442	{kde}, piirretty {n}/{z} maata ja aluetta. Kaikki ovat luettelossa kartan alla.
+443	{n} alue
+444	{n} maata ja aluetta
+445	Tähän mennessä {co}
+446	Tänään: {co}. Pysyvästi sinun.
+447	Vedä sormea kartalla, piste on sormesi yläpuolella.
+448	Violetti piste on oikea paikka.
+449	Eniten ohi: {kus}.
+450	Melkein. Eniten ohi: {kus}.
+451	Onnistui. Eniten ohi: {kus}.
+452	Eniten ohi on pala {kde}.
+453	Melkein. Eniten ohi on pala {kde}.
+454	Onnistui. Eniten ohi on pala {kde}.
+455	Yhdysvaltain osavaltiot
+456	Yhdysvaltain osavaltio
+457	Valitse seuraava osavaltio
+458	Valitse seuraava osavaltio.
+459	Toinen osavaltio
+460	Saksan osavaltiot
+461	Saksan osavaltio
+462	Valitse seuraava osavaltio
+463	Valitse seuraava osavaltio.
+464	Toinen osavaltio
+465	Rajan yli
+466	kaukana muista
+467	Kartta ei latautunut. Yritä uudelleen.
+468	Takaisin: {co}
+469	tulee mukana: {co}
+470	Palat ovat paikoillaan.
+471	Tämä pala ei vielä osu kohdalleen. Yritä uudelleen tai viimeistele se myöhemmin.
+472	Piirretään pala kerrallaan: {co}.
+473	{co}:
+474	Kortti avattu: {co}
+475	Paras tuloksesi
+476	Piirrä {co}
+477	Näytä atlaksessa
+478	Piirroksesi: {co}
+479	Apupisteet: {co}
+480	{co} kartalla
+481	Mistä muodon tunnistaa
+482	Miltä siellä näyttää
+483	Tarina
+484	Kaksi tähteä avaa kortin.
+485	Piirrä {co} ja ansaitse vähintään kaksi tähteä, niin tarina, valokuva ja tiedot avautuvat.
+486	Piirrä {co} ja ansaitse vähintään kaksi tähteä, niin tarina ja tiedot avautuvat.
+487	Ensimmäinen osumasi tähän kaupunkiin kartalla avaa kortin.
+488	Sulje
+489	Lähteet
+490	Tiedot
+491	Tarina
+492	Rajat
+493	Valokuva
+494	public domain
+495	kokoa muutettu
+496	rajattu
+497	värejä säädetty
+498	retusoitu
+499	Muokatulla versiolla on sama lisenssi, {licence}.
+500	Pääkaupunki
+501	Suurin kaupunki
+502	Pinta-ala
+503	Naapurit
+504	Pituus
+505	Reitti
+506	Laskee
+507	Meri
+508	Väkiluku
+509	Sijainti
+510	kortti avattu
+511	ei vielä korttia
+512	saat kahdella tähdellä
+513	Avatut kortit
+514	Kortit
+515	{n}/{z}
+516	Korttityyppi
+517	Kaikki
+518	Maat
+519	Joet ja saaret
+520	Kaupungit
+521	Hae
+522	Avatut
+523	Nämä saat kahdella tähdellä
+524	Kaupunkikortit: löydä kaupunki kartalta
+525	Mitään ei löytynyt.
+526	Uutta: maiden ja kaupunkien kortit. Sinulla on jo {n} kortti.
+527	Uutta: maiden ja kaupunkien kortit. Sinulla on jo {n} korttia.
+528	Katso
+529	Koko kulmaus
+530	Piirrä muistista: {co}. Minne tahansa, se asettuu paikalleen.
+531	Nyt sen viereen: {co}. Sovita ne yhteen.
+532	Piirrä se suurempana.
+533	Kaikki kolme sopivat yhteen.
+534	{co}: oikea paikka on {km} kauempana, suunta {smer}.
+535	{co}: todellisuudessa pienempi.
+536	{co}: todellisuudessa suurempi.
+537	{co}: muoto on eniten pielessä.
+538	{co}: suunta ensimmäisestä maasta on {smer}.
+539	{co}: missä suunnassa ensimmäisestä maasta ({k})?
+540	Jatka viivan päästä.
+541	Yritä uudelleen
+542	Opi piirtämään muistista {zeme} ja {cela}
+543	Opi piirtämään muistista {cela}
+544	{n} joki
+545	{n} jokea
+546	{n} saari
+547	{n} saarta
+548	{n} kaupunki
+549	{n} kaupunkia
+550	Sinulla on jo ilmaiseksi: {co}
+551	Ilmaiseksi heti: {co}
+552	Maksat kerran. Ei tilausta.
+553	Aiemmin ostettuja maanosia ei vähennetä atlaksen hinnasta.
+554	Osta {co}
+555	Osta {co} hintaan {cena}
+556	Palauta ostot
+557	Ostosi säilyvät. Saat ne takaisin valitsemalla Palauta ostot.
+558	Palautettu: {co}
+559	Aiempaa ostoa ei löytynyt.
+560	Osto odottaa hyväksyntää.
+561	Se ei onnistunut. Yritä uudelleen.
+562	Hintaa ei voida ladata juuri nyt.
+563	Ostettu, mutta kartta ei latautunut. Käynnistä peli uudelleen.
+564	Yritä uudelleen
+565	Testiosto, mitään ei veloiteta.
+566	Avaa
+567	Sulje
+568	Lisäarkki mainosta vastaan
+569	Mainosta ei ole juuri nyt. Yritä myöhemmin uudelleen.
+570	Eurooppa
+571	Afrikka
+572	Aasia
+573	Pohjois-Amerikka
+574	Etelä-Amerikka
+575	lisää Euroopan maita
+576	lisää Afrikan maita
+577	lisää Aasian maita
+578	lisää Pohjois-Amerikan maita
+579	lisää Etelä-Amerikan maita
+580	koko atlas
+581	lisää maita
+582	Saat: {co}
+583	Koko atlaksesta saat lisäksi: {co}
+584	Kotimaanosasi on ilmainen: {kde}
+585	Joitakin pieniä maita ei ole pelissä (esimerkiksi {co}).
+586	{kde} on sinun
+587	Koko atlas on sinun
+588	Koko atlas
+589	Avattu: {co}
+590	Piirrä {zeme}
+591	Näytä kartalla
+592	Ostot
+593	ostettu
+594	koti, ilmainen
+595	{kde} on valmis
+596	{kde} ovat valmiita
+597	{kde}: koko kartta ja leima, {n}/{n}
+598	maa
+599	maata
+600	alue
+601	maata ja aluetta
+602	keskimääräinen tarkkuus
+603	paras tuloksesi, {p}
+604	päivä ensimmäisestä piirroksestasi
+605	päivää ensimmäisestä piirroksestasi
+606	Toista juhla uudelleen
+607	Matka
+608	Omat reitit
+609	{od} → {kam}
+610	Reitti: {od}, määränpää {kam}
+611	Ylitettävät maat
+612	laiva enintään {n}×
+613	Piirrä reitti oranssista pisteestä määränpäähän kartan alla lueteltujen maiden kautta.
+614	Tällä kertaa ilman rajoja. Missä ne kulkevat?
+615	Määränpää ei ole kartalla. Vie reitti sinne, missä arvelet sen olevan.
+616	Se on tässä
+617	Aloita oranssista pisteestä, {co}.
+618	Jatka viivan päästä.
+619	Yritä uudelleen
+620	Täsmälleen suunnitelman mukaan.
+621	Napakymppi. {co}: {km} viivan päästä.
+622	{co}: {km} viivastasi, suunta {smer}.
+623	{co}: {km} viivan päästä, suunta {smer}.
+624	Määränpää on muualla. {co}: {km} viivan päästä, suunta {smer}.
+625	Ei suunnitelmassa: {co}.
+626	Maita suunnitelman ulkopuolelta: {n}.
+627	Osa matkasta kulki meren yli.
+628	Laivamatkoja: {n}. Vain {z} tarvitaan.
+629	ylitetty
+630	jäi väliin
+631	Olet täällä: {co}. Minne seuraavaksi?
+632	{co}, laivalla
+633	toinen maa

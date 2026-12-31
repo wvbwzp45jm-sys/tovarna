@@ -99,18 +99,25 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 - **Velikost:** 865 kB (karty 692 kB, zbytek 172 kB, strop 400 kB drží). Zabaleno gzipem 240 kB.
 - **Oprav po druhém čtení je 110** (1,5 % řádků; 104 od čtenářů, 6 mých): 85 jazyk, 19 význam, 6 jméno. Žádný obrácený směr. Rodilý mluvčí nečetl.
 
+**Změřeno na dánštině, norštině a finštině 31. 12.** (sedm překladatelů a sedm čtenářů na jazyk, jazyky přes sebe):
+- **Čas:** překlad 5 až 6 minut, druhé čtení 1 až 2 minuty na část. Tři jazyky od přípravy po vložení 21 minut (1:37 až 1:58), dál jen celá sada zkoušek.
+- **Limit:** pětihodinové okno 0 → 23 %, týden 71 → 74 % (běží v něm i ostatní relace), tedy zase asi 8 % okna a 1 % týdne na jazyk.
+- **Oprav po druhém čtení:** da 108 (12 význam, 21 jméno, 75 jazyk), nb 127 (24 význam, 103 jazyk), fi 82 (26 význam, 3 jméno, 53 jazyk). Směr obrácený nikde, jeden obrácený vztah ve finském ovládání (opravený). Rodilý mluvčí nečetl.
+- **Velikost:** da 854 kB, nb 847 kB, fi 869 kB (karty 686 až 706 kB, zbytek 161 až 163 kB, strop 400 kB drží).
+- **Jména:** 12 dánských, 5 norských a 9 finských měst nemělo zdroj, doplněná z vlastní znalosti s důvodem v `rucne.json`. Štítky psané jiným písmem nebo míchaným (azbuka v latince) teď `sestav.py` vyřadí, týká se i ázerbájdžánštiny, uzbečtiny a svahilštiny.
+
 | Dávka | Zbývá jazyků | Čas AI, odhad | Týdenní limit, odhad |
 |---|---|---|---|
-| 1 | 15 (z toho 2 jen karty) | 5 až 7 h | 14 až 20 % |
-| 2 | 15 (1 jen karty) | 6 až 8 h | 16 až 22 % |
-| 3 | 7 (1 jen karty) | 3 až 4 h | 9 až 13 % |
-| 4 | 8 | 4 až 5 h | 11 až 16 % |
-| 5 | 5 | 2 h | 5 až 7 % |
+| 1 | 12 (z toho 2 jen karty) | 2 až 3 h | 11 až 16 % |
+| 2 | 15 (1 jen karty) | 3 až 4 h | 16 až 22 % |
+| 3 | 7 (1 jen karty) | 2 až 3 h | 9 až 13 % |
+| 4 | 8 | 2 až 3 h | 11 až 16 % |
+| 5 | 5 | 1 h | 5 až 7 % |
 
-Odhad je ze změřené švédštiny, jazykům mimo latinku jsem přidala polovinu. Dohromady 55 až 78 % jednoho týdne, takže nejméně dva týdny vedle ostatní práce. Do jednoho pětihodinového okna se vejde 8 až 11 jazyků. Limit 8 % v zastřešující položce nestačí.
+Odhad je ze čtyř jazyků latinkou, jazykům mimo latinku jsem přidala polovinu, u nich změřeno není nic. Dohromady 52 až 74 % jednoho týdne. Brzdí limit, ne čas. Do jednoho pětihodinového okna se vejde 8 až 11 jazyků. Limit 8 % v zastřešující položce nestačí.
 
 ## Jak se jazyk dělá
-Nástroj `preklad.py` (podklad, kontrola, vloz), zadání `ZADANI-JAZYK.md` a `ZADANI-DRUHE-CTENI.md`, slovníček `SLOVNICEK-<jazyk>.md`, texty `prace/<jazyk>/`. Kde se jazyk zapisuje do hry: `nastaveni.js`, `karty.py`, `nastaveni-obrazovka.js`, `staty.js` (KRATCE), `pojistka.js`, `zasady.js`, jména vnitřních států, `jazyky_test.mjs`; `prepinace.js` (JAZYKY) až s celou dávkou a kódem schvalovače; k tomu seznamy v `native_test.py` a počty jazyků ve `federace_test.mjs` a `jen_nezbytne_test.mjs`.
+Nástroj `preklad.py` (podklad, kontrola, vloz), zadání `ZADANI-JAZYK.md` a `ZADANI-DRUHE-CTENI.md`, slovníček `SLOVNICEK-<jazyk>.md`, texty `prace/<jazyk>/`. Do seznamů hry ho zapíše `zapis.py <jazyk>` podle `zapis.json` (nezapíná). Hledání v hotovém překladu: `zbytek.py`. Kde se jazyk zapisuje: `nastaveni.js`, `karty.py`, `nastaveni-obrazovka.js`, `staty.js` (KRATCE), `pojistka.js`, `zasady.js`, jména vnitřních států, `jazyky_test.mjs`; `prepinace.js` (JAZYKY) až s celou dávkou a kódem schvalovače; k tomu seznamy v `native_test.py` a počty jazyků ve `federace_test.mjs` a `jen_nezbytne_test.mjs`.
 1. Jména zemí z CLDR, měst z NE a Wikidat, ručně jen výjimky. 2. Ovládání, věty a dílky, karty. 3. Druhý průchod jiným čtenářem proti angličtině. 4. Kontrola úplnosti, množných čísel, délek a směru, celá sada. 5. Obrazovky na nejmenším telefonu. Do main jde až celá dávka.
 
 ## Nejisté
