@@ -23,8 +23,11 @@ Hráči „je/jij“. Část hry už přeložená je (`prace/nl/hotovo.json`, dv
 - Údaj obyvatel „ongeveer 41 duizend“ (nikdy celé číslicemi), ve větách „41.000“. Miliony „ongeveer 1,2 miljoen“.
 - „about“ v údajích = ongeveer.
 - Moře: Middellandse Zee, Oostzee, Noordzee, Het Kanaal, Zwarte Zee, Perzische Golf. Řeky s členem: de Elbe, de Rijn, de Donau, de Nijl, de Moldau.
-- Hory: Karpaten, Alpen, Pyreneeën, Reuzengebergte, Bohemer Woud (Šumava), Ertsgebergte, Balkangebergte.
+- Hory: Karpaten, Alpen, Pyreneeën, Reuzengebergte, Bohemerwoud (Šumava), Ertsgebergte, Balkangebergte.
 - Dněpr: Dnjepr. Ukrajinská města jak je dává hra, Kosovo albánsky. Názvy z azbuky nizozemským přepisem.
 - UNESCO: Werelderfgoedlijst van UNESCO. Habsburgers, Ottomaanse Rijk, Romeinen.
 - Rod: de stad (zij/haar jen střídmě, radši „de stad“ nebo „ze“), het land, het eiland, de rivier.
 - Zásady soukromí: persoonsgegevens, verwerkingsverantwoordelijke, functionaris voor gegevensbescherming, AVG, Autoriteit Persoonsgegevens jen když ji originál jmenuje.
+
+## Sjednocená jména (platí pro druhé čtení, odchylky oprav)
+Bohemerwoud; de Šar-bergen; de Nemunas (město Klaipėda se německy jmenovalo Memel); de Daugava i v Bělorusku; de Tuul; de Banaat; de Tisza; de Drava; de Wisła; de Boeg a de Zuidelijke Boeg jsou dvě různé řeky; de Prokletije (jen u Thethu výklad „Vervloekte Bergen“); Bodenmeer; Lausitzer Neisse; Dobroedzja; Rhodopen; Peloponnesos; de Sont; Vierwoudstrekenmeer; Werelderfgoedlijst van UNESCO; století „16e eeuw“, desetiletí „jaren 70 van de 20e eeuw“.
