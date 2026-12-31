@@ -8,7 +8,7 @@ Stejná věta tvaru se překládá jednou. Jména jsou z jmena/jmena/<jazyk>.jso
 import json, os, pathlib, re, sys
 T = pathlib.Path(__file__).resolve().parent; PRIKAZ, J = sys.argv[1:3]; K = pathlib.Path(sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/kod/mapy-karty-preklad"))
 P = T / "prace" / J; cti = lambda p: json.loads(pathlib.Path(p).read_text(encoding="utf-8")); DAVKA = 24000
-SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), nl=("duizend", "."), sk=("tisíc", "\u00a0"), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
+SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu", "uk"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), nl=("duizend", "."), sk=("tisíc", "\u00a0"), uk=("тис.", "\u00a0"), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
 UI = ["texty", "karty-texty", "kout-texty", "nabidka-texty", "oslava-texty", "vyprava-texty", "zasady"]
 def listy(o, c=()):
     if isinstance(o, str): yield c, o
@@ -155,7 +155,7 @@ def kontrola():
         if d == "název kusu" and len(p) > 45: var.append(f"{n} název {len(p)}: {p}")
         if len(p) > 1.6 * len(e) + 12: var.append(f"{n} dlouhé ({len(e)}→{len(p)}): {p[:70]}")
         if p == e and len(e) > 25: var.append(f"{n} stejné jako anglicky: {p[:60]}")
-        if J in SEVER or J in TIS: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
+        if J in SEVER or J in TIS: p = re.sub(r"(\d) (?=\d{3}\b)|(\d|\}) (?=(?:km²|km|m|км²|км|м|тис|млн|°C|%|mile|miles|s)(?![\wåäö]))", lambda m: m[0][:-1] + "\u00a0", p)
         if d == "udaje.obyvatel" and J in TIS: p = re.sub("[\u00a0.,]000\\b(?!\u00a0)", "\u00a0" + TIS[J][0].replace("[ae]", "a"), p); p = tisuce(p) if J == "hr" else p; p = re.sub(r"\b(\d*?(?:0?[1-9]|1\d))\u00a0de mii", lambda m: m[1] + ("\u00a0mii" if 0 < int(m[1]) % 100 < 20 else "\u00a0de mii"), p)   # karty.py chce počet lidí zaokrouhleně slovem
         o[k] = e[:len(e) - len(e.lstrip())] + p.strip() + e[len(e.rstrip()):]   # mezery na kraji (oddělovač ve výčtu) drží podle angličtiny
     for n in pr: zle.append(f"{n} navíc")
