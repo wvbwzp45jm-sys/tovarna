@@ -17,7 +17,7 @@ Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí
 ### 1. dávka: 16 jazyků z karty (asi 180 mil.)
 | Jazyk | Lidé | Obchod | Písmo a směr | Města |
 |---|---|---|---|---|
-| ukrajinština | 27 | A G | azbuka, systémové | NE |
+| ukrajinština | 27 | A G | azbuka, systémové | hotová i s kartami |
 | nizozemština | 24 | A G | latinka | hotová i s kartami |
 | tradiční čínština | 22 | A G | systémové | hotová i s kartami |
 | malajština | 20 | A G | latinka | W |
@@ -127,7 +127,7 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 
 **Změřeno na slovenštině 31. 12.:** celý jazyk (7 312 řádků) sedm překladatelů a sedm čtenářů. Limit 0 → 9 % okna a 85 → 86 % týdne. Oprav 45 (z toho 12 moje sjednocení), směr obrácený nikde. Slovák má do zapnutí slovenštiny češtinu. Pro rodilého: zásady soukromí, skloňování „Labe“, přepisy malých míst v Asii. Rodilý mluvčí nečetl.
 
-**Ukrajinština, připraveno:** jména prošlá očima a sjednocená (`rucne.json`), všude apostrof ’. Zbývá TIS, `mnozna.json`, `zapis.json`, slovníček.
+**Změřeno na ukrajinštině 31. 12.:** celý jazyk (7 312 řádků), sedm překladatelů a sedm čtenářů, asi 15 minut. Limit 10 → 18 % okna a 86 → 87 % týdne. Oprav 112 (26 význam, 10 jméno, 76 jazyk), směr obrácený nikde. Počty obyvatel píše nástroj „близько 41 тис.“, čtyřmístná čísla bez mezery už zvládne také. Pro rodilého: zásady soukromí, přepisy malých míst (Гебн, Вишші-Брод, Девянішкес). Rodilý mluvčí nečetl. **Python s azbukou nepouštět přes standardní vstup**, dlouhý řádek spadne: uložit do souboru, spustit přes exec(open(…).read()).
 
 **Změřeno na nizozemštině a tradiční čínštině 31. 12.** (část hry už přeložená, chybělo asi 5 800 řádků; šest překladatelů a šest čtenářů na jazyk):
 - **Čas:** oba od přípravy po vložení asi 25 minut. Limit 6 → 20 % okna a 83 → 85 % týdne (běží v něm i ostatní relace), tedy 7 % okna a 1 % týdne na jazyk. Čínština nestála víc než latinka.
