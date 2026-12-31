@@ -189,5 +189,109 @@
    "few": "dnevi od tvoje prve risbe",
    "other": "dni od tvoje prve risbe"
   }
+ },
+ "sk": {
+  "mi": {
+   "one": "{n} mi",
+   "few": "{n} mi",
+   "many": "{n} mi",
+   "other": "{n} mi"
+  },
+  "dny.za": {
+   "one": "o {n} deň",
+   "few": "o {n} dni",
+   "many": "o {n} dní",
+   "other": "o {n} dní"
+  },
+  "dnes.blednou": {
+   "one": "Farba trochu vybledla. Vráti ju jedna kresba.",
+   "few": "Farby trochu vybledli. Každú vráti jedna kresba.",
+   "many": "Farby trochu vybledli. Každú vráti jedna kresba.",
+   "other": "Farby trochu vybledli. Každú vráti jedna kresba."
+  },
+  "dnes.zbytek": {
+   "one": "Ešte {n} počká do zajtra.",
+   "few": "Ešte {n} počkajú do zajtra.",
+   "many": "Ešte {n} počká do zajtra.",
+   "other": "Ešte {n} počká do zajtra."
+  },
+  "atlas.majiTri": {
+   "one": "{n} krajina už má tri hviezdičky",
+   "few": "{n} krajiny už majú tri hviezdičky",
+   "many": "{n} krajín už má tri hviezdičky",
+   "other": "{n} krajín už má tri hviezdičky"
+  },
+  "navsteva.dnes": {
+   "one": "Dnes {n} krajina. Zostáva tvoja.",
+   "few": "Dnes {n} krajiny. Zostávajú tvoje.",
+   "many": "Dnes {n} krajín. Zostávajú tvoje.",
+   "other": "Dnes {n} krajín. Zostávajú tvoje."
+  },
+  "navsteva.zatim": {
+   "one": "Zatiaľ máš {n} krajinu",
+   "few": "Zatiaľ máš {n} krajiny",
+   "many": "Zatiaľ máš {n} krajín",
+   "other": "Zatiaľ máš {n} krajín"
+  },
+  "denik.zemi": {
+   "one": "{n} krajina",
+   "few": "{n} krajiny",
+   "many": "{n} krajín",
+   "other": "{n} krajín"
+  },
+  "stat.postup": {
+   "one": "{k} z {n}",
+   "few": "{k} z {n}",
+   "many": "{k} z {n}",
+   "other": "{k} z {n}"
+  },
+  "denik.zemiU": {
+   "one": "{n} územie",
+   "few": "{n} krajiny a územia",
+   "many": "{n} krajín a území",
+   "other": "{n} krajín a území"
+  },
+  "zminka": {
+   "one": "Nové: karty krajín a miest. Už máš {n} kartu.",
+   "few": "Nové: karty krajín a miest. Už máš {n} karty.",
+   "many": "Nové: karty krajín a miest. Už máš {n} kariet.",
+   "other": "Nové: karty krajín a miest. Už máš {n} kariet."
+  },
+  "reky": {
+   "one": "{n} rieka",
+   "few": "{n} rieky",
+   "many": "{n} riek",
+   "other": "{n} riek"
+  },
+  "ostrovy": {
+   "one": "{n} ostrov",
+   "few": "{n} ostrovy",
+   "many": "{n} ostrovov",
+   "other": "{n} ostrovov"
+  },
+  "mesta": {
+   "one": "{n} mesto",
+   "few": "{n} mestá",
+   "many": "{n} miest",
+   "other": "{n} miest"
+  },
+  "zemi": {
+   "one": "krajina",
+   "few": "krajiny",
+   "many": "krajín",
+   "other": "krajín"
+  },
+  "zemiU": {
+   "one": "územie",
+   "few": "krajiny a územia",
+   "many": "krajín a území",
+   "other": "krajín a území"
+  },
+  "dni": {
+   "one": "deň od prvej kresby",
+   "few": "dni od prvej kresby",
+   "many": "dní od prvej kresby",
+   "other": "dní od prvej kresby"
+  }
  }
 }

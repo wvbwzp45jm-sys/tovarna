@@ -2262,7 +2262,511 @@
   ],
   "mesta/thajsko/pattaja": [
    "Pattaya",
-   "zvolen druhý zdroj (název článku), štítek má slovo navíc, chybu nebo historické jméno"
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/nigerie/benincity": [
+   "Benin City",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/nigerie/ilorin": [
+   "Ilorin",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/nigerie/ogbomosho": [
+   "Ogbomosho",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jiznikorea/ulsan": [
+   "Ulsan",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jiznikorea/cchongdzu": [
+   "Čchongdžu",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jiznikorea/cchonan": [
+   "Čchonan",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jiznikorea/condzu": [
+   "Čondžu",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jiznikorea/pchohang": [
+   "Pchohang",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/litva/mazeikiai": [
+   "Mažeikiai",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/cernahora/berane": [
+   "Berane",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/kumanovo": [
+   "Kumanovo",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/prilep": [
+   "Prilep",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/stip": [
+   "Štip",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/veles": [
+   "Veles",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/strumica": [
+   "Strumica",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/gostivar": [
+   "Gostivar",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/kavadarci": [
+   "Kavadarci",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/kocani": [
+   "Kočani",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/gevgelija": [
+   "Gevgelija",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/severnimakedonie/struga": [
+   "Struga",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/norsko/skien": [
+   "Skien",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/moldavsko/ribnita": [
+   "Rîbnița",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/moldavsko/dubasari": [
+   "Dubăsari",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/moldavsko/ialoveni": [
+   "Ialoveni",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/moldavsko/slobozia": [
+   "Slobozia",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/vanderbijlpark": [
+   "Vanderbijlpark",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/polokwane": [
+   "Polokwane",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/mbombela": [
+   "Mbombela",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/rustenburg": [
+   "Rustenburg",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/welkom": [
+   "Welkom",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/jihoafricka/emalahleni": [
+   "eMalahleni",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/madagaskar/ambilobe": [
+   "Ambilobe",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kolumbie/bucaramanga": [
+   "Bucaramanga",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kolumbie/monteria": [
+   "Montería",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kolumbie/pasto": [
+   "Pasto",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/japonsko/kumamoto": [
+   "Kumamoto",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/japonsko/okajama": [
+   "Okajama",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/japonsko/kagosima": [
+   "Kagošima",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/dammam": [
+   "Dammám",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/hufuf": [
+   "Hufúf",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/tabuk": [
+   "Tabúk",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/burajda": [
+   "Burajda",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/taif": [
+   "Táif",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/dzubajl": [
+   "Džubajl",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/hail": [
+   "Háil",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/hafaralbatin": [
+   "Hafar al-Bátin",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/nadzran": [
+   "Nadžrán",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/saudskaarabie/chardz": [
+   "Chardž",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kuba/camaguey": [
+   "Camagüey",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kuba/lastunas": [
+   "Las Tunas",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kuba/pinardelrio": [
+   "Pinar del Río",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kuba/sanctispiritus": [
+   "Sancti Spíritus",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/akranes": [
+   "Akranes",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/vestmannaeyjar": [
+   "Vestmannaeyjar",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/isafjordur": [
+   "Ísafjörður",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/saudarkrokur": [
+   "Sauðárkrókur",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/egilsstadir": [
+   "Egilsstaðir",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/island/husavik": [
+   "Húsavík",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/belorusko/baranavicy": [
+   "Baranavičy",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/recko/xanthi": [
+   "Xanthi",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/erdenet": [
+   "Erdenet",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/darchan": [
+   "Darchan",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/cojbalsan": [
+   "Čojbalsan",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/bajanchongor": [
+   "Bajanchongor",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/olgij": [
+   "Ölgij",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/chovd": [
+   "Chovd",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/arvajcher": [
+   "Arvajchér",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/ulangom": [
+   "Ulángom",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/cecerleg": [
+   "Cecerleg",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/suchbatar": [
+   "Süchbátar",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/mongolsko/cingis": [
+   "Čingis",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mongolsko/dalanzadgad": [
+   "Dalanzadgad",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/mansura": [
+   "Mansúra",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/tanta": [
+   "Tanta",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/ismailija": [
+   "Ismáílíja",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/zakazik": [
+   "Zakázík",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/damanhur": [
+   "Damanhúr",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/egypt/minja": [
+   "Minjá",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/turecko/denizli": [
+   "Denizli",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/bosna/trebinje": [
+   "Trebinje",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/bosna/gradiska": [
+   "Gradiška",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/hatyai": [
+   "Hat Yai",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/suratthani": [
+   "Surat Thani",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/udonthani": [
+   "Udon Thani",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/ciangmai": [
+   "Čiang Mai",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/thajsko/nakhonratchasima": [
+   "Nakhon Ratchasima",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/khonkaen": [
+   "Khon Kaen",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/nakhonsithammarat": [
+   "Nakhon Si Thammarat",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/nakhonsawan": [
+   "Nakhon Sawan",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/pchuket": [
+   "Pchuket",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/ciangrai": [
+   "Čiang Rai",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/ubonratchathani": [
+   "Ubon Ratchathani",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/thajsko/huahin": [
+   "Hua Hin",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/estonsko/sillamae": [
+   "Sillamäe",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/estonsko/haapsalu": [
+   "Haapsalu",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/australie/bunbury": [
+   "Bunbury",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/dansko/helsingor": [
+   "Helsingør",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/mexiko/ciudadjuarez": [
+   "Ciudad Juárez",
+   "z vlastní znalosti: slovenský tvar, stejný přepis jako v češtině"
+  ],
+  "mesta/kypr/kyrenia": [
+   "Kyrenia",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/kypr/limassol": [
+   "Limassol",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/chorvatsko/karlovac": [
+   "Karlovac",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/albanie/skadar": [
+   "Skadar",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/bulharsko/velikotarnovo": [
+   "Veliko Tarnovo",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/rakousko/klagenfurt": [
+   "Klagenfurt",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/rakousko/kremze": [
+   "Krems",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/svycarsko/biel": [
+   "Biel",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/madagaskar/ambovombe": [
+   "Ambovombe",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/spanelsko/palma": [
+   "Palma",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/usa/sanjose": [
+   "San Jose",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/saudskaarabie/chamismusajt": [
+   "Chamís Mušajt",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/belorusko/babrujsk": [
+   "Babrujsk",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/belorusko/mazyr": [
+   "Mazyr",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/moldavsko/bender": [
+   "Bender",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/moldavsko/comrat": [
+   "Comrat",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/recko/heraklion": [
+   "Heraklion",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/recko/chalkis": [
+   "Chalkida",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "mesta/recko/rhodos": [
+   "Rodos",
+   "z vlastní znalosti: krátká nebo zavedená slovenská podoba"
+  ],
+  "tvary/borneomalajsie": [
+   "Malajzia na Borneu",
+   "z vlastní znalosti"
+  ],
+  "tvary/fidzi": [
+   "Viti Levu",
+   "z vlastní znalosti"
+  ],
+  "tvary/malajskypoloostrov": [
+   "Polostrovná Malajzia",
+   "z vlastní znalosti"
+  ],
+  "tvary/mindanao": [
+   "Mindanao",
+   "z vlastní znalosti"
+  ],
+  "tvary/negros": [
+   "Negros",
+   "z vlastní znalosti"
+  ],
+  "tvary/samar": [
+   "Samar",
+   "z vlastní znalosti"
+  ],
+  "tvary/vanualevu": [
+   "Vanua Levu",
+   "z vlastní znalosti"
+  ],
+  "tvary/novabritanie": [
+   "Nová Británia",
+   "z vlastní znalosti"
+  ],
+  "tvary/zapadnipapua": [
+   "Západná Papua",
+   "z vlastní znalosti"
   ]
  },
  "hr": {

@@ -8,7 +8,7 @@ Stejná věta tvaru se překládá jednou. Jména jsou z jmena/jmena/<jazyk>.jso
 import json, os, pathlib, re, sys
 T = pathlib.Path(__file__).resolve().parent; PRIKAZ, J = sys.argv[1:3]; K = pathlib.Path(sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/kod/mapy-karty-preklad"))
 P = T / "prace" / J; cti = lambda p: json.loads(pathlib.Path(p).read_text(encoding="utf-8")); DAVKA = 24000
-SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), nl=("duizend", "."), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
+SEVER = ("sv", "da", "nb", "fi"); RIMSKE = ("ro", "pt-PT", "hu"); TIS = dict(hr=("tisuć[ae]", "."), sl=("tisoč", "."), ms=("ribu", ","), nl=("duizend", "."), sk=("tisíc", "\u00a0"), ro=("de mii", "."), hu=("ezer", "\u00a0"), **{"pt-PT": ("mil", "\u00a0")}, sv=("tusen", "\u00a0"), da=("tusind", "."), nb=("tusen", "\u00a0"), fi=("tuhatta", "\u00a0"))   # slovo pro tisíc a oddělovač tisíců
 UI = ["texty", "karty-texty", "kout-texty", "nabidka-texty", "oslava-texty", "vyprava-texty", "zasady"]
 def listy(o, c=()):
     if isinstance(o, str): yield c, o
