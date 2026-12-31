@@ -18,8 +18,8 @@ Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí
 | Jazyk | Lidé | Obchod | Písmo a směr | Města |
 |---|---|---|---|---|
 | ukrajinština | 27 | A G | azbuka, systémové | NE |
-| nizozemština | 24 | A G | latinka | hotová |
-| tradiční čínština | 22 | A G | systémové | hotová |
+| nizozemština | 24 | A G | latinka | hotová i s kartami |
+| tradiční čínština | 22 | A G | systémové | hotová i s kartami |
 | malajština | 20 | A G | latinka | W |
 | rumunština | 18 | A G | ș a ț v našem písmu chybí | W |
 | řečtina | 10 | A G | systémové | NE |
@@ -34,7 +34,7 @@ Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí
 | chorvatština | 4* | A G | latinka | W |
 | slovinština | 2* | A G | latinka | W |
 
-Nizozemština a tradiční čínština už ve hře jsou, chybí jim karty 73 tvarů a 841 měst.
+Nizozemština a tradiční čínština dostaly karty, 150 měst a chybějící texty 31. 12. večer.
 
 ### 2. dávka: zbytek Evropy a Kavkaz, 15 jazyků (asi 75 mil.)
 | Jazyk | Lidé | Obchod | Písmo | Poznámka |
@@ -125,9 +125,17 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 - **Pro rodilého:** zásady soukromí ve všech třech; hr „Züriško jezero“, řeka Sveti Lovro; sl „po spominu“ a „kotiček“; ms „ibu kota“ obrazně, slova nechaná anglicky (beaver).
 - **Vnitřní státy** bere `zapis.py` ze švédštiny a přepíše je podle `zapis.json`: u každého dalšího jazyka vypsat rozdíly proti `sv.json`, ať nezůstane „Tasmanien“ nebo „Wien“.
 
+**Změřeno na nizozemštině a tradiční čínštině 31. 12.** (část hry už přeložená, chybělo asi 5 800 řádků; šest překladatelů a šest čtenářů na jazyk):
+- **Čas:** oba od přípravy po vložení asi 25 minut. Limit 6 → 20 % okna a 83 → 85 % týdne (běží v něm i ostatní relace), tedy 7 % okna a 1 % týdne na jazyk. Čínština nestála víc než latinka.
+- **Oprav:** nl 102 (20 význam, 4 jméno, 78 jazyk), zh-Hant 62 (17 význam, 8 jméno, 37 jazyk). Směr obrácený nikde. Rodilý mluvčí nečetl.
+- **Velikost před zabalením:** nl karty 267 kB a zbytek 252 kB, zh-Hant karty 236 kB a zbytek 234 kB.
+- **Postup:** `preklad.py hotovo <jazyk>` uloží, co hra přeložené má a angličtina se nezměnila; podklad vypíše jen zbytek. Hodí se i pro ruštinu a zjednodušenou čínštinu.
+- **Čínská jména:** starší převod písma zkazil 15 měst (採 místo 采, 捨 místo 舍, 佈 místo 布, 於 místo 于, 範 místo 范), 14 mělo pevninskou nebo ruskou podobu (悉尼, 德累斯頓) a 3 města staré jméno před přejmenováním. Opravuje je `oprav_zh.py`. Zjednodušenou čínštinu projít stejně.
+- **Pro rodilého:** zásady soukromí v obou jazycích; čínské přepisy malých míst v Africe, Střední Asii a na Filipínách.
+
 | Dávka | Zbývá jazyků | Čas AI, odhad | Týdenní limit, odhad |
 |---|---|---|---|
-| 1 | 6 (z toho 2 jen karty) | 1 až 1,5 h | 6 až 9 % |
+| 1 | 4 | 1 h | 4 až 6 % |
 | 2 | 15 (1 jen karty) | 3 až 4 h | 16 až 22 % |
 | 3 | 7 (1 jen karty) | 2 až 3 h | 9 až 13 % |
 | 4 | 8 | 2 až 3 h | 11 až 16 % |
