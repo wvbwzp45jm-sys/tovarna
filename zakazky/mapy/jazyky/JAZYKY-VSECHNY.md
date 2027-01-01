@@ -22,11 +22,11 @@ Obchod: A = App Store umí stránku, G = Google Play umí stránku. Jména zemí
 | tradiční čínština | 22 | A G | systémové | hotová i s kartami |
 | malajština | 20 | A G | latinka | W |
 | rumunština | 18 | A G | ș a ț v našem písmu chybí | W |
-| řečtina | 10 | A G | systémové | NE |
+| řečtina | 10 | A G | systémové | hotová i s kartami |
 | maďarština | 9 | A G | latinka | NE |
 | švédština | 9 | A G | latinka | NE |
 | portugalština (Portugalsko, Afrika) | 9* | A G | latinka | upravit z brazilské |
-| hebrejština | 6* | A G | systémové, zprava doleva | NE |
+| hebrejština | 6* | A G | systémové, zprava doleva | hotová i s kartami |
 | dánština | 6* | A G | latinka | W |
 | finština | 5* | A G | latinka | W |
 | norština | 5* | A G | latinka | W |
@@ -128,6 +128,8 @@ Jeden nový jazyk je asi 355 tisíc znaků: věty, názvy a nápovědy k dílků
 **Změřeno na slovenštině 31. 12.:** celý jazyk (7 312 řádků) sedm překladatelů a sedm čtenářů. Limit 0 → 9 % okna a 85 → 86 % týdne. Oprav 45 (z toho 12 moje sjednocení), směr obrácený nikde. Slovák má do zapnutí slovenštiny češtinu. Pro rodilého: zásady soukromí, skloňování „Labe“, přepisy malých míst v Asii. Rodilý mluvčí nečetl.
 
 **Změřeno na ukrajinštině 31. 12.:** celý jazyk (7 312 řádků), sedm překladatelů a sedm čtenářů, asi 15 minut. Limit 10 → 18 % okna a 86 → 87 % týdne. Oprav 112 (26 význam, 10 jméno, 76 jazyk), směr obrácený nikde. Počty obyvatel píše nástroj „близько 41 тис.“, čtyřmístná čísla bez mezery už zvládne také. Pro rodilého: zásady soukromí, přepisy malých míst (Гебн, Вишші-Брод, Девянішкес). Rodilý mluvčí nečetl. **Python s azbukou nepouštět přes standardní vstup**, dlouhý řádek spadne: uložit do souboru, spustit přes exec(open(…).read()).
+
+**Změřeno na řečtině a hebrejštině 1. 1.:** oba jazyky celé (po 7 312 řádcích) asi za 25 minut. Limit 21 → asi 40 % okna a 87 → asi 90 % týdne. Směr obrácený nikde, zprava doleva se mapa nezrcadlí. Řečtina je největší jazyk (data 304 kB, strop 400 kB). Hebrejština oslovuje množným číslem, aby neměla rod; starý kód telefonu `iw` vede na `he`. Krátké hebrejské odstavce hlídá spodní mez 40 znaků, dva jsem musela rozepsat. Port Elizabeth a East London mají v obou jazycích staré jméno, karta říká nové. Pro rodilého: zásady soukromí, přepisy malých míst; el Αζαξιό, 7170 (Istanbul je řecky Κωνσταντινούπολη dodnes), he מפרץ שארק. Rodilý mluvčí nečetl.
 
 **Změřeno na nizozemštině a tradiční čínštině 31. 12.** (část hry už přeložená, chybělo asi 5 800 řádků; šest překladatelů a šest čtenářů na jazyk):
 - **Čas:** oba od přípravy po vložení asi 25 minut. Limit 6 → 20 % okna a 83 → 85 % týdne (běží v něm i ostatní relace), tedy 7 % okna a 1 % týdne na jazyk. Čínština nestála víc než latinka.
