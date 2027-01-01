@@ -1,0 +1,20 @@
+# Druhé čtení he, část 01
+52	עברו על כל הקו מסביב, עד שתחזרו להתחלה. התחילו בעיגול המלא.	jazyk	„עד חזרה להתחלה“ je doslovné
+71	קו המתאר לא נגמר במקום שבו התחיל. בפעם הבאה המשיכו אותו עד שיחזור להתחלה.	jazyk	„עד חזרה להתחלה“ je doslovné
+73	הצורה נכונה, אבל כולה זזה יותר מדי לכיוון {smer}, בערך {km}.	jazyk	„נמצאת … יותר מדי“ nedrží gramaticky
+171	{cast} לא במקום: זזה יותר מדי לכיוון {smer}.	jazyk	chybělo sloveso, „יותר מדי לכיוון“ samo nestojí
+185	ספירה לסטטיסטיקה	jazyk	„לספור סטטיסטיקה“ je kalk, zásady mluví o „הספירה“
+466	רחוקה מהאחרות	jazyk	popisek spolkové země nebo státu USA, מדינה je ženský rod
+469	מתווספת יחד עם {co}	jazyk	popisek státu, ženský rod
+476	לצייר: {co}	jazyk	karta i pro řeky, „את נילוס“ bez členu je chyba
+485	כדי לפתוח את הסיפור, התמונה והנתונים, צריך לפחות שני כוכבים על הציור: {co}.	jazyk	„לצייר בשני כוכבים“ je kalk, u řek „את“ bez členu
+486	כדי לפתוח את הסיפור והנתונים, צריך לפחות שני כוכבים על הציור: {co}.	jazyk	„לצייר בשני כוכבים“ je kalk, u řek „את“ bez členu
+495	שינוי גודל	jazyk	„הגודל שונה“ se čte i jako velikost je jiná
+496	חיתוך	jazyk	mužský tvar se neshoduje s תמונה
+497	התאמת צבעים	jazyk	jednotně s ostatními úpravami fotky
+498	ריטוש	jazyk	mužský tvar se neshoduje s תמונה
+534	{co}: המקום הנכון נמצא {km} משם, לכיוון {smer}.	jazyk	předpona nalepená na {km}, těžkopádné
+538	{co}: מהמדינה הראשונה לכיוון {smer}.	jazyk	„לכיוון צפון מהמדינה“ je slovosled angličtiny
+714	שאלת המעמד של סהרה המערבית פתוחה.	jazyk	„המעמד פתוח“ je kalk
+736	ציירו קשת שטוחה ימינה: אופקית לאורך דרך ארוכה, ומהעיר רוסה עלייה מתונה.	jazyk	„ומרוסה“ se čte jako rozdrcená
+764	עלו, ציירו צעד גדול שמאלה, ועלו שוב סביב גליסיה.	jazyk	„קחו צעד“ je kalk
