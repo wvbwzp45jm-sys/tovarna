@@ -1,0 +1,618 @@
+# Sicily = סיציליה
+808	věta	A triangle with its tip at the top right, near Messina.	Trojúhelník se špičkou vpravo nahoře u Messiny.
+809	název kusu	Messina and Etna	Messina a Etna
+810	nápověda	Slant down to the left past Etna to Catania.	Šikmo doleva dolů podél Etny ke Catanii.
+811	název kusu	Catania and Syracuse	Catania a Syrakusy
+812	nápověda	Bulge to the right, then go down to the left to the southernmost point.	Boule doprava a pak doleva dolů k nejjižnějšímu bodu.
+813	název kusu	Ragusa and Gela	Ragusa a Gela
+814	nápověda	Go left and up, gently at first and then more steeply.	Doleva a nahoru, nejdřív ploše a potom strměji.
+815	název kusu	Agrigento	Agrigento
+816	nápověda	Draw a long, almost straight line to the left and slowly up.	Dlouhá skoro rovná čára doleva a zvolna nahoru.
+817	název kusu	Trapani and Palermo	Trapani a Palermo
+818	nápověda	Go up around the rounded corner, then right over two humps near Palermo.	Nahoru kolem kulatého rohu, pak doprava přes dva hrby u Palerma.
+819	název kusu	Cefalù and Milazzo	Cefalù a Milazzo
+820	nápověda	Follow a long coast to the right that slowly climbs toward Messina.	Dlouhé pobřeží doprava, které zvolna stoupá k Messině.
+# Morava = מוראבה
+821	věta	A nearly vertical line: it drifts right from the top, turns at Otrokovice and comes back left.	Skoro svislá čára: shora jde mírně doprava, u Otrokovic se zlomí a vrací se doleva.
+822	název kusu	Below Králický Sněžník	Pod Králickým Sněžníkem
+823	nápověda	Make a tiny hook at the start, then go almost straight south.	Na začátku drobný háček, pak skoro rovně na jih.
+824	název kusu	Litovel and Olomouc	Litovel a Olomouc
+825	nápověda	Go straight down at first, then swing right to Olomouc.	Nejdřív rovně dolů, pak se stočí doprava k Olomouci.
+826	název kusu	Olomouc to Kojetín	Od Olomouce ke Kojetínu
+827	nápověda	Go almost straight south with hardly a bend.	Skoro rovně na jih, téměř bez ohybů.
+828	název kusu	Kroměříž and Otrokovice	Kroměříž a Otrokovice
+829	nápověda	Slant down to the right to the easternmost spot on the river.	Šikmo doprava dolů až k nejvýchodnějšímu místu řeky.
+830	název kusu	Uherské Hradiště	Uherské Hradiště
+831	nápověda	Turn here: go down to the left past Hradiště.	Tady se zlomí: doleva dolů kolem Hradiště.
+832	název kusu	Hodonín and the Dyje confluence	Hodonín a soutok s Dyjí
+833	nápověda	Head down to the left, south-west, to where the Dyje joins in.	Pořád doleva dolů, tedy na jihozápad, až k soutoku s Dyjí.
+834	název kusu	Záhorie and Devín	Záhorie a Devín
+835	nápověda	Go down with a gentle bow to the left, then back right to the Danube at the end.	Dolů s mírným prohnutím doleva, na konci zpátky doprava k Dunaji.
+# Vistula = ויסלה
+836	věta	It looks like the letter S: Kraków at the bottom, Warsaw in the middle, Gdańsk Bay on top.	Připomíná písmeno S: dole Krakov, uprostřed Varšava, nahoře Gdaňský záliv.
+837	název kusu	From the source to Kraków	Od pramene ke Krakovu
+838	nápověda	Go a short way up, then sharply right and in a shallow wave to Kraków.	Kousek nahoru, pak prudce doprava a v mělké vlně ke Krakovu.
+839	název kusu	Kraków to Tarnobrzeg	Od Krakova k Tarnobrzegu
+840	nápověda	Slant up to the right in an almost straight line.	Šikmo doprava nahoru, skoro rovná čára.
+841	název kusu	Sandomierz and Puławy	Sandoměř a Puławy
+842	nápověda	Go almost straight north with just one gentle wave.	Skoro rovně na sever, jen s jednou lehkou vlnou.
+843	název kusu	Warsaw	Varšava
+844	nápověda	Slant up to the left through Warsaw, then go flat to the left at the end.	Šikmo doleva nahoru přes Varšavu, na konci už rovně doleva.
+845	název kusu	Płock and Toruń	Płock a Toruň
+846	nápověda	Carry on up to the left through Toruń, where a sharp bend comes next.	Dál doleva nahoru přes Toruň, pak přijde ostrý ohyb.
+847	název kusu	Grudziądz and Gdańsk	Grudziądz a Gdaňsk
+848	nápověda	Turn up to the right, then go almost straight north to the sea.	Zlom doprava nahoru a pak skoro rovně na sever k moři.
+# Loire = לואר
+849	věta	A great arc: up from the bottom, a peak at Orléans, then left toward the Atlantic.	Velký oblouk: zdola nahoru, u Orléansu vrchol a odtud doleva k Atlantiku.
+850	název kusu	Source to Saint-Étienne	Od pramene k Saint-Étienne
+851	nápověda	Go briefly left, then curve up and back to the right.	Krátce doleva, pak obloukem nahoru a zpátky doprava.
+852	název kusu	Roanne	Roanne
+853	nápověda	Go almost straight up, drifting a little to the left.	Skoro rovně nahoru, jen trochu uhýbá doleva.
+854	název kusu	Digoin and Nevers	Digoin a Nevers
+855	nápověda	Slant up to the left, north-west, as far as Nevers.	Šikmo doleva nahoru, tedy na severozápad, až k Nevers.
+856	název kusu	Nevers to Orléans	Od Nevers k Orléansu
+857	nápověda	Go up and more and more to the left to Orléans, the northernmost point.	Nahoru a čím dál víc doleva k Orléansu, nejsevernějšímu bodu.
+858	název kusu	Blois	Blois
+859	nápověda	After Orléans turn and slant down to the left, almost straight.	Za Orléansem zlom: šikmo doleva dolů, skoro rovná čára.
+860	název kusu	Tours and Angers	Tours a Angers
+861	nápověda	Draw a shallow bowl: down to the left to Saumur, then up a little again.	Mělká miska: doleva dolů k Saumuru, pak zase trochu nahoru.
+862	název kusu	Nantes	Nantes
+863	nápověda	Go level to the left at first, then slant down to Nantes.	Nejdřív vodorovně doleva, na konci šikmo dolů k Nantes.
+# Mississippi = מיסיסיפי
+864	věta	A zigzag from top to bottom: a question mark on top, a bend to the right into the delta below.	Klikatá cesta shora dolů: nahoře otazník, dole zahnutí doprava do delty.
+865	název kusu	Lake Itasca to St. Cloud	Od jezera Itasca k St. Cloud
+866	nápověda	Draw an arc to the right, then back down to the left, like a question mark.	Oblouk doprava a zpátky doleva dolů, jako otazník.
+867	název kusu	Minneapolis and Saint Paul	Minneapolis a Saint Paul
+868	nápověda	Go straight and slant down to the right, heading south-east.	Rovně šikmo doprava dolů, tedy na jihovýchod.
+869	název kusu	Dubuque	Dubuque
+870	nápověda	Go almost straight down at first, then slant to the right.	Nejdřív skoro rovně dolů, pak šikmo doprava.
+871	název kusu	Davenport and Quincy	Davenport a Quincy
+872	nápověda	Turn here and slant down to the left, heading south-west.	Zlom: odsud šikmo doleva dolů, tedy na jihozápad.
+873	název kusu	St. Louis	St. Louis
+874	nápověda	Draw a long slanted line down to the right through St. Louis to the mouth of the Ohio.	Dlouhá šikmá čára doprava dolů přes St. Louis k ústí řeky Ohio.
+875	název kusu	Memphis	Memphis
+876	nápověda	Draw an almost straight slanted line down to the left through Memphis.	Skoro rovná šikmá čára doleva dolů přes Memphis.
+877	název kusu	Baton Rouge and New Orleans	Baton Rouge a New Orleans
+878	nápověda	Go down at first, then bend right through New Orleans into the delta.	Nejdřív dolů, pak zahne doprava přes New Orleans do delty.
+# Rhine = ריין
+879	věta	A big hook at Lake Constance, a right angle at Basel, and a bend left to the sea on top.	Dole velký háček kolem Bodamského jezera, u Basileje pravý úhel, nahoře ohyb doleva k moři.
+880	název kusu	Source to Lake Constance	Od pramene k Bodamskému jezeru
+881	nápověda	Go up to the right, then north, and back to the left at Lake Constance.	Doprava nahoru, pak na sever a u Bodamského jezera zpět doleva.
+882	název kusu	Schaffhausen and Basel	Schaffhausen a Basilej
+883	nápověda	Go almost level to the left through Schaffhausen to Basel.	Skoro vodorovně doleva přes Schaffhausen až k Basileji.
+884	název kusu	Strasbourg	Štrasburk
+885	nápověda	Turn a right angle at Basel, then go almost straight up to Strasbourg.	U Basileje zlom v pravém úhlu a pak skoro rovně nahoru ke Štrasburku.
+886	název kusu	Mannheim and Mainz	Mannheim a Mohuč
+887	nápověda	Slant up to the right to Mannheim, then turn left at Mainz.	Šikmo doprava nahoru k Mannheimu, u Mohuče zahne doleva.
+888	název kusu	Koblenz and Bonn	Koblenz a Bonn
+889	nápověda	Slant up to the left through Koblenz with hardly a bend.	Šikmo doleva nahoru přes Koblenz, skoro bez ohybů.
+890	název kusu	Cologne and Düsseldorf	Kolín nad Rýnem a Düsseldorf
+891	nápověda	Go up, then curve more and more to the left as far as Arnhem.	Nahoru, pak se čím dál víc stáčí doleva až k Arnhemu.
+892	název kusu	Rotterdam and the sea	Rotterdam a moře
+893	nápověda	Turn to the left, then go almost level to the sea beyond Rotterdam.	Zlom doleva a skoro vodorovně k moři za Rotterdamem.
+# Nile = נילוס
+894	věta	A long way north, broken in the middle by a big S at Abu Hamad.	Dlouhá cesta na sever, uprostřed ji přeruší velké S u Abú Hamadu.
+895	název kusu	Lake Victoria to Juba	Od Viktoriina jezera k Džubě
+896	nápověda	From the lake zigzag up to the left, then run straight north.	Od jezera klikatě doleva nahoru, pak rovně na sever.
+897	název kusu	The Sudd wetlands and Malakal	Mokřady Sudd a Malakal
+898	nápověda	Slant up to the left, with a sharp bend to the right in the wetlands.	Šikmo doleva nahoru, v mokřadech ostrý ohyb doprava.
+899	název kusu	Khartoum and Atbara	Chartúm a Atbara
+900	nápověda	Go almost straight up through Khartoum, veering right at the end.	Skoro rovně nahoru přes Chartúm, na konci uhne doprava.
+901	název kusu	The great bend at Abu Hamad	Velký ohyb u Abú Hamadu
+902	nápověda	Draw a small hill: up for a while, then slant down to the left, back south.	Kopeček: chvíli nahoru a pak šikmo doleva dolů, zpátky na jih.
+903	název kusu	Dongola and Lake Nasser	Dongola a Násirovo jezero
+904	nápověda	Go straight up at first, then slant right to Lake Nasser.	Nejdřív rovně nahoru, pak šikmo doprava k Násirovu jezeru.
+905	název kusu	Luxor, Cairo and the delta	Luxor, Káhira a delta
+906	nápověda	Go up, veer left after Luxor, then lean slightly right in the delta.	Nahoru, za Luxorem uhne doleva a v deltě míří mírně doprava.
+# Australia = אוסטרליה
+# Jména: Melbourne = מלבורן; Sydney = סידני; Brisbane = בריזבן; Perth = פרת׳; Canberra = קנברה; Adelaide = אדלייד; Hobart = הובארט; Townsville = טאונסוויל; Cairns = קיירנס; Darwin = דרווין; Albury = אולבורי; Launceston = לונססטון; Mackay = מאקאי; Bunbury = בנברי; Rockhampton = רוקהאמפטון
+907	věta	Two great bays: the deep Gulf of Carpentaria on top, the wide Great Australian Bight below. No Tasmania.	Dva velké zálivy: nahoře hluboký Carpentarský, dole široký Velký australský. Bez Tasmánie.
+908	název kusu	Queensland coast	Queenslandské pobřeží
+909	nápověda	From the northernmost tip go a long way down to the right.	Od nejsevernější špičky dlouze doprava dolů.
+910	název kusu	Brisbane and Sydney	Brisbane a Sydney
+911	nápověda	Go around the easternmost point, then down to the left through Sydney.	Kolem nejvýchodnějšího bodu a pak doleva dolů přes Sydney.
+912	název kusu	Melbourne and Adelaide	Melbourne a Adelaide
+913	nápověda	Go left around the southernmost point, then up into the great bay.	Doleva kolem nejjižnějšího bodu, pak nahoru do velkého zálivu.
+914	název kusu	Nullarbor and Albany	Nullarbor a Albany
+915	nápověda	From the top of the great bay slant down to the left into the corner.	Z vrcholu velkého zálivu šikmo doleva dolů až do rohu.
+916	název kusu	Perth and Shark Bay	Perth a Shark Bay
+917	nápověda	Go almost straight up, bulging gently to the left.	Skoro rovně nahoru, lehce vypouklé doleva.
+918	název kusu	Broome and Darwin	Broome a Darwin
+919	nápověda	Take big steps up to the right, on past Darwin.	Ve velkých schodech doprava nahoru až za Darwin.
+920	název kusu	Gulf of Carpentaria	Carpentarský záliv
+921	nápověda	Draw a deep bay: down, right around the bottom, then steeply up.	Hluboký záliv: dolů, doprava kolem dna a strmě nahoru.
+# Madagascar = מדגסקר
+# Jména: Antananarivo = אנטננריבו; Toamasina = טומאסינה; Antsirabe = אנטסיראבה; Mahajanga = מהג׳אנגה; Fianarantsoa = פיאנארנצוה; Toliara = טוליארה; Antsiranana = אנצירננה; Ambovombe = אמבובומבה; Sambava = סמבבה; Antalaha = אנטלחה; Tôlanaro = טולנרו; Ambilobe = אמבילובה; Ambanja = אמבנג׳ה; Moramanga = מורמנגה; Antanifotsy = אנטניפוצי
+922	věta	A long foot leaning to the right: smooth on the right side, wavy on the left.	Dlouhé chodidlo nakloněné doprava: vpravo hladký bok, vlevo zvlněný.
+923	název kusu	Antsiranana and Masoala	Antsiranana a Masoala
+924	nápověda	From the northernmost tip go down to the right to Masoala, then hook to the left.	Od nejsevernější špičky doprava dolů k Masoale, pak hák doleva.
+925	název kusu	Toamasina and Manakara	Toamasina a Manakara
+926	nápověda	Draw a long smooth line down and slightly left, with hardly any bays.	Dlouhá hladká čára dolů a mírně doleva, skoro bez zálivů.
+927	název kusu	Southern tip	Jižní cíp
+928	nápověda	Round off the base: down to the left, then slightly up again.	Kulatý spodek: doleva dolů a pak zase mírně nahoru.
+929	název kusu	Toliara and Morondava	Toliara a Morondava
+930	nápověda	Go up, a little to the left at first, then right to Morondava.	Nahoru, nejdřív trochu doleva a pak doprava k Morondavě.
+931	název kusu	Maintirano	Maintirano
+932	nápověda	Go up with a long bulge to the left.	Nahoru s táhlou boulí doleva.
+933	název kusu	Mahajanga	Mahajanga
+934	nápověda	Turn sharply right after the corner, then slant up past the bays.	Za rohem ostře doprava a šikmo nahoru podél zálivů.
+935	název kusu	Ambanja	Ambanja
+936	nápověda	Step up to the right, all the way to the northernmost tip.	Ve schodech doprava nahoru až na nejsevernější špičku.
+# Slovakia = סלובקיה
+# Jména: Bratislava = ברטיסלאבה; Košice = קושיצה; Prešov = פרשוב; Žilina = ז׳ילינה; Nitra = ניטרה; Banská Bystrica = באנסקה ביסטריצה; Trnava = טרנבה; Trenčín = טרנצ׳ין; Martin = מרטין; Poprad = פופרד; Prievidza = פרייבידזה; Zvolen = זבולן; Považská Bystrica = פובז׳סקה ביסטריצה; Nové Zámky = נובה זמקי; Michalovce = מיכאלובצה
+937	věta	A stretched shape: rounded on the left, the Orava bump on top, cut at a slant on the right.	Protáhlý tvar: vlevo zaoblený, nahoře hrb Oravy, vpravo šikmo seříznutý.
+938	název kusu	The Tatras to Bardejov	Od Tater k Bardejovu
+939	nápověda	From the Tatras go right in gentle waves, creeping up all the way.	Od Tater doprava v mírných vlnách a pořád trochu nahoru.
+940	název kusu	Eastern corner	Východní cíp
+941	nápověda	Go down to the right to the easternmost point, then sharply down to the left.	Doprava dolů k nejvýchodnějšímu bodu, pak ostře doleva dolů.
+942	název kusu	South of Košice	Jih u Košic
+943	nápověda	Go almost straight left, take a little step up, then straight left again.	Skoro rovně doleva, pak schůdek nahoru a zase rovně doleva.
+944	název kusu	Slovak Karst to Šahy	Od Slovenského krasu k Šahám
+945	nápověda	Take wide steps down to the left, almost level at the end.	V širokých schodech doleva dolů, na konci skoro vodorovně.
+946	název kusu	The Danube at Komárno	Dunaj u Komárna
+947	nápověda	Jump down, run left along the Danube, then climb toward Bratislava.	Skočí dolů, běží doleva podél Dunaje a pak stoupá k Bratislavě.
+948	název kusu	Bratislava and Záhorie	Bratislava a Záhorie
+949	nápověda	Draw the western edge: an arc going up, bulging left, then turning right at the end.	Západní okraj: oblouk nahoru, vypouklý doleva, na konci zahne doprava.
+950	název kusu	Kysuce and Orava	Kysuce a Orava
+951	nápověda	Go up to the right to Kysuce, over the Orava bump, then down to the Tatras.	Doprava nahoru ke Kysucím, pak hrb Oravy a sešup dolů k Tatrám.
+# Italy = איטליה
+# Jména: Rome = רומא; Milan = מילאנו; Naples = נאפולי; Turin = טורינו; Palermo = פלרמו; Genoa = ג׳נובה; Bologna = בולוניה; Florence = פירנצה; Bari = בארי; Catania = קטניה; Verona = ורונה; Venice = ונציה; Messina = מסינה; Padua = פדובה; Brescia = ברשה
+952	věta	A high-heeled boot: the wide rim of the Alps on top, heel and toe below. No Sicily or Sardinia.	Bota s vysokým podpatkem: nahoře široký lem Alp, dole podpatek a špička. Bez Sicílie a Sardinie.
+953	název kusu	Trieste, Venice and the Po	Terst, Benátky a Pád
+954	nápověda	Go down to Trieste, notch left at Venice, then add the small nose of the Po delta.	Dolů k Terstu, u Benátek zářez doleva a pod ním malý nos delty Pádu.
+955	název kusu	Ancona and Gargano	Ancona a Gargano
+956	nápověda	Draw the back of the boot: down to the right, with the Gargano spur past halfway.	Zadní strana boty: doprava dolů, za půlkou trčí ostruha Gargano.
+957	název kusu	Heel and toe	Podpatek a špička
+958	nápověda	Past the heel draw a deep bay for the arch of the foot, then the rounded toe.	Za podpatkem hluboký záliv jako klenba chodidla, pak zaoblená špička.
+959	název kusu	Naples and Rome	Neapol a Řím
+960	nápověda	Draw the shin: up to the left past Naples and Rome into Tuscany.	Holeň boty: šikmo doleva nahoru přes Neapol a Řím až do Toskánska.
+961	název kusu	Genoa and the western Alps	Janov a západní Alpy
+962	nápověda	Arc to the left around Genoa, then climb in waves up along the Alps.	Oblouk doleva kolem Janova, pak vlnitě nahoru po hřebeni Alp.
+963	název kusu	Top rim of the Alps	Horní okraj Alp
+964	nápověda	Go in waves to the right, higher and higher, with a sharp tooth in the first half.	Vlnitě doprava a čím dál výš, v první půlce ostrý zub.
+# Crete = כרתים
+965	věta	A long narrow island on its side: the Rodopou horn on the top left, a narrow neck on the right.	Dlouhý úzký ostrov na ležato: vlevo nahoře roh Rodopou, vpravo zúžený krk.
+966	název kusu	Chania and Akrotiri	Chania a Akrotiri
+967	nápověda	Go right over the Akrotiri hump, then down into the bay.	Doprava přes hrb Akrotiri a pak dolů do zálivu.
+968	název kusu	Rethymno and Heraklion	Rethymno a Heraklion
+969	nápověda	Go a long way to the right in one shallow arc.	Dlouho doprava v jednom plochém oblouku.
+970	název kusu	Mirabello and Sitia	Mirabello a Sitia
+971	nápověda	Notch down into the bay, then go right to the eastern end and down again.	Zářez dolů do zálivu, pak doprava na východní cíp a znovu dolů.
+972	název kusu	Ierapetra	Ierapetra
+973	nápověda	Go almost straight left as far as the southernmost point.	Skoro rovně doleva až k nejjižnějšímu bodu.
+974	název kusu	Matala and Sfakia	Matala a Sfakia
+975	nápověda	Jump up in Mesara Bay, then go a long way to the left.	Skok nahoru v zálivu Mesara, pak dlouho doleva.
+976	název kusu	Gramvousa and Rodopou	Gramvousa a Rodopou
+977	nápověda	Go up around the western end, then stick out the narrow Rodopou horn.	Nahoru kolem západního konce, pak trčí úzký roh Rodopou.
+# Austria = אוסטריה
+# Jména: Vienna = וינה; Graz = גראץ; Linz = לינץ; Salzburg = זלצבורג; Innsbruck = אינסברוק; Klagenfurt = קלגנפורט; Wels = ולס; Villach = פילאך; St. Pölten = סנט פלטן; Wiener Neustadt = וינר נוישטאדט; Dornbirn = דורנבירן; Steyr = שטייר; Feldkirch = פלדקירך; Baden = באדן; Krems = קרמס
+978	věta	A pan with a long handle: Tyrol is the handle on the left, the pan on the right is around Vienna.	Pánev s dlouhou rukojetí: rukojeť vlevo je Tyrolsko, pánev vpravo leží kolem Vídně.
+979	název kusu	Weinviertel and Lake Neusiedl	Weinviertel a Neziderské jezero
+980	nápověda	Go right and slightly down, then bend sharply and head almost straight south.	Doprava a mírně dolů, pak prudký ohyb a skoro rovně na jih.
+981	název kusu	Burgenland and Styria	Burgenland a Štýrsko
+982	nápověda	Step down to the left as far as the southernmost point.	Ve schodech doleva dolů až k nejjižnějšímu bodu.
+983	název kusu	Carinthia	Korutany
+984	nápověda	Draw an almost straight line to the left, ending just a little higher.	Skoro rovná čára doleva, jen o kousek výš.
+985	název kusu	Brenner and Ötztal	Brenner a Ötztal
+986	nápověda	Jump up, go straight left past the Brenner, and then down again.	Skok nahoru, pak rovně doleva kolem Brenneru a zase dolů.
+987	název kusu	Vorarlberg	Vorarlbersko
+988	nápověda	Draw the end of the handle: left to the westernmost tip, up and back to the right.	Konec rukojeti: doleva na nejzápadnější špičku, nahoru a zpět doprava.
+989	název kusu	Northern Tyrol	Severní Tyrolsko
+990	nápověda	Draw small waves to the right without any big jumps.	Drobné vlny doprava, bez velkých skoků.
+991	název kusu	Salzburg and Mühlviertel	Salcburk a Mühlviertel
+992	nápověda	Go up past Salzburg first, then in waves up to the right.	Nejdřív nahoru kolem Salcburku, pak ve vlnách doprava nahoru.
+# Hungary = הונגריה
+# Jména: Budapest = בודפשט; Debrecen = דברצן; Szeged = סגד; Miskolc = מישקולץ; Pécs = פץ׳; Győr = גיור; Nyíregyháza = נירג׳האזה; Kecskemét = קצ׳קמט; Székesfehérvár = סקשפהרוואר; Szombathely = סומבטהיי; Szolnok = סולנוק; Tatabánya = טטבאניה; Sopron = שופרון; Kaposvár = קאפושוואר; Veszprém = וספרם
+993	věta	A lying leaf tilted up to the right, curved like a bowl at the bottom.	Ležící list nakloněný doprava nahoru, dole vypouklý jako miska.
+994	název kusu	Zemplén and Nyírség	Zemplén a Nyírség
+995	nápověda	Go down to the right to the easternmost tip, then sharply back to the left.	Doprava dolů na nejvýchodnější špičku, pak ostře zpátky doleva.
+996	název kusu	Debrecen and Szeged	Debrecín a Segedín
+997	nápověda	Draw a long slanted line down to the left, almost level at the end.	Dlouhá šikmá čára doleva dolů, na konci skoro vodorovně.
+998	název kusu	Mohács and the Drava	Mohács a Dráva
+999	nápověda	Go down to the left to the southernmost point, then up a little along the Drava.	Doleva dolů k nejjižnějšímu bodu, pak trochu nahoru podél Drávy.
+1000	název kusu	The Drava and Őrség	Dráva a Őrség
+1001	nápověda	Draw an almost straight slanted line up to the left to the westernmost point.	Skoro rovná šikmá čára doleva nahoru k nejzápadnějšímu bodu.
+1002	název kusu	Sopron and Győr	Šoproň a Győr
+1003	nápověda	Go up, add a small tooth at Sopron, then a hump and right along the Danube.	Nahoru, u Šoproně malý zub, pak hrb a rovně doprava po Dunaji.
+1004	název kusu	Esztergom to Aggtelek	Od Ostřihomi k Aggteleku
+1005	nápověda	Step up to the right as far as Aggtelek.	Ve schodech doprava nahoru až k Aggteleku.
+# Oder = אודר
+1006	věta	A long staircase up to the left, with a bend to the right at both the start and the end.	Dlouhé schodiště doleva nahoru, na začátku i na konci s ohybem doprava.
+1007	název kusu	Ostrava	Ostrava
+1008	nápověda	Go a short way right, then slant up at Ostrava.	Krátce doprava, pak u Ostravy zahne šikmo nahoru.
+1009	název kusu	Racibórz and Opole	Ratiboř a Opolí
+1010	nápověda	Go up and a little to the left, in gentle waves as far as Opole.	Nahoru a trochu doleva, v mírných vlnách až k Opolí.
+1011	název kusu	Wrocław	Vratislav
+1012	nápověda	Draw an almost straight slanted line up to the left through Wrocław.	Skoro rovná šikmá čára doleva nahoru přes Vratislav.
+1013	název kusu	Głogów and Nowa Sól	Głogów a Nowa Sól
+1014	nápověda	Take two steps: left and up, then left and up again.	Dva schody: doleva a nahoru, pak znovu doleva a nahoru.
+1015	název kusu	Krosno Odrzańskie	Krosno Odrzańskie
+1016	nápověda	Go almost level to the left, ending just a little higher.	Skoro vodorovně doleva, jen o kousek výš.
+1017	název kusu	Frankfurt (Oder) and Kostrzyn	Frankfurt a Kostrzyn
+1018	nápověda	Go up with a gentle wave, slanting left from halfway.	Nahoru s mírnou vlnou, od půlky šikmo doleva.
+1019	název kusu	Szczecin	Štětín
+1020	nápověda	Turn to the right and slant up all the way to Szczecin.	Zlom doprava: šikmo nahoru až ke Štětínu.
+# Poland = פולין
+# Jména: Warsaw = ורשה; Kraków = קרקוב; Wrocław = ורוצלב; Łódź = לודז׳; Poznań = פוזנן; Gdańsk = גדנסק; Szczecin = שצ׳צ׳ין; Lublin = לובלין; Bydgoszcz = בידגושץ׳; Białystok = ביאליסטוק; Katowice = קטוביץ; Częstochowa = צ׳נסטוחובה; Radom = ראדום; Toruń = טורון; Rzeszów = ז׳שוב
+1021	věta	Almost a square with rounded corners: sea and a straight line on top, wavy mountains below.	Skoro čtverec s oblými rohy: nahoře moře a rovná čára, dole vlny hor.
+1022	název kusu	Masuria and Suwałki	Mazury a Suwałki
+1023	nápověda	Go right, dead straight, as if drawn with a ruler, dipping down a little only at the end.	Doprava skoro jako podle pravítka, jen na konci mírně dolů.
+1024	název kusu	Białystok	Białystok
+1025	nápověda	Go down and a little to the right, then back to the left at the Bug river.	Dolů a trochu doprava, pak u Bugu uhne zpátky doleva.
+1026	název kusu	The Bug and Bieszczady	Bug a Bešťady
+1027	nápověda	Go down to the right to the easternmost point, then down to the left into the hills.	Doprava dolů k nejvýchodnějšímu bodu, pak doleva dolů do hor.
+1028	název kusu	The Tatras and Beskids	Tatry a Beskydy
+1029	nápověda	Go left along the mountains: a long wave up, a dip down at the Tatras, then a tooth.	Po horách doleva: táhlá vlna nahoru, důlek dolů u Tater a zub.
+1030	název kusu	Kłodzko and the Giant Mountains	Kladsko a Krkonoše
+1031	nápověda	Step up to the left on a slant past Kłodzko to the Giant Mountains.	Ve schodech šikmo doleva nahoru přes Kladsko ke Krkonoším.
+1032	název kusu	The Lusatian Neisse and Oder	Lužická Nisa a Odra
+1033	nápověda	Go almost straight up along the rivers, bulging left in the upper half.	Skoro rovně nahoru podél řek, v horní půlce se vyboulí doleva.
+1034	název kusu	Baltic coast	Baltské pobřeží
+1035	nápověda	Go slowly up to the right, then sharply down into the bay before Gdańsk.	Zvolna doprava nahoru a před Gdaňskem ostře dolů do zálivu.
+# Sweden = שוודיה
+# Jména: Stockholm = סטוקהולם; Gothenburg = גטבורג; Malmö = מאלמה; Uppsala = אופסלה; Västerås = וסטרוס; Örebro = ארברו; Linköping = לינשפין; Helsingborg = הלסינגבורג; Jönköping = ינשפינג; Norrköping = נורשפין; Umeå = אומאו; Gävle = יבלה; Borås = בורוס; Växjö = וקשו; Halmstad = האלמסטד
+1036	věta	A long narrow shape leaning to the right, with the small heel of Skåne at the bottom. Without islands.	Dlouhý úzký tvar nakloněný doprava, dole malá pata Skåne. Bez ostrovů.
+1037	název kusu	Haparanda to Sundsvall	Od Haparandy k Sundsvallu
+1038	nápověda	Slant down to the left along the Gulf of Bothnia.	Šikmo doleva dolů podél Botnického zálivu.
+1039	název kusu	Stockholm and Kalmar	Stockholm a Kalmar
+1040	nápověda	Go down, bulge to the right at Stockholm, then go down to the left to Kalmar.	Dolů, u Stockholmu boule doprava a pak doleva dolů ke Kalmaru.
+1041	název kusu	Skåne and Gothenburg	Skåne a Göteborg
+1042	nápověda	Go left around the southernmost tip, then up through Gothenburg.	Kolem nejjižnější špičky doleva a pak nahoru přes Göteborg.
+1043	název kusu	Dalarna and Jämtland	Dalarna a Jämtland
+1044	nápověda	Go almost straight up, with a step to the right at the start and at the end.	Skoro rovně nahoru, jen na začátku a na konci krok doprava.
+1045	název kusu	Lapland mountains	Laponské hory
+1046	nápověda	Slant up and to the right with hardly a pause.	Šikmo nahoru a doprava, skoro bez zastávky.
+1047	název kusu	Far north	Nejvyšší sever
+1048	nápověda	Go right to the northernmost tip, then a long way down to the sea.	Doprava na nejsevernější špičku, pak dlouze dolů k moři.
+# Sardinia = סרדיניה
+1049	věta	It looks like a footprint: a long smooth side on the right, the Stintino horn on the top left.	Připomíná otisk chodidla: vpravo dlouhý hladký bok, vlevo nahoře růžek Stintino.
+1050	název kusu	Olbia and Orosei	Olbia a Orosei
+1051	nápověda	Follow a jagged coast down to the right, with a notch back to the left at the end.	Zubaté pobřeží doprava dolů, na konci zářez zpátky doleva.
+1052	název kusu	Ogliastra and Cagliari	Ogliastra a Cagliari
+1053	nápověda	Go almost straight down for a long way, then left at the corner to Cagliari.	Dlouho skoro rovně dolů, v rohu zahne doleva ke Cagliari.
+1054	název kusu	Capo Teulada and Sulcis	Capo Teulada a Sulcis
+1055	nápověda	Go down, left around the southernmost tip, then slant back up.	Dolů, doleva kolem nejjižnější špičky a šikmo zpátky nahoru.
+1056	název kusu	Oristano and Bosa	Oristano a Bosa
+1057	nápověda	Go up, notch to the right at Oristano, then carry on up again.	Nahoru, u Oristana zářez doprava a pak zase dál nahoru.
+1058	název kusu	Alghero and Stintino	Alghero a Stintino
+1059	nápověda	Go up to the left to the Stintino horn, then sharply right.	Doleva nahoru k růžku Stintino, pak ostře doprava.
+1060	název kusu	Gallura	Gallura
+1061	nápověda	Slant up to the right to the northernmost tip, then go a little way down.	Šikmo doprava nahoru na nejsevernější špičku, pak kousek dolů.
+# South Africa = דרום אפריקה
+# Jména: Johannesburg = יוהנסבורג; Cape Town = קייפטאון; Durban = דרבן; Pretoria = פרטוריה; Gqeberha = פורט אליזבת; KuGompo City = איסט לונדון; Vanderbijlpark = ואנדרבילפארק; Polokwane = פולוקוואנה; Pietermaritzburg = פיטרמריצבורג; Bloemfontein = בלומפונטיין; Mbombela = מבומבלה; Rustenburg = רסטנבורג; Newcastle = ניוקאסל; Welkom = ולקום; eMalahleni = אמלאהלני
+1062	věta	A wide sweep of coast at the bottom and the upright tooth of Kgalagadi on the top left.	Dole široký oblouk pobřeží, vlevo nahoře svislý zub Kgalagadi.
+1063	název kusu	Kruger Park	Krugerův park
+1064	nápověda	Go a short way right, then curve down along Kruger Park.	Kousek doprava, pak obloukem dolů podél Krugerova parku.
+1065	název kusu	Kosi Bay and St Lucia	Kosi Bay a St Lucia
+1066	nápověda	Bite deeply to the left, then go right to the sea and down the coast.	Hluboký výkus doleva, pak doprava k moři a dolů po pobřeží.
+1067	název kusu	Durban and East London	Durban a East London
+1068	nápověda	Draw an almost straight slanted line down to the left along the ocean.	Skoro rovná šikmá čára doleva dolů podél oceánu.
+1069	název kusu	Garden Route and Agulhas	Garden Route a Agulhas
+1070	nápověda	Go almost level to the left around the southernmost point, Cape Agulhas.	Skoro vodorovně doleva kolem nejjižnějšího bodu, mysu Agulhas.
+1071	název kusu	Cape Town and Namaqualand	Kapské Město a Namaqualand
+1072	nápověda	Slant up to the left along the coast, then turn sharply right at the corner.	Šikmo doleva nahoru po pobřeží a v rohu ostře doprava.
+1073	název kusu	Kgalagadi	Kgalagadi
+1074	nápověda	Go up, dead straight, as if drawn with a ruler, then zigzag down to the right.	Nahoru jako podle pravítka, pak klikatě doprava dolů.
+1075	název kusu	Mahikeng and the Limpopo	Mahikeng a Limpopo
+1076	nápověda	Go in big waves up to the right to the northernmost point.	Ve velkých vlnách doprava nahoru až k nejsevernějšímu bodu.
+# Mongolia = מונגוליה
+# Jména: Ulaanbaatar = אולן בטור; Erdenet = ארדנט; Darkhan = דרחאן; Choibalsan = צ׳ויבלסאן; Mörön = מורון; Bayankhongor = באינחונגור; Ölgii = אולגי; Khovd = חובד; Arvaikheer = ארבאיחר; Ulaangom = אולאנגום; Tsetserleg = צסטרלג; Sainshand = סאינשנד; Sükhbaatar = סוכבואטאר; Chinggis City = צ׳ינגיס; Dalanzadgad = דלנדזדגאד
+1077	věta	A flat shape lying down: a point on the left and on the right, and a small horn on top.	Placatý tvar na ležato: špička vlevo i vpravo a nahoře malý roh.
+1078	název kusu	Khövsgöl and Selenge	Chövsgöl a Selenga
+1079	nápověda	From the northernmost point take two steps down to the right.	Od nejsevernějšího bodu ve dvou schodech doprava dolů.
+1080	název kusu	Dornod	Dornod
+1081	nápověda	Go right over a hump, then step down and carry on to the easternmost tip.	Doprava přes hrb, pak schod dolů a dál na nejvýchodnější špičku.
+1082	název kusu	Eastern steppe	Východní stepi
+1083	nápověda	From the tip slant down to the left, almost level at the end.	Od špičky šikmo doleva dolů, na konci skoro rovně.
+1084	název kusu	Eastern Gobi	Východní Gobi
+1085	název kusu	Southern Gobi	Jižní Gobi
+1086	nápověda	Go a long way left and slowly up, more steeply past halfway.	Dlouho doleva a zvolna nahoru, za půlkou strměji.
+1087	název kusu	The Altai and Lake Uvs	Altaj a jezero Uvs
+1088	nápověda	Go up to the westernmost tip, then right and still further up.	Nahoru k nejzápadnější špičce, pak doprava a pořád nahoru.
+1089	název kusu	Uvs to Khövsgöl	Od Uvsu k Chövsgölu
+1090	nápověda	Dip down to the right, then climb steeply up to the small horn.	Důlek doprava dolů a pak strmě nahoru na malý roh.
+# Portugal = פורטוגל
+# Jména: Lisbon = ליסבון; Porto = פורטו; Braga = בראגה; Coimbra = קוימברה; Setúbal = סטובל; Aveiro = אוויירו; Viseu = ויזאו; Guimarães = גימראייש; Leiria = לייריה; Faro = פארו; Portimão = פורטימאו; Póvoa de Varzim = פובואה דה ורזים; Évora = אבורה; Viana do Castelo = ויאנה דה קסטלו; Castelo Branco = קשטלו ברנקו
+1091	věta	A tall rectangle: a long shore on the left, the straight Algarve coast at the bottom. Without islands.	Vysoký obdélník: vlevo dlouhý břeh, dole rovné pobřeží Algarve. Bez ostrovů.
+1092	název kusu	Trás-os-Montes	Trás-os-Montes
+1093	nápověda	Go right to the easternmost tip, then back down to the left.	Doprava na nejvýchodnější špičku a pak zpátky doleva dolů.
+1094	název kusu	Beira	Beira
+1095	nápověda	Go almost straight down, with a level step to the left at the end.	Skoro rovně dolů a na konci vodorovný krok doleva.
+1096	název kusu	Alentejo	Alentejo
+1097	nápověda	Go down to the right, bulge in the middle and notch back to the left below it.	Doprava dolů, uprostřed boule a pod ní zářez zpátky doleva.
+1098	název kusu	The Guadiana and Algarve	Guadiana a Algarve
+1099	nápověda	Go down to the left along the Guadiana, then almost level along the Algarve coast.	Doleva dolů podél Guadiany, pak skoro vodorovně po pobřeží Algarve.
+1100	název kusu	Setúbal and Lisbon	Setúbal a Lisabon
+1101	nápověda	Go up, step to the left at Setúbal, then carry on to the westernmost tip.	Nahoru, u Setúbalu schod doleva a pak na nejzápadnější špičku.
+1102	název kusu	Nazaré and Aveiro	Nazaré a Aveiro
+1103	nápověda	Draw a long, almost straight line up and a little to the right.	Dlouhá skoro rovná čára nahoru a trochu doprava.
+1104	název kusu	Porto and the Minho	Porto a Minho
+1105	nápověda	Go straight up through Porto, then arc to the right and notch down.	Rovně nahoru přes Porto, pak oblouk doprava a zářez dolů.
+# Romania = רומניה
+# Jména: Bucharest = בוקרשט; Cluj-Napoca = קלוז׳; Iași = יאשי; Constanța = קונסטנצה; Timișoara = טימישוארה; Brașov = בראשוב; Craiova = קראיובה; Galați = גאלאץ; Oradea = אוראדיה; Ploiești = פלוישט; Arad = ארד; Pitești = פיטשט; Bacău = בקאו; Sibiu = סיביו; Târgu Mureș = טרגו מורש
+1106	věta	A plump fish swimming left: its tail is the Danube Delta and the coast on the right.	Baculatá ryba, která plave doleva: ocas je delta Dunaje a pobřeží vpravo.
+1107	název kusu	Along the Prut	Podél Prutu
+1108	nápověda	Slant down to the right, then go almost straight south to Galați.	Šikmo doprava dolů a pak skoro rovně na jih ke Galați.
+1109	název kusu	Danube Delta and Constanța	Delta Dunaje a Constanța
+1110	nápověda	Bulge the delta to the right, then run the coast back down to the left.	Delta vyboulená doprava, pod ní pobřeží zpátky doleva dolů.
+1111	název kusu	Dobruja and Giurgiu	Dobrudža a Giurgiu
+1112	nápověda	Go left over a gentle hill: up at first, then down.	Doleva přes mírný kopec: nejdřív nahoru, pak dolů.
+1113	název kusu	The Danube at Corabia	Dunaj u Corabie
+1114	nápověda	Go almost straight left along the Danube without any big bends.	Skoro rovně doleva podél Dunaje, bez větších ohybů.
+1115	název kusu	The Iron Gates and Banat	Železná vrata a Banát
+1116	nápověda	Step up to the left on a slant to the westernmost point.	Ve schodech šikmo doleva nahoru k nejzápadnějšímu bodu.
+1117	název kusu	Oradea and Satu Mare	Oradea a Satu Mare
+1118	nápověda	Draw a long slanted line up to the right.	Dlouhá šikmá čára doprava nahoru.
+1119	název kusu	Maramureș and Bukovina	Maramureš a Bukovina
+1120	nápověda	Draw a shallow saddle to the right, going up to the northernmost point at the end.	Mělké sedlo doprava, na konci nahoru k nejsevernějšímu bodu.
+# Corsica = קורסיקה
+1121	věta	A clenched fist with one raised finger, Cap Corse, pointing straight up.	Zaťatá pěst se vztyčeným prstem Cap Corse, který míří rovně nahoru.
+1122	název kusu	Bastia and the eastern plain	Bastia a východní pláň
+1123	nápověda	Go almost straight down along the Cap Corse finger and on to the south.	Skoro rovně dolů podél prstu Cap Corse a dál na jih.
+1124	název kusu	Porto-Vecchio and Bonifacio	Porto-Vecchio a Bonifacio
+1125	nápověda	Go down and to the left to the southernmost tip at Bonifacio.	Dolů a doleva k nejjižnější špičce u Bonifacia.
+1126	název kusu	Propriano and Ajaccio	Propriano a Ajaccio
+1127	nápověda	Go up to the left across several deep bays.	Doleva nahoru přes několik hlubokých zálivů.
+1128	název kusu	Porto and Calvi	Porto a Calvi
+1129	nápověda	Go up along a jagged shore where bays and capes take turns.	Nahoru po zubatém břehu, zálivy a mysy se střídají.
+1130	název kusu	Balagne and Cap Corse	Balagne a Cap Corse
+1131	nápověda	Slant up to the right, then draw the Cap Corse finger straight north.	Šikmo doprava nahoru, pak prst Cap Corse rovně na sever.
+# Brazil = ברזיל
+# Jména: São Paulo = סאו פאולו; Rio de Janeiro = ריו דה ז׳ניירו; Brasília = ברזיליה; Fortaleza = פורטלזה; Salvador = סלבדור; Belo Horizonte = בלו הוריזונטה; Manaus = מנאוס; Curitiba = קוריטיבה; Recife = רסיפה; Goiânia = גויאניה; Belém = בלם; Porto Alegre = פורטו אלגרה; São Luís = סאו לואיס; Maceió = מסייאו; Campo Grande = קמפו גראנדה
+1132	věta	A big triangle pointing down, with a nose poking into the Atlantic on the upper right.	Velký trojúhelník špičkou dolů, vpravo nahoře vystrčený nos do Atlantiku.
+1133	název kusu	Belém and Natal	Belém a Natal
+1134	nápověda	Go right and ever more steeply down to the nose at Natal.	Doprava a čím dál strměji dolů až k nosu u Natalu.
+1135	název kusu	Recife and Salvador	Recife a Salvador
+1136	nápověda	From the easternmost point go a long way down to the left through Salvador.	Od nejvýchodnějšího bodu dlouze doleva dolů přes Salvador.
+1137	název kusu	Rio and Porto Alegre	Rio a Porto Alegre
+1138	nápověda	Go flat to the left at Rio, then slant down to the southernmost tip.	U Ria kousek rovně doleva, pak šikmo dolů na nejjižnější špičku.
+1139	název kusu	Iguaçu and the Pantanal	Iguaçu a Pantanal
+1140	nápověda	Zigzag up and to the left: a big tooth at the bottom, then steps.	Klikatě nahoru a doleva: dole velký zub, pak schody.
+1141	název kusu	Rondônia and Acre	Rondônia a Acre
+1142	nápověda	Go left and slightly up to the tip on the far left.	Doleva a mírně nahoru až na špičku úplně vlevo.
+1143	název kusu	Tabatinga and the Rio Negro	Tabatinga a Rio Negro
+1144	nápověda	Slant up to the right, then jump north and take a step to the right.	Šikmo doprava nahoru, pak skok na sever a krok doprava.
+1145	název kusu	Roraima and Amapá	Roraima a Amapá
+1146	nápověda	Draw two horns pointing up with a saddle between, then go down to the Amazon.	Dva rohy nahoru a mezi nimi sedlo, na konci dolů k Amazonce.
+# Mexico = מקסיקו
+# Jména: Mexico City = מקסיקו סיטי; Tijuana = טיחואנה; León = לאון; Puebla = פואבלה; Ciudad Juárez = סיודאד חוארס; Guadalajara = גוודלחרה; Monterrey = מונטריי; Mexicali = מקסיקלי; Chihuahua = צ׳יוואווה; Mérida = מרידה; Cancún = קנקון; Aguascalientes = אגואסקליינטס; Hermosillo = ארמוסיו; San Luis Potosí = סן לואיס פוטוסי; Culiacán = קוליאקאן
+1147	věta	A horn of plenty: the narrow Baja California on the left, raised Yucatán on the right.	Roh hojnosti: vlevo úzký Kalifornský poloostrov, vpravo zvednutý Yucatán.
+1148	název kusu	Tijuana and Ciudad Juárez	Tijuana a Ciudad Juárez
+1149	nápověda	Go right and slightly down, with a deep dip where the river bends at the end.	Doprava a mírně dolů, na konci hluboký průhyb řeky.
+1150	název kusu	Matamoros and Veracruz	Matamoros a Veracruz
+1151	nápověda	Slant down to the right to the sea, then go straight south along the coast.	Šikmo doprava dolů k moři, pak podél pobřeží rovně na jih.
+1152	název kusu	Yucatán	Yucatán
+1153	nápověda	Go right and up around Yucatán, then back down to the left.	Doprava a nahoru kolem Yucatánu, pak zpátky doleva dolů.
+1154	název kusu	Tehuantepec and Acapulco	Tehuantepec a Acapulco
+1155	nápověda	Go left along the Pacific coast, always a little further up.	Po pobřeží Pacifiku doleva a pořád trochu nahoru.
+1156	název kusu	Mazatlán and Guaymas	Mazatlán a Guaymas
+1157	nápověda	Draw a long slanted line up to the left along the Gulf of California.	Dlouhá šikmá čára doleva nahoru podél Kalifornského zálivu.
+1158	název kusu	Inner side of Baja California	Poloostrov z vnitřní strany
+1159	nápověda	Follow the inner side of the narrow peninsula down to the right to its end.	Po vnitřní straně úzkého poloostrova doprava dolů až na konec.
+1160	název kusu	Outer side of Baja California	Poloostrov z vnější strany
+1161	nápověda	Go up to the left along the outer side, almost straight past halfway.	Po vnější straně doleva nahoru, za půlkou už skoro rovně.
+# Iceland = איסלנד
+# Jména: Reykjavík = רייקיאוויק; Keflavík = קפלאוויק; Akureyri = אקוריירי; Selfoss = סלפוס; Akranes = אקרנס; Vestmannaeyjar = וסטמאנאאיאר; Ísafjörður = איסאפיירד׳ור; Sauðárkrókur = סאוד׳אורקרוקור; Egilsstaðir = איילססטאד׳יר; Húsavík = הוסאוויק
+1162	věta	The big hand of the Westfjords at the top left, a smooth south, and waves all along the north.	Vlevo nahoře velká ruka Západních fjordů, dole hladký jih, na severu samé vlny.
+1163	název kusu	Eastfjords	Východní fjordy
+1164	nápověda	Round off the east: bulge to the right, then come back down to the left.	Zaoblený východ: vyboulí se doprava a pak se vrací doleva dolů.
+1165	název kusu	Höfn to Vík	Od Höfnu k Víku
+1166	nápověda	Go smoothly down to the left, hardly any bays, to the southernmost point near Vík.	Hladce doleva dolů, skoro bez zálivů, až k nejjižnějšímu bodu u Víku.
+1167	název kusu	Vík to Reykjanes	Od Víku k Reykjanesu
+1168	nápověda	From Vík go left and slowly up, almost level at the end.	Od Víku doleva a zvolna nahoru, na konci skoro vodorovně.
+1169	název kusu	Reykjavík and Snæfellsnes	Reykjavík a Snæfellsnes
+1170	nápověda	Go up past Reykjavík, then point the long finger of Snæfellsnes left.	Nahoru kolem Reykjavíku, pak doleva trčí dlouhý prst Snæfellsnes.
+1171	název kusu	Westfjords	Západní fjordy
+1172	nápověda	Draw a big hand: go left along its underside to the end, then up to the north.	Velká ruka: spodem doleva až na její konec, pak nahoru na sever.
+1173	název kusu	Húnaflói bay	Záliv Húnaflói
+1174	nápověda	Draw a deep bay: slant down to the right, then climb steeply up.	Hluboký záliv: šikmo doprava dolů a pak strmě nahoru.
+1175	název kusu	Skagi to Langanes	Od Skagi k Langanesu
+1176	nápověda	Draw shallow waves to the right, then a tall bump and the Langanes point at the end.	Mělké vlny doprava, pak vysoký hrb a na konci špička Langanes.
+# Finland = פינלנד
+# Jména: Helsinki = הלסינקי; Tampere = טמפרה; Oulu = אואולו; Turku = טורקו; Jyväskylä = ייבסקילה; Kuopio = קואופיו; Lahti = לאהטי; Pori = פורי; Joensuu = יואנסו; Kouvola = קובולה; Lappeenranta = לאפנראנטה; Vaasa = ואסה; Hämeenlinna = המנלינה; Seinäjoki = סייניוקי; Rovaniemi = רובניימי
+1177	věta	A figure raising an arm at the top left, with a narrow waist and a wide skirt below. Without islands.	Postava se zvednutou rukou: ruka vlevo nahoře, úzký pas a dole široká sukně. Bez ostrovů.
+1178	název kusu	Inari and Salla	Inari a Salla
+1179	nápověda	Go down in big waves that swing out to the right twice.	Dolů ve velkých vlnách, které dvakrát vybočí doprava.
+1180	název kusu	Kuusamo and Kuhmo	Kuusamo a Kuhmo
+1181	nápověda	Go almost straight down, drifting slightly to the right.	Skoro rovně dolů, jen mírně uhýbá doprava.
+1182	název kusu	Ilomantsi and Imatra	Ilomantsi a Imatra
+1183	nápověda	Go right to the easternmost tip, then take a long slant down to the left.	Doprava na nejvýchodnější špičku, pak dlouze šikmo doleva dolů.
+1184	název kusu	Helsinki and Turku	Helsinky a Turku
+1185	nápověda	Go left and slightly down past Helsinki, turn at Turku, then go straight up.	Doleva a mírně dolů přes Helsinky, u Turku roh a rovně nahoru.
+1186	název kusu	Vaasa and Oulu	Vaasa a Oulu
+1187	nápověda	Slant up to the right along the Gulf of Bothnia.	Šikmo doprava nahoru podél Botnického zálivu.
+1188	název kusu	Tornio and Muonio	Tornio a Muonio
+1189	nápověda	Slant up to the left, then go almost straight north after Tornio.	Šikmo doleva nahoru, za Torniem skoro rovně na sever.
+1190	název kusu	Kilpisjärvi and Utsjoki	Kilpisjärvi a Utsjoki
+1191	nápověda	Point the arm up to the left, then dip and go right to the summit.	Ruka ukazuje doleva nahoru, pak důlek a doprava na vrchol.
+# Bulgaria = בולגריה
+# Jména: Sofia = סופיה; Plovdiv = פלובדיב; Varna = וארנה; Burgas = בורגס; Stara Zagora = סטארה זאגורה; Ruse = רוסה; Pleven = פלבן; Sliven = סליבן; Dobrich = דובריץ׳; Shumen = שומן; Pernik = פרניק; Blagoevgrad = בלגואבגרד; Haskovo = חאסקובו; Veliko Tarnovo = וליקו טרנובו; Yambol = ימבול
+1192	věta	A rectangle on its side: a little horn at Vidin on the top left, the Black Sea coast on the right.	Ležatý obdélník: vlevo nahoře růžek u Vidinu, vpravo pobřeží Černého moře.
+1193	název kusu	Ruse and Silistra	Ruse a Silistra
+1194	nápověda	Go up to the right to Silistra, then slightly down to the sea.	Doprava nahoru k Silistře, pak mírně dolů k moři.
+1195	název kusu	Varna and Burgas	Varna a Burgas
+1196	nápověda	From the corner by the sea take two steps down to the left.	Od rohu u moře ve dvou schodech doleva dolů.
+1197	název kusu	Strandzha	Strandža
+1198	nápověda	Go down to the right into the corner, then sharply back to the left.	Doprava dolů do rohu, pak ostře zpátky doleva.
+1199	název kusu	Rhodopes	Rodopy
+1200	nápověda	Step down, then go left along the mountains, past the southernmost point.	Schod dolů a pak doleva po horách až za nejjižnější bod.
+1201	název kusu	Pirin and Kyustendil	Pirin a Kjustendil
+1202	nápověda	Go left into the corner, then up and a little to the left again.	Doleva do rohu a odtud nahoru a zase trochu doleva.
+1203	název kusu	Balkan Mountains	Stará planina
+1204	nápověda	Go up with a big bulge to the right, then back to the left at the end.	Nahoru s velkou boulí doprava, na konci zpátky doleva.
+1205	název kusu	Vidin and the Danube	Vidin a Dunaj
+1206	nápověda	Put a little horn up at Vidin, then draw a long, almost straight line to the right.	Růžek nahoru u Vidinu, pak dlouhá skoro rovná čára doprava.
+# Switzerland = שווייץ
+# Jména: Zurich = ציריך; Geneva = ז׳נבה; Basel = בזל; Lausanne = לוזאן; Bern = ברן; Winterthur = וינטרטור; Lucerne = לוצרן; St. Gallen = סנט גאלן; Lugano = לוגאנו; Biel/Bienne = ביל; Bellinzona = בלינצונה; Neuchâtel = נשאטל; Thun = תון; Chur = כור; Fribourg = פריבור
+1207	věta	A point at Geneva on the left, the deep tip of Ticino below, jagged Graubünden on the right.	Vlevo špička u Ženevy, dole hluboký cíp Ticina, vpravo rozeklaný Graubünden.
+1208	název kusu	Lake Constance and the Rhine	Bodamské jezero a Rýn
+1209	nápověda	Go down to the right past the lake, then straight south along the Rhine.	Doprava dolů kolem jezera a pak rovně na jih podél Rýna.
+1210	název kusu	Graubünden	Graubünden
+1211	nápověda	Stick a head out to the right, with a notch back to the left and down below it.	Hlava vystrčená doprava, pod ní zářez zpátky doleva a dolů.
+1212	název kusu	Splügen and Chiasso	Splügen a Chiasso
+1213	nápověda	Go left over two teeth, then a long way down to the southernmost point.	Doleva přes dva zuby, pak dlouze dolů k nejjižnějšímu bodu.
+1214	název kusu	Simplon and Monte Rosa	Simplon a Monte Rosa
+1215	nápověda	Draw a roof: up to the left to the peak, then down to the left.	Jako střecha: doleva nahoru na vrchol a pak doleva dolů.
+1216	název kusu	Matterhorn and Geneva	Matterhorn a Ženeva
+1217	nápověda	Draw a shallow bowl to the left, jump up to the lake, then go down to Geneva.	Mělká miska doleva, skok nahoru k jezeru a dolů k Ženevě.
+1218	název kusu	Jura	Jura
+1219	nápověda	Take a long slant up to the right along the Jura ridge.	Dlouze šikmo doprava nahoru po hřebeni Jury.
+1220	název kusu	Basel and Schaffhausen	Basilej a Schaffhausen
+1221	nápověda	Go in waves to the right, then up to the northernmost point at the end.	Ve vlnách doprava a na konci nahoru k nejsevernějšímu bodu.
+# Germany = גרמניה
+# Jména: Berlin = ברלין; Hamburg = המבורג; Munich = מינכן; Cologne = קלן; Frankfurt = פרנקפורט; Düsseldorf = דיסלדורף; Leipzig = לייפציג; Stuttgart = שטוטגרט; Dortmund = דורטמונד; Bremen = ברמן; Essen = אסן; Dresden = דרזדן; Nuremberg = נירנברג; Hanover = הנובר; Wuppertal = וופרטל
+1222	věta	A tall shape with a narrow neck on top, and Bohemia biting into it on the right.	Vysoký tvar s úzkým krkem nahoře, vpravo do něj zubem zajíždějí Čechy.
+1223	název kusu	Lübeck and Stralsund	Lübeck a Stralsund
+1224	nápověda	Go down to the right to Lübeck, then draw a hump before Stralsund and go down again.	Doprava dolů k Lübecku, pak hrb před Stralsundem a zase dolů.
+1225	název kusu	The Oder to the Ore Mountains	Od Odry ke Krušným horám
+1226	nápověda	Go down and slightly right, turn a corner in Saxony, then slant down to the left.	Dolů a mírně doprava, v Sasku roh a pak šikmo doleva dolů.
+1227	název kusu	Passau and Berchtesgaden	Pasov a Berchtesgaden
+1228	nápověda	Slant down to the right to Passau, then go back left and down to the Alps.	Šikmo doprava dolů k Pasovu, pak zpátky doleva a dolů k Alpám.
+1229	název kusu	The Alps and Lake Constance	Alpy a Bodamské jezero
+1230	nápověda	Go almost level to the left, with the southernmost tip hanging in the middle.	Skoro vodorovně doleva, uprostřed visí nejjižnější špička.
+1231	název kusu	Upper Rhine and Saarland	Horní Rýn a Sársko
+1232	nápověda	Go up along the Rhine, turn a sharp corner and head left across Saarland.	Nahoru podél Rýna, pak ostrý roh a doleva přes Sársko.
+1233	název kusu	Trier and Aachen	Trevír a Cáchy
+1234	nápověda	Go almost straight up in small waves.	Skoro rovně nahoru v drobných vlnách.
+1235	název kusu	Emsland and the North Sea	Emsland a Severní moře
+1236	nápověda	Step up to the right, then go straight north past the mouth of the Elbe.	Ve schodech doprava nahoru, za ústím Labe rovně na sever.
+# Great Britain (island) = בריטניה הגדולה
+1237	věta	Narrow, ragged Scotland on top, Wales sticking out on the left, long Cornwall at the bottom.	Nahoře úzké roztřepené Skotsko, vlevo vystrčený Wales, dole dlouhá špička Cornwallu.
+1238	název kusu	Inverness to the Wash	Od Inverness k zálivu Wash
+1239	nápověda	Go level to the right to the corner above Aberdeen, then slope down to the Wash.	Vodorovně doprava k rohu nad Aberdeenem, pak dlouhý svah dolů k Washi.
+1240	název kusu	Norfolk and the Thames	Norfolk a Temže
+1241	nápověda	Bulge rounded Norfolk to the right, with the notch of the Thames below.	Kulatý Norfolk vystrčený doprava, pod ním zářez Temže.
+1242	název kusu	South coast	Jižní pobřeží
+1243	nápověda	Follow the coast left and slightly down, with a clear step down at Devon.	Pořád doleva a mírně dolů, u Devonu výrazný schod dolů.
+1244	název kusu	Cornwall and Bristol	Cornwall a Bristol
+1245	nápověda	Go left to the tip of Cornwall, then up to the right to Bristol and back to the left.	Doleva na špičku Cornwallu, pak doprava nahoru k Bristolu a zpátky doleva.
+1246	název kusu	Wales and Liverpool	Wales a Liverpool
+1247	nápověda	Open Cardigan Bay to the left, then go right to Liverpool and up.	Záliv Cardigan otevřený doleva, pak doprava k Liverpoolu a nahoru.
+1248	název kusu	Cumbria and Kintyre	Cumbria a Kintyre
+1249	nápověda	Go up around Cumbria, left and up to the Clyde, around the Kintyre finger and up again.	Nahoru kolem Cumbrie, doleva a nahoru ke Clydu, kolem prstu Kintyre a nahoru.
+1250	název kusu	Northern Scotland	Sever Skotska
+1251	nápověda	Go up the western shore, right across the top and down to Inverness.	Nahoru po západním břehu, doprava přes vršek a dolů k Inverness.
+# Tunisia = תוניסיה
+1252	věta	A tall shape: a horn towards Sicily on top, two gulfs on the right, a point in the Sahara. No Djerba.	Vysoký tvar: nahoře růžek k Sicílii, vpravo dva zálivy, dole špička v Sahaře. Bez Džerby.
+1253	název kusu	Hammamet and Mahdia	Hammamet a Mahdia
+1254	nápověda	Go down around a gulf that bites in to the left.	Dolů kolem zálivu, který je zakousnutý doleva.
+1255	název kusu	Sfax and Gabès	Sfax a Gabès
+1256	nápověda	Go down to the left to the bottom of the gulf, then down to the right.	Doleva dolů na dno zálivu, pak doprava dolů.
+1257	název kusu	The border with Libya	Hranice s Libyí
+1258	nápověda	Go down and slant left.	Dolů a šikmo doleva.
+1259	název kusu	The Saharan point	Saharská špička
+1260	nápověda	Go down to the southernmost point and straight up.	Dolů k nejjižnějšímu místu a rovně nahoru.
+1261	název kusu	The desert border with Algeria	Pouštní hranice s Alžírskem
+1262	nápověda	Slant up to the left.	Šikmo doleva nahoru.
+1263	název kusu	Mountains by Algeria	Hory u Alžírska
+1264	nápověda	Go up and slowly right.	Nahoru a zvolna doprava.
+1265	název kusu	Bizerte and Tunis	Bizerta a Tunis
+1266	nápověda	Go up to the northernmost point, then right across the bay to the horn.	Nahoru k nejsevernějšímu místu, pak doprava přes záliv k růžku.
+# Algeria = אלג׳יריה
+1267	věta	A big wedge: the coast on top, long straight lines across the Sahara below.	Velký klín: nahoře pobřeží, dole dlouhé rovné čáry přes Saharu.
+1268	název kusu	Annaba and Tébessa	Annaba a Tébessa
+1269	nápověda	Go down along Tunisia, rippling to the right.	Dolů podle Tuniska, ve vlnkách doprava.
+1270	nápověda	Go down and slant right at the end.	Dolů a na konci šikmo doprava.
+1271	název kusu	The border with Niger	Hranice s Nigerem
+1272	nápověda	Slant down to the left.	Šikmo doleva dolů.
+1273	název kusu	The border with Mali and Mauritania	Hranice s Mali a Mauritánií
+1274	nápověda	A long straight line up to the left.	Dlouhá rovná čára doleva nahoru.
+1275	název kusu	Tindouf and Béchar	Tindúf a Béchar
+1276	nápověda	Go up a little, then in steps up to the right.	Kousek nahoru, pak ve schodech doprava nahoru.
+1277	název kusu	Oran and Algiers	Oran a Alžír
+1278	nápověda	Go up to the sea and then right along the coast.	Nahoru k moři a pak doprava po pobřeží.
+# Libya = לוב
+1279	věta	The deep Gulf of Sidra on top, straight Saharan lines on the right and at the bottom.	Nahoře hluboký záliv Velká Syrta, vpravo a dole rovné čáry Saharou.
+1280	název kusu	The Gulf of Sidra and Benghazi	Velká Syrta a Benghází
+1281	nápověda	Go down to the right to the bottom of the gulf, then curve up and right.	Doprava dolů na dno zálivu, pak obloukem nahoru a doprava.
+1282	název kusu	The border with Egypt	Hranice s Egyptem
+1283	nápověda	A long, almost straight line down.	Dlouhá, skoro rovná čára dolů.
+1284	název kusu	The border with Chad	Hranice s Čadem
+1285	nápověda	Slant straight up to the left.	Rovně šikmo doleva nahoru.
+1286	nápověda	Go left, with a small bump down and then up.	Doleva, malý hrb dolů a pak nahoru.
+1287	název kusu	Ghat and Ghadames	Ghát a Ghadámis
+1288	nápověda	Go up along Algeria.	Nahoru podle Alžírska.
+1289	název kusu	Tripoli and Misrata	Tripolis a Misuráta
+1290	nápověda	Go up to the northernmost point, then down to the right along the coast.	Nahoru k nejsevernějšímu místu, pak doprava dolů po pobřeží.
+# Chad = צ׳אד
+1291	věta	A tall shape: straight Saharan edges on top, Lake Chad on the left, pointed at the bottom.	Vysoký tvar: nahoře rovné hrany Sahary, vlevo jezero Čad, dole do špičky.
+1292	nápověda	Slant straight down to the right.	Rovně šikmo doprava dolů.
+1293	název kusu	The border with Sudan	Hranice se Súdánem
+1294	nápověda	Go straight down and then down in steps.	Rovně dolů a pak dolů ve schodech.
+1295	název kusu	The Central African border	Středoafrická hranice
+1296	název kusu	The south and N'Djamena	Jih a N'Djamena
+1297	nápověda	Go left to the southernmost point, then up to the capital.	Doleva k nejjižnějšímu místu, pak nahoru k hlavnímu městu.
+1298	název kusu	Lake Chad	Jezero Čad
+1299	nápověda	Go up to the left and then up to the right.	Nahoru doleva a pak doprava nahoru.
+1300	nápověda	Go almost straight up to the northernmost point.	Skoro rovně nahoru až k nejsevernějšímu místu.
+# Niger = ניז׳ר
+1301	věta	A wide wedge with a narrow tail to the Niger River at the bottom left and the Sahara at the top right.	Široký klín: vlevo dole úzký cíp k řece Niger, vpravo nahoře Sahara.
+1302	nápověda	Go right and then slant down.	Doprava a pak šikmo dolů.
+1303	nápověda	Go down, slanting left from halfway.	Dolů, od půlky šikmo doleva.
+1304	název kusu	Diffa and Gouré	Diffa a Gouré
+1305	nápověda	Go left in a shallow curve.	Doleva mělkým obloukem.
+1306	název kusu	The border with Nigeria	Hranice s Nigérií
+1307	nápověda	Go a long way left in waves, then down at the end.	Dlouho doleva ve vlnách, nakonec dolů.
+1308	název kusu	The Niger River and Niamey	Řeka Niger a Niamey
+1309	nápověda	From the southernmost point, slant up to the left.	Od nejjižnějšího místa šikmo doleva nahoru.
+1310	název kusu	The border with Mali	Hranice s Mali
+1311	nápověda	Go right and then almost straight up.	Doprava a pak skoro rovně nahoru.
+1312	název kusu	The border with Algeria	Hranice s Alžírskem
+1313	nápověda	Slant straight up to the right.	Rovně šikmo doprava nahoru.
+# Mali = מאלי
+1314	věta	Two triangles joined at the tips: the Sahara on top, the green south at the bottom left.	Dva trojúhelníky spojené špičkami: nahoře Sahara, vlevo dole zelený jih.
+1315	nápověda	A long straight line down to the right.	Dlouhá rovná čára doprava dolů.
+1316	název kusu	Ménaka and Gao	Ménaka a Gao
+1317	nápověda	Go down and then slant left.	Dolů a pak šikmo doleva.
+1318	název kusu	The border with Burkina Faso	Hranice s Burkinou Faso
+1319	nápověda	Go down to the left in steps.	Ve schodech doleva dolů.
+1320	název kusu	The border with Ivory Coast and Guinea	Hranice s Pobřežím slonoviny a Guineou
+1321	nápověda	Go left in waves and then up.	Ve vlnách doleva a pak nahoru.
+1322	název kusu	Kayes	Kayes
+1323	nápověda	Go up and then a long way straight right.	Nahoru a pak dlouho rovně doprava.
+1324	název kusu	The border with Mauritania	Hranice s Mauritánií
+1325	nápověda	Go almost straight up.	Skoro rovně nahoru.
+# Senegal = סנגל
+1326	věta	A rounded head facing left to the sea. The Gambia cuts in from the coast.	Oblá hlava doleva k moři. Z pobřeží je dovnitř zaříznutá Gambie.
+1327	název kusu	The Falémé River	Řeka Falémé
+1328	nápověda	Slant down to the right along the rivers.	Šikmo doprava dolů podle řek.
+1329	název kusu	The border with Guinea	Hranice s Guineou
+1330	nápověda	Go a long way left, almost straight.	Dlouho doleva, skoro rovně.
+1331	název kusu	Ziguinchor	Ziguinchor
+1332	nápověda	Go left to the sea, up and right again.	Doleva k moři, nahoru a zase doprava.
+1333	název kusu	Around The Gambia	Kolem Gambie
+1334	nápověda	Go right around the end of The Gambia and back left.	Doprava kolem konce Gambie a zpátky doleva.
+1335	název kusu	Saloum and Dakar	Saloum a Dakar
+1336	nápověda	Go left and then slant up to the westernmost point.	Doleva a pak šikmo nahoru k nejzápadnějšímu místu.
+1337	název kusu	Saint-Louis	Saint-Louis
+1338	nápověda	Slant up to the right along the coast.	Šikmo doprava nahoru po pobřeží.
+1339	název kusu	The Senegal River	Řeka Senegal
+1340	nápověda	Follow the river right in a flat curve.	Plochým obloukem doprava podle řeky.
+# The Gambia = גמביה
+1341	věta	A long narrow strip along the Gambia River, lying entirely inside Senegal.	Dlouhý úzký pruh podél řeky Gambie, který leží celý uvnitř Senegalu.
+1342	název kusu	The eastern end	Východní konec
+1343	nápověda	Curve right, down and back left.	Obloukem doprava, dolů a zpátky doleva.
+1344	název kusu	Basse and Janjanbureh	Basse a Janjanbureh
+1345	název kusu	Mansa Konko	Mansa Konko
+1346	nápověda	Go down in steps to the left.	Dolů ve schodech doleva.
+1347	název kusu	Brikama and Banjul	Brikama a Banjul
+1348	nápověda	Go straight left to the sea, up and right across the river mouth.	Rovně doleva k moři, nahoru a doprava přes ústí řeky.
+1349	název kusu	Kerewan	Kerewan
+1350	nápověda	Go straight right.	Rovně doprava.
+1351	název kusu	The northern bend	Severní oblouk
+1352	nápověda	Go up over the bend and then down to the right.	Nahoru přes oblouk a pak doprava dolů.
+# Guinea-Bissau = גינאה־ביסאו
+1353	věta	A straight border on top, a ragged coast below. No Bijagós Islands.	Rovná hranice nahoře, dole členité pobřeží. Bez Bijagóských ostrovů.
+1354	název kusu	The straight border with Senegal	Rovná hranice se Senegalem
+1355	název kusu	Gabú	Gabú
+1356	nápověda	Go down, with a notch to the left in the middle.	Dolů, uprostřed zářez doleva.
+1357	název kusu	Boé	Boé
+1358	nápověda	Go left and slightly down.	Doleva a mírně dolů.
+1359	název kusu	Catió	Catió
+1360	nápověda	Go down to the southernmost point and then up to the left.	Dolů k nejjižnějšímu místu a pak doleva nahoru.
+1361	název kusu	Bissau	Bissau
+1362	nápověda	Go up to the mouth of the Geba and then left.	Nahoru k ústí Geby a pak doleva.
+1363	název kusu	The mouth of the Cacheu	Ústí řeky Cacheu
+1364	nápověda	Go up to the left in steps.	Ve schodech doleva nahoru.
+1365	název kusu	The border near the sea	Hranice u moře
+1366	nápověda	Go right, slightly up.	Doprava, mírně nahoru.
